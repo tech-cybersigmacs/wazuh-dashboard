@@ -1,0 +1,1 @@
+{"version":3,"file":"buffer_type.d.ts","sourceRoot":"","sources":["../../../src/types/buffer_type.ts"],"names":[],"mappings":";AAgCA,OAAO,EAAE,IAAI,EAAE,WAAW,EAAE,MAAM,QAAQ,CAAC;AAE3C,qBAAa,UAAW,SAAQ,IAAI,CAAC,MAAM,CAAC;gBAC9B,OAAO,CAAC,EAAE,WAAW,CAAC,MAAM,CAAC;IAIzC,SAAS,CAAC,WAAW,CAAC,IAAI,EAAE,MAAM,EAAE,EAAE,KAAK,EAAE,EAAE,MAAM,CAAC,MAAM,EAAE,GAAG,CAAC;CAKnE"}

@@ -1,0 +1,1 @@
+{"version":3,"file":"create_data_folder.d.ts","sourceRoot":"","sources":["../../../../server/environment/create_data_folder.ts"],"names":[],"mappings":"AA8BA,OAAO,EAAE,cAAc,EAAE,MAAM,YAAY,CAAC;AAE5C,OAAO,EAAE,MAAM,EAAE,MAAM,YAAY,CAAC;AAEpC,wBAAsB,gBAAgB,CAAC,EACrC,UAAU,EACV,MAAM,GACP,EAAE;IACD,UAAU,EAAE,cAAc,CAAC;IAC3B,MAAM,EAAE,MAAM,CAAC;CAChB,GAAG,OAAO,CAAC,IAAI,CAAC,CAUhB"}

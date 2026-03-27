@@ -1,0 +1,3 @@
+export { coreDeprecationProvider } from './deprecation';
+export { ConfigService, IConfigService, RawConfigService, RawConfigurationProvider, Config, ConfigPath, isConfigPath, hasConfigPathIntersection, ObjectToConfigAdapter, CliArgs, Env, ConfigDeprecation, ConfigDeprecationLogger, ConfigDeprecationProvider, ConfigDeprecationFactory, EnvironmentMode, PackageInfo, LegacyObjectToConfigAdapter, } from '@osd/config';
+//# sourceMappingURL=index.d.ts.map

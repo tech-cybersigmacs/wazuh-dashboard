@@ -1,0 +1,55 @@
+"use strict";
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports.getByAlias = getByAlias;
+/*
+ * SPDX-License-Identifier: Apache-2.0
+ *
+ * The OpenSearch Contributors require contributions made to
+ * this file be licensed under the Apache-2.0 license or a
+ * compatible open source license.
+ *
+ * Any modifications Copyright OpenSearch Contributors. See
+ * GitHub history for details.
+ */
+
+/*
+ * Licensed to Elasticsearch B.V. under one or more contributor
+ * license agreements. See the NOTICE file distributed with
+ * this work for additional information regarding copyright
+ * ownership. Elasticsearch B.V. licenses this file to you under
+ * the Apache License, Version 2.0 (the "License"); you may
+ * not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *    http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing,
+ * software distributed under the License is distributed on an
+ * "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+ * KIND, either express or implied.  See the License for the
+ * specific language governing permissions and limitations
+ * under the License.
+ */
+
+/**
+ * This is used for looking up function/argument definitions. It looks through
+ * the given object/array for a case-insensitive match, which could be either the
+ * `name` itself, or something under the `aliases` property.
+ */
+function getByAlias(specs, name) {
+  const lowerCaseName = name.toLowerCase();
+  return Object.values(specs).find(_ref => {
+    let {
+      name,
+      aliases
+    } = _ref;
+    if (name.toLowerCase() === lowerCaseName) return true;
+    return (aliases || []).some(alias => {
+      return alias.toLowerCase() === lowerCaseName;
+    });
+  });
+}
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJuYW1lcyI6WyJnZXRCeUFsaWFzIiwic3BlY3MiLCJuYW1lIiwibG93ZXJDYXNlTmFtZSIsInRvTG93ZXJDYXNlIiwiT2JqZWN0IiwidmFsdWVzIiwiZmluZCIsIl9yZWYiLCJhbGlhc2VzIiwic29tZSIsImFsaWFzIl0sInNvdXJjZXMiOlsiLi4vLi4vLi4vc3JjL2NvbW1vbi9saWIvZ2V0X2J5X2FsaWFzLmpzIl0sInNvdXJjZXNDb250ZW50IjpbIi8qXG4gKiBTUERYLUxpY2Vuc2UtSWRlbnRpZmllcjogQXBhY2hlLTIuMFxuICpcbiAqIFRoZSBPcGVuU2VhcmNoIENvbnRyaWJ1dG9ycyByZXF1aXJlIGNvbnRyaWJ1dGlvbnMgbWFkZSB0b1xuICogdGhpcyBmaWxlIGJlIGxpY2Vuc2VkIHVuZGVyIHRoZSBBcGFjaGUtMi4wIGxpY2Vuc2Ugb3IgYVxuICogY29tcGF0aWJsZSBvcGVuIHNvdXJjZSBsaWNlbnNlLlxuICpcbiAqIEFueSBtb2RpZmljYXRpb25zIENvcHlyaWdodCBPcGVuU2VhcmNoIENvbnRyaWJ1dG9ycy4gU2VlXG4gKiBHaXRIdWIgaGlzdG9yeSBmb3IgZGV0YWlscy5cbiAqL1xuXG4vKlxuICogTGljZW5zZWQgdG8gRWxhc3RpY3NlYXJjaCBCLlYuIHVuZGVyIG9uZSBvciBtb3JlIGNvbnRyaWJ1dG9yXG4gKiBsaWNlbnNlIGFncmVlbWVudHMuIFNlZSB0aGUgTk9USUNFIGZpbGUgZGlzdHJpYnV0ZWQgd2l0aFxuICogdGhpcyB3b3JrIGZvciBhZGRpdGlvbmFsIGluZm9ybWF0aW9uIHJlZ2FyZGluZyBjb3B5cmlnaHRcbiAqIG93bmVyc2hpcC4gRWxhc3RpY3NlYXJjaCBCLlYuIGxpY2Vuc2VzIHRoaXMgZmlsZSB0byB5b3UgdW5kZXJcbiAqIHRoZSBBcGFjaGUgTGljZW5zZSwgVmVyc2lvbiAyLjAgKHRoZSBcIkxpY2Vuc2VcIik7IHlvdSBtYXlcbiAqIG5vdCB1c2UgdGhpcyBmaWxlIGV4Y2VwdCBpbiBjb21wbGlhbmNlIHdpdGggdGhlIExpY2Vuc2UuXG4gKiBZb3UgbWF5IG9idGFpbiBhIGNvcHkgb2YgdGhlIExpY2Vuc2UgYXRcbiAqXG4gKiAgICBodHRwOi8vd3d3LmFwYWNoZS5vcmcvbGljZW5zZXMvTElDRU5TRS0yLjBcbiAqXG4gKiBVbmxlc3MgcmVxdWlyZWQgYnkgYXBwbGljYWJsZSBsYXcgb3IgYWdyZWVkIHRvIGluIHdyaXRpbmcsXG4gKiBzb2Z0d2FyZSBkaXN0cmlidXRlZCB1bmRlciB0aGUgTGljZW5zZSBpcyBkaXN0cmlidXRlZCBvbiBhblxuICogXCJBUyBJU1wiIEJBU0lTLCBXSVRIT1VUIFdBUlJBTlRJRVMgT1IgQ09ORElUSU9OUyBPRiBBTllcbiAqIEtJTkQsIGVpdGhlciBleHByZXNzIG9yIGltcGxpZWQuICBTZWUgdGhlIExpY2Vuc2UgZm9yIHRoZVxuICogc3BlY2lmaWMgbGFuZ3VhZ2UgZ292ZXJuaW5nIHBlcm1pc3Npb25zIGFuZCBsaW1pdGF0aW9uc1xuICogdW5kZXIgdGhlIExpY2Vuc2UuXG4gKi9cblxuLyoqXG4gKiBUaGlzIGlzIHVzZWQgZm9yIGxvb2tpbmcgdXAgZnVuY3Rpb24vYXJndW1lbnQgZGVmaW5pdGlvbnMuIEl0IGxvb2tzIHRocm91Z2hcbiAqIHRoZSBnaXZlbiBvYmplY3QvYXJyYXkgZm9yIGEgY2FzZS1pbnNlbnNpdGl2ZSBtYXRjaCwgd2hpY2ggY291bGQgYmUgZWl0aGVyIHRoZVxuICogYG5hbWVgIGl0c2VsZiwgb3Igc29tZXRoaW5nIHVuZGVyIHRoZSBgYWxpYXNlc2AgcHJvcGVydHkuXG4gKi9cbmV4cG9ydCBmdW5jdGlvbiBnZXRCeUFsaWFzKHNwZWNzLCBuYW1lKSB7XG4gIGNvbnN0IGxvd2VyQ2FzZU5hbWUgPSBuYW1lLnRvTG93ZXJDYXNlKCk7XG4gIHJldHVybiBPYmplY3QudmFsdWVzKHNwZWNzKS5maW5kKCh7IG5hbWUsIGFsaWFzZXMgfSkgPT4ge1xuICAgIGlmIChuYW1lLnRvTG93ZXJDYXNlKCkgPT09IGxvd2VyQ2FzZU5hbWUpIHJldHVybiB0cnVlO1xuICAgIHJldHVybiAoYWxpYXNlcyB8fCBbXSkuc29tZSgoYWxpYXMpID0+IHtcbiAgICAgIHJldHVybiBhbGlhcy50b0xvd2VyQ2FzZSgpID09PSBsb3dlckNhc2VOYW1lO1xuICAgIH0pO1xuICB9KTtcbn1cbiJdLCJtYXBwaW5ncyI6Ijs7Ozs7O0FBQUE7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7O0FBRUE7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBOztBQUVBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDTyxTQUFTQSxVQUFVQSxDQUFDQyxLQUFLLEVBQUVDLElBQUksRUFBRTtFQUN0QyxNQUFNQyxhQUFhLEdBQUdELElBQUksQ0FBQ0UsV0FBVyxDQUFDLENBQUM7RUFDeEMsT0FBT0MsTUFBTSxDQUFDQyxNQUFNLENBQUNMLEtBQUssQ0FBQyxDQUFDTSxJQUFJLENBQUNDLElBQUEsSUFBdUI7SUFBQSxJQUF0QjtNQUFFTixJQUFJO01BQUVPO0lBQVEsQ0FBQyxHQUFBRCxJQUFBO0lBQ2pELElBQUlOLElBQUksQ0FBQ0UsV0FBVyxDQUFDLENBQUMsS0FBS0QsYUFBYSxFQUFFLE9BQU8sSUFBSTtJQUNyRCxPQUFPLENBQUNNLE9BQU8sSUFBSSxFQUFFLEVBQUVDLElBQUksQ0FBRUMsS0FBSyxJQUFLO01BQ3JDLE9BQU9BLEtBQUssQ0FBQ1AsV0FBVyxDQUFDLENBQUMsS0FBS0QsYUFBYTtJQUM5QyxDQUFDLENBQUM7RUFDSixDQUFDLENBQUM7QUFDSiJ9

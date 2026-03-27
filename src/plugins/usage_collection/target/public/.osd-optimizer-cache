@@ -1,0 +1,78 @@
+{
+  "bundleRefExportIds": [
+    "plugin/opensearchDashboardsUtils/public"
+  ],
+  "optimizerCacheKey": {
+    "lastCommit": "462dd3dd48da7552b588cf3da3d648a22cbe7b6e",
+    "bootstrap": "# this is only human readable for debugging, please don't try to parse this\n@opensearch/datemath:dad394a8e2eae7c07e3ce0b60640996d0124a6b2\n@osd/babel-preset:d3445641c1cbe14ff512d769f6feeb6813f24f7a\n@osd/config-schema:b05958c06351dd77590efe5a447cf67fdcfb919e\n@osd/cross-platform:5b6fcfc47634026c68eb27b0f1057de9164cbdff\n@osd/dev-utils:abd1c531a68a0d35ded50f0089903a9ce3123c86\n@osd/expect:6cba2164a2c06247ac6e0b642afd65a26e62f89a\n@osd/i18n:3c672ae7b409fa4d1ea2b17f3692c8aae4169294\n@osd/monaco:51628f77c750f1b6b5e271146f33a932d0765139\n@osd/optimizer:8ac85f1a3d88704943d9efe96803d99ee3783654\n@osd/std:04baa2d80ac232acddee4433d75ea5b5450c8121\n@osd/ui-shared-deps:7d2fff7d0b61bf415a881e7502c0ce122d84f8ac\n@osd/utility-types:96a4a3f954427e38d2338ea09e845fe1c734c75f\n@osd/utils:c9a5292b3e1f9e214061e380f93cd824f5e7bd1e",
+    "deletedPaths": [],
+    "modifiedTimes": {},
+    "workerConfig": {
+      "dist": false,
+      "repoRoot": "/home/openserach-123/Documents/OpenSearch-Dashboards",
+      "optimizerCacheKey": "♻",
+      "themeTags": [
+        "v7dark",
+        "v7light",
+        "v8dark",
+        "v8light"
+      ],
+      "browserslistEnv": "dev"
+    }
+  },
+  "cacheKey": {
+    "spec": {
+      "type": "plugin",
+      "id": "usageCollection",
+      "publicDirNames": [
+        "public"
+      ],
+      "contextDir": "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/usage_collection",
+      "sourceRoot": "/home/openserach-123/Documents/OpenSearch-Dashboards",
+      "outputDir": "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/usage_collection/target/public",
+      "manifestPath": "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/usage_collection/opensearch_dashboards.json"
+    },
+    "mtimes": {
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/index.js": 1774434837976.6316,
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/metrics/application_usage.js": 1774434838279.5967,
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/metrics/index.js": 1774434838357.588,
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/metrics/stats.js": 1774434838400.5828,
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/metrics/ui_stats.js": 1774434838465.5754,
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/metrics/user_agent.js": 1774434838508.5706,
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/report.js": 1774434838779.5393,
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/reporter.js": 1774434838921.523,
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/storage.js": 1774434838996.3018,
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/util.js": 1774434839026.511,
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-optimizer/target/worker/entry_point_creator.js": 1774434899380.701,
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-ui-shared-deps/public_path_module_creator.js": 1774425060868.265,
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/usage_collection/opensearch_dashboards.json": 1774424939956.9597,
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/usage_collection/public/index.ts": 1774424939956.9597,
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/usage_collection/public/plugin.ts": 1774424939958.0042,
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/usage_collection/public/services/application_usage.ts": 1774424939958.3342,
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/usage_collection/public/services/create_reporter.ts": 1774425061191.234,
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/usage_collection/public/services/index.ts": 1774424939958.3342
+    }
+  },
+  "moduleCount": 17,
+  "workUnits": 18,
+  "files": [
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/index.js",
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/metrics/application_usage.js",
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/metrics/index.js",
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/metrics/stats.js",
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/metrics/ui_stats.js",
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/metrics/user_agent.js",
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/report.js",
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/reporter.js",
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/storage.js",
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/util.js",
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-optimizer/target/worker/entry_point_creator.js",
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-ui-shared-deps/public_path_module_creator.js",
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/usage_collection/opensearch_dashboards.json",
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/usage_collection/public/index.ts",
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/usage_collection/public/plugin.ts",
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/usage_collection/public/services/application_usage.ts",
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/usage_collection/public/services/create_reporter.ts",
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/usage_collection/public/services/index.ts"
+  ]
+}

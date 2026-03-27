@@ -1,0 +1,89 @@
+// Custom global theme overrides
+// Replace default primary green/teal with dark yellow / black accents
+
+$osdCustomPrimary: #ff9e00; // dark yellow
+$osdCustomPrimaryDark: #ff9e00;
+$osdCustomPrimaryTextOnDark: #000000;
+// 317b74 green color 
+
+// Primary filled buttons
+.euiButton--primary {
+  background-color: $osdCustomPrimary !important;
+  border-color: $osdCustomPrimary !important;
+
+  &:hover,
+  &:focus {
+    background-color: $osdCustomPrimaryDark !important;
+    border-color: $osdCustomPrimaryDark !important;
+  }
+}
+
+// Primary empty buttons (including header actions)
+.euiButtonEmpty--primary,
+.homHeader__actions .euiButtonEmpty {
+  color: $osdCustomPrimary !important;
+
+  &:hover,
+  &:focus {
+    color: $osdCustomPrimaryDark !important;
+  }
+
+  .euiIcon {
+    fill: $osdCustomPrimary !important;
+  }
+}
+
+// Primary icon buttons
+.euiButtonIcon--primary {
+  color: $osdCustomPrimary !important;
+
+  &:hover,
+  &:focus {
+    color: $osdCustomPrimaryDark !important;
+  }
+}
+
+// Links that use the primary color
+.euiLink,
+a.euiLink {
+  color: #000000 !important;
+
+  &:hover,
+  &:focus {
+    color: #000000 !important;
+  }
+}
+
+// Primary badges / pills
+.euiBadge--primary {
+  background-color: $osdCustomPrimary !important;
+  border-color: $osdCustomPrimary !important;
+  color: #000000 !important;
+}
+
+// Switches and toggles that use the primary color
+.euiSwitch__button[aria-checked='true'] {
+  background-color: $osdCustomPrimary !important;
+}
+
+// Focus outlines that rely on the primary color
+*:focus-visible {
+  outline-color: $osdCustomPrimary;
+}
+
+// Solution cards (home page large cards)
+.homSolutionPanel__header {
+  background-color: $osdCustomPrimary !important;
+}
+
+// Welcome panel background on home page
+.homWelcome,
+.homWelcome__panel {
+  background-color: $osdCustomPrimary !important;
+}
+
+// Global text color override to use custom yellow
+html,
+body {
+  color: black !important; // #ff9e00
+}

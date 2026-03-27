@@ -1,0 +1,59 @@
+"use strict";
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports.unique = exports.mergeAll = exports.isString = exports.isObject = exports.hasValues = void 0;
+/*
+ * SPDX-License-Identifier: Apache-2.0
+ *
+ * The OpenSearch Contributors require contributions made to
+ * this file be licensed under the Apache-2.0 license or a
+ * compatible open source license.
+ *
+ * Any modifications Copyright OpenSearch Contributors. See
+ * GitHub history for details.
+ */
+
+/*
+ * Licensed to Elasticsearch B.V. under one or more contributor
+ * license agreements. See the NOTICE file distributed with
+ * this work for additional information regarding copyright
+ * ownership. Elasticsearch B.V. licenses this file to you under
+ * the Apache License, Version 2.0 (the "License"); you may
+ * not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *    http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing,
+ * software distributed under the License is distributed on an
+ * "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+ * KIND, either express or implied.  See the License for the
+ * specific language governing permissions and limitations
+ * under the License.
+ */
+
+const isString = value => typeof value === 'string';
+exports.isString = isString;
+const isObject = value => typeof value === 'object' && value !== null;
+exports.isObject = isObject;
+const hasValues = values => Object.keys(values).length > 0;
+exports.hasValues = hasValues;
+const unique = (arr = []) => [...new Set(arr)];
+exports.unique = unique;
+const merge = (a, b) => unique([...Object.keys(a), ...Object.keys(b)]).reduce((acc, key) => {
+  if (isObject(a[key]) && isObject(b[key]) && !Array.isArray(a[key]) && !Array.isArray(b[key])) {
+    return {
+      ...acc,
+      [key]: merge(a[key], b[key])
+    };
+  }
+  return {
+    ...acc,
+    [key]: b[key] === undefined ? a[key] : b[key]
+  };
+}, {});
+const mergeAll = (...sources) => sources.filter(isObject).reduce((acc, source) => merge(acc, source));
+exports.mergeAll = mergeAll;
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJuYW1lcyI6WyJpc1N0cmluZyIsInZhbHVlIiwiZXhwb3J0cyIsImlzT2JqZWN0IiwiaGFzVmFsdWVzIiwidmFsdWVzIiwiT2JqZWN0Iiwia2V5cyIsImxlbmd0aCIsInVuaXF1ZSIsImFyciIsIlNldCIsIm1lcmdlIiwiYSIsImIiLCJyZWR1Y2UiLCJhY2MiLCJrZXkiLCJBcnJheSIsImlzQXJyYXkiLCJ1bmRlZmluZWQiLCJtZXJnZUFsbCIsInNvdXJjZXMiLCJmaWx0ZXIiLCJzb3VyY2UiXSwic291cmNlcyI6WyIuLi8uLi8uLi9zcmMvY29yZS9oZWxwZXIudHMiXSwic291cmNlc0NvbnRlbnQiOlsiLypcbiAqIFNQRFgtTGljZW5zZS1JZGVudGlmaWVyOiBBcGFjaGUtMi4wXG4gKlxuICogVGhlIE9wZW5TZWFyY2ggQ29udHJpYnV0b3JzIHJlcXVpcmUgY29udHJpYnV0aW9ucyBtYWRlIHRvXG4gKiB0aGlzIGZpbGUgYmUgbGljZW5zZWQgdW5kZXIgdGhlIEFwYWNoZS0yLjAgbGljZW5zZSBvciBhXG4gKiBjb21wYXRpYmxlIG9wZW4gc291cmNlIGxpY2Vuc2UuXG4gKlxuICogQW55IG1vZGlmaWNhdGlvbnMgQ29weXJpZ2h0IE9wZW5TZWFyY2ggQ29udHJpYnV0b3JzLiBTZWVcbiAqIEdpdEh1YiBoaXN0b3J5IGZvciBkZXRhaWxzLlxuICovXG5cbi8qXG4gKiBMaWNlbnNlZCB0byBFbGFzdGljc2VhcmNoIEIuVi4gdW5kZXIgb25lIG9yIG1vcmUgY29udHJpYnV0b3JcbiAqIGxpY2Vuc2UgYWdyZWVtZW50cy4gU2VlIHRoZSBOT1RJQ0UgZmlsZSBkaXN0cmlidXRlZCB3aXRoXG4gKiB0aGlzIHdvcmsgZm9yIGFkZGl0aW9uYWwgaW5mb3JtYXRpb24gcmVnYXJkaW5nIGNvcHlyaWdodFxuICogb3duZXJzaGlwLiBFbGFzdGljc2VhcmNoIEIuVi4gbGljZW5zZXMgdGhpcyBmaWxlIHRvIHlvdSB1bmRlclxuICogdGhlIEFwYWNoZSBMaWNlbnNlLCBWZXJzaW9uIDIuMCAodGhlIFwiTGljZW5zZVwiKTsgeW91IG1heVxuICogbm90IHVzZSB0aGlzIGZpbGUgZXhjZXB0IGluIGNvbXBsaWFuY2Ugd2l0aCB0aGUgTGljZW5zZS5cbiAqIFlvdSBtYXkgb2J0YWluIGEgY29weSBvZiB0aGUgTGljZW5zZSBhdFxuICpcbiAqICAgIGh0dHA6Ly93d3cuYXBhY2hlLm9yZy9saWNlbnNlcy9MSUNFTlNFLTIuMFxuICpcbiAqIFVubGVzcyByZXF1aXJlZCBieSBhcHBsaWNhYmxlIGxhdyBvciBhZ3JlZWQgdG8gaW4gd3JpdGluZyxcbiAqIHNvZnR3YXJlIGRpc3RyaWJ1dGVkIHVuZGVyIHRoZSBMaWNlbnNlIGlzIGRpc3RyaWJ1dGVkIG9uIGFuXG4gKiBcIkFTIElTXCIgQkFTSVMsIFdJVEhPVVQgV0FSUkFOVElFUyBPUiBDT05ESVRJT05TIE9GIEFOWVxuICogS0lORCwgZWl0aGVyIGV4cHJlc3Mgb3IgaW1wbGllZC4gIFNlZSB0aGUgTGljZW5zZSBmb3IgdGhlXG4gKiBzcGVjaWZpYyBsYW5ndWFnZSBnb3Zlcm5pbmcgcGVybWlzc2lvbnMgYW5kIGxpbWl0YXRpb25zXG4gKiB1bmRlciB0aGUgTGljZW5zZS5cbiAqL1xuXG5leHBvcnQgY29uc3QgaXNTdHJpbmcgPSAodmFsdWU6IGFueSk6IHZhbHVlIGlzIHN0cmluZyA9PiB0eXBlb2YgdmFsdWUgPT09ICdzdHJpbmcnO1xuXG5leHBvcnQgY29uc3QgaXNPYmplY3QgPSAodmFsdWU6IGFueSk6IHZhbHVlIGlzIG9iamVjdCA9PlxuICB0eXBlb2YgdmFsdWUgPT09ICdvYmplY3QnICYmIHZhbHVlICE9PSBudWxsO1xuXG5leHBvcnQgY29uc3QgaGFzVmFsdWVzID0gKHZhbHVlczogYW55KSA9PiBPYmplY3Qua2V5cyh2YWx1ZXMpLmxlbmd0aCA+IDA7XG5cbmV4cG9ydCBjb25zdCB1bmlxdWUgPSA8VD4oYXJyOiBUW10gPSBbXSk6IFRbXSA9PiBbLi4ubmV3IFNldChhcnIpXTtcblxuY29uc3QgbWVyZ2UgPSAoYTogYW55LCBiOiBhbnkpOiB7IFtrOiBzdHJpbmddOiBhbnkgfSA9PlxuICB1bmlxdWUoWy4uLk9iamVjdC5rZXlzKGEpLCAuLi5PYmplY3Qua2V5cyhiKV0pLnJlZHVjZSgoYWNjLCBrZXkpID0+IHtcbiAgICBpZiAoaXNPYmplY3QoYVtrZXldKSAmJiBpc09iamVjdChiW2tleV0pICYmICFBcnJheS5pc0FycmF5KGFba2V5XSkgJiYgIUFycmF5LmlzQXJyYXkoYltrZXldKSkge1xuICAgICAgcmV0dXJuIHtcbiAgICAgICAgLi4uYWNjLFxuICAgICAgICBba2V5XTogbWVyZ2UoYVtrZXldLCBiW2tleV0pLFxuICAgICAgfTtcbiAgICB9XG5cbiAgICByZXR1cm4ge1xuICAgICAgLi4uYWNjLFxuICAgICAgW2tleV06IGJba2V5XSA9PT0gdW5kZWZpbmVkID8gYVtrZXldIDogYltrZXldLFxuICAgIH07XG4gIH0sIHt9KTtcblxuZXhwb3J0IGNvbnN0IG1lcmdlQWxsID0gKC4uLnNvdXJjZXM6IGFueVtdKSA9PlxuICBzb3VyY2VzLmZpbHRlcihpc09iamVjdCkucmVkdWNlKChhY2MsIHNvdXJjZSkgPT4gbWVyZ2UoYWNjLCBzb3VyY2UpKTtcbiJdLCJtYXBwaW5ncyI6Ijs7Ozs7O0FBQUE7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7O0FBRUE7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBOztBQUVPLE1BQU1BLFFBQVEsR0FBSUMsS0FBVSxJQUFzQixPQUFPQSxLQUFLLEtBQUssUUFBUTtBQUFDQyxPQUFBLENBQUFGLFFBQUEsR0FBQUEsUUFBQTtBQUU1RSxNQUFNRyxRQUFRLEdBQUlGLEtBQVUsSUFDakMsT0FBT0EsS0FBSyxLQUFLLFFBQVEsSUFBSUEsS0FBSyxLQUFLLElBQUk7QUFBQ0MsT0FBQSxDQUFBQyxRQUFBLEdBQUFBLFFBQUE7QUFFdkMsTUFBTUMsU0FBUyxHQUFJQyxNQUFXLElBQUtDLE1BQU0sQ0FBQ0MsSUFBSSxDQUFDRixNQUFNLENBQUMsQ0FBQ0csTUFBTSxHQUFHLENBQUM7QUFBQ04sT0FBQSxDQUFBRSxTQUFBLEdBQUFBLFNBQUE7QUFFbEUsTUFBTUssTUFBTSxHQUFHQSxDQUFJQyxHQUFRLEdBQUcsRUFBRSxLQUFVLENBQUMsR0FBRyxJQUFJQyxHQUFHLENBQUNELEdBQUcsQ0FBQyxDQUFDO0FBQUNSLE9BQUEsQ0FBQU8sTUFBQSxHQUFBQSxNQUFBO0FBRW5FLE1BQU1HLEtBQUssR0FBR0EsQ0FBQ0MsQ0FBTSxFQUFFQyxDQUFNLEtBQzNCTCxNQUFNLENBQUMsQ0FBQyxHQUFHSCxNQUFNLENBQUNDLElBQUksQ0FBQ00sQ0FBQyxDQUFDLEVBQUUsR0FBR1AsTUFBTSxDQUFDQyxJQUFJLENBQUNPLENBQUMsQ0FBQyxDQUFDLENBQUMsQ0FBQ0MsTUFBTSxDQUFDLENBQUNDLEdBQUcsRUFBRUMsR0FBRyxLQUFLO0VBQ2xFLElBQUlkLFFBQVEsQ0FBQ1UsQ0FBQyxDQUFDSSxHQUFHLENBQUMsQ0FBQyxJQUFJZCxRQUFRLENBQUNXLENBQUMsQ0FBQ0csR0FBRyxDQUFDLENBQUMsSUFBSSxDQUFDQyxLQUFLLENBQUNDLE9BQU8sQ0FBQ04sQ0FBQyxDQUFDSSxHQUFHLENBQUMsQ0FBQyxJQUFJLENBQUNDLEtBQUssQ0FBQ0MsT0FBTyxDQUFDTCxDQUFDLENBQUNHLEdBQUcsQ0FBQyxDQUFDLEVBQUU7SUFDNUYsT0FBTztNQUNMLEdBQUdELEdBQUc7TUFDTixDQUFDQyxHQUFHLEdBQUdMLEtBQUssQ0FBQ0MsQ0FBQyxDQUFDSSxHQUFHLENBQUMsRUFBRUgsQ0FBQyxDQUFDRyxHQUFHLENBQUM7SUFDN0IsQ0FBQztFQUNIO0VBRUEsT0FBTztJQUNMLEdBQUdELEdBQUc7SUFDTixDQUFDQyxHQUFHLEdBQUdILENBQUMsQ0FBQ0csR0FBRyxDQUFDLEtBQUtHLFNBQVMsR0FBR1AsQ0FBQyxDQUFDSSxHQUFHLENBQUMsR0FBR0gsQ0FBQyxDQUFDRyxHQUFHO0VBQzlDLENBQUM7QUFDSCxDQUFDLEVBQUUsQ0FBQyxDQUFDLENBQUM7QUFFRCxNQUFNSSxRQUFRLEdBQUdBLENBQUMsR0FBR0MsT0FBYyxLQUN4Q0EsT0FBTyxDQUFDQyxNQUFNLENBQUNwQixRQUFRLENBQUMsQ0FBQ1ksTUFBTSxDQUFDLENBQUNDLEdBQUcsRUFBRVEsTUFBTSxLQUFLWixLQUFLLENBQUNJLEdBQUcsRUFBRVEsTUFBTSxDQUFDLENBQUM7QUFBQ3RCLE9BQUEsQ0FBQW1CLFFBQUEsR0FBQUEsUUFBQSJ9

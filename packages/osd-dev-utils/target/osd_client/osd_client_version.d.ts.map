@@ -1,0 +1,1 @@
+{"version":3,"file":"osd_client_version.d.ts","sourceRoot":"","sources":["../../src/osd_client/osd_client_version.ts"],"names":[],"mappings":"AA8BA,OAAO,EAAE,eAAe,EAAE,MAAM,qBAAqB,CAAC;AAEtD,qBAAa,gBAAgB;IAGf,OAAO,CAAC,QAAQ,CAAC,MAAM;IAFnC,OAAO,CAAC,YAAY,CAAqB;gBAEZ,MAAM,EAAE,eAAe;IAE9C,GAAG;CASV"}

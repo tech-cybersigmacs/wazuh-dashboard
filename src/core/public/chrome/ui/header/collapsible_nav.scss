@@ -1,0 +1,36 @@
+.osdCollapsibleNav__recentsListGroup {
+  @include euiYScroll;
+
+  max-height: $euiSize * 10;
+  margin-right: -$euiSizeS;
+}
+
+// Custom nav background & text colors
+.osdCollapsibleNav--customTheme {
+  background-color: #172430;
+  color: #ff9e00;
+
+  .euiCollapsibleNav__content,
+  .euiCollapsibleNavGroup,
+  .euiCollapsibleNavGroup__children,
+  .euiFlexItem,
+  .euiListGroup,
+  .euiListGroupItem,
+  .euiListGroupItem__button {
+    background-color: #172430;
+  }
+
+  .euiCollapsibleNavGroup__title,
+  .euiTitle,
+  .euiText,
+  .euiListGroupItem__label,
+  .euiListGroupItem__text,
+  .euiListGroupItem__button {
+    color: #ff9e00 !important;
+  }
+
+  .euiListGroupItem__button .euiIcon,
+  .euiListGroupItem__button svg {
+    fill: #ff9e00 !important;
+  }
+}

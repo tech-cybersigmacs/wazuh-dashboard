@@ -1,0 +1,57 @@
+:not(.headerIsExpanded) {
+  @include euiHeaderAffordForFixed($osdHeaderOffset);
+}
+
+.headerIsExpanded {
+  @include euiHeaderAffordForFixed($osdHeaderOffset * 2);
+}
+
+.headerGlobalNav .euiHeaderSectionItem:empty {
+  min-width: 0;
+}
+
+.chrHeaderHelpMenu__version {
+  text-transform: none;
+}
+
+.chrHeaderBadge__wrapper {
+  align-self: center;
+  margin-right: $euiSize;
+}
+
+.header__toggleNavButtonSection {
+  .euiBody--collapsibleNavIsDocked & {
+    display: none;
+  }
+}
+
+// Header breadcrumbs: black background behind text
+.euiHeaderBreadcrumbs .euiBreadcrumb__content {
+  background-color: #317b74;
+  color: black!important;
+}
+
+.euiHeaderBreadcrumbs .euiBreadcrumbSeparator {
+  color: black!important;
+}
+
+// Ensure breadcrumb wrapper bars behind text are also yellow
+.euiBreadcrumbWrapper:not(.euiBreadcrumbWrapper--last),
+.euiBreadcrumbWrapper:not(.euiBreadcrumbWrapper--last)::before,
+.euiBreadcrumbWrapper.euiBreadcrumbWrapper--first.euiBreadcrumbWrapper--last,
+.euiBreadcrumbWrapper.euiBreadcrumbWrapper--first.euiBreadcrumbWrapper--last::before {
+  background-color: #ff9e00;
+  color: black!important;
+}
+.euiBreadcrumbWrapper:not(.euiBreadcrumbWrapper--last)::before {
+  background-color: #ff9e00;
+  color: black!important;
+}
+
+.euiBreadcrumbWrapper.euiBreadcrumbWrapper--last::before {
+  background-color: #ff9e00;
+  color: black!important;
+}
+.euiBreadcrumb:not(.euiBreadcrumb--last) {
+  color: black !important;
+}

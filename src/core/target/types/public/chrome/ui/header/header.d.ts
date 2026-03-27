@@ -1,0 +1,40 @@
+import React from 'react';
+import { Observable } from 'rxjs';
+import { ChromeBadge, ChromeBreadcrumb, ChromeNavControl, ChromeNavLink, ChromeRecentlyAccessedHistoryItem } from '../..';
+import { InternalApplicationStart } from '../../../application/types';
+import { HttpStart } from '../../../http';
+import { ChromeHelpExtension, ChromeBranding } from '../../chrome_service';
+import { OnIsLockedUpdate } from './';
+import type { Logos } from '../../../../common/types';
+import { ISidecarConfig } from '../../../overlays';
+export interface HeaderProps {
+    opensearchDashboardsVersion: string;
+    application: InternalApplicationStart;
+    appTitle$: Observable<string>;
+    badge$: Observable<ChromeBadge | undefined>;
+    breadcrumbs$: Observable<ChromeBreadcrumb[]>;
+    customNavLink$: Observable<ChromeNavLink | undefined>;
+    homeHref: string;
+    isVisible$: Observable<boolean>;
+    opensearchDashboardsDocLink: string;
+    navLinks$: Observable<ChromeNavLink[]>;
+    recentlyAccessed$: Observable<ChromeRecentlyAccessedHistoryItem[]>;
+    forceAppSwitcherNavigation$: Observable<boolean>;
+    helpExtension$: Observable<ChromeHelpExtension | undefined>;
+    helpSupportUrl$: Observable<string>;
+    navControlsLeft$: Observable<readonly ChromeNavControl[]>;
+    navControlsCenter$: Observable<readonly ChromeNavControl[]>;
+    navControlsRight$: Observable<readonly ChromeNavControl[]>;
+    navControlsExpandedCenter$: Observable<readonly ChromeNavControl[]>;
+    navControlsExpandedRight$: Observable<readonly ChromeNavControl[]>;
+    basePath: HttpStart['basePath'];
+    isLocked$: Observable<boolean>;
+    loadingCount$: ReturnType<HttpStart['getLoadingCount$']>;
+    onIsLockedUpdate: OnIsLockedUpdate;
+    branding: ChromeBranding;
+    logos: Logos;
+    survey: string | undefined;
+    sidecarConfig$: Observable<ISidecarConfig | undefined>;
+}
+export declare function Header({ opensearchDashboardsVersion, opensearchDashboardsDocLink, application, basePath, onIsLockedUpdate, homeHref, branding, survey, logos, ...observables }: HeaderProps): React.JSX.Element;
+//# sourceMappingURL=header.d.ts.map

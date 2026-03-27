@@ -1,0 +1,1 @@
+{"version":3,"file":"get_upgradeable_config.d.ts","sourceRoot":"","sources":["../../../../../server/ui_settings/create_or_upgrade_saved_config/get_upgradeable_config.ts"],"names":[],"mappings":"AA8BA,OAAO,EAAE,0BAA0B,EAAE,MAAM,2BAA2B,CAAC;AAGvE;;;;;;GAMG;AACH,wBAAsB,oBAAoB,CAAC,EACzC,kBAAkB,EAClB,OAAO,GACR,EAAE;IACD,kBAAkB,EAAE,0BAA0B,CAAC;IAC/C,OAAO,EAAE,MAAM,CAAC;CACjB,wEAYA"}

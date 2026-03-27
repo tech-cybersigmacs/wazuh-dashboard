@@ -1,0 +1,57 @@
+"use strict";
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports.observeContainerLogs = observeContainerLogs;
+var _execa = _interopRequireDefault(require("execa"));
+var Rx = _interopRequireWildcard(require("rxjs"));
+var _operators = require("rxjs/operators");
+var _devUtils = require("@osd/dev-utils");
+function _getRequireWildcardCache(e) { if ("function" != typeof WeakMap) return null; var r = new WeakMap(), t = new WeakMap(); return (_getRequireWildcardCache = function (e) { return e ? t : r; })(e); }
+function _interopRequireWildcard(e, r) { if (!r && e && e.__esModule) return e; if (null === e || "object" != typeof e && "function" != typeof e) return { default: e }; var t = _getRequireWildcardCache(r); if (t && t.has(e)) return t.get(e); var n = { __proto__: null }, a = Object.defineProperty && Object.getOwnPropertyDescriptor; for (var u in e) if ("default" !== u && Object.prototype.hasOwnProperty.call(e, u)) { var i = a ? Object.getOwnPropertyDescriptor(e, u) : null; i && (i.get || i.set) ? Object.defineProperty(n, u, i) : n[u] = e[u]; } return n.default = e, t && t.set(e, n), n; }
+function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
+/*
+ * SPDX-License-Identifier: Apache-2.0
+ *
+ * The OpenSearch Contributors require contributions made to
+ * this file be licensed under the Apache-2.0 license or a
+ * compatible open source license.
+ *
+ * Any modifications Copyright OpenSearch Contributors. See
+ * GitHub history for details.
+ */
+
+/*
+ * Licensed to Elasticsearch B.V. under one or more contributor
+ * license agreements. See the NOTICE file distributed with
+ * this work for additional information regarding copyright
+ * ownership. Elasticsearch B.V. licenses this file to you under
+ * the Apache License, Version 2.0 (the "License"); you may
+ * not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *    http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing,
+ * software distributed under the License is distributed on an
+ * "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+ * KIND, either express or implied.  See the License for the
+ * specific language governing permissions and limitations
+ * under the License.
+ */
+
+/**
+ * Observe the logs for a container, reflecting the log lines
+ * to the ToolingLog and the returned Observable
+ */
+function observeContainerLogs(name, containerId, log) {
+  log.debug(`[docker:${name}] streaming logs from container [id=${containerId}]`);
+  const logsProc = (0, _execa.default)('docker', ['logs', '--follow', containerId], {
+    stdio: ['ignore', 'pipe', 'pipe']
+  });
+  const logLine$ = new Rx.Subject();
+  Rx.merge((0, _devUtils.observeLines)(logsProc.stdout).pipe((0, _operators.tap)(line => log.info(`[docker:${name}] ${line}`))), (0, _devUtils.observeLines)(logsProc.stderr).pipe((0, _operators.tap)(line => log.error(`[docker:${name}] ${line}`)))).subscribe(logLine$);
+  return logLine$.asObservable();
+}
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJuYW1lcyI6WyJfZXhlY2EiLCJfaW50ZXJvcFJlcXVpcmVEZWZhdWx0IiwicmVxdWlyZSIsIlJ4IiwiX2ludGVyb3BSZXF1aXJlV2lsZGNhcmQiLCJfb3BlcmF0b3JzIiwiX2RldlV0aWxzIiwiX2dldFJlcXVpcmVXaWxkY2FyZENhY2hlIiwiZSIsIldlYWtNYXAiLCJyIiwidCIsIl9fZXNNb2R1bGUiLCJkZWZhdWx0IiwiaGFzIiwiZ2V0IiwibiIsIl9fcHJvdG9fXyIsImEiLCJPYmplY3QiLCJkZWZpbmVQcm9wZXJ0eSIsImdldE93blByb3BlcnR5RGVzY3JpcHRvciIsInUiLCJwcm90b3R5cGUiLCJoYXNPd25Qcm9wZXJ0eSIsImNhbGwiLCJpIiwic2V0Iiwib2JqIiwib2JzZXJ2ZUNvbnRhaW5lckxvZ3MiLCJuYW1lIiwiY29udGFpbmVySWQiLCJsb2ciLCJkZWJ1ZyIsImxvZ3NQcm9jIiwiZXhlY2EiLCJzdGRpbyIsImxvZ0xpbmUkIiwiU3ViamVjdCIsIm1lcmdlIiwib2JzZXJ2ZUxpbmVzIiwic3Rkb3V0IiwicGlwZSIsInRhcCIsImxpbmUiLCJpbmZvIiwic3RkZXJyIiwiZXJyb3IiLCJzdWJzY3JpYmUiLCJhc09ic2VydmFibGUiXSwic291cmNlcyI6WyIuLi8uLi8uLi8uLi9zcmMvZnVuY3Rpb25hbF90ZXN0X3J1bm5lci9saWIvZG9ja2VyX3NlcnZlcnMvY29udGFpbmVyX2xvZ3MudHMiXSwic291cmNlc0NvbnRlbnQiOlsiLypcbiAqIFNQRFgtTGljZW5zZS1JZGVudGlmaWVyOiBBcGFjaGUtMi4wXG4gKlxuICogVGhlIE9wZW5TZWFyY2ggQ29udHJpYnV0b3JzIHJlcXVpcmUgY29udHJpYnV0aW9ucyBtYWRlIHRvXG4gKiB0aGlzIGZpbGUgYmUgbGljZW5zZWQgdW5kZXIgdGhlIEFwYWNoZS0yLjAgbGljZW5zZSBvciBhXG4gKiBjb21wYXRpYmxlIG9wZW4gc291cmNlIGxpY2Vuc2UuXG4gKlxuICogQW55IG1vZGlmaWNhdGlvbnMgQ29weXJpZ2h0IE9wZW5TZWFyY2ggQ29udHJpYnV0b3JzLiBTZWVcbiAqIEdpdEh1YiBoaXN0b3J5IGZvciBkZXRhaWxzLlxuICovXG5cbi8qXG4gKiBMaWNlbnNlZCB0byBFbGFzdGljc2VhcmNoIEIuVi4gdW5kZXIgb25lIG9yIG1vcmUgY29udHJpYnV0b3JcbiAqIGxpY2Vuc2UgYWdyZWVtZW50cy4gU2VlIHRoZSBOT1RJQ0UgZmlsZSBkaXN0cmlidXRlZCB3aXRoXG4gKiB0aGlzIHdvcmsgZm9yIGFkZGl0aW9uYWwgaW5mb3JtYXRpb24gcmVnYXJkaW5nIGNvcHlyaWdodFxuICogb3duZXJzaGlwLiBFbGFzdGljc2VhcmNoIEIuVi4gbGljZW5zZXMgdGhpcyBmaWxlIHRvIHlvdSB1bmRlclxuICogdGhlIEFwYWNoZSBMaWNlbnNlLCBWZXJzaW9uIDIuMCAodGhlIFwiTGljZW5zZVwiKTsgeW91IG1heVxuICogbm90IHVzZSB0aGlzIGZpbGUgZXhjZXB0IGluIGNvbXBsaWFuY2Ugd2l0aCB0aGUgTGljZW5zZS5cbiAqIFlvdSBtYXkgb2J0YWluIGEgY29weSBvZiB0aGUgTGljZW5zZSBhdFxuICpcbiAqICAgIGh0dHA6Ly93d3cuYXBhY2hlLm9yZy9saWNlbnNlcy9MSUNFTlNFLTIuMFxuICpcbiAqIFVubGVzcyByZXF1aXJlZCBieSBhcHBsaWNhYmxlIGxhdyBvciBhZ3JlZWQgdG8gaW4gd3JpdGluZyxcbiAqIHNvZnR3YXJlIGRpc3RyaWJ1dGVkIHVuZGVyIHRoZSBMaWNlbnNlIGlzIGRpc3RyaWJ1dGVkIG9uIGFuXG4gKiBcIkFTIElTXCIgQkFTSVMsIFdJVEhPVVQgV0FSUkFOVElFUyBPUiBDT05ESVRJT05TIE9GIEFOWVxuICogS0lORCwgZWl0aGVyIGV4cHJlc3Mgb3IgaW1wbGllZC4gIFNlZSB0aGUgTGljZW5zZSBmb3IgdGhlXG4gKiBzcGVjaWZpYyBsYW5ndWFnZSBnb3Zlcm5pbmcgcGVybWlzc2lvbnMgYW5kIGxpbWl0YXRpb25zXG4gKiB1bmRlciB0aGUgTGljZW5zZS5cbiAqL1xuXG5pbXBvcnQgZXhlY2EgZnJvbSAnZXhlY2EnO1xuaW1wb3J0ICogYXMgUnggZnJvbSAncnhqcyc7XG5pbXBvcnQgeyB0YXAgfSBmcm9tICdyeGpzL29wZXJhdG9ycyc7XG5pbXBvcnQgeyBUb29saW5nTG9nLCBvYnNlcnZlTGluZXMgfSBmcm9tICdAb3NkL2Rldi11dGlscyc7XG5cbi8qKlxuICogT2JzZXJ2ZSB0aGUgbG9ncyBmb3IgYSBjb250YWluZXIsIHJlZmxlY3RpbmcgdGhlIGxvZyBsaW5lc1xuICogdG8gdGhlIFRvb2xpbmdMb2cgYW5kIHRoZSByZXR1cm5lZCBPYnNlcnZhYmxlXG4gKi9cbmV4cG9ydCBmdW5jdGlvbiBvYnNlcnZlQ29udGFpbmVyTG9ncyhuYW1lOiBzdHJpbmcsIGNvbnRhaW5lcklkOiBzdHJpbmcsIGxvZzogVG9vbGluZ0xvZykge1xuICBsb2cuZGVidWcoYFtkb2NrZXI6JHtuYW1lfV0gc3RyZWFtaW5nIGxvZ3MgZnJvbSBjb250YWluZXIgW2lkPSR7Y29udGFpbmVySWR9XWApO1xuICBjb25zdCBsb2dzUHJvYyA9IGV4ZWNhKCdkb2NrZXInLCBbJ2xvZ3MnLCAnLS1mb2xsb3cnLCBjb250YWluZXJJZF0sIHtcbiAgICBzdGRpbzogWydpZ25vcmUnLCAncGlwZScsICdwaXBlJ10sXG4gIH0pO1xuXG4gIGNvbnN0IGxvZ0xpbmUkID0gbmV3IFJ4LlN1YmplY3Q8c3RyaW5nPigpO1xuXG4gIFJ4Lm1lcmdlKFxuICAgIG9ic2VydmVMaW5lcyhsb2dzUHJvYy5zdGRvdXQhKS5waXBlKHRhcCgobGluZSkgPT4gbG9nLmluZm8oYFtkb2NrZXI6JHtuYW1lfV0gJHtsaW5lfWApKSksXG4gICAgb2JzZXJ2ZUxpbmVzKGxvZ3NQcm9jLnN0ZGVyciEpLnBpcGUodGFwKChsaW5lKSA9PiBsb2cuZXJyb3IoYFtkb2NrZXI6JHtuYW1lfV0gJHtsaW5lfWApKSlcbiAgKS5zdWJzY3JpYmUobG9nTGluZSQpO1xuXG4gIHJldHVybiBsb2dMaW5lJC5hc09ic2VydmFibGUoKTtcbn1cbiJdLCJtYXBwaW5ncyI6Ijs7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

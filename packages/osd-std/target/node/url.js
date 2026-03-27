@@ -1,0 +1,147 @@
+"use strict";
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports.getUrlOrigin = getUrlOrigin;
+exports.isRelativeUrl = isRelativeUrl;
+exports.modifyUrl = modifyUrl;
+var _url = require("url");
+/*
+ * SPDX-License-Identifier: Apache-2.0
+ *
+ * The OpenSearch Contributors require contributions made to
+ * this file be licensed under the Apache-2.0 license or a
+ * compatible open source license.
+ *
+ * Any modifications Copyright OpenSearch Contributors. See
+ * GitHub history for details.
+ */
+
+/*
+ * Licensed to Elasticsearch B.V. under one or more contributor
+ * license agreements. See the NOTICE file distributed with
+ * this work for additional information regarding copyright
+ * ownership. Elasticsearch B.V. licenses this file to you under
+ * the Apache License, Version 2.0 (the "License"); you may
+ * not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *    http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing,
+ * software distributed under the License is distributed on an
+ * "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+ * KIND, either express or implied.  See the License for the
+ * specific language governing permissions and limitations
+ * under the License.
+ */
+
+/**
+ * We define our own typings because the current version of @types/node
+ * declares properties to be optional "hostname?: string".
+ * Although, parse call returns "hostname: null | string".
+ *
+ * @public
+ */
+
+/**
+ *  Takes a URL and a function that takes the meaningful parts
+ *  of the URL as a key-value object, modifies some or all of
+ *  the parts, and returns the modified parts formatted again
+ *  as a url.
+ *
+ *  Url Parts sent:
+ *    - protocol
+ *    - slashes (does the url have the //)
+ *    - auth
+ *    - hostname (just the name of the host, no port or auth information)
+ *    - port
+ *    - pathname (the path after the hostname, no query or hash, starts
+ *        with a slash if there was a path)
+ *    - query (always an object, even when no query on original url)
+ *    - hash
+ *
+ *  Why?
+ *    - The default url library in node produces several conflicting
+ *      properties on the "parsed" output. Modifying any of these might
+ *      lead to the modifications being ignored (depending on which
+ *      property was modified)
+ *    - It's not always clear whether to use path/pathname, host/hostname,
+ *      so this tries to add helpful constraints
+ *
+ *  @param url The string url to parse.
+ *  @param urlModifier A function that will modify the parsed url, or return a new one.
+ *  @returns The modified and reformatted url
+ *  @public
+ */
+function modifyUrl(url, urlModifier) {
+  const parsed = (0, _url.parse)(url, true);
+
+  // Copy over the most specific version of each property. By default, the parsed url includes several
+  // conflicting properties (like path and pathname + search, or search and query) and keeping track
+  // of which property is actually used when they are formatted is harder than necessary.
+  const meaningfulParts = {
+    auth: parsed.auth,
+    hash: parsed.hash,
+    hostname: parsed.hostname,
+    pathname: parsed.pathname,
+    port: parsed.port,
+    protocol: parsed.protocol,
+    query: parsed.query || {},
+    slashes: parsed.slashes
+  };
+
+  // The urlModifier modifies the meaningfulParts object, or returns a new one.
+  const modifiedParts = urlModifier(meaningfulParts) || meaningfulParts;
+
+  // Format the modified/replaced meaningfulParts back into a url.
+  return (0, _url.format)({
+    auth: modifiedParts.auth,
+    hash: modifiedParts.hash,
+    hostname: modifiedParts.hostname,
+    pathname: modifiedParts.pathname,
+    port: modifiedParts.port,
+    protocol: modifiedParts.protocol,
+    query: modifiedParts.query,
+    slashes: modifiedParts.slashes
+  });
+}
+
+/**
+ * Determine if a url is relative. Any url including a protocol, hostname, or
+ * port is not considered relative. This means that absolute *paths* are considered
+ * to be relative *urls*
+ * @public
+ */
+function isRelativeUrl(candidatePath) {
+  // validate that `candidatePath` is not attempting a redirect to somewhere
+  // outside of this OpenSearch Dashboards install
+  const all = (0, _url.parse)(candidatePath, false /* parseQueryString */, true /* slashesDenoteHost */);
+  const {
+    protocol,
+    hostname,
+    port
+  } = all;
+  // We should explicitly compare `protocol`, `port` and `hostname` to null to make sure these are not
+  // detected in the URL at all. For example `hostname` can be empty string for Node URL parser, but
+  // browser (because of various bwc reasons) processes URL differently (e.g. `///abc.com` - for browser
+  // hostname is `abc.com`, but for Node hostname is an empty string i.e. everything between schema (`//`)
+  // and the first slash that belongs to path.
+  if (protocol !== null || hostname !== null || port !== null) {
+    return false;
+  }
+  return true;
+}
+
+/**
+ * Returns the origin (protocol + host + port) from given `url` if `url` is a valid absolute url, or null otherwise
+ */
+function getUrlOrigin(url) {
+  const obj = (0, _url.parse)(url);
+  if (!obj.protocol && !obj.hostname) {
+    return null;
+  }
+  return `${obj.protocol}//${obj.hostname}${obj.port ? `:${obj.port}` : ''}`;
+}
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJuYW1lcyI6WyJfdXJsIiwicmVxdWlyZSIsIm1vZGlmeVVybCIsInVybCIsInVybE1vZGlmaWVyIiwicGFyc2VkIiwicGFyc2VVcmwiLCJtZWFuaW5nZnVsUGFydHMiLCJhdXRoIiwiaGFzaCIsImhvc3RuYW1lIiwicGF0aG5hbWUiLCJwb3J0IiwicHJvdG9jb2wiLCJxdWVyeSIsInNsYXNoZXMiLCJtb2RpZmllZFBhcnRzIiwiZm9ybWF0VXJsIiwiaXNSZWxhdGl2ZVVybCIsImNhbmRpZGF0ZVBhdGgiLCJhbGwiLCJnZXRVcmxPcmlnaW4iLCJvYmoiXSwic291cmNlcyI6WyIuLi8uLi9zcmMvdXJsLnRzIl0sInNvdXJjZXNDb250ZW50IjpbIi8qXG4gKiBTUERYLUxpY2Vuc2UtSWRlbnRpZmllcjogQXBhY2hlLTIuMFxuICpcbiAqIFRoZSBPcGVuU2VhcmNoIENvbnRyaWJ1dG9ycyByZXF1aXJlIGNvbnRyaWJ1dGlvbnMgbWFkZSB0b1xuICogdGhpcyBmaWxlIGJlIGxpY2Vuc2VkIHVuZGVyIHRoZSBBcGFjaGUtMi4wIGxpY2Vuc2Ugb3IgYVxuICogY29tcGF0aWJsZSBvcGVuIHNvdXJjZSBsaWNlbnNlLlxuICpcbiAqIEFueSBtb2RpZmljYXRpb25zIENvcHlyaWdodCBPcGVuU2VhcmNoIENvbnRyaWJ1dG9ycy4gU2VlXG4gKiBHaXRIdWIgaGlzdG9yeSBmb3IgZGV0YWlscy5cbiAqL1xuXG4vKlxuICogTGljZW5zZWQgdG8gRWxhc3RpY3NlYXJjaCBCLlYuIHVuZGVyIG9uZSBvciBtb3JlIGNvbnRyaWJ1dG9yXG4gKiBsaWNlbnNlIGFncmVlbWVudHMuIFNlZSB0aGUgTk9USUNFIGZpbGUgZGlzdHJpYnV0ZWQgd2l0aFxuICogdGhpcyB3b3JrIGZvciBhZGRpdGlvbmFsIGluZm9ybWF0aW9uIHJlZ2FyZGluZyBjb3B5cmlnaHRcbiAqIG93bmVyc2hpcC4gRWxhc3RpY3NlYXJjaCBCLlYuIGxpY2Vuc2VzIHRoaXMgZmlsZSB0byB5b3UgdW5kZXJcbiAqIHRoZSBBcGFjaGUgTGljZW5zZSwgVmVyc2lvbiAyLjAgKHRoZSBcIkxpY2Vuc2VcIik7IHlvdSBtYXlcbiAqIG5vdCB1c2UgdGhpcyBmaWxlIGV4Y2VwdCBpbiBjb21wbGlhbmNlIHdpdGggdGhlIExpY2Vuc2UuXG4gKiBZb3UgbWF5IG9idGFpbiBhIGNvcHkgb2YgdGhlIExpY2Vuc2UgYXRcbiAqXG4gKiAgICBodHRwOi8vd3d3LmFwYWNoZS5vcmcvbGljZW5zZXMvTElDRU5TRS0yLjBcbiAqXG4gKiBVbmxlc3MgcmVxdWlyZWQgYnkgYXBwbGljYWJsZSBsYXcgb3IgYWdyZWVkIHRvIGluIHdyaXRpbmcsXG4gKiBzb2Z0d2FyZSBkaXN0cmlidXRlZCB1bmRlciB0aGUgTGljZW5zZSBpcyBkaXN0cmlidXRlZCBvbiBhblxuICogXCJBUyBJU1wiIEJBU0lTLCBXSVRIT1VUIFdBUlJBTlRJRVMgT1IgQ09ORElUSU9OUyBPRiBBTllcbiAqIEtJTkQsIGVpdGhlciBleHByZXNzIG9yIGltcGxpZWQuICBTZWUgdGhlIExpY2Vuc2UgZm9yIHRoZVxuICogc3BlY2lmaWMgbGFuZ3VhZ2UgZ292ZXJuaW5nIHBlcm1pc3Npb25zIGFuZCBsaW1pdGF0aW9uc1xuICogdW5kZXIgdGhlIExpY2Vuc2UuXG4gKi9cblxuaW1wb3J0IHsgZm9ybWF0IGFzIGZvcm1hdFVybCwgcGFyc2UgYXMgcGFyc2VVcmwsIFVybE9iamVjdCB9IGZyb20gJ3VybCc7XG5pbXBvcnQgdHlwZSB7IFBhcnNlZFF1ZXJ5IH0gZnJvbSAncXVlcnktc3RyaW5nJztcblxuLyoqXG4gKiBXZSBkZWZpbmUgb3VyIG93biB0eXBpbmdzIGJlY2F1c2UgdGhlIGN1cnJlbnQgdmVyc2lvbiBvZiBAdHlwZXMvbm9kZVxuICogZGVjbGFyZXMgcHJvcGVydGllcyB0byBiZSBvcHRpb25hbCBcImhvc3RuYW1lPzogc3RyaW5nXCIuXG4gKiBBbHRob3VnaCwgcGFyc2UgY2FsbCByZXR1cm5zIFwiaG9zdG5hbWU6IG51bGwgfCBzdHJpbmdcIi5cbiAqXG4gKiBAcHVibGljXG4gKi9cbmV4cG9ydCBpbnRlcmZhY2UgVVJMTWVhbmluZ2Z1bFBhcnRzIHtcbiAgYXV0aD86IHN0cmluZyB8IG51bGw7XG4gIGhhc2g/OiBzdHJpbmcgfCBudWxsO1xuICBob3N0bmFtZT86IHN0cmluZyB8IG51bGw7XG4gIHBhdGhuYW1lPzogc3RyaW5nIHwgbnVsbDtcbiAgcHJvdG9jb2w/OiBzdHJpbmcgfCBudWxsO1xuICBzbGFzaGVzPzogYm9vbGVhbiB8IG51bGw7XG4gIHBvcnQ/OiBzdHJpbmcgfCBudWxsO1xuICBxdWVyeTogUGFyc2VkUXVlcnk7XG59XG5cbi8qKlxuICogIFRha2VzIGEgVVJMIGFuZCBhIGZ1bmN0aW9uIHRoYXQgdGFrZXMgdGhlIG1lYW5pbmdmdWwgcGFydHNcbiAqICBvZiB0aGUgVVJMIGFzIGEga2V5LXZhbHVlIG9iamVjdCwgbW9kaWZpZXMgc29tZSBvciBhbGwgb2ZcbiAqICB0aGUgcGFydHMsIGFuZCByZXR1cm5zIHRoZSBtb2RpZmllZCBwYXJ0cyBmb3JtYXR0ZWQgYWdhaW5cbiAqICBhcyBhIHVybC5cbiAqXG4gKiAgVXJsIFBhcnRzIHNlbnQ6XG4gKiAgICAtIHByb3RvY29sXG4gKiAgICAtIHNsYXNoZXMgKGRvZXMgdGhlIHVybCBoYXZlIHRoZSAvLylcbiAqICAgIC0gYXV0aFxuICogICAgLSBob3N0bmFtZSAoanVzdCB0aGUgbmFtZSBvZiB0aGUgaG9zdCwgbm8gcG9ydCBvciBhdXRoIGluZm9ybWF0aW9uKVxuICogICAgLSBwb3J0XG4gKiAgICAtIHBhdGhuYW1lICh0aGUgcGF0aCBhZnRlciB0aGUgaG9zdG5hbWUsIG5vIHF1ZXJ5IG9yIGhhc2gsIHN0YXJ0c1xuICogICAgICAgIHdpdGggYSBzbGFzaCBpZiB0aGVyZSB3YXMgYSBwYXRoKVxuICogICAgLSBxdWVyeSAoYWx3YXlzIGFuIG9iamVjdCwgZXZlbiB3aGVuIG5vIHF1ZXJ5IG9uIG9yaWdpbmFsIHVybClcbiAqICAgIC0gaGFzaFxuICpcbiAqICBXaHk/XG4gKiAgICAtIFRoZSBkZWZhdWx0IHVybCBsaWJyYXJ5IGluIG5vZGUgcHJvZHVjZXMgc2V2ZXJhbCBjb25mbGljdGluZ1xuICogICAgICBwcm9wZXJ0aWVzIG9uIHRoZSBcInBhcnNlZFwiIG91dHB1dC4gTW9kaWZ5aW5nIGFueSBvZiB0aGVzZSBtaWdodFxuICogICAgICBsZWFkIHRvIHRoZSBtb2RpZmljYXRpb25zIGJlaW5nIGlnbm9yZWQgKGRlcGVuZGluZyBvbiB3aGljaFxuICogICAgICBwcm9wZXJ0eSB3YXMgbW9kaWZpZWQpXG4gKiAgICAtIEl0J3Mgbm90IGFsd2F5cyBjbGVhciB3aGV0aGVyIHRvIHVzZSBwYXRoL3BhdGhuYW1lLCBob3N0L2hvc3RuYW1lLFxuICogICAgICBzbyB0aGlzIHRyaWVzIHRvIGFkZCBoZWxwZnVsIGNvbnN0cmFpbnRzXG4gKlxuICogIEBwYXJhbSB1cmwgVGhlIHN0cmluZyB1cmwgdG8gcGFyc2UuXG4gKiAgQHBhcmFtIHVybE1vZGlmaWVyIEEgZnVuY3Rpb24gdGhhdCB3aWxsIG1vZGlmeSB0aGUgcGFyc2VkIHVybCwgb3IgcmV0dXJuIGEgbmV3IG9uZS5cbiAqICBAcmV0dXJucyBUaGUgbW9kaWZpZWQgYW5kIHJlZm9ybWF0dGVkIHVybFxuICogIEBwdWJsaWNcbiAqL1xuZXhwb3J0IGZ1bmN0aW9uIG1vZGlmeVVybChcbiAgdXJsOiBzdHJpbmcsXG4gIHVybE1vZGlmaWVyOiAodXJsUGFydHM6IFVSTE1lYW5pbmdmdWxQYXJ0cykgPT4gUGFydGlhbDxVUkxNZWFuaW5nZnVsUGFydHM+IHwgdm9pZFxuKSB7XG4gIGNvbnN0IHBhcnNlZCA9IHBhcnNlVXJsKHVybCwgdHJ1ZSkgYXMgVVJMTWVhbmluZ2Z1bFBhcnRzO1xuXG4gIC8vIENvcHkgb3ZlciB0aGUgbW9zdCBzcGVjaWZpYyB2ZXJzaW9uIG9mIGVhY2ggcHJvcGVydHkuIEJ5IGRlZmF1bHQsIHRoZSBwYXJzZWQgdXJsIGluY2x1ZGVzIHNldmVyYWxcbiAgLy8gY29uZmxpY3RpbmcgcHJvcGVydGllcyAobGlrZSBwYXRoIGFuZCBwYXRobmFtZSArIHNlYXJjaCwgb3Igc2VhcmNoIGFuZCBxdWVyeSkgYW5kIGtlZXBpbmcgdHJhY2tcbiAgLy8gb2Ygd2hpY2ggcHJvcGVydHkgaXMgYWN0dWFsbHkgdXNlZCB3aGVuIHRoZXkgYXJlIGZvcm1hdHRlZCBpcyBoYXJkZXIgdGhhbiBuZWNlc3NhcnkuXG4gIGNvbnN0IG1lYW5pbmdmdWxQYXJ0czogVVJMTWVhbmluZ2Z1bFBhcnRzID0ge1xuICAgIGF1dGg6IHBhcnNlZC5hdXRoLFxuICAgIGhhc2g6IHBhcnNlZC5oYXNoLFxuICAgIGhvc3RuYW1lOiBwYXJzZWQuaG9zdG5hbWUsXG4gICAgcGF0aG5hbWU6IHBhcnNlZC5wYXRobmFtZSxcbiAgICBwb3J0OiBwYXJzZWQucG9ydCxcbiAgICBwcm90b2NvbDogcGFyc2VkLnByb3RvY29sLFxuICAgIHF1ZXJ5OiBwYXJzZWQucXVlcnkgfHwge30sXG4gICAgc2xhc2hlczogcGFyc2VkLnNsYXNoZXMsXG4gIH07XG5cbiAgLy8gVGhlIHVybE1vZGlmaWVyIG1vZGlmaWVzIHRoZSBtZWFuaW5nZnVsUGFydHMgb2JqZWN0LCBvciByZXR1cm5zIGEgbmV3IG9uZS5cbiAgY29uc3QgbW9kaWZpZWRQYXJ0cyA9IHVybE1vZGlmaWVyKG1lYW5pbmdmdWxQYXJ0cykgfHwgbWVhbmluZ2Z1bFBhcnRzO1xuXG4gIC8vIEZvcm1hdCB0aGUgbW9kaWZpZWQvcmVwbGFjZWQgbWVhbmluZ2Z1bFBhcnRzIGJhY2sgaW50byBhIHVybC5cbiAgcmV0dXJuIGZvcm1hdFVybCh7XG4gICAgYXV0aDogbW9kaWZpZWRQYXJ0cy5hdXRoLFxuICAgIGhhc2g6IG1vZGlmaWVkUGFydHMuaGFzaCxcbiAgICBob3N0bmFtZTogbW9kaWZpZWRQYXJ0cy5ob3N0bmFtZSxcbiAgICBwYXRobmFtZTogbW9kaWZpZWRQYXJ0cy5wYXRobmFtZSxcbiAgICBwb3J0OiBtb2RpZmllZFBhcnRzLnBvcnQsXG4gICAgcHJvdG9jb2w6IG1vZGlmaWVkUGFydHMucHJvdG9jb2wsXG4gICAgcXVlcnk6IG1vZGlmaWVkUGFydHMucXVlcnksXG4gICAgc2xhc2hlczogbW9kaWZpZWRQYXJ0cy5zbGFzaGVzLFxuICB9IGFzIFVybE9iamVjdCk7XG59XG5cbi8qKlxuICogRGV0ZXJtaW5lIGlmIGEgdXJsIGlzIHJlbGF0aXZlLiBBbnkgdXJsIGluY2x1ZGluZyBhIHByb3RvY29sLCBob3N0bmFtZSwgb3JcbiAqIHBvcnQgaXMgbm90IGNvbnNpZGVyZWQgcmVsYXRpdmUuIFRoaXMgbWVhbnMgdGhhdCBhYnNvbHV0ZSAqcGF0aHMqIGFyZSBjb25zaWRlcmVkXG4gKiB0byBiZSByZWxhdGl2ZSAqdXJscypcbiAqIEBwdWJsaWNcbiAqL1xuZXhwb3J0IGZ1bmN0aW9uIGlzUmVsYXRpdmVVcmwoY2FuZGlkYXRlUGF0aDogc3RyaW5nKSB7XG4gIC8vIHZhbGlkYXRlIHRoYXQgYGNhbmRpZGF0ZVBhdGhgIGlzIG5vdCBhdHRlbXB0aW5nIGEgcmVkaXJlY3QgdG8gc29tZXdoZXJlXG4gIC8vIG91dHNpZGUgb2YgdGhpcyBPcGVuU2VhcmNoIERhc2hib2FyZHMgaW5zdGFsbFxuICBjb25zdCBhbGwgPSBwYXJzZVVybChjYW5kaWRhdGVQYXRoLCBmYWxzZSAvKiBwYXJzZVF1ZXJ5U3RyaW5nICovLCB0cnVlIC8qIHNsYXNoZXNEZW5vdGVIb3N0ICovKTtcbiAgY29uc3QgeyBwcm90b2NvbCwgaG9zdG5hbWUsIHBvcnQgfSA9IGFsbDtcbiAgLy8gV2Ugc2hvdWxkIGV4cGxpY2l0bHkgY29tcGFyZSBgcHJvdG9jb2xgLCBgcG9ydGAgYW5kIGBob3N0bmFtZWAgdG8gbnVsbCB0byBtYWtlIHN1cmUgdGhlc2UgYXJlIG5vdFxuICAvLyBkZXRlY3RlZCBpbiB0aGUgVVJMIGF0IGFsbC4gRm9yIGV4YW1wbGUgYGhvc3RuYW1lYCBjYW4gYmUgZW1wdHkgc3RyaW5nIGZvciBOb2RlIFVSTCBwYXJzZXIsIGJ1dFxuICAvLyBicm93c2VyIChiZWNhdXNlIG9mIHZhcmlvdXMgYndjIHJlYXNvbnMpIHByb2Nlc3NlcyBVUkwgZGlmZmVyZW50bHkgKGUuZy4gYC8vL2FiYy5jb21gIC0gZm9yIGJyb3dzZXJcbiAgLy8gaG9zdG5hbWUgaXMgYGFiYy5jb21gLCBidXQgZm9yIE5vZGUgaG9zdG5hbWUgaXMgYW4gZW1wdHkgc3RyaW5nIGkuZS4gZXZlcnl0aGluZyBiZXR3ZWVuIHNjaGVtYSAoYC8vYClcbiAgLy8gYW5kIHRoZSBmaXJzdCBzbGFzaCB0aGF0IGJlbG9uZ3MgdG8gcGF0aC5cbiAgaWYgKHByb3RvY29sICE9PSBudWxsIHx8IGhvc3RuYW1lICE9PSBudWxsIHx8IHBvcnQgIT09IG51bGwpIHtcbiAgICByZXR1cm4gZmFsc2U7XG4gIH1cbiAgcmV0dXJuIHRydWU7XG59XG5cbi8qKlxuICogUmV0dXJucyB0aGUgb3JpZ2luIChwcm90b2NvbCArIGhvc3QgKyBwb3J0KSBmcm9tIGdpdmVuIGB1cmxgIGlmIGB1cmxgIGlzIGEgdmFsaWQgYWJzb2x1dGUgdXJsLCBvciBudWxsIG90aGVyd2lzZVxuICovXG5leHBvcnQgZnVuY3Rpb24gZ2V0VXJsT3JpZ2luKHVybDogc3RyaW5nKTogc3RyaW5nIHwgbnVsbCB7XG4gIGNvbnN0IG9iaiA9IHBhcnNlVXJsKHVybCk7XG4gIGlmICghb2JqLnByb3RvY29sICYmICFvYmouaG9zdG5hbWUpIHtcbiAgICByZXR1cm4gbnVsbDtcbiAgfVxuICByZXR1cm4gYCR7b2JqLnByb3RvY29sfS8vJHtvYmouaG9zdG5hbWV9JHtvYmoucG9ydCA/IGA6JHtvYmoucG9ydH1gIDogJyd9YDtcbn1cbiJdLCJtYXBwaW5ncyI6Ijs7Ozs7Ozs7QUE4QkEsSUFBQUEsSUFBQSxHQUFBQyxPQUFBO0FBOUJBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBOztBQUVBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTs7QUFLQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTs7QUFZQTtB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

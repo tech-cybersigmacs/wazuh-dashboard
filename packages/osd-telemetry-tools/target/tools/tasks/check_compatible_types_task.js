@@ -1,0 +1,58 @@
+"use strict";
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports.checkCompatibleTypesTask = checkCompatibleTypesTask;
+var _check_collector_integrity = require("../check_collector_integrity");
+/*
+ * SPDX-License-Identifier: Apache-2.0
+ *
+ * The OpenSearch Contributors require contributions made to
+ * this file be licensed under the Apache-2.0 license or a
+ * compatible open source license.
+ *
+ * Any modifications Copyright OpenSearch Contributors. See
+ * GitHub history for details.
+ */
+
+/*
+ * Licensed to Elasticsearch B.V. under one or more contributor
+ * license agreements. See the NOTICE file distributed with
+ * this work for additional information regarding copyright
+ * ownership. Elasticsearch B.V. licenses this file to you under
+ * the Apache License, Version 2.0 (the "License"); you may
+ * not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *    http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing,
+ * software distributed under the License is distributed on an
+ * "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+ * KIND, either express or implied.  See the License for the
+ * specific language governing permissions and limitations
+ * under the License.
+ */
+
+function checkCompatibleTypesTask({
+  reporter,
+  roots
+}) {
+  return roots.map(root => ({
+    task: async () => {
+      if (root.parsedCollections) {
+        const differences = (0, _check_collector_integrity.checkCompatibleTypeDescriptor)(root.parsedCollections);
+        const reporterWithContext = reporter.withContext({
+          name: root.config.root
+        });
+        if (differences.length) {
+          reporterWithContext.report(`${JSON.stringify(differences, null, 2)}. \nPlease fix the collectors and run the check again.`);
+          throw reporter;
+        }
+      }
+    },
+    title: `Checking in ${root.config.root}`
+  }));
+}
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJuYW1lcyI6WyJfY2hlY2tfY29sbGVjdG9yX2ludGVncml0eSIsInJlcXVpcmUiLCJjaGVja0NvbXBhdGlibGVUeXBlc1Rhc2siLCJyZXBvcnRlciIsInJvb3RzIiwibWFwIiwicm9vdCIsInRhc2siLCJwYXJzZWRDb2xsZWN0aW9ucyIsImRpZmZlcmVuY2VzIiwiY2hlY2tDb21wYXRpYmxlVHlwZURlc2NyaXB0b3IiLCJyZXBvcnRlcldpdGhDb250ZXh0Iiwid2l0aENvbnRleHQiLCJuYW1lIiwiY29uZmlnIiwibGVuZ3RoIiwicmVwb3J0IiwiSlNPTiIsInN0cmluZ2lmeSIsInRpdGxlIl0sInNvdXJjZXMiOlsiLi4vLi4vLi4vc3JjL3Rvb2xzL3Rhc2tzL2NoZWNrX2NvbXBhdGlibGVfdHlwZXNfdGFzay50cyJdLCJzb3VyY2VzQ29udGVudCI6WyIvKlxuICogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEFwYWNoZS0yLjBcbiAqXG4gKiBUaGUgT3BlblNlYXJjaCBDb250cmlidXRvcnMgcmVxdWlyZSBjb250cmlidXRpb25zIG1hZGUgdG9cbiAqIHRoaXMgZmlsZSBiZSBsaWNlbnNlZCB1bmRlciB0aGUgQXBhY2hlLTIuMCBsaWNlbnNlIG9yIGFcbiAqIGNvbXBhdGlibGUgb3BlbiBzb3VyY2UgbGljZW5zZS5cbiAqXG4gKiBBbnkgbW9kaWZpY2F0aW9ucyBDb3B5cmlnaHQgT3BlblNlYXJjaCBDb250cmlidXRvcnMuIFNlZVxuICogR2l0SHViIGhpc3RvcnkgZm9yIGRldGFpbHMuXG4gKi9cblxuLypcbiAqIExpY2Vuc2VkIHRvIEVsYXN0aWNzZWFyY2ggQi5WLiB1bmRlciBvbmUgb3IgbW9yZSBjb250cmlidXRvclxuICogbGljZW5zZSBhZ3JlZW1lbnRzLiBTZWUgdGhlIE5PVElDRSBmaWxlIGRpc3RyaWJ1dGVkIHdpdGhcbiAqIHRoaXMgd29yayBmb3IgYWRkaXRpb25hbCBpbmZvcm1hdGlvbiByZWdhcmRpbmcgY29weXJpZ2h0XG4gKiBvd25lcnNoaXAuIEVsYXN0aWNzZWFyY2ggQi5WLiBsaWNlbnNlcyB0aGlzIGZpbGUgdG8geW91IHVuZGVyXG4gKiB0aGUgQXBhY2hlIExpY2Vuc2UsIFZlcnNpb24gMi4wICh0aGUgXCJMaWNlbnNlXCIpOyB5b3UgbWF5XG4gKiBub3QgdXNlIHRoaXMgZmlsZSBleGNlcHQgaW4gY29tcGxpYW5jZSB3aXRoIHRoZSBMaWNlbnNlLlxuICogWW91IG1heSBvYnRhaW4gYSBjb3B5IG9mIHRoZSBMaWNlbnNlIGF0XG4gKlxuICogICAgaHR0cDovL3d3dy5hcGFjaGUub3JnL2xpY2Vuc2VzL0xJQ0VOU0UtMi4wXG4gKlxuICogVW5sZXNzIHJlcXVpcmVkIGJ5IGFwcGxpY2FibGUgbGF3IG9yIGFncmVlZCB0byBpbiB3cml0aW5nLFxuICogc29mdHdhcmUgZGlzdHJpYnV0ZWQgdW5kZXIgdGhlIExpY2Vuc2UgaXMgZGlzdHJpYnV0ZWQgb24gYW5cbiAqIFwiQVMgSVNcIiBCQVNJUywgV0lUSE9VVCBXQVJSQU5USUVTIE9SIENPTkRJVElPTlMgT0YgQU5ZXG4gKiBLSU5ELCBlaXRoZXIgZXhwcmVzcyBvciBpbXBsaWVkLiAgU2VlIHRoZSBMaWNlbnNlIGZvciB0aGVcbiAqIHNwZWNpZmljIGxhbmd1YWdlIGdvdmVybmluZyBwZXJtaXNzaW9ucyBhbmQgbGltaXRhdGlvbnNcbiAqIHVuZGVyIHRoZSBMaWNlbnNlLlxuICovXG5cbmltcG9ydCB7IFRhc2tDb250ZXh0IH0gZnJvbSAnLi90YXNrX2NvbnRleHQnO1xuaW1wb3J0IHsgY2hlY2tDb21wYXRpYmxlVHlwZURlc2NyaXB0b3IgfSBmcm9tICcuLi9jaGVja19jb2xsZWN0b3JfaW50ZWdyaXR5JztcblxuZXhwb3J0IGZ1bmN0aW9uIGNoZWNrQ29tcGF0aWJsZVR5cGVzVGFzayh7IHJlcG9ydGVyLCByb290cyB9OiBUYXNrQ29udGV4dCkge1xuICByZXR1cm4gcm9vdHMubWFwKChyb290KSA9PiAoe1xuICAgIHRhc2s6IGFzeW5jICgpID0+IHtcbiAgICAgIGlmIChyb290LnBhcnNlZENvbGxlY3Rpb25zKSB7XG4gICAgICAgIGNvbnN0IGRpZmZlcmVuY2VzID0gY2hlY2tDb21wYXRpYmxlVHlwZURlc2NyaXB0b3Iocm9vdC5wYXJzZWRDb2xsZWN0aW9ucyk7XG4gICAgICAgIGNvbnN0IHJlcG9ydGVyV2l0aENvbnRleHQgPSByZXBvcnRlci53aXRoQ29udGV4dCh7IG5hbWU6IHJvb3QuY29uZmlnLnJvb3QgfSk7XG4gICAgICAgIGlmIChkaWZmZXJlbmNlcy5sZW5ndGgpIHtcbiAgICAgICAgICByZXBvcnRlcldpdGhDb250ZXh0LnJlcG9ydChcbiAgICAgICAgICAgIGAke0pTT04uc3RyaW5naWZ5KFxuICAgICAgICAgICAgICBkaWZmZXJlbmNlcyxcbiAgICAgICAgICAgICAgbnVsbCxcbiAgICAgICAgICAgICAgMlxuICAgICAgICAgICAgKX0uIFxcblBsZWFzZSBmaXggdGhlIGNvbGxlY3RvcnMgYW5kIHJ1biB0aGUgY2hlY2sgYWdhaW4uYFxuICAgICAgICAgICk7XG4gICAgICAgICAgdGhyb3cgcmVwb3J0ZXI7XG4gICAgICAgIH1cbiAgICAgIH1cbiAgICB9LFxuICAgIHRpdGxlOiBgQ2hlY2tpbmcgaW4gJHtyb290LmNvbmZpZy5yb290fWAsXG4gIH0pKTtcbn1cbiJdLCJtYXBwaW5ncyI6Ijs7Ozs7O0FBK0JBLElBQUFBLDBCQUFBLEdBQUFDLE9BQUE7QUEvQkE7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7O0FBRUE7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBOztBQUtPLFNBQVNDLHdCQUF3QkEsQ0FBQztFQUFFQyxRQUFRO0VBQUVDO0FBQW1CLENBQUMsRUFBRTtFQUN6RSxPQUFPQSxLQUFLLENBQUNDLEdBQUcsQ0FBRUMsSUFBSSxLQUFNO0lBQzFCQyxJQUFJLEVBQUUsTUFBQUEsQ0FBQSxLQUFZO01BQ2hCLElBQUlELElBQUksQ0FBQ0UsaUJBQWlCLEVBQUU7UUFDMUIsTUFBTUMsV0FBVyxHQUFHLElBQUFDLHdEQUE2QixFQUFDSixJQUFJLENBQUNFLGlCQUFpQixDQUFDO1FBQ3pFLE1BQU1HLG1CQUFtQixHQUFHUixRQUFRLENBQUNTLFdBQVcsQ0FBQztVQUFFQyxJQUFJLEVBQUVQLElBQUksQ0FBQ1EsTUFBTSxDQUFDUjtRQUFLLENBQUMsQ0FBQztRQUM1RSxJQUFJRyxXQUFXLENBQUNNLE1BQU0sRUFBRTtVQUN0QkosbUJBQW1CLENBQUNLLE1BQU0sQ0FDdkIsR0FBRUMsSUFBSSxDQUFDQyxTQUFTLENBQ2ZULFdBQVcsRUFDWCxJQUFJLEVBQ0osQ0FDRixDQUFFLHdEQUNKLENBQUM7VUFDRCxNQUFNTixRQUFRO1FBQ2hCO01BQ0Y7SUFDRixDQUFDO0lBQ0RnQixLQUFLLEVBQUcsZUFBY2IsSUFBSSxDQUFDUSxNQUFNLENBQUNSLElBQUs7RUFDekMsQ0FBQyxDQUFDLENBQUM7QUFDTCJ9

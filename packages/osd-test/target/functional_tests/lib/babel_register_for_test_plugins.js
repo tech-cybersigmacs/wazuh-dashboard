@@ -1,0 +1,47 @@
+"use strict";
+
+/*
+ * SPDX-License-Identifier: Apache-2.0
+ *
+ * The OpenSearch Contributors require contributions made to
+ * this file be licensed under the Apache-2.0 license or a
+ * compatible open source license.
+ *
+ * Any modifications Copyright OpenSearch Contributors. See
+ * GitHub history for details.
+ */
+
+/*
+ * Licensed to Elasticsearch B.V. under one or more contributor
+ * license agreements. See the NOTICE file distributed with
+ * this work for additional information regarding copyright
+ * ownership. Elasticsearch B.V. licenses this file to you under
+ * the Apache License, Version 2.0 (the "License"); you may
+ * not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *    http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing,
+ * software distributed under the License is distributed on an
+ * "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+ * KIND, either express or implied.  See the License for the
+ * specific language governing permissions and limitations
+ * under the License.
+ */
+
+const Path = require('path');
+const {
+  REPO_ROOT
+} = require('@osd/dev-utils');
+
+// modifies all future calls to require() to automatically
+// compile the required source with babel
+require('@babel/register')({
+  ignore: [/[\/\\](node_modules|target|dist)[\/\\]/],
+  only: [Path.resolve(REPO_ROOT, 'test'), Path.resolve(REPO_ROOT, 'examples')],
+  babelrc: false,
+  presets: [require.resolve('@osd/babel-preset/node_preset')],
+  extensions: ['.js', '.ts', '.tsx']
+});
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJuYW1lcyI6WyJQYXRoIiwicmVxdWlyZSIsIlJFUE9fUk9PVCIsImlnbm9yZSIsIm9ubHkiLCJyZXNvbHZlIiwiYmFiZWxyYyIsInByZXNldHMiLCJleHRlbnNpb25zIl0sInNvdXJjZXMiOlsiLi4vLi4vLi4vc3JjL2Z1bmN0aW9uYWxfdGVzdHMvbGliL2JhYmVsX3JlZ2lzdGVyX2Zvcl90ZXN0X3BsdWdpbnMuanMiXSwic291cmNlc0NvbnRlbnQiOlsiLypcbiAqIFNQRFgtTGljZW5zZS1JZGVudGlmaWVyOiBBcGFjaGUtMi4wXG4gKlxuICogVGhlIE9wZW5TZWFyY2ggQ29udHJpYnV0b3JzIHJlcXVpcmUgY29udHJpYnV0aW9ucyBtYWRlIHRvXG4gKiB0aGlzIGZpbGUgYmUgbGljZW5zZWQgdW5kZXIgdGhlIEFwYWNoZS0yLjAgbGljZW5zZSBvciBhXG4gKiBjb21wYXRpYmxlIG9wZW4gc291cmNlIGxpY2Vuc2UuXG4gKlxuICogQW55IG1vZGlmaWNhdGlvbnMgQ29weXJpZ2h0IE9wZW5TZWFyY2ggQ29udHJpYnV0b3JzLiBTZWVcbiAqIEdpdEh1YiBoaXN0b3J5IGZvciBkZXRhaWxzLlxuICovXG5cbi8qXG4gKiBMaWNlbnNlZCB0byBFbGFzdGljc2VhcmNoIEIuVi4gdW5kZXIgb25lIG9yIG1vcmUgY29udHJpYnV0b3JcbiAqIGxpY2Vuc2UgYWdyZWVtZW50cy4gU2VlIHRoZSBOT1RJQ0UgZmlsZSBkaXN0cmlidXRlZCB3aXRoXG4gKiB0aGlzIHdvcmsgZm9yIGFkZGl0aW9uYWwgaW5mb3JtYXRpb24gcmVnYXJkaW5nIGNvcHlyaWdodFxuICogb3duZXJzaGlwLiBFbGFzdGljc2VhcmNoIEIuVi4gbGljZW5zZXMgdGhpcyBmaWxlIHRvIHlvdSB1bmRlclxuICogdGhlIEFwYWNoZSBMaWNlbnNlLCBWZXJzaW9uIDIuMCAodGhlIFwiTGljZW5zZVwiKTsgeW91IG1heVxuICogbm90IHVzZSB0aGlzIGZpbGUgZXhjZXB0IGluIGNvbXBsaWFuY2Ugd2l0aCB0aGUgTGljZW5zZS5cbiAqIFlvdSBtYXkgb2J0YWluIGEgY29weSBvZiB0aGUgTGljZW5zZSBhdFxuICpcbiAqICAgIGh0dHA6Ly93d3cuYXBhY2hlLm9yZy9saWNlbnNlcy9MSUNFTlNFLTIuMFxuICpcbiAqIFVubGVzcyByZXF1aXJlZCBieSBhcHBsaWNhYmxlIGxhdyBvciBhZ3JlZWQgdG8gaW4gd3JpdGluZyxcbiAqIHNvZnR3YXJlIGRpc3RyaWJ1dGVkIHVuZGVyIHRoZSBMaWNlbnNlIGlzIGRpc3RyaWJ1dGVkIG9uIGFuXG4gKiBcIkFTIElTXCIgQkFTSVMsIFdJVEhPVVQgV0FSUkFOVElFUyBPUiBDT05ESVRJT05TIE9GIEFOWVxuICogS0lORCwgZWl0aGVyIGV4cHJlc3Mgb3IgaW1wbGllZC4gIFNlZSB0aGUgTGljZW5zZSBmb3IgdGhlXG4gKiBzcGVjaWZpYyBsYW5ndWFnZSBnb3Zlcm5pbmcgcGVybWlzc2lvbnMgYW5kIGxpbWl0YXRpb25zXG4gKiB1bmRlciB0aGUgTGljZW5zZS5cbiAqL1xuXG5jb25zdCBQYXRoID0gcmVxdWlyZSgncGF0aCcpO1xuXG5jb25zdCB7IFJFUE9fUk9PVCB9ID0gcmVxdWlyZSgnQG9zZC9kZXYtdXRpbHMnKTtcblxuLy8gbW9kaWZpZXMgYWxsIGZ1dHVyZSBjYWxscyB0byByZXF1aXJlKCkgdG8gYXV0b21hdGljYWxseVxuLy8gY29tcGlsZSB0aGUgcmVxdWlyZWQgc291cmNlIHdpdGggYmFiZWxcbnJlcXVpcmUoJ0BiYWJlbC9yZWdpc3RlcicpKHtcbiAgaWdub3JlOiBbL1tcXC9cXFxcXShub2RlX21vZHVsZXN8dGFyZ2V0fGRpc3QpW1xcL1xcXFxdL10sXG4gIG9ubHk6IFtQYXRoLnJlc29sdmUoUkVQT19ST09ULCAndGVzdCcpLCBQYXRoLnJlc29sdmUoUkVQT19ST09ULCAnZXhhbXBsZXMnKV0sXG4gIGJhYmVscmM6IGZhbHNlLFxuICBwcmVzZXRzOiBbcmVxdWlyZS5yZXNvbHZlKCdAb3NkL2JhYmVsLXByZXNldC9ub2RlX3ByZXNldCcpXSxcbiAgZXh0ZW5zaW9uczogWycuanMnLCAnLnRzJywgJy50c3gnXSxcbn0pO1xuIl0sIm1hcHBpbmdzIjoiOztBQUFBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBOztBQUVBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTs7QUFFQSxNQUFNQSxJQUFJLEdBQUdDLE9BQU8sQ0FBQyxNQUFNLENBQUM7QUFFNUIsTUFBTTtFQUFFQztBQUFVLENBQUMsR0FBR0QsT0FBTyxDQUFDLGdCQUFnQixDQUFDOztBQUUvQztBQUNBO0FBQ0FBLE9BQU8sQ0FBQyxpQkFBaUIsQ0FBQyxDQUFDO0VBQ3pCRSxNQUFNLEVBQUUsQ0FBQyx3Q0FBd0MsQ0FBQztFQUNsREMsSUFBSSxFQUFFLENBQUNKLElBQUksQ0FBQ0ssT0FBTyxDQUFDSCxTQUFTLEVBQUUsTUFBTSxDQUFDLEVBQUVGLElBQUksQ0FBQ0ssT0FBTyxDQUFDSCxTQUFTLEVBQUUsVUFBVSxDQUFDLENBQUM7RUFDNUVJLE9BQU8sRUFBRSxLQUFLO0VBQ2RDLE9BQU8sRUFBRSxDQUFDTixPQUFPLENBQUNJLE9BQU8sQ0FBQywrQkFBK0IsQ0FBQyxDQUFDO0VBQzNERyxVQUFVLEVBQUUsQ0FBQyxLQUFLLEVBQUUsS0FBSyxFQUFFLE1BQU07QUFDbkMsQ0FBQyxDQUFDIn0=

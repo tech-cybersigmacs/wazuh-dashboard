@@ -1,0 +1,46 @@
+"use strict";
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports.CI_PARALLEL_PROCESS_PREFIX = void 0;
+/*
+ * SPDX-License-Identifier: Apache-2.0
+ *
+ * The OpenSearch Contributors require contributions made to
+ * this file be licensed under the Apache-2.0 license or a
+ * compatible open source license.
+ *
+ * Any modifications Copyright OpenSearch Contributors. See
+ * GitHub history for details.
+ */
+
+/*
+ * Licensed to Elasticsearch B.V. under one or more contributor
+ * license agreements. See the NOTICE file distributed with
+ * this work for additional information regarding copyright
+ * ownership. Elasticsearch B.V. licenses this file to you under
+ * the Apache License, Version 2.0 (the "License"); you may
+ * not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *    http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing,
+ * software distributed under the License is distributed on an
+ * "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+ * KIND, either express or implied.  See the License for the
+ * specific language governing permissions and limitations
+ * under the License.
+ */
+
+const job = process.env.JOB ? `job-${process.env.JOB}-` : '';
+const num = process.env.CI_PARALLEL_PROCESS_NUMBER ? `worker-${process.env.CI_PARALLEL_PROCESS_NUMBER}-` : '';
+
+/**
+ * A prefix string that is unique for each parallel CI process that
+ * is an empty string outside of CI, so it can be safely injected
+ * into strings as a prefix
+ */
+const CI_PARALLEL_PROCESS_PREFIX = exports.CI_PARALLEL_PROCESS_PREFIX = `${job}${num}`;
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJuYW1lcyI6WyJqb2IiLCJwcm9jZXNzIiwiZW52IiwiSk9CIiwibnVtIiwiQ0lfUEFSQUxMRUxfUFJPQ0VTU19OVU1CRVIiLCJDSV9QQVJBTExFTF9QUk9DRVNTX1BSRUZJWCIsImV4cG9ydHMiXSwic291cmNlcyI6WyIuLi9zcmMvY2lfcGFyYWxsZWxfcHJvY2Vzc19wcmVmaXgudHMiXSwic291cmNlc0NvbnRlbnQiOlsiLypcbiAqIFNQRFgtTGljZW5zZS1JZGVudGlmaWVyOiBBcGFjaGUtMi4wXG4gKlxuICogVGhlIE9wZW5TZWFyY2ggQ29udHJpYnV0b3JzIHJlcXVpcmUgY29udHJpYnV0aW9ucyBtYWRlIHRvXG4gKiB0aGlzIGZpbGUgYmUgbGljZW5zZWQgdW5kZXIgdGhlIEFwYWNoZS0yLjAgbGljZW5zZSBvciBhXG4gKiBjb21wYXRpYmxlIG9wZW4gc291cmNlIGxpY2Vuc2UuXG4gKlxuICogQW55IG1vZGlmaWNhdGlvbnMgQ29weXJpZ2h0IE9wZW5TZWFyY2ggQ29udHJpYnV0b3JzLiBTZWVcbiAqIEdpdEh1YiBoaXN0b3J5IGZvciBkZXRhaWxzLlxuICovXG5cbi8qXG4gKiBMaWNlbnNlZCB0byBFbGFzdGljc2VhcmNoIEIuVi4gdW5kZXIgb25lIG9yIG1vcmUgY29udHJpYnV0b3JcbiAqIGxpY2Vuc2UgYWdyZWVtZW50cy4gU2VlIHRoZSBOT1RJQ0UgZmlsZSBkaXN0cmlidXRlZCB3aXRoXG4gKiB0aGlzIHdvcmsgZm9yIGFkZGl0aW9uYWwgaW5mb3JtYXRpb24gcmVnYXJkaW5nIGNvcHlyaWdodFxuICogb3duZXJzaGlwLiBFbGFzdGljc2VhcmNoIEIuVi4gbGljZW5zZXMgdGhpcyBmaWxlIHRvIHlvdSB1bmRlclxuICogdGhlIEFwYWNoZSBMaWNlbnNlLCBWZXJzaW9uIDIuMCAodGhlIFwiTGljZW5zZVwiKTsgeW91IG1heVxuICogbm90IHVzZSB0aGlzIGZpbGUgZXhjZXB0IGluIGNvbXBsaWFuY2Ugd2l0aCB0aGUgTGljZW5zZS5cbiAqIFlvdSBtYXkgb2J0YWluIGEgY29weSBvZiB0aGUgTGljZW5zZSBhdFxuICpcbiAqICAgIGh0dHA6Ly93d3cuYXBhY2hlLm9yZy9saWNlbnNlcy9MSUNFTlNFLTIuMFxuICpcbiAqIFVubGVzcyByZXF1aXJlZCBieSBhcHBsaWNhYmxlIGxhdyBvciBhZ3JlZWQgdG8gaW4gd3JpdGluZyxcbiAqIHNvZnR3YXJlIGRpc3RyaWJ1dGVkIHVuZGVyIHRoZSBMaWNlbnNlIGlzIGRpc3RyaWJ1dGVkIG9uIGFuXG4gKiBcIkFTIElTXCIgQkFTSVMsIFdJVEhPVVQgV0FSUkFOVElFUyBPUiBDT05ESVRJT05TIE9GIEFOWVxuICogS0lORCwgZWl0aGVyIGV4cHJlc3Mgb3IgaW1wbGllZC4gIFNlZSB0aGUgTGljZW5zZSBmb3IgdGhlXG4gKiBzcGVjaWZpYyBsYW5ndWFnZSBnb3Zlcm5pbmcgcGVybWlzc2lvbnMgYW5kIGxpbWl0YXRpb25zXG4gKiB1bmRlciB0aGUgTGljZW5zZS5cbiAqL1xuXG5jb25zdCBqb2IgPSBwcm9jZXNzLmVudi5KT0IgPyBgam9iLSR7cHJvY2Vzcy5lbnYuSk9CfS1gIDogJyc7XG5jb25zdCBudW0gPSBwcm9jZXNzLmVudi5DSV9QQVJBTExFTF9QUk9DRVNTX05VTUJFUlxuICA/IGB3b3JrZXItJHtwcm9jZXNzLmVudi5DSV9QQVJBTExFTF9QUk9DRVNTX05VTUJFUn0tYFxuICA6ICcnO1xuXG4vKipcbiAqIEEgcHJlZml4IHN0cmluZyB0aGF0IGlzIHVuaXF1ZSBmb3IgZWFjaCBwYXJhbGxlbCBDSSBwcm9jZXNzIHRoYXRcbiAqIGlzIGFuIGVtcHR5IHN0cmluZyBvdXRzaWRlIG9mIENJLCBzbyBpdCBjYW4gYmUgc2FmZWx5IGluamVjdGVkXG4gKiBpbnRvIHN0cmluZ3MgYXMgYSBwcmVmaXhcbiAqL1xuZXhwb3J0IGNvbnN0IENJX1BBUkFMTEVMX1BST0NFU1NfUFJFRklYID0gYCR7am9ifSR7bnVtfWA7XG4iXSwibWFwcGluZ3MiOiI7Ozs7OztBQUFBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBOztBQUVBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTs7QUFFQSxNQUFNQSxHQUFHLEdBQUdDLE9BQU8sQ0FBQ0MsR0FBRyxDQUFDQyxHQUFHLEdBQUksT0FBTUYsT0FBTyxDQUFDQyxHQUFHLENBQUNDLEdBQUksR0FBRSxHQUFHLEVBQUU7QUFDNUQsTUFBTUMsR0FBRyxHQUFHSCxPQUFPLENBQUNDLEdBQUcsQ0FBQ0csMEJBQTBCLEdBQzdDLFVBQVNKLE9BQU8sQ0FBQ0MsR0FBRyxDQUFDRywwQkFBMkIsR0FBRSxHQUNuRCxFQUFFOztBQUVOO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDTyxNQUFNQywwQkFBMEIsR0FBQUMsT0FBQSxDQUFBRCwwQkFBQSxHQUFJLEdBQUVOLEdBQUksR0FBRUksR0FBSSxFQUFDIn0=

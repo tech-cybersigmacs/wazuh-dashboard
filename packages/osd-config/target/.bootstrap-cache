@@ -1,0 +1,12 @@
+# this is only human readable for debugging, please don't try to parse this
+@elastic/safer-lodash-set:438abc4f1d3e7c79fc5e78dee17aa36bdd79d312
+@osd/babel-preset:d3445641c1cbe14ff512d769f6feeb6813f24f7a
+@osd/config:9927ed9ec99f09b7fac3900cb4261863b7901f75
+@osd/config-schema:b05958c06351dd77590efe5a447cf67fdcfb919e
+@osd/cross-platform:5b6fcfc47634026c68eb27b0f1057de9164cbdff
+@osd/dev-utils:abd1c531a68a0d35ded50f0089903a9ce3123c86
+@osd/expect:6cba2164a2c06247ac6e0b642afd65a26e62f89a
+@osd/logging:6d7b43d2d60263db2f619661bd7b5a49d7cc1cd1
+@osd/std:04baa2d80ac232acddee4433d75ea5b5450c8121
+@osd/utility-types:96a4a3f954427e38d2338ea09e845fe1c734c75f
+@osd/utils:c9a5292b3e1f9e214061e380f93cd824f5e7bd1e

@@ -1,0 +1,1 @@
+{"version":3,"file":"collector.mock.d.ts","sourceRoot":"","sources":["../../../../../server/metrics/collectors/collector.mock.ts"],"names":[],"mappings":";;AA8BA,OAAO,EAAE,gBAAgB,EAAE,MAAM,SAAS,CAAC;AAW3C,eAAO,MAAM,oBAAoB;kCATY,GAAG,KAAQ,KAAK,MAAM,CAAC,iBAAiB,GAAG,CAAC,CAAC;CAWzF,CAAC"}

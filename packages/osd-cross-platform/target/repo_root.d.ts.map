@@ -1,0 +1,1 @@
+{"version":3,"file":"repo_root.d.ts","sourceRoot":"","sources":["../src/repo_root.ts"],"names":[],"mappings":"AAmFA,eAAO,MAAM,SAAS,QAAiD,CAAC;AACxE,eAAO,MAAM,aAAa,QAAkD,CAAC;AAC7E,eAAO,MAAM,eAAe,QAAqC,CAAC;AAElE,eAAO,MAAM,eAAe,SAAU,MAAM,aAAa,MAAM,GAAG,MAAM,EAAE,uBAUzE,CAAC;AAEF,eAAO,MAAM,WAAW,SAAU,MAAM,uBAAsD,CAAC;AAE/F,eAAO,MAAM,kBAAkB,SAAU,MAAM,kBAG9C,CAAC"}

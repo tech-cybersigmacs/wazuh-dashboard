@@ -1,0 +1,8 @@
+# this is only human readable for debugging, please don't try to parse this
+@osd/babel-preset:d3445641c1cbe14ff512d769f6feeb6813f24f7a
+@osd/config-schema:b05958c06351dd77590efe5a447cf67fdcfb919e
+@osd/cross-platform:5b6fcfc47634026c68eb27b0f1057de9164cbdff
+@osd/dev-utils:abd1c531a68a0d35ded50f0089903a9ce3123c86
+@osd/expect:6cba2164a2c06247ac6e0b642afd65a26e62f89a
+@osd/opensearch-archiver:fe19d3b278b4ec63ec65288cc152b0adc0c50a67
+@osd/utils:c9a5292b3e1f9e214061e380f93cd824f5e7bd1e

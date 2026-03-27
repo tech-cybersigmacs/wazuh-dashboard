@@ -1,0 +1,54 @@
+"use strict";
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports.Arg = Arg;
+var _lodash = require("lodash");
+/*
+ * SPDX-License-Identifier: Apache-2.0
+ *
+ * The OpenSearch Contributors require contributions made to
+ * this file be licensed under the Apache-2.0 license or a
+ * compatible open source license.
+ *
+ * Any modifications Copyright OpenSearch Contributors. See
+ * GitHub history for details.
+ */
+
+/*
+ * Licensed to Elasticsearch B.V. under one or more contributor
+ * license agreements. See the NOTICE file distributed with
+ * this work for additional information regarding copyright
+ * ownership. Elasticsearch B.V. licenses this file to you under
+ * the Apache License, Version 2.0 (the "License"); you may
+ * not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *    http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing,
+ * software distributed under the License is distributed on an
+ * "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+ * KIND, either express or implied.  See the License for the
+ * specific language governing permissions and limitations
+ * under the License.
+ */
+
+function Arg(config) {
+  if (config.name === '_') throw Error('Arg names must not be _. Use it in aliases instead.');
+  this.name = config.name;
+  this.required = config.required || false;
+  this.help = config.help || '';
+  this.types = config.types || [];
+  this.default = config.default;
+  this.aliases = config.aliases || [];
+  this.multi = config.multi == null ? false : config.multi;
+  this.resolve = config.resolve == null ? true : config.resolve;
+  this.options = config.options || [];
+  this.accepts = type => {
+    if (!this.types.length) return true;
+    return (0, _lodash.includes)(config.types, type);
+  };
+}
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJuYW1lcyI6WyJfbG9kYXNoIiwicmVxdWlyZSIsIkFyZyIsImNvbmZpZyIsIm5hbWUiLCJFcnJvciIsInJlcXVpcmVkIiwiaGVscCIsInR5cGVzIiwiZGVmYXVsdCIsImFsaWFzZXMiLCJtdWx0aSIsInJlc29sdmUiLCJvcHRpb25zIiwiYWNjZXB0cyIsInR5cGUiLCJsZW5ndGgiLCJpbmNsdWRlcyJdLCJzb3VyY2VzIjpbIi4uLy4uLy4uL3NyYy9jb21tb24vbGliL2FyZy5qcyJdLCJzb3VyY2VzQ29udGVudCI6WyIvKlxuICogU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEFwYWNoZS0yLjBcbiAqXG4gKiBUaGUgT3BlblNlYXJjaCBDb250cmlidXRvcnMgcmVxdWlyZSBjb250cmlidXRpb25zIG1hZGUgdG9cbiAqIHRoaXMgZmlsZSBiZSBsaWNlbnNlZCB1bmRlciB0aGUgQXBhY2hlLTIuMCBsaWNlbnNlIG9yIGFcbiAqIGNvbXBhdGlibGUgb3BlbiBzb3VyY2UgbGljZW5zZS5cbiAqXG4gKiBBbnkgbW9kaWZpY2F0aW9ucyBDb3B5cmlnaHQgT3BlblNlYXJjaCBDb250cmlidXRvcnMuIFNlZVxuICogR2l0SHViIGhpc3RvcnkgZm9yIGRldGFpbHMuXG4gKi9cblxuLypcbiAqIExpY2Vuc2VkIHRvIEVsYXN0aWNzZWFyY2ggQi5WLiB1bmRlciBvbmUgb3IgbW9yZSBjb250cmlidXRvclxuICogbGljZW5zZSBhZ3JlZW1lbnRzLiBTZWUgdGhlIE5PVElDRSBmaWxlIGRpc3RyaWJ1dGVkIHdpdGhcbiAqIHRoaXMgd29yayBmb3IgYWRkaXRpb25hbCBpbmZvcm1hdGlvbiByZWdhcmRpbmcgY29weXJpZ2h0XG4gKiBvd25lcnNoaXAuIEVsYXN0aWNzZWFyY2ggQi5WLiBsaWNlbnNlcyB0aGlzIGZpbGUgdG8geW91IHVuZGVyXG4gKiB0aGUgQXBhY2hlIExpY2Vuc2UsIFZlcnNpb24gMi4wICh0aGUgXCJMaWNlbnNlXCIpOyB5b3UgbWF5XG4gKiBub3QgdXNlIHRoaXMgZmlsZSBleGNlcHQgaW4gY29tcGxpYW5jZSB3aXRoIHRoZSBMaWNlbnNlLlxuICogWW91IG1heSBvYnRhaW4gYSBjb3B5IG9mIHRoZSBMaWNlbnNlIGF0XG4gKlxuICogICAgaHR0cDovL3d3dy5hcGFjaGUub3JnL2xpY2Vuc2VzL0xJQ0VOU0UtMi4wXG4gKlxuICogVW5sZXNzIHJlcXVpcmVkIGJ5IGFwcGxpY2FibGUgbGF3IG9yIGFncmVlZCB0byBpbiB3cml0aW5nLFxuICogc29mdHdhcmUgZGlzdHJpYnV0ZWQgdW5kZXIgdGhlIExpY2Vuc2UgaXMgZGlzdHJpYnV0ZWQgb24gYW5cbiAqIFwiQVMgSVNcIiBCQVNJUywgV0lUSE9VVCBXQVJSQU5USUVTIE9SIENPTkRJVElPTlMgT0YgQU5ZXG4gKiBLSU5ELCBlaXRoZXIgZXhwcmVzcyBvciBpbXBsaWVkLiAgU2VlIHRoZSBMaWNlbnNlIGZvciB0aGVcbiAqIHNwZWNpZmljIGxhbmd1YWdlIGdvdmVybmluZyBwZXJtaXNzaW9ucyBhbmQgbGltaXRhdGlvbnNcbiAqIHVuZGVyIHRoZSBMaWNlbnNlLlxuICovXG5cbmltcG9ydCB7IGluY2x1ZGVzIH0gZnJvbSAnbG9kYXNoJztcblxuZXhwb3J0IGZ1bmN0aW9uIEFyZyhjb25maWcpIHtcbiAgaWYgKGNvbmZpZy5uYW1lID09PSAnXycpIHRocm93IEVycm9yKCdBcmcgbmFtZXMgbXVzdCBub3QgYmUgXy4gVXNlIGl0IGluIGFsaWFzZXMgaW5zdGVhZC4nKTtcbiAgdGhpcy5uYW1lID0gY29uZmlnLm5hbWU7XG4gIHRoaXMucmVxdWlyZWQgPSBjb25maWcucmVxdWlyZWQgfHwgZmFsc2U7XG4gIHRoaXMuaGVscCA9IGNvbmZpZy5oZWxwIHx8ICcnO1xuICB0aGlzLnR5cGVzID0gY29uZmlnLnR5cGVzIHx8IFtdO1xuICB0aGlzLmRlZmF1bHQgPSBjb25maWcuZGVmYXVsdDtcbiAgdGhpcy5hbGlhc2VzID0gY29uZmlnLmFsaWFzZXMgfHwgW107XG4gIHRoaXMubXVsdGkgPSBjb25maWcubXVsdGkgPT0gbnVsbCA/IGZhbHNlIDogY29uZmlnLm11bHRpO1xuICB0aGlzLnJlc29sdmUgPSBjb25maWcucmVzb2x2ZSA9PSBudWxsID8gdHJ1ZSA6IGNvbmZpZy5yZXNvbHZlO1xuICB0aGlzLm9wdGlvbnMgPSBjb25maWcub3B0aW9ucyB8fCBbXTtcbiAgdGhpcy5hY2NlcHRzID0gKHR5cGUpID0+IHtcbiAgICBpZiAoIXRoaXMudHlwZXMubGVuZ3RoKSByZXR1cm4gdHJ1ZTtcbiAgICByZXR1cm4gaW5jbHVkZXMoY29uZmlnLnR5cGVzLCB0eXBlKTtcbiAgfTtcbn1cbiJdLCJtYXBwaW5ncyI6Ijs7Ozs7O0FBOEJBLElBQUFBLE9BQUEsR0FBQUMsT0FBQTtBQTlCQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTs7QUFFQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7O0FBSU8sU0FBU0MsR0FBR0EsQ0FBQ0MsTUFBTSxFQUFFO0VBQzFCLElBQUlBLE1BQU0sQ0FBQ0MsSUFBSSxLQUFLLEdBQUcsRUFBRSxNQUFNQyxLQUFLLENBQUMscURBQXFELENBQUM7RUFDM0YsSUFBSSxDQUFDRCxJQUFJLEdBQUdELE1BQU0sQ0FBQ0MsSUFBSTtFQUN2QixJQUFJLENBQUNFLFFBQVEsR0FBR0gsTUFBTSxDQUFDRyxRQUFRLElBQUksS0FBSztFQUN4QyxJQUFJLENBQUNDLElBQUksR0FBR0osTUFBTSxDQUFDSSxJQUFJLElBQUksRUFBRTtFQUM3QixJQUFJLENBQUNDLEtBQUssR0FBR0wsTUFBTSxDQUFDSyxLQUFLLElBQUksRUFBRTtFQUMvQixJQUFJLENBQUNDLE9BQU8sR0FBR04sTUFBTSxDQUFDTSxPQUFPO0VBQzdCLElBQUksQ0FBQ0MsT0FBTyxHQUFHUCxNQUFNLENBQUNPLE9BQU8sSUFBSSxFQUFFO0VBQ25DLElBQUksQ0FBQ0MsS0FBSyxHQUFHUixNQUFNLENBQUNRLEtBQUssSUFBSSxJQUFJLEdBQUcsS0FBSyxHQUFHUixNQUFNLENBQUNRLEtBQUs7RUFDeEQsSUFBSSxDQUFDQyxPQUFPLEdBQUdULE1BQU0sQ0FBQ1MsT0FBTyxJQUFJLElBQUksR0FBRyxJQUFJLEdBQUdULE1BQU0sQ0FBQ1MsT0FBTztFQUM3RCxJQUFJLENBQUNDLE9BQU8sR0FBR1YsTUFBTSxDQUFDVSxPQUFPLElBQUksRUFBRTtFQUNuQyxJQUFJLENBQUNDLE9BQU8sR0FBSUMsSUFBSSxJQUFLO0lBQ3ZCLElBQUksQ0FBQyxJQUFJLENBQUNQLEtBQUssQ0FBQ1EsTUFBTSxFQUFFLE9BQU8sSUFBSTtJQUNuQyxPQUFPLElBQUFDLGdCQUFRLEVBQUNkLE1BQU0sQ0FBQ0ssS0FBSyxFQUFFTyxJQUFJLENBQUM7RUFDckMsQ0FBQztBQUNIIn0=

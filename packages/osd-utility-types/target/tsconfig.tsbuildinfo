@@ -1,0 +1,2246 @@
+{
+  "program": {
+    "fileInfos": {
+      "../../../node_modules/typescript/lib/lib.es5.d.ts": {
+        "version": "c9a1f03d6ba0fe3c871eb0dd81622e78fbb61ade70878b34d48a341a690c59e9",
+        "signature": "c9a1f03d6ba0fe3c871eb0dd81622e78fbb61ade70878b34d48a341a690c59e9",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2015.d.ts": {
+        "version": "dc47c4fa66b9b9890cf076304de2a9c5201e94b740cffdf09f87296d877d71f6",
+        "signature": "dc47c4fa66b9b9890cf076304de2a9c5201e94b740cffdf09f87296d877d71f6",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/typescript/lib/lib.es2016.d.ts": {
+        "version": "7a387c58583dfca701b6c85e0adaf43fb17d590fb16d5b2dc0a2fbd89f35c467",
+        "signature": "7a387c58583dfca701b6c85e0adaf43fb17d590fb16d5b2dc0a2fbd89f35c467",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/typescript/lib/lib.es2017.d.ts": {
+        "version": "8a12173c586e95f4433e0c6dc446bc88346be73ffe9ca6eec7aa63c8f3dca7f9",
+        "signature": "8a12173c586e95f4433e0c6dc446bc88346be73ffe9ca6eec7aa63c8f3dca7f9",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/typescript/lib/lib.es2018.d.ts": {
+        "version": "5f4e733ced4e129482ae2186aae29fde948ab7182844c3a5a51dd346182c7b06",
+        "signature": "5f4e733ced4e129482ae2186aae29fde948ab7182844c3a5a51dd346182c7b06",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/typescript/lib/lib.es2019.d.ts": {
+        "version": "e6b724280c694a9f588847f754198fb96c43d805f065c3a5b28bbc9594541c84",
+        "signature": "e6b724280c694a9f588847f754198fb96c43d805f065c3a5b28bbc9594541c84",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/typescript/lib/lib.es2020.d.ts": {
+        "version": "666172ccd045546f9b6d099744da9b822357e393c9fe67c34d3f44eabdf15723",
+        "signature": "666172ccd045546f9b6d099744da9b822357e393c9fe67c34d3f44eabdf15723",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/typescript/lib/lib.esnext.d.ts": {
+        "version": "2f8f379dedbdbd96a38a1e445cb3919853a1157a950fd977f85808db8d0f8a58",
+        "signature": "2f8f379dedbdbd96a38a1e445cb3919853a1157a950fd977f85808db8d0f8a58",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/typescript/lib/lib.dom.d.ts": {
+        "version": "38130cdd16bd2318b9362f9d60dd9670f7e38708bb6131cf11fc78a41b2c34a0",
+        "signature": "38130cdd16bd2318b9362f9d60dd9670f7e38708bb6131cf11fc78a41b2c34a0",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2015.core.d.ts": {
+        "version": "46ee15e9fefa913333b61eaf6b18885900b139867d89832a515059b62cf16a17",
+        "signature": "46ee15e9fefa913333b61eaf6b18885900b139867d89832a515059b62cf16a17",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2015.collection.d.ts": {
+        "version": "43fb1d932e4966a39a41b464a12a81899d9ae5f2c829063f5571b6b87e6d2f9c",
+        "signature": "43fb1d932e4966a39a41b464a12a81899d9ae5f2c829063f5571b6b87e6d2f9c",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2015.generator.d.ts": {
+        "version": "cdccba9a388c2ee3fd6ad4018c640a471a6c060e96f1232062223063b0a5ac6a",
+        "signature": "cdccba9a388c2ee3fd6ad4018c640a471a6c060e96f1232062223063b0a5ac6a",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2015.iterable.d.ts": {
+        "version": "42f5e41e5893da663dbf0394268f54f1da4b43dc0ddd2ea4bf471fe5361d6faf",
+        "signature": "42f5e41e5893da663dbf0394268f54f1da4b43dc0ddd2ea4bf471fe5361d6faf",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2015.promise.d.ts": {
+        "version": "0b7a905675e6cb4211c128f0a3aa47d414b275180a299a9aad5d3ec298abbfc4",
+        "signature": "0b7a905675e6cb4211c128f0a3aa47d414b275180a299a9aad5d3ec298abbfc4",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2015.proxy.d.ts": {
+        "version": "dfff68b3c34338f6b307a25d4566de15eed7973b0dc5d69f9fde2bcac1c25315",
+        "signature": "dfff68b3c34338f6b307a25d4566de15eed7973b0dc5d69f9fde2bcac1c25315",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2015.reflect.d.ts": {
+        "version": "cb609802a8698aa28b9c56331d4b53f590ca3c1c3a255350304ae3d06017779d",
+        "signature": "cb609802a8698aa28b9c56331d4b53f590ca3c1c3a255350304ae3d06017779d",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2015.symbol.d.ts": {
+        "version": "3013574108c36fd3aaca79764002b3717da09725a36a6fc02eac386593110f93",
+        "signature": "3013574108c36fd3aaca79764002b3717da09725a36a6fc02eac386593110f93",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2015.symbol.wellknown.d.ts": {
+        "version": "4670208dd7da9d6c774ab1b75c1527a810388c7989c4905de6aaea8561cb9dce",
+        "signature": "4670208dd7da9d6c774ab1b75c1527a810388c7989c4905de6aaea8561cb9dce",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2016.array.include.d.ts": {
+        "version": "3be5a1453daa63e031d266bf342f3943603873d890ab8b9ada95e22389389006",
+        "signature": "3be5a1453daa63e031d266bf342f3943603873d890ab8b9ada95e22389389006",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2017.object.d.ts": {
+        "version": "17bb1fc99591b00515502d264fa55dc8370c45c5298f4a5c2083557dccba5a2a",
+        "signature": "17bb1fc99591b00515502d264fa55dc8370c45c5298f4a5c2083557dccba5a2a",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2017.sharedmemory.d.ts": {
+        "version": "b5e4c2d67aa844ed503b29cd4ca2ede1a229ac7fe874613b2c996fa9c581a25f",
+        "signature": "b5e4c2d67aa844ed503b29cd4ca2ede1a229ac7fe874613b2c996fa9c581a25f",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2017.string.d.ts": {
+        "version": "6a6b173e739a6a99629a8594bfb294cc7329bfb7b227f12e1f7c11bc163b8577",
+        "signature": "6a6b173e739a6a99629a8594bfb294cc7329bfb7b227f12e1f7c11bc163b8577",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2017.intl.d.ts": {
+        "version": "12a310447c5d23c7d0d5ca2af606e3bd08afda69100166730ab92c62999ebb9d",
+        "signature": "12a310447c5d23c7d0d5ca2af606e3bd08afda69100166730ab92c62999ebb9d",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2017.typedarrays.d.ts": {
+        "version": "b0124885ef82641903d232172577f2ceb5d3e60aed4da1153bab4221e1f6dd4e",
+        "signature": "b0124885ef82641903d232172577f2ceb5d3e60aed4da1153bab4221e1f6dd4e",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2018.asyncgenerator.d.ts": {
+        "version": "0eb85d6c590b0d577919a79e0084fa1744c1beba6fd0d4e951432fa1ede5510a",
+        "signature": "0eb85d6c590b0d577919a79e0084fa1744c1beba6fd0d4e951432fa1ede5510a",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2018.asynciterable.d.ts": {
+        "version": "a40c4d82bf13fcded295ac29f354eb7d40249613c15e07b53f2fc75e45e16359",
+        "signature": "a40c4d82bf13fcded295ac29f354eb7d40249613c15e07b53f2fc75e45e16359",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2018.intl.d.ts": {
+        "version": "df9c8a72ca8b0ed62f5470b41208a0587f0f73f0a7db28e5a1272cf92537518e",
+        "signature": "df9c8a72ca8b0ed62f5470b41208a0587f0f73f0a7db28e5a1272cf92537518e",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2018.promise.d.ts": {
+        "version": "bb2d3fb05a1d2ffbca947cc7cbc95d23e1d053d6595391bd325deb265a18d36c",
+        "signature": "bb2d3fb05a1d2ffbca947cc7cbc95d23e1d053d6595391bd325deb265a18d36c",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2018.regexp.d.ts": {
+        "version": "c80df75850fea5caa2afe43b9949338ce4e2de086f91713e9af1a06f973872b8",
+        "signature": "c80df75850fea5caa2afe43b9949338ce4e2de086f91713e9af1a06f973872b8",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2019.array.d.ts": {
+        "version": "9d57b2b5d15838ed094aa9ff1299eecef40b190722eb619bac4616657a05f951",
+        "signature": "9d57b2b5d15838ed094aa9ff1299eecef40b190722eb619bac4616657a05f951",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2019.object.d.ts": {
+        "version": "6c51b5dd26a2c31dbf37f00cfc32b2aa6a92e19c995aefb5b97a3a64f1ac99de",
+        "signature": "6c51b5dd26a2c31dbf37f00cfc32b2aa6a92e19c995aefb5b97a3a64f1ac99de",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2019.string.d.ts": {
+        "version": "93544ca2f26a48716c1b6c5091842cad63129daac422dfa4bc52460465f22bb1",
+        "signature": "93544ca2f26a48716c1b6c5091842cad63129daac422dfa4bc52460465f22bb1",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2019.symbol.d.ts": {
+        "version": "2ad234885a4240522efccd77de6c7d99eecf9b4de0914adb9a35c0c22433f993",
+        "signature": "2ad234885a4240522efccd77de6c7d99eecf9b4de0914adb9a35c0c22433f993",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2020.bigint.d.ts": {
+        "version": "7b5a10e3c897fabece5a51aa85b4111727d7adb53c2734b5d37230ff96802a09",
+        "signature": "7b5a10e3c897fabece5a51aa85b4111727d7adb53c2734b5d37230ff96802a09",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2020.promise.d.ts": {
+        "version": "7435b75fdf3509622e79622dbe5091cf4b09688410ee2034e4fc17d0c99d0862",
+        "signature": "7435b75fdf3509622e79622dbe5091cf4b09688410ee2034e4fc17d0c99d0862",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2020.string.d.ts": {
+        "version": "faf0221ae0465363c842ce6aa8a0cbda5d9296940a8e26c86e04cc4081eea21e",
+        "signature": "faf0221ae0465363c842ce6aa8a0cbda5d9296940a8e26c86e04cc4081eea21e",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2020.symbol.wellknown.d.ts": {
+        "version": "936d7d2e8851af9ccfa5333b15e877a824417d352b1d7fd06388639dc69ef80a",
+        "signature": "936d7d2e8851af9ccfa5333b15e877a824417d352b1d7fd06388639dc69ef80a",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.es2020.intl.d.ts": {
+        "version": "905b020308ed3bd9cd2457f5a4def1844620d48020cec405cafb4e86b3194af1",
+        "signature": "905b020308ed3bd9cd2457f5a4def1844620d48020cec405cafb4e86b3194af1",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.esnext.intl.d.ts": {
+        "version": "89bf2b7a601b73ea4311eda9c41f86a58994fec1bee3b87c4a14d68d9adcdcbd",
+        "signature": "89bf2b7a601b73ea4311eda9c41f86a58994fec1bee3b87c4a14d68d9adcdcbd",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.esnext.string.d.ts": {
+        "version": "fb4416144c1bf0323ccbc9afb0ab289c07312214e8820ad17d709498c865a3fe",
+        "signature": "fb4416144c1bf0323ccbc9afb0ab289c07312214e8820ad17d709498c865a3fe",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/typescript/lib/lib.esnext.promise.d.ts": {
+        "version": "cd6efb9467a8b6338ece2e2855e37765700f2cd061ca54b01b33878cf5c7677e",
+        "signature": "cd6efb9467a8b6338ece2e2855e37765700f2cd061ca54b01b33878cf5c7677e",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/tslib/tslib.d.ts": {
+        "version": "12f4cfe2fe60b810c3174537bc2ddb20c1067b7768643d12cb1266fd183afb75",
+        "signature": "12f4cfe2fe60b810c3174537bc2ddb20c1067b7768643d12cb1266fd183afb75",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/utility-types/dist/aliases-and-guards.d.ts": {
+        "version": "bd0d80db12ef1aceefc4f9d3eb88517b9634fa747ae8475981da8655292feab8",
+        "signature": "bd0d80db12ef1aceefc4f9d3eb88517b9634fa747ae8475981da8655292feab8",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/utility-types/dist/mapped-types.d.ts": {
+        "version": "55e68fb1618e3f55f7866b8c8415152159309a14b716370081ab0b7af96d876e",
+        "signature": "55e68fb1618e3f55f7866b8c8415152159309a14b716370081ab0b7af96d876e",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/utility-types/dist/utility-types.d.ts": {
+        "version": "bf0491af2455f92282b61807be2be6e7ad7d532e47fac7b698019d3617c28ff7",
+        "signature": "bf0491af2455f92282b61807be2be6e7ad7d532e47fac7b698019d3617c28ff7",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/utility-types/dist/functional-helpers.d.ts": {
+        "version": "5d874fb879ab8601c02549817dceb2d0a30729cb7e161625dd6f819bbff1ec0b",
+        "signature": "5d874fb879ab8601c02549817dceb2d0a30729cb7e161625dd6f819bbff1ec0b",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/utility-types/dist/index.d.ts": {
+        "version": "ee551a880882770c4f56a0964a9767c9feafe497a5be52652527d098c88d85cb",
+        "signature": "ee551a880882770c4f56a0964a9767c9feafe497a5be52652527d098c88d85cb",
+        "affectsGlobalScope": false
+      },
+      "../index.ts": {
+        "version": "48dcf2be6759fdd9148cfdb0cb0d467f1bf524710617b4673889a4966bd3bd4f",
+        "signature": "1a72ddd85962f1c36280849d1cb4b095d7e9ce22de90cb78bc894be79fb41b81",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@tsd/typescript/typescript/lib/typescript.d.ts": {
+        "version": "090bbaa78767483707cffb6c0fcf7d9329d924634be58b0753183ece03b3f7f1",
+        "signature": "090bbaa78767483707cffb6c0fcf7d9329d924634be58b0753183ece03b3f7f1",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/type-fest/source/basic.d.ts": {
+        "version": "fda9e5c2afd0920ead6baed40f164229ec8f93188b5c8df196594a54bb8fb5e3",
+        "signature": "fda9e5c2afd0920ead6baed40f164229ec8f93188b5c8df196594a54bb8fb5e3",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/type-fest/source/except.d.ts": {
+        "version": "c58be3e560989a877531d3ff7c9e5db41c5dd9282480ccf197abfcc708a95b8d",
+        "signature": "c58be3e560989a877531d3ff7c9e5db41c5dd9282480ccf197abfcc708a95b8d",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/type-fest/source/mutable.d.ts": {
+        "version": "91f23ddc3971b1c8938c638fb55601a339483953e1eb800675fa5b5e8113db72",
+        "signature": "91f23ddc3971b1c8938c638fb55601a339483953e1eb800675fa5b5e8113db72",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/type-fest/source/merge.d.ts": {
+        "version": "50d22844db90a0dcd359afeb59dd1e9a384d977b4b363c880b4e65047237a29e",
+        "signature": "50d22844db90a0dcd359afeb59dd1e9a384d977b4b363c880b4e65047237a29e",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/type-fest/source/merge-exclusive.d.ts": {
+        "version": "d33782b82eea0ee17b99ca563bd19b38259a3aaf096d306ceaf59cd4422629be",
+        "signature": "d33782b82eea0ee17b99ca563bd19b38259a3aaf096d306ceaf59cd4422629be",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/type-fest/source/require-at-least-one.d.ts": {
+        "version": "7f7f1420c69806e268ab7820cbe31a2dcb2f836f28b3d09132a2a95b4a454b80",
+        "signature": "7f7f1420c69806e268ab7820cbe31a2dcb2f836f28b3d09132a2a95b4a454b80",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/type-fest/source/require-exactly-one.d.ts": {
+        "version": "f9ecf72f3842ae35faf3aa122a9c87a486446cb9084601695f9e6a2cdf0d3e4b",
+        "signature": "f9ecf72f3842ae35faf3aa122a9c87a486446cb9084601695f9e6a2cdf0d3e4b",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/type-fest/source/partial-deep.d.ts": {
+        "version": "61046f12c3cfafd353d2d03febc96b441c1a0e3bb82a5a88de78cc1be9e10520",
+        "signature": "61046f12c3cfafd353d2d03febc96b441c1a0e3bb82a5a88de78cc1be9e10520",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/type-fest/source/readonly-deep.d.ts": {
+        "version": "f4e7f5824ac7b35539efc3bef36b3e6be89603b88224cb5c0ad3526a454fc895",
+        "signature": "f4e7f5824ac7b35539efc3bef36b3e6be89603b88224cb5c0ad3526a454fc895",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/type-fest/source/literal-union.d.ts": {
+        "version": "091af8276fbc70609a00e296840bd284a2fe29df282f0e8dae2de9f0a706685f",
+        "signature": "091af8276fbc70609a00e296840bd284a2fe29df282f0e8dae2de9f0a706685f",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/type-fest/source/promisable.d.ts": {
+        "version": "537aff717746703d2157ec563b5de4f6393ce9f69a84ae62b49e9b6c80b6e587",
+        "signature": "537aff717746703d2157ec563b5de4f6393ce9f69a84ae62b49e9b6c80b6e587",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/type-fest/source/opaque.d.ts": {
+        "version": "5a0c23174f822edd4a0c5f52308fd6cbdfcc5ef9c4279286cf7da548fd46cb1b",
+        "signature": "5a0c23174f822edd4a0c5f52308fd6cbdfcc5ef9c4279286cf7da548fd46cb1b",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/type-fest/source/set-optional.d.ts": {
+        "version": "5d007514c3876ecc7326b898d1738eed7b77d6a3611d73f5c99fe37801dd48e6",
+        "signature": "5d007514c3876ecc7326b898d1738eed7b77d6a3611d73f5c99fe37801dd48e6",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/type-fest/source/set-required.d.ts": {
+        "version": "85dff77bf599bd57135b34169d8f80914bbcdb52dfa9fb5fa2204b366363d519",
+        "signature": "85dff77bf599bd57135b34169d8f80914bbcdb52dfa9fb5fa2204b366363d519",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/type-fest/source/package-json.d.ts": {
+        "version": "8b108d831999b4c6b1df9c39cdcc57c059ef19219c441e5b61bca20aabb9f411",
+        "signature": "8b108d831999b4c6b1df9c39cdcc57c059ef19219c441e5b61bca20aabb9f411",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/type-fest/index.d.ts": {
+        "version": "04c593214be9083f51ed93751bd556bfdc0737b0a4cdaf225b12a525df7fa0dc",
+        "signature": "04c593214be9083f51ed93751bd556bfdc0737b0a4cdaf225b12a525df7fa0dc",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/basic.d.ts": {
+        "version": "99113e4c4599427330953ea8c0090f7b540d761cb9f162d39d65a130458feef4",
+        "signature": "99113e4c4599427330953ea8c0090f7b540d761cb9f162d39d65a130458feef4",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/except.d.ts": {
+        "version": "c58be3e560989a877531d3ff7c9e5db41c5dd9282480ccf197abfcc708a95b8d",
+        "signature": "c58be3e560989a877531d3ff7c9e5db41c5dd9282480ccf197abfcc708a95b8d",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/mutable.d.ts": {
+        "version": "4d1462b70f05fd1b16d7d4f78ac195824560a1dd96407de0a1fe964f3ec0e9d4",
+        "signature": "4d1462b70f05fd1b16d7d4f78ac195824560a1dd96407de0a1fe964f3ec0e9d4",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/merge.d.ts": {
+        "version": "50d22844db90a0dcd359afeb59dd1e9a384d977b4b363c880b4e65047237a29e",
+        "signature": "50d22844db90a0dcd359afeb59dd1e9a384d977b4b363c880b4e65047237a29e",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/merge-exclusive.d.ts": {
+        "version": "b065ba1b9a52bc541a638fa4b11115644001bcf82a0a0b984b7c1834451bd2b5",
+        "signature": "b065ba1b9a52bc541a638fa4b11115644001bcf82a0a0b984b7c1834451bd2b5",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/require-at-least-one.d.ts": {
+        "version": "cb328633afdbf2115fc1b44d5cf95558ca2bf84a4b36f6ce82a998e198c47bf6",
+        "signature": "cb328633afdbf2115fc1b44d5cf95558ca2bf84a4b36f6ce82a998e198c47bf6",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/readonly-deep.d.ts": {
+        "version": "d8b4c196cedbfbdd557ab5d5c609c32d8a77a86ac1a5e7406a06413ab56a1d67",
+        "signature": "d8b4c196cedbfbdd557ab5d5c609c32d8a77a86ac1a5e7406a06413ab56a1d67",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/literal-union.d.ts": {
+        "version": "091af8276fbc70609a00e296840bd284a2fe29df282f0e8dae2de9f0a706685f",
+        "signature": "091af8276fbc70609a00e296840bd284a2fe29df282f0e8dae2de9f0a706685f",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/promisable.d.ts": {
+        "version": "537aff717746703d2157ec563b5de4f6393ce9f69a84ae62b49e9b6c80b6e587",
+        "signature": "537aff717746703d2157ec563b5de4f6393ce9f69a84ae62b49e9b6c80b6e587",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/package-json.d.ts": {
+        "version": "8b108d831999b4c6b1df9c39cdcc57c059ef19219c441e5b61bca20aabb9f411",
+        "signature": "8b108d831999b4c6b1df9c39cdcc57c059ef19219c441e5b61bca20aabb9f411",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/read-pkg/node_modules/type-fest/index.d.ts": {
+        "version": "8714e4fab09146efd7db2d969cbeb50559225f09f40a2171d7ac122572d0d269",
+        "signature": "8714e4fab09146efd7db2d969cbeb50559225f09f40a2171d7ac122572d0d269",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/read-pkg/node_modules/@types/normalize-package-data/index.d.ts": {
+        "version": "6fa0008bf91a4cc9c8963bace4bba0bd6865cbfa29c3e3ccc461155660fb113a",
+        "signature": "6fa0008bf91a4cc9c8963bace4bba0bd6865cbfa29c3e3ccc461155660fb113a",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/read-pkg/index.d.ts": {
+        "version": "720f5916937961481bce84e956040e9d6375d43870762cf47e25fc227f3eee24",
+        "signature": "720f5916937961481bce84e956040e9d6375d43870762cf47e25fc227f3eee24",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/read-pkg-up/index.d.ts": {
+        "version": "07ef2073bb67b11ffd3d3e96da964532c903d7c8c70fbb647b3be9bc430b4125",
+        "signature": "07ef2073bb67b11ffd3d3e96da964532c903d7c8c70fbb647b3be9bc430b4125",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/tsd/dist/lib/interfaces.d.ts": {
+        "version": "93c71e59d53667c40f625ef0e0c949a6a5f5fefdd31cddc2ed843d6369dec9bb",
+        "signature": "93c71e59d53667c40f625ef0e0c949a6a5f5fefdd31cddc2ed843d6369dec9bb",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/tsd/dist/lib/index.d.ts": {
+        "version": "466796d8d3eb69900727659219e865e5d06afbcad8b2262f8c1cdbbf86820d88",
+        "signature": "466796d8d3eb69900727659219e865e5d06afbcad8b2262f8c1cdbbf86820d88",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/tsd/dist/lib/assertions/assert.d.ts": {
+        "version": "7f1f770fbea6a7c5e0f23c0e0845b7a9bfc18fc19ab199c0910c4edbc97368b5",
+        "signature": "7f1f770fbea6a7c5e0f23c0e0845b7a9bfc18fc19ab199c0910c4edbc97368b5",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/tsd/dist/index.d.ts": {
+        "version": "62d91e6b119e2d23fcb80fa53bf6df53f4868e9a845f13bbe5951a95fb7115a4",
+        "signature": "62d91e6b119e2d23fcb80fa53bf6df53f4868e9a845f13bbe5951a95fb7115a4",
+        "affectsGlobalScope": false
+      },
+      "../test-d/public_contract.ts": {
+        "version": "1cb4cad051facf313165247c7172f8c83d8c375d592670cec8f57fbc2b7cd992",
+        "signature": "79d93fbc67c3edd81d8ba984de8a7a30d3bd7c6ccc5f909dec2c310d6171c311",
+        "affectsGlobalScope": false
+      },
+      "../test-d/public_keys.ts": {
+        "version": "6c860087735523e334c29736b76ae13c78a6f3955102f5c3279a9c12b2444700",
+        "signature": "39e012e05b6e079e29ee6438503048411b70655edf74e0a3eead3df9c2327251",
+        "affectsGlobalScope": false
+      },
+      "../test-d/shallow_promise.ts": {
+        "version": "fbd8ca88ff30b363b03dbe6966de1365c1f0e51c9c4fe9e16d2248c5b04e9174",
+        "signature": "cb6d410afcd2b7d3f7f5a907162d2e240a2859b7b52733d6117bf09e423ca161",
+        "affectsGlobalScope": false
+      },
+      "../test-d/union_to_intersection.ts": {
+        "version": "75ab5dfdc247b44dd129064a70ce6057c62d7f7b6e1f342637087c3a4041f907",
+        "signature": "6cb0cdcfd0b61e4437294ff1b73aebfde61c1c873bdc6ee9aa89d5f48e419708",
+        "affectsGlobalScope": false
+      },
+      "../test-d/unwrap_observable.ts": {
+        "version": "a240e1b54e16a7dfdf0dabb99a9387a1091dd865a60b9a2b30d116c9c8eed06e",
+        "signature": "342d2da0fcaccf55410ab7368315e0bac83c068f715750a57a5ac8c7293b4fff",
+        "affectsGlobalScope": false
+      },
+      "../test-d/unwrap_promise.ts": {
+        "version": "dcbd72be4fd07ae54d688535b1cdb65a590af2c3d45238054a52348211636670",
+        "signature": "97d60aea17c9d45cdc91dc72e39adae9347ec75e7bc9e7280f38bf242341141f",
+        "affectsGlobalScope": false
+      },
+      "../test-d/values.ts": {
+        "version": "84b88bb272af52f26f9ba73c8a1329587b9eb25e5bda14be0c69153990dd6932",
+        "signature": "9fbc1262dcee0b227e57c3e77e55fdb3ed88ca6629ffaed309ce1e575d3f8432",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/assert.d.ts": {
+        "version": "9122ed7070e054b73ebab37c2373a196def2d90e7d1a9a7fcd9d46b0e51fae78",
+        "signature": "9122ed7070e054b73ebab37c2373a196def2d90e7d1a9a7fcd9d46b0e51fae78",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/assert/strict.d.ts": {
+        "version": "a69c09dbea52352f479d3e7ac949fde3d17b195abe90b045d619f747b38d6d1a",
+        "signature": "a69c09dbea52352f479d3e7ac949fde3d17b195abe90b045d619f747b38d6d1a",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/globals.d.ts": {
+        "version": "77f0b5c6a193a699c9f7d7fb0578e64e562d271afa740783665d2a827104a873",
+        "signature": "77f0b5c6a193a699c9f7d7fb0578e64e562d271afa740783665d2a827104a873",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/@types/node/ts4.8/async_hooks.d.ts": {
+        "version": "21a167fec8f933752fb8157f06d28fab6817af3ad9b0bdb1908a10762391eab9",
+        "signature": "21a167fec8f933752fb8157f06d28fab6817af3ad9b0bdb1908a10762391eab9",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/buffer.d.ts": {
+        "version": "002d6d5f044365b3fbfba0ba9be3bb57cac09b81547c8df4b0795755d2081d90",
+        "signature": "002d6d5f044365b3fbfba0ba9be3bb57cac09b81547c8df4b0795755d2081d90",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/@types/node/ts4.8/child_process.d.ts": {
+        "version": "0c0cee62cb619aed81133b904f644515ba3064487002a7da83fd8aa07b1b4abd",
+        "signature": "0c0cee62cb619aed81133b904f644515ba3064487002a7da83fd8aa07b1b4abd",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/cluster.d.ts": {
+        "version": "5a94487653355b56018122d92392beb2e5f4a6c63ba5cef83bbe1c99775ef713",
+        "signature": "5a94487653355b56018122d92392beb2e5f4a6c63ba5cef83bbe1c99775ef713",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/console.d.ts": {
+        "version": "d5135ad93b33adcce80b18f8065087934cdc1730d63db58562edcf017e1aad9b",
+        "signature": "d5135ad93b33adcce80b18f8065087934cdc1730d63db58562edcf017e1aad9b",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/@types/node/ts4.8/constants.d.ts": {
+        "version": "82408ed3e959ddc60d3e9904481b5a8dc16469928257af22a3f7d1a3bc7fd8c4",
+        "signature": "82408ed3e959ddc60d3e9904481b5a8dc16469928257af22a3f7d1a3bc7fd8c4",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/crypto.d.ts": {
+        "version": "c4cfc9a6e2ebb8bc8c0e2392dfc4056993ced3b35069ebf132ac18ca7a562881",
+        "signature": "c4cfc9a6e2ebb8bc8c0e2392dfc4056993ced3b35069ebf132ac18ca7a562881",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/dgram.d.ts": {
+        "version": "bb9c4ffa5e6290c6980b63c815cdd1625876dadb2efaf77edbe82984be93e55e",
+        "signature": "bb9c4ffa5e6290c6980b63c815cdd1625876dadb2efaf77edbe82984be93e55e",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/diagnostics_channel.d.ts": {
+        "version": "75ecef44f126e2ae018b4abbd85b6e8a2e2ba1638ebec56cc64274643ce3567b",
+        "signature": "75ecef44f126e2ae018b4abbd85b6e8a2e2ba1638ebec56cc64274643ce3567b",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/dns.d.ts": {
+        "version": "f30bb836526d930a74593f7b0f5c1c46d10856415a8f69e5e2fc3db80371e362",
+        "signature": "f30bb836526d930a74593f7b0f5c1c46d10856415a8f69e5e2fc3db80371e362",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/dns/promises.d.ts": {
+        "version": "14b5aa23c5d0ae1907bc696ac7b6915d88f7d85799cc0dc2dcf98fbce2c5a67c",
+        "signature": "14b5aa23c5d0ae1907bc696ac7b6915d88f7d85799cc0dc2dcf98fbce2c5a67c",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/domain.d.ts": {
+        "version": "5c439dafdc09abe4d6c260a96b822fa0ba5be7203c71a63ab1f1423cd9e838ea",
+        "signature": "5c439dafdc09abe4d6c260a96b822fa0ba5be7203c71a63ab1f1423cd9e838ea",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/events.d.ts": {
+        "version": "bae4ea23beb8397755b935cb84d3cdc6cdb0b1b4a329b90de9fc6c8774d71994",
+        "signature": "bae4ea23beb8397755b935cb84d3cdc6cdb0b1b4a329b90de9fc6c8774d71994",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/@types/node/ts4.8/fs.d.ts": {
+        "version": "cec36af22f514322f870e81d30675c78df82ae8bf4863f5fd4e4424c040c678d",
+        "signature": "cec36af22f514322f870e81d30675c78df82ae8bf4863f5fd4e4424c040c678d",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/fs/promises.d.ts": {
+        "version": "df36874d9e56aff601e921c4b3971d37cf66d14f6455935ce821e6cad13b1823",
+        "signature": "df36874d9e56aff601e921c4b3971d37cf66d14f6455935ce821e6cad13b1823",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/http.d.ts": {
+        "version": "3c135ff5bda0355f6b52a10ea931736ec7c5a80b7fb8772019054e0eaa0fd6b6",
+        "signature": "3c135ff5bda0355f6b52a10ea931736ec7c5a80b7fb8772019054e0eaa0fd6b6",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/http2.d.ts": {
+        "version": "1abb206a4ecd13b21536b677d7d5f66e0d7316f0d44610197cfcc5776f78884a",
+        "signature": "1abb206a4ecd13b21536b677d7d5f66e0d7316f0d44610197cfcc5776f78884a",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/https.d.ts": {
+        "version": "dbe5aa5a5dd8bd1c6a8d11b1310c3f0cdabaacc78a37b394a8c7b14faeb5fb84",
+        "signature": "dbe5aa5a5dd8bd1c6a8d11b1310c3f0cdabaacc78a37b394a8c7b14faeb5fb84",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/inspector.d.ts": {
+        "version": "2c828a5405191d006115ab34e191b8474bc6c86ffdc401d1a9864b1b6e088a58",
+        "signature": "2c828a5405191d006115ab34e191b8474bc6c86ffdc401d1a9864b1b6e088a58",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/module.d.ts": {
+        "version": "e8b18c6385ff784228a6f369694fcf1a6b475355ba89090a88de13587a9391d5",
+        "signature": "e8b18c6385ff784228a6f369694fcf1a6b475355ba89090a88de13587a9391d5",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/@types/node/ts4.8/net.d.ts": {
+        "version": "76527127c8b749bee5977408861ce3ee56ec19ddcea8704c628f98ca610283e6",
+        "signature": "76527127c8b749bee5977408861ce3ee56ec19ddcea8704c628f98ca610283e6",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/os.d.ts": {
+        "version": "7c013aa892414a7fdcfd861ae524a668eaa3ede8c7c0acafaf611948122c8d93",
+        "signature": "7c013aa892414a7fdcfd861ae524a668eaa3ede8c7c0acafaf611948122c8d93",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/path.d.ts": {
+        "version": "b68bd7bef90dab08b1866a9fee24f03d9fee10bcb3f587b074e96e61abf6d3f0",
+        "signature": "b68bd7bef90dab08b1866a9fee24f03d9fee10bcb3f587b074e96e61abf6d3f0",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/perf_hooks.d.ts": {
+        "version": "cb4f3f03480e1727eae46400606cecaa97f550186ff8fa909ebc00db4180531b",
+        "signature": "cb4f3f03480e1727eae46400606cecaa97f550186ff8fa909ebc00db4180531b",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/process.d.ts": {
+        "version": "b3624aed92dab6da8484280d3cb3e2f4130ec3f4ef3f8201c95144ae9e898bb6",
+        "signature": "b3624aed92dab6da8484280d3cb3e2f4130ec3f4ef3f8201c95144ae9e898bb6",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/@types/node/ts4.8/punycode.d.ts": {
+        "version": "5153a2fd150e46ce57bb3f8db1318d33f6ad3261ed70ceeff92281c0608c74a3",
+        "signature": "5153a2fd150e46ce57bb3f8db1318d33f6ad3261ed70ceeff92281c0608c74a3",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/querystring.d.ts": {
+        "version": "d1a78a3c5708807e8de3e399f91df4797c62e44b02195eefc2209b2e713e54ee",
+        "signature": "d1a78a3c5708807e8de3e399f91df4797c62e44b02195eefc2209b2e713e54ee",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/readline.d.ts": {
+        "version": "36b03690b628eab08703d63f04eaa89c5df202e5f1edf3989f13ad389cd2c091",
+        "signature": "36b03690b628eab08703d63f04eaa89c5df202e5f1edf3989f13ad389cd2c091",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/readline/promises.d.ts": {
+        "version": "0effadd232a20498b11308058e334d3339cc5bf8c4c858393e38d9d4c0013dcf",
+        "signature": "0effadd232a20498b11308058e334d3339cc5bf8c4c858393e38d9d4c0013dcf",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/repl.d.ts": {
+        "version": "25846d43937c672bab7e8195f3d881f93495df712ee901860effc109918938cc",
+        "signature": "25846d43937c672bab7e8195f3d881f93495df712ee901860effc109918938cc",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/stream.d.ts": {
+        "version": "556bf5c36deb62cffa1bf697c1789fe008ec82db0273025001db66732714e9d9",
+        "signature": "556bf5c36deb62cffa1bf697c1789fe008ec82db0273025001db66732714e9d9",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/stream/promises.d.ts": {
+        "version": "1b952304137851e45bc009785de89ada562d9376177c97e37702e39e60c2f1ff",
+        "signature": "1b952304137851e45bc009785de89ada562d9376177c97e37702e39e60c2f1ff",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/stream/consumers.d.ts": {
+        "version": "806ef4cac3b3d9fa4a48d849c8e084d7c72fcd7b16d76e06049a9ed742ff79c0",
+        "signature": "806ef4cac3b3d9fa4a48d849c8e084d7c72fcd7b16d76e06049a9ed742ff79c0",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/@types/node/ts4.8/stream/web.d.ts": {
+        "version": "44b8b584a338b190a59f4f6929d072431950c7bd92ec2694821c11bce180c8a5",
+        "signature": "44b8b584a338b190a59f4f6929d072431950c7bd92ec2694821c11bce180c8a5",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/string_decoder.d.ts": {
+        "version": "23b89798789dffbd437c0c423f5d02d11f9736aea73d6abf16db4f812ff36eda",
+        "signature": "23b89798789dffbd437c0c423f5d02d11f9736aea73d6abf16db4f812ff36eda",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/test.d.ts": {
+        "version": "0830071706fa0e477fb5e95f0955cc1062b5948b146b7d4e03a126f12ad6085f",
+        "signature": "0830071706fa0e477fb5e95f0955cc1062b5948b146b7d4e03a126f12ad6085f",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/timers.d.ts": {
+        "version": "970a90f76d4d219ad60819d61f5994514087ba94c985647a3474a5a3d12714ed",
+        "signature": "970a90f76d4d219ad60819d61f5994514087ba94c985647a3474a5a3d12714ed",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/@types/node/ts4.8/timers/promises.d.ts": {
+        "version": "664d8f2d59164f2e08c543981453893bc7e003e4dfd29651ce09db13e9457980",
+        "signature": "664d8f2d59164f2e08c543981453893bc7e003e4dfd29651ce09db13e9457980",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/tls.d.ts": {
+        "version": "4c8525f256873c7ba3135338c647eaf0ca7115a1a2805ae2d0056629461186ce",
+        "signature": "4c8525f256873c7ba3135338c647eaf0ca7115a1a2805ae2d0056629461186ce",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/trace_events.d.ts": {
+        "version": "3c13ef48634e7b5012fcf7e8fce7496352c2d779a7201389ca96a2a81ee4314d",
+        "signature": "3c13ef48634e7b5012fcf7e8fce7496352c2d779a7201389ca96a2a81ee4314d",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/tty.d.ts": {
+        "version": "5d0a25ec910fa36595f85a67ac992d7a53dd4064a1ba6aea1c9f14ab73a023f2",
+        "signature": "5d0a25ec910fa36595f85a67ac992d7a53dd4064a1ba6aea1c9f14ab73a023f2",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/url.d.ts": {
+        "version": "bfe39beb986d2a2e512c091cbe924f1c415bc65de54de0e2f6a0dc6f84c183d9",
+        "signature": "bfe39beb986d2a2e512c091cbe924f1c415bc65de54de0e2f6a0dc6f84c183d9",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/@types/node/ts4.8/util.d.ts": {
+        "version": "2d526e6f21d8cc66ac11ada32874e95ae88d870c6c9d3d9d4e03b1d1f9ad7b8e",
+        "signature": "2d526e6f21d8cc66ac11ada32874e95ae88d870c6c9d3d9d4e03b1d1f9ad7b8e",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/v8.d.ts": {
+        "version": "06d7c42d256f0ce6afe1b2b6cfbc97ab391f29dadb00dd0ae8e8f23f5bc916c3",
+        "signature": "06d7c42d256f0ce6afe1b2b6cfbc97ab391f29dadb00dd0ae8e8f23f5bc916c3",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/vm.d.ts": {
+        "version": "ec4bd1b200670fb567920db572d6701ed42a9641d09c4ff6869768c8f81b404c",
+        "signature": "ec4bd1b200670fb567920db572d6701ed42a9641d09c4ff6869768c8f81b404c",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/wasi.d.ts": {
+        "version": "e59a892d87e72733e2a9ca21611b9beb52977be2696c7ba4b216cbbb9a48f5aa",
+        "signature": "e59a892d87e72733e2a9ca21611b9beb52977be2696c7ba4b216cbbb9a48f5aa",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/worker_threads.d.ts": {
+        "version": "d2ec52f565f0570e90b659811347bd689f8c6039b11eaaccd0f243759d46da6e",
+        "signature": "d2ec52f565f0570e90b659811347bd689f8c6039b11eaaccd0f243759d46da6e",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/zlib.d.ts": {
+        "version": "8a300fa9b698845a1f9c41ecbe2c5966634582a8e2020d51abcace9b55aa959e",
+        "signature": "8a300fa9b698845a1f9c41ecbe2c5966634582a8e2020d51abcace9b55aa959e",
+        "affectsGlobalScope": false
+      },
+      "../../../node_modules/@types/node/ts4.8/globals.global.d.ts": {
+        "version": "ab9b9a36e5284fd8d3bf2f7d5fcbc60052f25f27e4d20954782099282c60d23e",
+        "signature": "ab9b9a36e5284fd8d3bf2f7d5fcbc60052f25f27e4d20954782099282c60d23e",
+        "affectsGlobalScope": true
+      },
+      "../../../node_modules/@types/node/ts4.8/index.d.ts": {
+        "version": "ecd8eb2ed2ea3f7e17ae00a2ce61db2c199e6e3944f6ff4a02de85c1a98e38eb",
+        "signature": "ecd8eb2ed2ea3f7e17ae00a2ce61db2c199e6e3944f6ff4a02de85c1a98e38eb",
+        "affectsGlobalScope": false
+      }
+    },
+    "options": {
+      "baseUrl": "../../..",
+      "paths": {
+        "opensearch-dashboards": [
+          "./opensearch_dashboards"
+        ],
+        "opensearch-dashboards/public": [
+          "src/core/public"
+        ],
+        "opensearch-dashboards/server": [
+          "src/core/server"
+        ],
+        "plugins/*": [
+          "src/legacy/core_plugins/*/public/"
+        ],
+        "test_utils/*": [
+          "src/test_utils/public/*"
+        ],
+        "fixtures/*": [
+          "src/fixtures/*"
+        ],
+        "@opensearch-project/opensearch": [
+          "node_modules/@opensearch-project/opensearch/api/new"
+        ],
+        "@opensearch-project/opensearch-next": [
+          "node_modules/@opensearch-project/opensearch-next/api/new"
+        ]
+      },
+      "jsx": 2,
+      "strict": true,
+      "incremental": true,
+      "lib": [
+        "lib.esnext.d.ts",
+        "lib.dom.d.ts"
+      ],
+      "target": 99,
+      "module": 1,
+      "allowSyntheticDefaultImports": true,
+      "esModuleInterop": true,
+      "moduleResolution": 2,
+      "resolveJsonModule": true,
+      "forceConsistentCasingInFileNames": true,
+      "noUnusedLocals": true,
+      "downlevelIteration": true,
+      "importHelpers": true,
+      "types": [
+        "node"
+      ],
+      "declaration": true,
+      "declarationDir": "./",
+      "outDir": "./",
+      "stripInternal": true,
+      "declarationMap": true,
+      "configFilePath": "../tsconfig.json"
+    },
+    "referencedMap": {
+      "../../../node_modules/@tsd/typescript/typescript/lib/typescript.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/assert.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/assert.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/assert/strict.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/assert.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/async_hooks.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/async_hooks.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/buffer.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/buffer.d.ts",
+        "../../../node_modules/@types/node/ts4.8/crypto.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/child_process.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/child_process.d.ts",
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/fs.d.ts",
+        "../../../node_modules/@types/node/ts4.8/net.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/url.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/cluster.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/child_process.d.ts",
+        "../../../node_modules/@types/node/ts4.8/cluster.d.ts",
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/net.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/console.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/console.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/constants.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/constants.d.ts",
+        "../../../node_modules/@types/node/ts4.8/crypto.d.ts",
+        "../../../node_modules/@types/node/ts4.8/fs.d.ts",
+        "../../../node_modules/@types/node/ts4.8/os.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/crypto.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/crypto.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/tls.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/dgram.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/dgram.d.ts",
+        "../../../node_modules/@types/node/ts4.8/dns.d.ts",
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/net.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/diagnostics_channel.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/diagnostics_channel.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/dns.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/dns.d.ts",
+        "../../../node_modules/@types/node/ts4.8/dns/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/dns/promises.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/dns.d.ts",
+        "../../../node_modules/@types/node/ts4.8/dns/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/domain.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/domain.d.ts",
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/events.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/fs.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/fs.d.ts",
+        "../../../node_modules/@types/node/ts4.8/fs/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/url.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/fs/promises.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/fs.d.ts",
+        "../../../node_modules/@types/node/ts4.8/fs/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream/web.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/globals.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/@types/node/ts4.8/worker_threads.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/globals.global.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/http.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/http.d.ts",
+        "../../../node_modules/@types/node/ts4.8/net.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/url.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/http2.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/fs.d.ts",
+        "../../../node_modules/@types/node/ts4.8/http.d.ts",
+        "../../../node_modules/@types/node/ts4.8/http2.d.ts",
+        "../../../node_modules/@types/node/ts4.8/net.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/tls.d.ts",
+        "../../../node_modules/@types/node/ts4.8/url.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/https.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/http.d.ts",
+        "../../../node_modules/@types/node/ts4.8/https.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/tls.d.ts",
+        "../../../node_modules/@types/node/ts4.8/url.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/index.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/assert.d.ts",
+        "../../../node_modules/@types/node/ts4.8/assert/strict.d.ts",
+        "../../../node_modules/@types/node/ts4.8/async_hooks.d.ts",
+        "../../../node_modules/@types/node/ts4.8/buffer.d.ts",
+        "../../../node_modules/@types/node/ts4.8/child_process.d.ts",
+        "../../../node_modules/@types/node/ts4.8/cluster.d.ts",
+        "../../../node_modules/@types/node/ts4.8/console.d.ts",
+        "../../../node_modules/@types/node/ts4.8/constants.d.ts",
+        "../../../node_modules/@types/node/ts4.8/crypto.d.ts",
+        "../../../node_modules/@types/node/ts4.8/dgram.d.ts",
+        "../../../node_modules/@types/node/ts4.8/diagnostics_channel.d.ts",
+        "../../../node_modules/@types/node/ts4.8/dns.d.ts",
+        "../../../node_modules/@types/node/ts4.8/dns/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/domain.d.ts",
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/fs.d.ts",
+        "../../../node_modules/@types/node/ts4.8/fs/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/globals.d.ts",
+        "../../../node_modules/@types/node/ts4.8/globals.global.d.ts",
+        "../../../node_modules/@types/node/ts4.8/http.d.ts",
+        "../../../node_modules/@types/node/ts4.8/http2.d.ts",
+        "../../../node_modules/@types/node/ts4.8/https.d.ts",
+        "../../../node_modules/@types/node/ts4.8/inspector.d.ts",
+        "../../../node_modules/@types/node/ts4.8/module.d.ts",
+        "../../../node_modules/@types/node/ts4.8/net.d.ts",
+        "../../../node_modules/@types/node/ts4.8/os.d.ts",
+        "../../../node_modules/@types/node/ts4.8/path.d.ts",
+        "../../../node_modules/@types/node/ts4.8/perf_hooks.d.ts",
+        "../../../node_modules/@types/node/ts4.8/process.d.ts",
+        "../../../node_modules/@types/node/ts4.8/punycode.d.ts",
+        "../../../node_modules/@types/node/ts4.8/querystring.d.ts",
+        "../../../node_modules/@types/node/ts4.8/readline.d.ts",
+        "../../../node_modules/@types/node/ts4.8/readline/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/repl.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream/consumers.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream/web.d.ts",
+        "../../../node_modules/@types/node/ts4.8/string_decoder.d.ts",
+        "../../../node_modules/@types/node/ts4.8/test.d.ts",
+        "../../../node_modules/@types/node/ts4.8/timers.d.ts",
+        "../../../node_modules/@types/node/ts4.8/timers/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/tls.d.ts",
+        "../../../node_modules/@types/node/ts4.8/trace_events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/tty.d.ts",
+        "../../../node_modules/@types/node/ts4.8/url.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/@types/node/ts4.8/v8.d.ts",
+        "../../../node_modules/@types/node/ts4.8/vm.d.ts",
+        "../../../node_modules/@types/node/ts4.8/wasi.d.ts",
+        "../../../node_modules/@types/node/ts4.8/worker_threads.d.ts",
+        "../../../node_modules/@types/node/ts4.8/zlib.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/inspector.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/inspector.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/module.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/module.d.ts",
+        "../../../node_modules/@types/node/ts4.8/url.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/net.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/dns.d.ts",
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/net.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/os.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/os.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/path.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/path.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/perf_hooks.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/async_hooks.d.ts",
+        "../../../node_modules/@types/node/ts4.8/perf_hooks.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/process.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/process.d.ts",
+        "../../../node_modules/@types/node/ts4.8/tty.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/@types/node/ts4.8/worker_threads.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/punycode.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/punycode.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/querystring.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/querystring.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/readline.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/readline.d.ts",
+        "../../../node_modules/@types/node/ts4.8/readline/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/readline/promises.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/readline.d.ts",
+        "../../../node_modules/@types/node/ts4.8/readline/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/repl.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/readline.d.ts",
+        "../../../node_modules/@types/node/ts4.8/repl.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/@types/node/ts4.8/vm.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/stream.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream/consumers.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream/web.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/stream/consumers.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream/consumers.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/stream/promises.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/stream/web.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/stream/web.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/string_decoder.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/string_decoder.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/test.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/timers.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/timers.d.ts",
+        "../../../node_modules/@types/node/ts4.8/timers/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/timers/promises.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/timers.d.ts",
+        "../../../node_modules/@types/node/ts4.8/timers/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/tls.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/crypto.d.ts",
+        "../../../node_modules/@types/node/ts4.8/net.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/tls.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/trace_events.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/trace_events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/tty.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/net.d.ts",
+        "../../../node_modules/@types/node/ts4.8/tty.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/url.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/buffer.d.ts",
+        "../../../node_modules/@types/node/ts4.8/http.d.ts",
+        "../../../node_modules/@types/node/ts4.8/querystring.d.ts",
+        "../../../node_modules/@types/node/ts4.8/url.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/util.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/crypto.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/v8.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/@types/node/ts4.8/v8.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/vm.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/@types/node/ts4.8/vm.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/wasi.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/@types/node/ts4.8/wasi.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/worker_threads.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/buffer.d.ts",
+        "../../../node_modules/@types/node/ts4.8/crypto.d.ts",
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/fs/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/perf_hooks.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/url.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/@types/node/ts4.8/vm.d.ts",
+        "../../../node_modules/@types/node/ts4.8/worker_threads.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/zlib.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/@types/node/ts4.8/zlib.d.ts"
+      ],
+      "../../../node_modules/read-pkg-up/index.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/read-pkg/index.d.ts",
+        "../../../node_modules/type-fest/index.d.ts"
+      ],
+      "../../../node_modules/read-pkg/index.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/read-pkg/node_modules/@types/normalize-package-data/index.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/index.d.ts"
+      ],
+      "../../../node_modules/read-pkg/node_modules/@types/normalize-package-data/index.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/read-pkg/node_modules/type-fest/index.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/basic.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/except.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/literal-union.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/merge-exclusive.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/merge.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/mutable.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/package-json.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/promisable.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/readonly-deep.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/require-at-least-one.d.ts"
+      ],
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/basic.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/except.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/literal-union.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/basic.d.ts"
+      ],
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/merge-exclusive.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/merge.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/except.d.ts"
+      ],
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/mutable.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/package-json.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/index.d.ts"
+      ],
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/promisable.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/readonly-deep.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/basic.d.ts"
+      ],
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/require-at-least-one.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/except.d.ts"
+      ],
+      "../../../node_modules/tsd/dist/index.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/tsd/dist/lib/assertions/assert.d.ts",
+        "../../../node_modules/tsd/dist/lib/index.d.ts"
+      ],
+      "../../../node_modules/tsd/dist/lib/assertions/assert.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/tsd/dist/lib/index.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/tsd/dist/lib/interfaces.d.ts"
+      ],
+      "../../../node_modules/tsd/dist/lib/interfaces.d.ts": [
+        "../../../node_modules/@tsd/typescript/typescript/lib/typescript.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/read-pkg-up/index.d.ts"
+      ],
+      "../../../node_modules/tslib/tslib.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/type-fest/index.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/type-fest/source/basic.d.ts",
+        "../../../node_modules/type-fest/source/except.d.ts",
+        "../../../node_modules/type-fest/source/literal-union.d.ts",
+        "../../../node_modules/type-fest/source/merge-exclusive.d.ts",
+        "../../../node_modules/type-fest/source/merge.d.ts",
+        "../../../node_modules/type-fest/source/mutable.d.ts",
+        "../../../node_modules/type-fest/source/opaque.d.ts",
+        "../../../node_modules/type-fest/source/package-json.d.ts",
+        "../../../node_modules/type-fest/source/partial-deep.d.ts",
+        "../../../node_modules/type-fest/source/promisable.d.ts",
+        "../../../node_modules/type-fest/source/readonly-deep.d.ts",
+        "../../../node_modules/type-fest/source/require-at-least-one.d.ts",
+        "../../../node_modules/type-fest/source/require-exactly-one.d.ts",
+        "../../../node_modules/type-fest/source/set-optional.d.ts",
+        "../../../node_modules/type-fest/source/set-required.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/basic.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/except.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/literal-union.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/type-fest/source/basic.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/merge-exclusive.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/merge.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/type-fest/source/except.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/mutable.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/opaque.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/package-json.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/type-fest/index.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/partial-deep.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/type-fest/source/basic.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/promisable.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/readonly-deep.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/type-fest/source/basic.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/require-at-least-one.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/type-fest/source/except.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/require-exactly-one.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/set-optional.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/set-required.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.dom.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2015.collection.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2015.core.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2015.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2015.generator.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2015.iterable.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2015.promise.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2015.proxy.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2015.reflect.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2015.symbol.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2015.symbol.wellknown.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2016.array.include.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2016.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2017.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2017.intl.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2017.object.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2017.sharedmemory.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2017.string.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2017.typedarrays.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2018.asyncgenerator.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2018.asynciterable.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2018.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2018.intl.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2018.promise.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2018.regexp.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2019.array.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2019.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2019.object.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2019.string.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2019.symbol.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2020.bigint.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2020.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2020.intl.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2020.promise.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2020.string.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2020.symbol.wellknown.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es5.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.esnext.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.esnext.intl.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.esnext.promise.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.esnext.string.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/utility-types/dist/aliases-and-guards.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/utility-types/dist/functional-helpers.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/utility-types/dist/index.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/utility-types/dist/aliases-and-guards.d.ts",
+        "../../../node_modules/utility-types/dist/functional-helpers.d.ts",
+        "../../../node_modules/utility-types/dist/mapped-types.d.ts",
+        "../../../node_modules/utility-types/dist/utility-types.d.ts"
+      ],
+      "../../../node_modules/utility-types/dist/mapped-types.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/utility-types/dist/aliases-and-guards.d.ts"
+      ],
+      "../../../node_modules/utility-types/dist/utility-types.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/utility-types/dist/mapped-types.d.ts"
+      ],
+      "../index.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/utility-types/dist/index.d.ts"
+      ],
+      "../test-d/public_contract.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/tsd/dist/index.d.ts",
+        "../index.ts"
+      ],
+      "../test-d/public_keys.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/tsd/dist/index.d.ts",
+        "../index.ts"
+      ],
+      "../test-d/shallow_promise.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/tsd/dist/index.d.ts",
+        "../index.ts"
+      ],
+      "../test-d/union_to_intersection.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/tsd/dist/index.d.ts",
+        "../index.ts"
+      ],
+      "../test-d/unwrap_observable.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/tsd/dist/index.d.ts",
+        "../index.ts"
+      ],
+      "../test-d/unwrap_promise.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/tsd/dist/index.d.ts",
+        "../index.ts"
+      ],
+      "../test-d/values.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/tsd/dist/index.d.ts",
+        "../index.ts"
+      ]
+    },
+    "exportedModulesMap": {
+      "../../../node_modules/@tsd/typescript/typescript/lib/typescript.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/assert.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/assert.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/assert/strict.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/assert.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/async_hooks.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/async_hooks.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/buffer.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/buffer.d.ts",
+        "../../../node_modules/@types/node/ts4.8/crypto.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/child_process.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/child_process.d.ts",
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/fs.d.ts",
+        "../../../node_modules/@types/node/ts4.8/net.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/url.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/cluster.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/child_process.d.ts",
+        "../../../node_modules/@types/node/ts4.8/cluster.d.ts",
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/net.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/console.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/console.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/constants.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/constants.d.ts",
+        "../../../node_modules/@types/node/ts4.8/crypto.d.ts",
+        "../../../node_modules/@types/node/ts4.8/fs.d.ts",
+        "../../../node_modules/@types/node/ts4.8/os.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/crypto.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/crypto.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/tls.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/dgram.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/dgram.d.ts",
+        "../../../node_modules/@types/node/ts4.8/dns.d.ts",
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/net.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/diagnostics_channel.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/diagnostics_channel.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/dns.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/dns.d.ts",
+        "../../../node_modules/@types/node/ts4.8/dns/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/dns/promises.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/dns.d.ts",
+        "../../../node_modules/@types/node/ts4.8/dns/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/domain.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/domain.d.ts",
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/events.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/fs.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/fs.d.ts",
+        "../../../node_modules/@types/node/ts4.8/fs/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/url.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/fs/promises.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/fs.d.ts",
+        "../../../node_modules/@types/node/ts4.8/fs/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream/web.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/globals.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/@types/node/ts4.8/worker_threads.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/globals.global.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/http.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/http.d.ts",
+        "../../../node_modules/@types/node/ts4.8/net.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/url.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/http2.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/fs.d.ts",
+        "../../../node_modules/@types/node/ts4.8/http.d.ts",
+        "../../../node_modules/@types/node/ts4.8/http2.d.ts",
+        "../../../node_modules/@types/node/ts4.8/net.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/tls.d.ts",
+        "../../../node_modules/@types/node/ts4.8/url.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/https.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/http.d.ts",
+        "../../../node_modules/@types/node/ts4.8/https.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/tls.d.ts",
+        "../../../node_modules/@types/node/ts4.8/url.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/index.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/assert.d.ts",
+        "../../../node_modules/@types/node/ts4.8/assert/strict.d.ts",
+        "../../../node_modules/@types/node/ts4.8/async_hooks.d.ts",
+        "../../../node_modules/@types/node/ts4.8/buffer.d.ts",
+        "../../../node_modules/@types/node/ts4.8/child_process.d.ts",
+        "../../../node_modules/@types/node/ts4.8/cluster.d.ts",
+        "../../../node_modules/@types/node/ts4.8/console.d.ts",
+        "../../../node_modules/@types/node/ts4.8/constants.d.ts",
+        "../../../node_modules/@types/node/ts4.8/crypto.d.ts",
+        "../../../node_modules/@types/node/ts4.8/dgram.d.ts",
+        "../../../node_modules/@types/node/ts4.8/diagnostics_channel.d.ts",
+        "../../../node_modules/@types/node/ts4.8/dns.d.ts",
+        "../../../node_modules/@types/node/ts4.8/dns/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/domain.d.ts",
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/fs.d.ts",
+        "../../../node_modules/@types/node/ts4.8/fs/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/globals.d.ts",
+        "../../../node_modules/@types/node/ts4.8/globals.global.d.ts",
+        "../../../node_modules/@types/node/ts4.8/http.d.ts",
+        "../../../node_modules/@types/node/ts4.8/http2.d.ts",
+        "../../../node_modules/@types/node/ts4.8/https.d.ts",
+        "../../../node_modules/@types/node/ts4.8/inspector.d.ts",
+        "../../../node_modules/@types/node/ts4.8/module.d.ts",
+        "../../../node_modules/@types/node/ts4.8/net.d.ts",
+        "../../../node_modules/@types/node/ts4.8/os.d.ts",
+        "../../../node_modules/@types/node/ts4.8/path.d.ts",
+        "../../../node_modules/@types/node/ts4.8/perf_hooks.d.ts",
+        "../../../node_modules/@types/node/ts4.8/process.d.ts",
+        "../../../node_modules/@types/node/ts4.8/punycode.d.ts",
+        "../../../node_modules/@types/node/ts4.8/querystring.d.ts",
+        "../../../node_modules/@types/node/ts4.8/readline.d.ts",
+        "../../../node_modules/@types/node/ts4.8/readline/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/repl.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream/consumers.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream/web.d.ts",
+        "../../../node_modules/@types/node/ts4.8/string_decoder.d.ts",
+        "../../../node_modules/@types/node/ts4.8/test.d.ts",
+        "../../../node_modules/@types/node/ts4.8/timers.d.ts",
+        "../../../node_modules/@types/node/ts4.8/timers/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/tls.d.ts",
+        "../../../node_modules/@types/node/ts4.8/trace_events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/tty.d.ts",
+        "../../../node_modules/@types/node/ts4.8/url.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/@types/node/ts4.8/v8.d.ts",
+        "../../../node_modules/@types/node/ts4.8/vm.d.ts",
+        "../../../node_modules/@types/node/ts4.8/wasi.d.ts",
+        "../../../node_modules/@types/node/ts4.8/worker_threads.d.ts",
+        "../../../node_modules/@types/node/ts4.8/zlib.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/inspector.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/inspector.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/module.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/module.d.ts",
+        "../../../node_modules/@types/node/ts4.8/url.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/net.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/dns.d.ts",
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/net.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/os.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/os.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/path.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/path.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/perf_hooks.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/async_hooks.d.ts",
+        "../../../node_modules/@types/node/ts4.8/perf_hooks.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/process.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/process.d.ts",
+        "../../../node_modules/@types/node/ts4.8/tty.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/@types/node/ts4.8/worker_threads.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/punycode.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/punycode.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/querystring.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/querystring.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/readline.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/readline.d.ts",
+        "../../../node_modules/@types/node/ts4.8/readline/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/readline/promises.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/readline.d.ts",
+        "../../../node_modules/@types/node/ts4.8/readline/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/repl.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/readline.d.ts",
+        "../../../node_modules/@types/node/ts4.8/repl.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/@types/node/ts4.8/vm.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/stream.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream/consumers.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream/web.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/stream/consumers.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream/consumers.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/stream/promises.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/stream/web.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/stream/web.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/string_decoder.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/string_decoder.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/test.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/timers.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/timers.d.ts",
+        "../../../node_modules/@types/node/ts4.8/timers/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/timers/promises.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/timers.d.ts",
+        "../../../node_modules/@types/node/ts4.8/timers/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/tls.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/crypto.d.ts",
+        "../../../node_modules/@types/node/ts4.8/net.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/tls.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/trace_events.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/trace_events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/tty.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/net.d.ts",
+        "../../../node_modules/@types/node/ts4.8/tty.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/url.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/buffer.d.ts",
+        "../../../node_modules/@types/node/ts4.8/http.d.ts",
+        "../../../node_modules/@types/node/ts4.8/querystring.d.ts",
+        "../../../node_modules/@types/node/ts4.8/url.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/util.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/crypto.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/v8.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/@types/node/ts4.8/v8.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/vm.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/@types/node/ts4.8/vm.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/wasi.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/@types/node/ts4.8/wasi.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/worker_threads.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/buffer.d.ts",
+        "../../../node_modules/@types/node/ts4.8/crypto.d.ts",
+        "../../../node_modules/@types/node/ts4.8/events.d.ts",
+        "../../../node_modules/@types/node/ts4.8/fs/promises.d.ts",
+        "../../../node_modules/@types/node/ts4.8/perf_hooks.d.ts",
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/url.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/@types/node/ts4.8/vm.d.ts",
+        "../../../node_modules/@types/node/ts4.8/worker_threads.d.ts"
+      ],
+      "../../../node_modules/@types/node/ts4.8/zlib.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/@types/node/ts4.8/zlib.d.ts"
+      ],
+      "../../../node_modules/read-pkg-up/index.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/read-pkg/index.d.ts",
+        "../../../node_modules/type-fest/index.d.ts"
+      ],
+      "../../../node_modules/read-pkg/index.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/read-pkg/node_modules/@types/normalize-package-data/index.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/index.d.ts"
+      ],
+      "../../../node_modules/read-pkg/node_modules/@types/normalize-package-data/index.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/read-pkg/node_modules/type-fest/index.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/basic.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/except.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/literal-union.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/merge-exclusive.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/merge.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/mutable.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/package-json.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/promisable.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/readonly-deep.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/require-at-least-one.d.ts"
+      ],
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/basic.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/except.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/literal-union.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/basic.d.ts"
+      ],
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/merge-exclusive.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/merge.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/except.d.ts"
+      ],
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/mutable.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/package-json.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/index.d.ts"
+      ],
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/promisable.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/readonly-deep.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/basic.d.ts"
+      ],
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/require-at-least-one.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/read-pkg/node_modules/type-fest/source/except.d.ts"
+      ],
+      "../../../node_modules/tsd/dist/index.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/tsd/dist/lib/assertions/assert.d.ts",
+        "../../../node_modules/tsd/dist/lib/index.d.ts"
+      ],
+      "../../../node_modules/tsd/dist/lib/assertions/assert.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/tsd/dist/lib/index.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/tsd/dist/lib/interfaces.d.ts"
+      ],
+      "../../../node_modules/tsd/dist/lib/interfaces.d.ts": [
+        "../../../node_modules/@tsd/typescript/typescript/lib/typescript.d.ts",
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/read-pkg-up/index.d.ts"
+      ],
+      "../../../node_modules/tslib/tslib.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/type-fest/index.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/type-fest/source/basic.d.ts",
+        "../../../node_modules/type-fest/source/except.d.ts",
+        "../../../node_modules/type-fest/source/literal-union.d.ts",
+        "../../../node_modules/type-fest/source/merge-exclusive.d.ts",
+        "../../../node_modules/type-fest/source/merge.d.ts",
+        "../../../node_modules/type-fest/source/mutable.d.ts",
+        "../../../node_modules/type-fest/source/opaque.d.ts",
+        "../../../node_modules/type-fest/source/package-json.d.ts",
+        "../../../node_modules/type-fest/source/partial-deep.d.ts",
+        "../../../node_modules/type-fest/source/promisable.d.ts",
+        "../../../node_modules/type-fest/source/readonly-deep.d.ts",
+        "../../../node_modules/type-fest/source/require-at-least-one.d.ts",
+        "../../../node_modules/type-fest/source/require-exactly-one.d.ts",
+        "../../../node_modules/type-fest/source/set-optional.d.ts",
+        "../../../node_modules/type-fest/source/set-required.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/basic.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/except.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/literal-union.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/type-fest/source/basic.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/merge-exclusive.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/merge.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/type-fest/source/except.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/mutable.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/opaque.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/package-json.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/type-fest/index.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/partial-deep.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/type-fest/source/basic.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/promisable.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/readonly-deep.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/type-fest/source/basic.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/require-at-least-one.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/type-fest/source/except.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/require-exactly-one.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/set-optional.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/type-fest/source/set-required.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.dom.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2015.collection.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2015.core.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2015.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2015.generator.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2015.iterable.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2015.promise.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2015.proxy.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2015.reflect.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2015.symbol.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2015.symbol.wellknown.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2016.array.include.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2016.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2017.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2017.intl.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2017.object.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2017.sharedmemory.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2017.string.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2017.typedarrays.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2018.asyncgenerator.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2018.asynciterable.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2018.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2018.intl.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2018.promise.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2018.regexp.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2019.array.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2019.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2019.object.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2019.string.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2019.symbol.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2020.bigint.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2020.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2020.intl.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2020.promise.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2020.string.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es2020.symbol.wellknown.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.es5.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.esnext.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.esnext.intl.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.esnext.promise.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/typescript/lib/lib.esnext.string.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/utility-types/dist/aliases-and-guards.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/utility-types/dist/functional-helpers.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts"
+      ],
+      "../../../node_modules/utility-types/dist/index.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/utility-types/dist/aliases-and-guards.d.ts",
+        "../../../node_modules/utility-types/dist/functional-helpers.d.ts",
+        "../../../node_modules/utility-types/dist/mapped-types.d.ts",
+        "../../../node_modules/utility-types/dist/utility-types.d.ts"
+      ],
+      "../../../node_modules/utility-types/dist/mapped-types.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/utility-types/dist/aliases-and-guards.d.ts"
+      ],
+      "../../../node_modules/utility-types/dist/utility-types.d.ts": [
+        "../../../node_modules/@types/node/ts4.8/util.d.ts",
+        "../../../node_modules/utility-types/dist/mapped-types.d.ts"
+      ],
+      "../index.ts": [
+        "../../../node_modules/utility-types/dist/index.d.ts"
+      ]
+    },
+    "semanticDiagnosticsPerFile": [
+      "../../../node_modules/@tsd/typescript/typescript/lib/typescript.d.ts",
+      "../../../node_modules/@types/node/ts4.8/assert.d.ts",
+      "../../../node_modules/@types/node/ts4.8/assert/strict.d.ts",
+      "../../../node_modules/@types/node/ts4.8/async_hooks.d.ts",
+      "../../../node_modules/@types/node/ts4.8/buffer.d.ts",
+      "../../../node_modules/@types/node/ts4.8/child_process.d.ts",
+      "../../../node_modules/@types/node/ts4.8/cluster.d.ts",
+      "../../../node_modules/@types/node/ts4.8/console.d.ts",
+      "../../../node_modules/@types/node/ts4.8/constants.d.ts",
+      "../../../node_modules/@types/node/ts4.8/crypto.d.ts",
+      "../../../node_modules/@types/node/ts4.8/dgram.d.ts",
+      "../../../node_modules/@types/node/ts4.8/diagnostics_channel.d.ts",
+      "../../../node_modules/@types/node/ts4.8/dns.d.ts",
+      "../../../node_modules/@types/node/ts4.8/dns/promises.d.ts",
+      "../../../node_modules/@types/node/ts4.8/domain.d.ts",
+      "../../../node_modules/@types/node/ts4.8/events.d.ts",
+      "../../../node_modules/@types/node/ts4.8/fs.d.ts",
+      "../../../node_modules/@types/node/ts4.8/fs/promises.d.ts",
+      "../../../node_modules/@types/node/ts4.8/globals.d.ts",
+      "../../../node_modules/@types/node/ts4.8/globals.global.d.ts",
+      "../../../node_modules/@types/node/ts4.8/http.d.ts",
+      "../../../node_modules/@types/node/ts4.8/http2.d.ts",
+      "../../../node_modules/@types/node/ts4.8/https.d.ts",
+      "../../../node_modules/@types/node/ts4.8/index.d.ts",
+      "../../../node_modules/@types/node/ts4.8/inspector.d.ts",
+      "../../../node_modules/@types/node/ts4.8/module.d.ts",
+      "../../../node_modules/@types/node/ts4.8/net.d.ts",
+      "../../../node_modules/@types/node/ts4.8/os.d.ts",
+      "../../../node_modules/@types/node/ts4.8/path.d.ts",
+      "../../../node_modules/@types/node/ts4.8/perf_hooks.d.ts",
+      "../../../node_modules/@types/node/ts4.8/process.d.ts",
+      "../../../node_modules/@types/node/ts4.8/punycode.d.ts",
+      "../../../node_modules/@types/node/ts4.8/querystring.d.ts",
+      "../../../node_modules/@types/node/ts4.8/readline.d.ts",
+      "../../../node_modules/@types/node/ts4.8/readline/promises.d.ts",
+      "../../../node_modules/@types/node/ts4.8/repl.d.ts",
+      "../../../node_modules/@types/node/ts4.8/stream.d.ts",
+      "../../../node_modules/@types/node/ts4.8/stream/consumers.d.ts",
+      "../../../node_modules/@types/node/ts4.8/stream/promises.d.ts",
+      "../../../node_modules/@types/node/ts4.8/stream/web.d.ts",
+      "../../../node_modules/@types/node/ts4.8/string_decoder.d.ts",
+      "../../../node_modules/@types/node/ts4.8/test.d.ts",
+      "../../../node_modules/@types/node/ts4.8/timers.d.ts",
+      "../../../node_modules/@types/node/ts4.8/timers/promises.d.ts",
+      "../../../node_modules/@types/node/ts4.8/tls.d.ts",
+      "../../../node_modules/@types/node/ts4.8/trace_events.d.ts",
+      "../../../node_modules/@types/node/ts4.8/tty.d.ts",
+      "../../../node_modules/@types/node/ts4.8/url.d.ts",
+      "../../../node_modules/@types/node/ts4.8/util.d.ts",
+      "../../../node_modules/@types/node/ts4.8/v8.d.ts",
+      "../../../node_modules/@types/node/ts4.8/vm.d.ts",
+      "../../../node_modules/@types/node/ts4.8/wasi.d.ts",
+      "../../../node_modules/@types/node/ts4.8/worker_threads.d.ts",
+      "../../../node_modules/@types/node/ts4.8/zlib.d.ts",
+      "../../../node_modules/read-pkg-up/index.d.ts",
+      "../../../node_modules/read-pkg/index.d.ts",
+      "../../../node_modules/read-pkg/node_modules/@types/normalize-package-data/index.d.ts",
+      "../../../node_modules/read-pkg/node_modules/type-fest/index.d.ts",
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/basic.d.ts",
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/except.d.ts",
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/literal-union.d.ts",
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/merge-exclusive.d.ts",
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/merge.d.ts",
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/mutable.d.ts",
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/package-json.d.ts",
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/promisable.d.ts",
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/readonly-deep.d.ts",
+      "../../../node_modules/read-pkg/node_modules/type-fest/source/require-at-least-one.d.ts",
+      "../../../node_modules/tsd/dist/index.d.ts",
+      "../../../node_modules/tsd/dist/lib/assertions/assert.d.ts",
+      "../../../node_modules/tsd/dist/lib/index.d.ts",
+      "../../../node_modules/tsd/dist/lib/interfaces.d.ts",
+      "../../../node_modules/tslib/tslib.d.ts",
+      "../../../node_modules/type-fest/index.d.ts",
+      "../../../node_modules/type-fest/source/basic.d.ts",
+      "../../../node_modules/type-fest/source/except.d.ts",
+      "../../../node_modules/type-fest/source/literal-union.d.ts",
+      "../../../node_modules/type-fest/source/merge-exclusive.d.ts",
+      "../../../node_modules/type-fest/source/merge.d.ts",
+      "../../../node_modules/type-fest/source/mutable.d.ts",
+      "../../../node_modules/type-fest/source/opaque.d.ts",
+      "../../../node_modules/type-fest/source/package-json.d.ts",
+      "../../../node_modules/type-fest/source/partial-deep.d.ts",
+      "../../../node_modules/type-fest/source/promisable.d.ts",
+      "../../../node_modules/type-fest/source/readonly-deep.d.ts",
+      "../../../node_modules/type-fest/source/require-at-least-one.d.ts",
+      "../../../node_modules/type-fest/source/require-exactly-one.d.ts",
+      "../../../node_modules/type-fest/source/set-optional.d.ts",
+      "../../../node_modules/type-fest/source/set-required.d.ts",
+      "../../../node_modules/typescript/lib/lib.dom.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2015.collection.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2015.core.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2015.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2015.generator.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2015.iterable.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2015.promise.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2015.proxy.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2015.reflect.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2015.symbol.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2015.symbol.wellknown.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2016.array.include.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2016.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2017.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2017.intl.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2017.object.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2017.sharedmemory.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2017.string.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2017.typedarrays.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2018.asyncgenerator.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2018.asynciterable.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2018.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2018.intl.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2018.promise.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2018.regexp.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2019.array.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2019.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2019.object.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2019.string.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2019.symbol.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2020.bigint.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2020.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2020.intl.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2020.promise.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2020.string.d.ts",
+      "../../../node_modules/typescript/lib/lib.es2020.symbol.wellknown.d.ts",
+      "../../../node_modules/typescript/lib/lib.es5.d.ts",
+      "../../../node_modules/typescript/lib/lib.esnext.d.ts",
+      "../../../node_modules/typescript/lib/lib.esnext.intl.d.ts",
+      "../../../node_modules/typescript/lib/lib.esnext.promise.d.ts",
+      "../../../node_modules/typescript/lib/lib.esnext.string.d.ts",
+      "../../../node_modules/utility-types/dist/aliases-and-guards.d.ts",
+      "../../../node_modules/utility-types/dist/functional-helpers.d.ts",
+      "../../../node_modules/utility-types/dist/index.d.ts",
+      "../../../node_modules/utility-types/dist/mapped-types.d.ts",
+      "../../../node_modules/utility-types/dist/utility-types.d.ts",
+      "../index.ts",
+      "../test-d/public_contract.ts",
+      "../test-d/public_keys.ts",
+      "../test-d/shallow_promise.ts",
+      "../test-d/union_to_intersection.ts",
+      "../test-d/unwrap_observable.ts",
+      "../test-d/unwrap_promise.ts",
+      "../test-d/values.ts"
+    ]
+  },
+  "version": "4.0.2"
+}

@@ -1,0 +1,1 @@
+{"version":3,"file":"errors.d.ts","sourceRoot":"","sources":["../../src/proc_runner/errors.ts"],"names":[],"mappings":"AA8BA,QAAA,MAAM,WAAW,eAAuB,CAAC;AAEzC,UAAU,QAAS,SAAQ,KAAK;IAC9B,CAAC,WAAW,CAAC,EAAE,OAAO,CAAC;CACxB;AAED,wBAAgB,cAAc,CAAC,OAAO,EAAE,MAAM,YAI7C;AAED,wBAAgB,UAAU,CAAC,KAAK,EAAE,GAAG,GAAG,KAAK,IAAI,QAAQ,CAExD"}

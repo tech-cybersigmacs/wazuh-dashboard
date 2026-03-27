@@ -1,0 +1,1 @@
+{"version":3,"file":"base_path.d.ts","sourceRoot":"","sources":["../../../../public/http/base_path.ts"],"names":[],"mappings":"AAgCA,qBAAa,QAAQ;IAEjB,OAAO,CAAC,QAAQ,CAAC,QAAQ;aACT,cAAc,EAAE,MAAM;gBADrB,QAAQ,GAAE,MAAW,EACtB,cAAc,GAAE,MAAiB;IAG5C,GAAG,eAER;IAEK,OAAO,SAAU,MAAM,KAAG,MAAM,CAOrC;IAEK,MAAM,SAAU,MAAM,KAAG,MAAM,CAcpC;CACH"}

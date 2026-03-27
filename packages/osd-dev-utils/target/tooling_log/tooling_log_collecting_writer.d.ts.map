@@ -1,0 +1,1 @@
+{"version":3,"file":"tooling_log_collecting_writer.d.ts","sourceRoot":"","sources":["../../src/tooling_log/tooling_log_collecting_writer.ts"],"names":[],"mappings":"AA8BA,OAAO,EAAE,oBAAoB,EAAE,MAAM,2BAA2B,CAAC;AACjE,OAAO,EAAE,QAAQ,EAAE,MAAM,cAAc,CAAC;AAExC,qBAAa,0BAA2B,SAAQ,oBAAoB;IAClE,QAAQ,EAAE,MAAM,EAAE,CAAM;gBAEZ,KAAK,GAAE,QAAoB;CAWxC"}

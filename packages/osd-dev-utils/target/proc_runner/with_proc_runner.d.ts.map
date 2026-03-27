@@ -1,0 +1,1 @@
+{"version":3,"file":"with_proc_runner.d.ts","sourceRoot":"","sources":["../../src/proc_runner/with_proc_runner.ts"],"names":[],"mappings":"AA8BA,OAAO,EAAE,UAAU,EAAE,MAAM,eAAe,CAAC;AAC3C,OAAO,EAAE,UAAU,EAAE,MAAM,gBAAgB,CAAC;AAE5C;;;;;;;;GAQG;AACH,wBAAsB,cAAc,CAClC,GAAG,EAAE,UAAU,EACf,EAAE,EAAE,CAAC,KAAK,EAAE,UAAU,KAAK,OAAO,CAAC,IAAI,CAAC,GACvC,OAAO,CAAC,IAAI,CAAC,CAQf"}

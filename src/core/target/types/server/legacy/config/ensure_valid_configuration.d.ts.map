@@ -1,0 +1,1 @@
+{"version":3,"file":"ensure_valid_configuration.d.ts","sourceRoot":"","sources":["../../../../../server/legacy/config/ensure_valid_configuration.ts"],"names":[],"mappings":"AA+BA,OAAO,EAAE,aAAa,EAAE,MAAM,cAAc,CAAC;AAE7C,OAAO,EAAE,wBAAwB,EAAE,MAAM,UAAU,CAAC;AAEpD,wBAAsB,wBAAwB,CAC5C,aAAa,EAAE,aAAa,EAC5B,EAAE,YAAY,EAAE,QAAQ,EAAE,EAAE,wBAAwB,iBAcrD"}

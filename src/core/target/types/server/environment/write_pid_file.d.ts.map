@@ -1,0 +1,1 @@
+{"version":3,"file":"write_pid_file.d.ts","sourceRoot":"","sources":["../../../../server/environment/write_pid_file.ts"],"names":[],"mappings":"AAgCA,OAAO,EAAE,MAAM,EAAE,MAAM,YAAY,CAAC;AAEpC,OAAO,EAAE,aAAa,EAAE,MAAM,cAAc,CAAC;AAE7C,eAAO,MAAM,YAAY;eAIZ,aAAa;YAChB,MAAM;mBAiCf,CAAC"}

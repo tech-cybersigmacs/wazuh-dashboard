@@ -1,0 +1,54 @@
+{
+  "bundleRefExportIds": [],
+  "optimizerCacheKey": {
+    "lastCommit": "462dd3dd48da7552b588cf3da3d648a22cbe7b6e",
+    "bootstrap": "# this is only human readable for debugging, please don't try to parse this\n@opensearch/datemath:dad394a8e2eae7c07e3ce0b60640996d0124a6b2\n@osd/babel-preset:d3445641c1cbe14ff512d769f6feeb6813f24f7a\n@osd/config-schema:b05958c06351dd77590efe5a447cf67fdcfb919e\n@osd/cross-platform:5b6fcfc47634026c68eb27b0f1057de9164cbdff\n@osd/dev-utils:abd1c531a68a0d35ded50f0089903a9ce3123c86\n@osd/expect:6cba2164a2c06247ac6e0b642afd65a26e62f89a\n@osd/i18n:3c672ae7b409fa4d1ea2b17f3692c8aae4169294\n@osd/monaco:51628f77c750f1b6b5e271146f33a932d0765139\n@osd/optimizer:8ac85f1a3d88704943d9efe96803d99ee3783654\n@osd/std:04baa2d80ac232acddee4433d75ea5b5450c8121\n@osd/ui-shared-deps:7d2fff7d0b61bf415a881e7502c0ce122d84f8ac\n@osd/utility-types:96a4a3f954427e38d2338ea09e845fe1c734c75f\n@osd/utils:c9a5292b3e1f9e214061e380f93cd824f5e7bd1e",
+    "deletedPaths": [],
+    "modifiedTimes": {},
+    "workerConfig": {
+      "dist": false,
+      "repoRoot": "/home/openserach-123/Documents/OpenSearch-Dashboards",
+      "optimizerCacheKey": "♻",
+      "themeTags": [
+        "v7dark",
+        "v7light",
+        "v8dark",
+        "v8light"
+      ],
+      "browserslistEnv": "dev"
+    }
+  },
+  "cacheKey": {
+    "spec": {
+      "type": "plugin",
+      "id": "apmOss",
+      "publicDirNames": [
+        "public"
+      ],
+      "contextDir": "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/apm_oss",
+      "sourceRoot": "/home/openserach-123/Documents/OpenSearch-Dashboards",
+      "outputDir": "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/apm_oss/target/public",
+      "manifestPath": "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/apm_oss/opensearch_dashboards.json"
+    },
+    "mtimes": {
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-optimizer/target/worker/entry_point_creator.js": 1774434899380.701,
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-ui-shared-deps/public_path_module_creator.js": 1774425060868.265,
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/apm_oss/common/index_pattern_constants.ts": 1774424937521.6587,
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/apm_oss/opensearch_dashboards.json": 1774424937521.6587,
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/apm_oss/public/index.ts": 1774424937521.6587,
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/apm_oss/public/plugin.ts": 1774424937522.244,
+      "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/apm_oss/public/types.ts": 1774424937522.244
+    }
+  },
+  "moduleCount": 6,
+  "workUnits": 7,
+  "files": [
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-optimizer/target/worker/entry_point_creator.js",
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-ui-shared-deps/public_path_module_creator.js",
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/apm_oss/common/index_pattern_constants.ts",
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/apm_oss/opensearch_dashboards.json",
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/apm_oss/public/index.ts",
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/apm_oss/public/plugin.ts",
+    "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/apm_oss/public/types.ts"
+  ]
+}
