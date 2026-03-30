@@ -34,10 +34,9 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const renderApp = ({
-  element,
-  history
-}, services, store) => {
+var renderApp = function renderApp(_ref, services, store) {
+  var element = _ref.element,
+    history = _ref.history;
   react_dom__WEBPACK_IMPORTED_MODULE_1___default.a.render( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react_router_dom__WEBPACK_IMPORTED_MODULE_2__["Router"], {
     history: history
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_5__["OpenSearchDashboardsContextProvider"], {
@@ -45,10 +44,12 @@ const renderApp = ({
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react_redux__WEBPACK_IMPORTED_MODULE_3__["Provider"], {
     store: store
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(services.i18n.Context, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react_router_dom__WEBPACK_IMPORTED_MODULE_2__["Switch"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react_router_dom__WEBPACK_IMPORTED_MODULE_2__["Route"], {
-    path: [`${_common__WEBPACK_IMPORTED_MODULE_6__["EDIT_PATH"]}/:id`, '/'],
+    path: ["".concat(_common__WEBPACK_IMPORTED_MODULE_6__["EDIT_PATH"], "/:id"), '/'],
     exact: false
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_app__WEBPACK_IMPORTED_MODULE_4__["VisBuilderApp"], null))))))), element);
-  return () => react_dom__WEBPACK_IMPORTED_MODULE_1___default.a.unmountComponentAtNode(element);
+  return function () {
+    return react_dom__WEBPACK_IMPORTED_MODULE_1___default.a.unmountComponentAtNode(element);
+  };
 };
 
 /***/ })

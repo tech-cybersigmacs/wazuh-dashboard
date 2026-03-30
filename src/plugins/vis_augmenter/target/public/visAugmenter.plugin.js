@@ -87,9 +87,9 @@
 /******/ ({
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/view_events_flyout/components/styles.scss?v7dark":
-/*!************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-0-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-0-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-0-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-0-4!./public/view_events_flyout/components/styles.scss?v7dark ***!
-  \************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-0-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-0-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-0-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-0-4!./public/view_events_flyout/components/styles.scss?v7dark ***!
+  \************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -104,7 +104,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.view-events-flyout__baseVis{min-height:25vh}.view-events-flyout__eventVis{height:55px}.view-events-flyout__timelinePanel{height:90px}.view-events-flyout__visDescription{min-width:200px;max-width:200px;word-break:break-word}.view-events-flyout__content{position:absolute;top:110px;right:12px;bottom:12px;left:12px}.view-events-flyout__contentPanel{scrollbar-width:thin;height:100%;overflow-y:auto;overflow-x:hidden;overflow:auto;overflow-x:hidden;overflow-y:hidden;scrollbar-gutter:stable both-edges}.view-events-flyout__contentPanel::-webkit-scrollbar{width:16px;height:16px}.view-events-flyout__contentPanel::-webkit-scrollbar-thumb{background-color:rgba(152,162,179,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.view-events-flyout__contentPanel::-webkit-scrollbar-corner,.view-events-flyout__contentPanel::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.view-events-flyout__contentPanel:focus{outline:none}.view-events-flyout__contentPanel[tabindex=\"0\"]:focus:focus-visible{outline-style:auto}.show-y-scroll{overflow-y:scroll}.date-range-panel-height{height:45px}.timeline-panel-height{height:90px}.error-icon-padding{margin-right:-8px}\n", "",{"version":3,"sources":["webpack://./public/view_events_flyout/components/styles.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,6BAA6B,eAAe,CAAC,8BAA8B,WAAW,CAAC,mCAAmC,WAAW,CAAC,oCAAoC,eAAe,CAAC,eAAe,CAAC,qBAAqB,CAAC,6BAA6B,iBAAiB,CAAC,SAAS,CAAC,UAAU,CAAC,WAAW,CAAC,SAAS,CAAC,kCAAkC,oBAAoB,CAAC,WAAW,CAAC,eAAe,CAAC,iBAAiB,CAAC,aAAa,CAAC,iBAAiB,CAAC,iBAAiB,CAAC,kCAAkC,CAAC,qDAAqD,UAAU,CAAC,WAAW,CAAC,2DAA2D,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,uHAAuH,8BAA8B,CAAC,wCAAwC,YAAY,CAAC,oEAAoE,kBAAkB,CAAC,eAAe,iBAAiB,CAAC,yBAAyB,WAAW,CAAC,uBAAuB,WAAW,CAAC,oBAAoB,iBAAiB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.view-events-flyout__baseVis{min-height:25vh}.view-events-flyout__eventVis{height:55px}.view-events-flyout__timelinePanel{height:90px}.view-events-flyout__visDescription{min-width:200px;max-width:200px;word-break:break-word}.view-events-flyout__content{position:absolute;top:110px;right:12px;bottom:12px;left:12px}.view-events-flyout__contentPanel{scrollbar-width:thin;height:100%;overflow-y:auto;overflow-x:hidden;overflow:auto;overflow-x:hidden;overflow-y:hidden;scrollbar-gutter:stable both-edges}.view-events-flyout__contentPanel::-webkit-scrollbar{width:16px;height:16px}.view-events-flyout__contentPanel::-webkit-scrollbar-thumb{background-color:rgba(152,162,179,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.view-events-flyout__contentPanel::-webkit-scrollbar-corner,.view-events-flyout__contentPanel::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.view-events-flyout__contentPanel:focus{outline:none}.view-events-flyout__contentPanel[tabindex=\"0\"]:focus:focus-visible{outline-style:auto}.show-y-scroll{overflow-y:scroll}.date-range-panel-height{height:45px}.timeline-panel-height{height:90px}.error-icon-padding{margin-right:-8px}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.view-events-flyout__baseVis{min-height:25vh}.view-events-flyout__eventVis{height:55px}.view-events-flyout__timelinePanel{height:90px}.view-events-flyout__visDescription{min-width:200px;max-width:200px;word-break:break-word}.view-events-flyout__content{position:absolute;top:110px;right:12px;bottom:12px;left:12px}.view-events-flyout__contentPanel{scrollbar-width:thin;height:100%;overflow-y:auto;overflow-x:hidden;overflow:auto;overflow-x:hidden;overflow-y:hidden;scrollbar-gutter:stable both-edges}.view-events-flyout__contentPanel::-webkit-scrollbar{width:16px;height:16px}.view-events-flyout__contentPanel::-webkit-scrollbar-thumb{background-color:rgba(152,162,179,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.view-events-flyout__contentPanel::-webkit-scrollbar-corner,.view-events-flyout__contentPanel::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.view-events-flyout__contentPanel:focus{outline:none}.view-events-flyout__contentPanel[tabindex=\"0\"]:focus:focus-visible{outline-style:auto}.show-y-scroll{overflow-y:scroll}.date-range-panel-height{height:45px}.timeline-panel-height{height:90px}.error-icon-padding{margin-right:-8px}\n", "",{"version":3,"sources":["webpack://./public/view_events_flyout/components/styles.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,6BAA6B,eAAe,CAAC,8BAA8B,WAAW,CAAC,mCAAmC,WAAW,CAAC,oCAAoC,eAAe,CAAC,eAAe,CAAC,qBAAqB,CAAC,6BAA6B,iBAAiB,CAAC,SAAS,CAAC,UAAU,CAAC,WAAW,CAAC,SAAS,CAAC,kCAAkC,oBAAoB,CAAC,WAAW,CAAC,eAAe,CAAC,iBAAiB,CAAC,aAAa,CAAC,iBAAiB,CAAC,iBAAiB,CAAC,kCAAkC,CAAC,qDAAqD,UAAU,CAAC,WAAW,CAAC,2DAA2D,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,uHAAuH,8BAA8B,CAAC,wCAAwC,YAAY,CAAC,oEAAoE,kBAAkB,CAAC,eAAe,iBAAiB,CAAC,yBAAyB,WAAW,CAAC,uBAAuB,WAAW,CAAC,oBAAoB,iBAAiB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.view-events-flyout__baseVis{min-height:25vh}.view-events-flyout__eventVis{height:55px}.view-events-flyout__timelinePanel{height:90px}.view-events-flyout__visDescription{min-width:200px;max-width:200px;word-break:break-word}.view-events-flyout__content{position:absolute;top:110px;right:12px;bottom:12px;left:12px}.view-events-flyout__contentPanel{scrollbar-width:thin;height:100%;overflow-y:auto;overflow-x:hidden;overflow:auto;overflow-x:hidden;overflow-y:hidden;scrollbar-gutter:stable both-edges}.view-events-flyout__contentPanel::-webkit-scrollbar{width:16px;height:16px}.view-events-flyout__contentPanel::-webkit-scrollbar-thumb{background-color:rgba(152,162,179,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.view-events-flyout__contentPanel::-webkit-scrollbar-corner,.view-events-flyout__contentPanel::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.view-events-flyout__contentPanel:focus{outline:none}.view-events-flyout__contentPanel[tabindex=\"0\"]:focus:focus-visible{outline-style:auto}.show-y-scroll{overflow-y:scroll}.date-range-panel-height{height:45px}.timeline-panel-height{height:90px}.error-icon-padding{margin-right:-8px}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -112,9 +112,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/view_events_flyout/components/styles.scss?v7light":
-/*!*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-1-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-1-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-1-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-1-4!./public/view_events_flyout/components/styles.scss?v7light ***!
-  \*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-1-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-1-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-1-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-1-4!./public/view_events_flyout/components/styles.scss?v7light ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -129,7 +129,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.view-events-flyout__baseVis{min-height:25vh}.view-events-flyout__eventVis{height:55px}.view-events-flyout__timelinePanel{height:90px}.view-events-flyout__visDescription{min-width:200px;max-width:200px;word-break:break-word}.view-events-flyout__content{position:absolute;top:110px;right:12px;bottom:12px;left:12px}.view-events-flyout__contentPanel{scrollbar-width:thin;height:100%;overflow-y:auto;overflow-x:hidden;overflow:auto;overflow-x:hidden;overflow-y:hidden;scrollbar-gutter:stable both-edges}.view-events-flyout__contentPanel::-webkit-scrollbar{width:16px;height:16px}.view-events-flyout__contentPanel::-webkit-scrollbar-thumb{background-color:rgba(105,112,125,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.view-events-flyout__contentPanel::-webkit-scrollbar-corner,.view-events-flyout__contentPanel::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.view-events-flyout__contentPanel:focus{outline:none}.view-events-flyout__contentPanel[tabindex=\"0\"]:focus:focus-visible{outline-style:auto}.show-y-scroll{overflow-y:scroll}.date-range-panel-height{height:45px}.timeline-panel-height{height:90px}.error-icon-padding{margin-right:-8px}\n", "",{"version":3,"sources":["webpack://./public/view_events_flyout/components/styles.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,6BAA6B,eAAe,CAAC,8BAA8B,WAAW,CAAC,mCAAmC,WAAW,CAAC,oCAAoC,eAAe,CAAC,eAAe,CAAC,qBAAqB,CAAC,6BAA6B,iBAAiB,CAAC,SAAS,CAAC,UAAU,CAAC,WAAW,CAAC,SAAS,CAAC,kCAAkC,oBAAoB,CAAC,WAAW,CAAC,eAAe,CAAC,iBAAiB,CAAC,aAAa,CAAC,iBAAiB,CAAC,iBAAiB,CAAC,kCAAkC,CAAC,qDAAqD,UAAU,CAAC,WAAW,CAAC,2DAA2D,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,uHAAuH,8BAA8B,CAAC,wCAAwC,YAAY,CAAC,oEAAoE,kBAAkB,CAAC,eAAe,iBAAiB,CAAC,yBAAyB,WAAW,CAAC,uBAAuB,WAAW,CAAC,oBAAoB,iBAAiB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.view-events-flyout__baseVis{min-height:25vh}.view-events-flyout__eventVis{height:55px}.view-events-flyout__timelinePanel{height:90px}.view-events-flyout__visDescription{min-width:200px;max-width:200px;word-break:break-word}.view-events-flyout__content{position:absolute;top:110px;right:12px;bottom:12px;left:12px}.view-events-flyout__contentPanel{scrollbar-width:thin;height:100%;overflow-y:auto;overflow-x:hidden;overflow:auto;overflow-x:hidden;overflow-y:hidden;scrollbar-gutter:stable both-edges}.view-events-flyout__contentPanel::-webkit-scrollbar{width:16px;height:16px}.view-events-flyout__contentPanel::-webkit-scrollbar-thumb{background-color:rgba(105,112,125,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.view-events-flyout__contentPanel::-webkit-scrollbar-corner,.view-events-flyout__contentPanel::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.view-events-flyout__contentPanel:focus{outline:none}.view-events-flyout__contentPanel[tabindex=\"0\"]:focus:focus-visible{outline-style:auto}.show-y-scroll{overflow-y:scroll}.date-range-panel-height{height:45px}.timeline-panel-height{height:90px}.error-icon-padding{margin-right:-8px}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.view-events-flyout__baseVis{min-height:25vh}.view-events-flyout__eventVis{height:55px}.view-events-flyout__timelinePanel{height:90px}.view-events-flyout__visDescription{min-width:200px;max-width:200px;word-break:break-word}.view-events-flyout__content{position:absolute;top:110px;right:12px;bottom:12px;left:12px}.view-events-flyout__contentPanel{scrollbar-width:thin;height:100%;overflow-y:auto;overflow-x:hidden;overflow:auto;overflow-x:hidden;overflow-y:hidden;scrollbar-gutter:stable both-edges}.view-events-flyout__contentPanel::-webkit-scrollbar{width:16px;height:16px}.view-events-flyout__contentPanel::-webkit-scrollbar-thumb{background-color:rgba(105,112,125,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.view-events-flyout__contentPanel::-webkit-scrollbar-corner,.view-events-flyout__contentPanel::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.view-events-flyout__contentPanel:focus{outline:none}.view-events-flyout__contentPanel[tabindex=\"0\"]:focus:focus-visible{outline-style:auto}.show-y-scroll{overflow-y:scroll}.date-range-panel-height{height:45px}.timeline-panel-height{height:90px}.error-icon-padding{margin-right:-8px}\n", "",{"version":3,"sources":["webpack://./public/view_events_flyout/components/styles.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,6BAA6B,eAAe,CAAC,8BAA8B,WAAW,CAAC,mCAAmC,WAAW,CAAC,oCAAoC,eAAe,CAAC,eAAe,CAAC,qBAAqB,CAAC,6BAA6B,iBAAiB,CAAC,SAAS,CAAC,UAAU,CAAC,WAAW,CAAC,SAAS,CAAC,kCAAkC,oBAAoB,CAAC,WAAW,CAAC,eAAe,CAAC,iBAAiB,CAAC,aAAa,CAAC,iBAAiB,CAAC,iBAAiB,CAAC,kCAAkC,CAAC,qDAAqD,UAAU,CAAC,WAAW,CAAC,2DAA2D,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,uHAAuH,8BAA8B,CAAC,wCAAwC,YAAY,CAAC,oEAAoE,kBAAkB,CAAC,eAAe,iBAAiB,CAAC,yBAAyB,WAAW,CAAC,uBAAuB,WAAW,CAAC,oBAAoB,iBAAiB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.view-events-flyout__baseVis{min-height:25vh}.view-events-flyout__eventVis{height:55px}.view-events-flyout__timelinePanel{height:90px}.view-events-flyout__visDescription{min-width:200px;max-width:200px;word-break:break-word}.view-events-flyout__content{position:absolute;top:110px;right:12px;bottom:12px;left:12px}.view-events-flyout__contentPanel{scrollbar-width:thin;height:100%;overflow-y:auto;overflow-x:hidden;overflow:auto;overflow-x:hidden;overflow-y:hidden;scrollbar-gutter:stable both-edges}.view-events-flyout__contentPanel::-webkit-scrollbar{width:16px;height:16px}.view-events-flyout__contentPanel::-webkit-scrollbar-thumb{background-color:rgba(105,112,125,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.view-events-flyout__contentPanel::-webkit-scrollbar-corner,.view-events-flyout__contentPanel::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.view-events-flyout__contentPanel:focus{outline:none}.view-events-flyout__contentPanel[tabindex=\"0\"]:focus:focus-visible{outline-style:auto}.show-y-scroll{overflow-y:scroll}.date-range-panel-height{height:45px}.timeline-panel-height{height:90px}.error-icon-padding{margin-right:-8px}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -137,9 +137,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/view_events_flyout/components/styles.scss?v8dark":
-/*!************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-2-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-2-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-2-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-2-4!./public/view_events_flyout/components/styles.scss?v8dark ***!
-  \************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-2-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-2-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-2-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-2-4!./public/view_events_flyout/components/styles.scss?v8dark ***!
+  \************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -154,7 +154,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.view-events-flyout__baseVis{min-height:25vh}.view-events-flyout__eventVis{height:55px}.view-events-flyout__timelinePanel{height:90px}.view-events-flyout__visDescription{min-width:200px;max-width:200px;word-break:break-word}.view-events-flyout__content{position:absolute;top:110px;right:12px;bottom:12px;left:12px}.view-events-flyout__contentPanel{scrollbar-width:thin;height:100%;overflow-y:auto;overflow-x:hidden;overflow:auto;overflow-x:hidden;overflow-y:hidden;scrollbar-gutter:stable both-edges}.view-events-flyout__contentPanel::-webkit-scrollbar{width:16px;height:16px}.view-events-flyout__contentPanel::-webkit-scrollbar-thumb{background-color:rgba(141,152,163,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.view-events-flyout__contentPanel::-webkit-scrollbar-corner,.view-events-flyout__contentPanel::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.view-events-flyout__contentPanel:focus{outline:none}.view-events-flyout__contentPanel[tabindex=\"0\"]:focus:focus-visible{outline-style:auto}.show-y-scroll{overflow-y:scroll}.date-range-panel-height{height:45px}.timeline-panel-height{height:90px}.error-icon-padding{margin-right:-8px}\n", "",{"version":3,"sources":["webpack://./public/view_events_flyout/components/styles.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,6BAA6B,eAAe,CAAC,8BAA8B,WAAW,CAAC,mCAAmC,WAAW,CAAC,oCAAoC,eAAe,CAAC,eAAe,CAAC,qBAAqB,CAAC,6BAA6B,iBAAiB,CAAC,SAAS,CAAC,UAAU,CAAC,WAAW,CAAC,SAAS,CAAC,kCAAkC,oBAAoB,CAAC,WAAW,CAAC,eAAe,CAAC,iBAAiB,CAAC,aAAa,CAAC,iBAAiB,CAAC,iBAAiB,CAAC,kCAAkC,CAAC,qDAAqD,UAAU,CAAC,WAAW,CAAC,2DAA2D,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,uHAAuH,8BAA8B,CAAC,wCAAwC,YAAY,CAAC,oEAAoE,kBAAkB,CAAC,eAAe,iBAAiB,CAAC,yBAAyB,WAAW,CAAC,uBAAuB,WAAW,CAAC,oBAAoB,iBAAiB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.view-events-flyout__baseVis{min-height:25vh}.view-events-flyout__eventVis{height:55px}.view-events-flyout__timelinePanel{height:90px}.view-events-flyout__visDescription{min-width:200px;max-width:200px;word-break:break-word}.view-events-flyout__content{position:absolute;top:110px;right:12px;bottom:12px;left:12px}.view-events-flyout__contentPanel{scrollbar-width:thin;height:100%;overflow-y:auto;overflow-x:hidden;overflow:auto;overflow-x:hidden;overflow-y:hidden;scrollbar-gutter:stable both-edges}.view-events-flyout__contentPanel::-webkit-scrollbar{width:16px;height:16px}.view-events-flyout__contentPanel::-webkit-scrollbar-thumb{background-color:rgba(141,152,163,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.view-events-flyout__contentPanel::-webkit-scrollbar-corner,.view-events-flyout__contentPanel::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.view-events-flyout__contentPanel:focus{outline:none}.view-events-flyout__contentPanel[tabindex=\"0\"]:focus:focus-visible{outline-style:auto}.show-y-scroll{overflow-y:scroll}.date-range-panel-height{height:45px}.timeline-panel-height{height:90px}.error-icon-padding{margin-right:-8px}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.view-events-flyout__baseVis{min-height:25vh}.view-events-flyout__eventVis{height:55px}.view-events-flyout__timelinePanel{height:90px}.view-events-flyout__visDescription{min-width:200px;max-width:200px;word-break:break-word}.view-events-flyout__content{position:absolute;top:110px;right:12px;bottom:12px;left:12px}.view-events-flyout__contentPanel{scrollbar-width:thin;height:100%;overflow-y:auto;overflow-x:hidden;overflow:auto;overflow-x:hidden;overflow-y:hidden;scrollbar-gutter:stable both-edges}.view-events-flyout__contentPanel::-webkit-scrollbar{width:16px;height:16px}.view-events-flyout__contentPanel::-webkit-scrollbar-thumb{background-color:rgba(141,152,163,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.view-events-flyout__contentPanel::-webkit-scrollbar-corner,.view-events-flyout__contentPanel::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.view-events-flyout__contentPanel:focus{outline:none}.view-events-flyout__contentPanel[tabindex=\"0\"]:focus:focus-visible{outline-style:auto}.show-y-scroll{overflow-y:scroll}.date-range-panel-height{height:45px}.timeline-panel-height{height:90px}.error-icon-padding{margin-right:-8px}\n", "",{"version":3,"sources":["webpack://./public/view_events_flyout/components/styles.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,6BAA6B,eAAe,CAAC,8BAA8B,WAAW,CAAC,mCAAmC,WAAW,CAAC,oCAAoC,eAAe,CAAC,eAAe,CAAC,qBAAqB,CAAC,6BAA6B,iBAAiB,CAAC,SAAS,CAAC,UAAU,CAAC,WAAW,CAAC,SAAS,CAAC,kCAAkC,oBAAoB,CAAC,WAAW,CAAC,eAAe,CAAC,iBAAiB,CAAC,aAAa,CAAC,iBAAiB,CAAC,iBAAiB,CAAC,kCAAkC,CAAC,qDAAqD,UAAU,CAAC,WAAW,CAAC,2DAA2D,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,uHAAuH,8BAA8B,CAAC,wCAAwC,YAAY,CAAC,oEAAoE,kBAAkB,CAAC,eAAe,iBAAiB,CAAC,yBAAyB,WAAW,CAAC,uBAAuB,WAAW,CAAC,oBAAoB,iBAAiB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.view-events-flyout__baseVis{min-height:25vh}.view-events-flyout__eventVis{height:55px}.view-events-flyout__timelinePanel{height:90px}.view-events-flyout__visDescription{min-width:200px;max-width:200px;word-break:break-word}.view-events-flyout__content{position:absolute;top:110px;right:12px;bottom:12px;left:12px}.view-events-flyout__contentPanel{scrollbar-width:thin;height:100%;overflow-y:auto;overflow-x:hidden;overflow:auto;overflow-x:hidden;overflow-y:hidden;scrollbar-gutter:stable both-edges}.view-events-flyout__contentPanel::-webkit-scrollbar{width:16px;height:16px}.view-events-flyout__contentPanel::-webkit-scrollbar-thumb{background-color:rgba(141,152,163,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.view-events-flyout__contentPanel::-webkit-scrollbar-corner,.view-events-flyout__contentPanel::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.view-events-flyout__contentPanel:focus{outline:none}.view-events-flyout__contentPanel[tabindex=\"0\"]:focus:focus-visible{outline-style:auto}.show-y-scroll{overflow-y:scroll}.date-range-panel-height{height:45px}.timeline-panel-height{height:90px}.error-icon-padding{margin-right:-8px}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -162,9 +162,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/view_events_flyout/components/styles.scss?v8light":
-/*!*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-3-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-3-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-3-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-3-4!./public/view_events_flyout/components/styles.scss?v8light ***!
-  \*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-3-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-3-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-3-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-3-4!./public/view_events_flyout/components/styles.scss?v8light ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -179,7 +179,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.view-events-flyout__baseVis{min-height:25vh}.view-events-flyout__eventVis{height:55px}.view-events-flyout__timelinePanel{height:90px}.view-events-flyout__visDescription{min-width:200px;max-width:200px;word-break:break-word}.view-events-flyout__content{position:absolute;top:110px;right:12px;bottom:12px;left:12px}.view-events-flyout__contentPanel{scrollbar-width:thin;height:100%;overflow-y:auto;overflow-x:hidden;overflow:auto;overflow-x:hidden;overflow-y:hidden;scrollbar-gutter:stable both-edges}.view-events-flyout__contentPanel::-webkit-scrollbar{width:16px;height:16px}.view-events-flyout__contentPanel::-webkit-scrollbar-thumb{background-color:rgba(90,104,117,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.view-events-flyout__contentPanel::-webkit-scrollbar-corner,.view-events-flyout__contentPanel::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.view-events-flyout__contentPanel:focus{outline:none}.view-events-flyout__contentPanel[tabindex=\"0\"]:focus:focus-visible{outline-style:auto}.show-y-scroll{overflow-y:scroll}.date-range-panel-height{height:45px}.timeline-panel-height{height:90px}.error-icon-padding{margin-right:-8px}\n", "",{"version":3,"sources":["webpack://./public/view_events_flyout/components/styles.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,6BAA6B,eAAe,CAAC,8BAA8B,WAAW,CAAC,mCAAmC,WAAW,CAAC,oCAAoC,eAAe,CAAC,eAAe,CAAC,qBAAqB,CAAC,6BAA6B,iBAAiB,CAAC,SAAS,CAAC,UAAU,CAAC,WAAW,CAAC,SAAS,CAAC,kCAAkC,oBAAoB,CAAC,WAAW,CAAC,eAAe,CAAC,iBAAiB,CAAC,aAAa,CAAC,iBAAiB,CAAC,iBAAiB,CAAC,kCAAkC,CAAC,qDAAqD,UAAU,CAAC,WAAW,CAAC,2DAA2D,oCAAoC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,uHAAuH,8BAA8B,CAAC,wCAAwC,YAAY,CAAC,oEAAoE,kBAAkB,CAAC,eAAe,iBAAiB,CAAC,yBAAyB,WAAW,CAAC,uBAAuB,WAAW,CAAC,oBAAoB,iBAAiB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.view-events-flyout__baseVis{min-height:25vh}.view-events-flyout__eventVis{height:55px}.view-events-flyout__timelinePanel{height:90px}.view-events-flyout__visDescription{min-width:200px;max-width:200px;word-break:break-word}.view-events-flyout__content{position:absolute;top:110px;right:12px;bottom:12px;left:12px}.view-events-flyout__contentPanel{scrollbar-width:thin;height:100%;overflow-y:auto;overflow-x:hidden;overflow:auto;overflow-x:hidden;overflow-y:hidden;scrollbar-gutter:stable both-edges}.view-events-flyout__contentPanel::-webkit-scrollbar{width:16px;height:16px}.view-events-flyout__contentPanel::-webkit-scrollbar-thumb{background-color:rgba(90,104,117,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.view-events-flyout__contentPanel::-webkit-scrollbar-corner,.view-events-flyout__contentPanel::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.view-events-flyout__contentPanel:focus{outline:none}.view-events-flyout__contentPanel[tabindex=\"0\"]:focus:focus-visible{outline-style:auto}.show-y-scroll{overflow-y:scroll}.date-range-panel-height{height:45px}.timeline-panel-height{height:90px}.error-icon-padding{margin-right:-8px}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.view-events-flyout__baseVis{min-height:25vh}.view-events-flyout__eventVis{height:55px}.view-events-flyout__timelinePanel{height:90px}.view-events-flyout__visDescription{min-width:200px;max-width:200px;word-break:break-word}.view-events-flyout__content{position:absolute;top:110px;right:12px;bottom:12px;left:12px}.view-events-flyout__contentPanel{scrollbar-width:thin;height:100%;overflow-y:auto;overflow-x:hidden;overflow:auto;overflow-x:hidden;overflow-y:hidden;scrollbar-gutter:stable both-edges}.view-events-flyout__contentPanel::-webkit-scrollbar{width:16px;height:16px}.view-events-flyout__contentPanel::-webkit-scrollbar-thumb{background-color:rgba(90,104,117,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.view-events-flyout__contentPanel::-webkit-scrollbar-corner,.view-events-flyout__contentPanel::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.view-events-flyout__contentPanel:focus{outline:none}.view-events-flyout__contentPanel[tabindex=\"0\"]:focus:focus-visible{outline-style:auto}.show-y-scroll{overflow-y:scroll}.date-range-panel-height{height:45px}.timeline-panel-height{height:90px}.error-icon-padding{margin-right:-8px}\n", "",{"version":3,"sources":["webpack://./public/view_events_flyout/components/styles.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,6BAA6B,eAAe,CAAC,8BAA8B,WAAW,CAAC,mCAAmC,WAAW,CAAC,oCAAoC,eAAe,CAAC,eAAe,CAAC,qBAAqB,CAAC,6BAA6B,iBAAiB,CAAC,SAAS,CAAC,UAAU,CAAC,WAAW,CAAC,SAAS,CAAC,kCAAkC,oBAAoB,CAAC,WAAW,CAAC,eAAe,CAAC,iBAAiB,CAAC,aAAa,CAAC,iBAAiB,CAAC,iBAAiB,CAAC,kCAAkC,CAAC,qDAAqD,UAAU,CAAC,WAAW,CAAC,2DAA2D,oCAAoC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,uHAAuH,8BAA8B,CAAC,wCAAwC,YAAY,CAAC,oEAAoE,kBAAkB,CAAC,eAAe,iBAAiB,CAAC,yBAAyB,WAAW,CAAC,uBAAuB,WAAW,CAAC,oBAAoB,iBAAiB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.view-events-flyout__baseVis{min-height:25vh}.view-events-flyout__eventVis{height:55px}.view-events-flyout__timelinePanel{height:90px}.view-events-flyout__visDescription{min-width:200px;max-width:200px;word-break:break-word}.view-events-flyout__content{position:absolute;top:110px;right:12px;bottom:12px;left:12px}.view-events-flyout__contentPanel{scrollbar-width:thin;height:100%;overflow-y:auto;overflow-x:hidden;overflow:auto;overflow-x:hidden;overflow-y:hidden;scrollbar-gutter:stable both-edges}.view-events-flyout__contentPanel::-webkit-scrollbar{width:16px;height:16px}.view-events-flyout__contentPanel::-webkit-scrollbar-thumb{background-color:rgba(90,104,117,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.view-events-flyout__contentPanel::-webkit-scrollbar-corner,.view-events-flyout__contentPanel::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.view-events-flyout__contentPanel:focus{outline:none}.view-events-flyout__contentPanel[tabindex=\"0\"]:focus:focus-visible{outline-style:auto}.show-y-scroll{overflow-y:scroll}.date-range-panel-height{height:45px}.timeline-panel-height{height:90px}.error-icon-padding{margin-right:-8px}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -187,9 +187,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/runtime/api.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/runtime/api.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/runtime/api.js ***!
+  \**************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -264,9 +264,9 @@ module.exports = function (cssWithMappingToString) {
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/runtime/cssWithMappingToString.js":
-/*!***************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/runtime/cssWithMappingToString.js ***!
-  \***************************************************************************************************************************/
+/*!*********************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/runtime/cssWithMappingToString.js ***!
+  \*********************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -311,9 +311,9 @@ module.exports = function cssWithMappingToString(item) {
 /***/ }),
 
 /***/ "../../../node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js":
-/*!*******************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js ***!
-  \*******************************************************************************************************************************/
+/*!*************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js ***!
+  \*************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -591,9 +591,9 @@ module.exports = function (list, options) {
 /***/ }),
 
 /***/ "../../../node_modules/val-loader/dist/cjs.js?key=visAugmenter!../../../packages/osd-ui-shared-deps/public_path_module_creator.js":
-/*!********************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/val-loader/dist/cjs.js?key=visAugmenter!/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
-  \********************************************************************************************************************************************************************************************************************************/
+/*!********************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/val-loader/dist/cjs.js?key=visAugmenter!/home/openserach-123/Documents/wazuh-dashboard/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
+  \********************************************************************************************************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -602,9 +602,9 @@ __webpack_require__.p = window.__osdPublicPath__['visAugmenter']
 /***/ }),
 
 /***/ "../../../packages/osd-optimizer/target/worker/entry_point_creator.js":
-/*!************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
-  \************************************************************************************************************************/
+/*!******************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
+  \******************************************************************************************************************/
 /*! no exports provided */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -647,12 +647,12 @@ __webpack_require__.r(__webpack_exports__);
  * SPDX-License-Identifier: Apache-2.0
  */
 
-const APP_PATH = {
+var APP_PATH = {
   STATS: '/stats'
 };
-const APP_API = '/api/vis_augmenter';
-const PLUGIN_AUGMENTATION_ENABLE_SETTING = 'visualization:enablePluginAugmentation';
-const PLUGIN_AUGMENTATION_MAX_OBJECTS_SETTING = 'visualization:enablePluginAugmentation.maxPluginObjects';
+var APP_API = '/api/vis_augmenter';
+var PLUGIN_AUGMENTATION_ENABLE_SETTING = 'visualization:enablePluginAugmentation';
+var PLUGIN_AUGMENTATION_MAX_OBJECTS_SETTING = 'visualization:enablePluginAugmentation.maxPluginObjects';
 
 /***/ }),
 
@@ -735,9 +735,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _ui_actions_public__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_ui_actions_public__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _services__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../services */ "./public/services.ts");
 /* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../utils */ "./public/utils/index.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -748,46 +755,88 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-const PLUGIN_RESOURCE_DELETE_ACTION = 'PLUGIN_RESOURCE_DELETE_ACTION';
-class PluginResourceDeleteAction {
-  constructor() {
+var PLUGIN_RESOURCE_DELETE_ACTION = 'PLUGIN_RESOURCE_DELETE_ACTION';
+var PluginResourceDeleteAction = /*#__PURE__*/function () {
+  function PluginResourceDeleteAction() {
+    _classCallCheck(this, PluginResourceDeleteAction);
     _defineProperty(this, "type", PLUGIN_RESOURCE_DELETE_ACTION);
     _defineProperty(this, "id", PLUGIN_RESOURCE_DELETE_ACTION);
     _defineProperty(this, "order", 1);
   }
-  getIconType() {
-    return `trash`;
-  }
-  getDisplayName() {
-    return _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('dashboard.actions.deleteSavedObject.name', {
-      defaultMessage: 'Clean up all augment-vis saved objects associated to the deleted visualization'
-    });
-  }
-  async isCompatible({
-    savedObjs,
-    visLayers
-  }) {
-    return !Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isEmpty"])(savedObjs) && !Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isEmpty"])(visLayers);
-  }
-
-  /**
-   * If we have just collected all of the saved objects and generated vis layers,
-   * sweep through them all and if any of the resources are deleted, delete those
-   * corresponding saved objects
-   */
-  async execute({
-    savedObjs,
-    visLayers
-  }) {
-    if (!(await this.isCompatible({
-      savedObjs,
-      visLayers
-    }))) {
-      throw new _ui_actions_public__WEBPACK_IMPORTED_MODULE_2__["IncompatibleActionError"]();
+  _createClass(PluginResourceDeleteAction, [{
+    key: "getIconType",
+    value: function getIconType() {
+      return "trash";
     }
-    Object(_utils__WEBPACK_IMPORTED_MODULE_4__["cleanupStaleObjects"])(savedObjs, visLayers, Object(_services__WEBPACK_IMPORTED_MODULE_3__["getSavedAugmentVisLoader"])());
-  }
-}
+  }, {
+    key: "getDisplayName",
+    value: function getDisplayName() {
+      return _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('dashboard.actions.deleteSavedObject.name', {
+        defaultMessage: 'Clean up all augment-vis saved objects associated to the deleted visualization'
+      });
+    }
+  }, {
+    key: "isCompatible",
+    value: function () {
+      var _isCompatible = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(_ref) {
+        var savedObjs, visLayers;
+        return _regeneratorRuntime().wrap(function _callee$(_context) {
+          while (1) switch (_context.prev = _context.next) {
+            case 0:
+              savedObjs = _ref.savedObjs, visLayers = _ref.visLayers;
+              return _context.abrupt("return", !Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isEmpty"])(savedObjs) && !Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isEmpty"])(visLayers));
+            case 2:
+            case "end":
+              return _context.stop();
+          }
+        }, _callee);
+      }));
+      function isCompatible(_x) {
+        return _isCompatible.apply(this, arguments);
+      }
+      return isCompatible;
+    }()
+    /**
+     * If we have just collected all of the saved objects and generated vis layers,
+     * sweep through them all and if any of the resources are deleted, delete those
+     * corresponding saved objects
+     */
+  }, {
+    key: "execute",
+    value: function () {
+      var _execute = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2(_ref2) {
+        var savedObjs, visLayers;
+        return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+          while (1) switch (_context2.prev = _context2.next) {
+            case 0:
+              savedObjs = _ref2.savedObjs, visLayers = _ref2.visLayers;
+              _context2.next = 3;
+              return this.isCompatible({
+                savedObjs: savedObjs,
+                visLayers: visLayers
+              });
+            case 3:
+              if (_context2.sent) {
+                _context2.next = 5;
+                break;
+              }
+              throw new _ui_actions_public__WEBPACK_IMPORTED_MODULE_2__["IncompatibleActionError"]();
+            case 5:
+              Object(_utils__WEBPACK_IMPORTED_MODULE_4__["cleanupStaleObjects"])(savedObjs, visLayers, Object(_services__WEBPACK_IMPORTED_MODULE_3__["getSavedAugmentVisLoader"])());
+            case 6:
+            case "end":
+              return _context2.stop();
+          }
+        }, _callee2, this);
+      }));
+      function execute(_x2) {
+        return _execute.apply(this, arguments);
+      }
+      return execute;
+    }()
+  }]);
+  return PluginResourceDeleteAction;
+}();
 
 /***/ }),
 
@@ -810,9 +859,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _ui_actions_public__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_ui_actions_public__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../utils */ "./public/utils/index.ts");
 /* harmony import */ var _services__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../services */ "./public/services.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -823,59 +879,109 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-const SAVED_OBJECT_DELETE_ACTION = 'SAVED_OBJECT_DELETE_ACTION';
-class SavedObjectDeleteAction {
-  constructor() {
+var SAVED_OBJECT_DELETE_ACTION = 'SAVED_OBJECT_DELETE_ACTION';
+var SavedObjectDeleteAction = /*#__PURE__*/function () {
+  function SavedObjectDeleteAction() {
+    _classCallCheck(this, SavedObjectDeleteAction);
     _defineProperty(this, "type", SAVED_OBJECT_DELETE_ACTION);
     _defineProperty(this, "id", SAVED_OBJECT_DELETE_ACTION);
     _defineProperty(this, "order", 1);
   }
-  getIconType() {
-    return `trash`;
-  }
-  getDisplayName() {
-    return _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('dashboard.actions.deleteSavedObject.name', {
-      defaultMessage: 'Clean up augment-vis saved objects associated to a deleted vis'
-    });
-  }
-  async isCompatible({
-    type,
-    savedObjectId
-  }) {
-    return type === 'visualization' && !!savedObjectId;
-  }
-
-  /**
-   * If deletion of a vis saved object has been triggered, we want to clean up
-   * any augment-vis saved objects that have a reference to this vis since it
-   * is now stale.
-   * TODO: this should be automatically handled by the saved objects plugin, instead
-   * of this specific scenario in the vis_augmenter plugin. Tracking issue:
-   * https://github.com/opensearch-project/OpenSearch-Dashboards/issues/4499
-   */
-  async execute({
-    type,
-    savedObjectId
-  }) {
-    if (!(await this.isCompatible({
-      type,
-      savedObjectId
-    }))) {
-      throw new _ui_actions_public__WEBPACK_IMPORTED_MODULE_2__["IncompatibleActionError"]();
+  _createClass(SavedObjectDeleteAction, [{
+    key: "getIconType",
+    value: function getIconType() {
+      return "trash";
     }
-    try {
-      const loader = Object(_services__WEBPACK_IMPORTED_MODULE_4__["getSavedAugmentVisLoader"])();
-      const augmentVisObjs = await Object(_utils__WEBPACK_IMPORTED_MODULE_3__["getAugmentVisSavedObjs"])(savedObjectId, loader);
-      const augmentVisIdsToDelete = augmentVisObjs.map(augmentVisObj => augmentVisObj.id);
-      if (!Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isEmpty"])(augmentVisIdsToDelete)) loader.delete(augmentVisIdsToDelete);
-      // silently fail. this is because this is doing extra cleanup on objects unrelated
-      // to the user flow so we dont want to add confusing errors on UI.
-    } catch (e) {
-      // eslint-disable-next-line no-console
-      console.error(e);
+  }, {
+    key: "getDisplayName",
+    value: function getDisplayName() {
+      return _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('dashboard.actions.deleteSavedObject.name', {
+        defaultMessage: 'Clean up augment-vis saved objects associated to a deleted vis'
+      });
     }
-  }
-}
+  }, {
+    key: "isCompatible",
+    value: function () {
+      var _isCompatible = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(_ref) {
+        var type, savedObjectId;
+        return _regeneratorRuntime().wrap(function _callee$(_context) {
+          while (1) switch (_context.prev = _context.next) {
+            case 0:
+              type = _ref.type, savedObjectId = _ref.savedObjectId;
+              return _context.abrupt("return", type === 'visualization' && !!savedObjectId);
+            case 2:
+            case "end":
+              return _context.stop();
+          }
+        }, _callee);
+      }));
+      function isCompatible(_x) {
+        return _isCompatible.apply(this, arguments);
+      }
+      return isCompatible;
+    }()
+    /**
+     * If deletion of a vis saved object has been triggered, we want to clean up
+     * any augment-vis saved objects that have a reference to this vis since it
+     * is now stale.
+     * TODO: this should be automatically handled by the saved objects plugin, instead
+     * of this specific scenario in the vis_augmenter plugin. Tracking issue:
+     * https://github.com/opensearch-project/OpenSearch-Dashboards/issues/4499
+     */
+  }, {
+    key: "execute",
+    value: function () {
+      var _execute = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2(_ref2) {
+        var type, savedObjectId, loader, augmentVisObjs, augmentVisIdsToDelete;
+        return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+          while (1) switch (_context2.prev = _context2.next) {
+            case 0:
+              type = _ref2.type, savedObjectId = _ref2.savedObjectId;
+              _context2.next = 3;
+              return this.isCompatible({
+                type: type,
+                savedObjectId: savedObjectId
+              });
+            case 3:
+              if (_context2.sent) {
+                _context2.next = 5;
+                break;
+              }
+              throw new _ui_actions_public__WEBPACK_IMPORTED_MODULE_2__["IncompatibleActionError"]();
+            case 5:
+              _context2.prev = 5;
+              loader = Object(_services__WEBPACK_IMPORTED_MODULE_4__["getSavedAugmentVisLoader"])();
+              _context2.next = 9;
+              return Object(_utils__WEBPACK_IMPORTED_MODULE_3__["getAugmentVisSavedObjs"])(savedObjectId, loader);
+            case 9:
+              augmentVisObjs = _context2.sent;
+              augmentVisIdsToDelete = augmentVisObjs.map(function (augmentVisObj) {
+                return augmentVisObj.id;
+              });
+              if (!Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isEmpty"])(augmentVisIdsToDelete)) loader["delete"](augmentVisIdsToDelete);
+              // silently fail. this is because this is doing extra cleanup on objects unrelated
+              // to the user flow so we dont want to add confusing errors on UI.
+              _context2.next = 17;
+              break;
+            case 14:
+              _context2.prev = 14;
+              _context2.t0 = _context2["catch"](5);
+              // eslint-disable-next-line no-console
+              console.error(_context2.t0);
+            case 17:
+            case "end":
+              return _context2.stop();
+          }
+        }, _callee2, this, [[5, 14]]);
+      }));
+      function execute(_x2) {
+        return _execute.apply(this, arguments);
+      }
+      return execute;
+    }()
+  }]);
+  return SavedObjectDeleteAction;
+}();
 
 /***/ }),
 
@@ -901,14 +1007,14 @@ __webpack_require__.r(__webpack_exports__);
  * SPDX-License-Identifier: Apache-2.0
  */
 
-const VIS_LAYER_COLUMN_TYPE = 'vis_layer';
-const EVENT_COLOR = '#D36086'; // This is the value of ouiColorVis2 - we need the raw value so that vega can understand it
-const HOVER_PARAM = 'HOVER';
-const EVENT_MARK_SIZE = 40;
-const EVENT_MARK_SIZE_ENLARGED = 80;
-const EVENT_MARK_SHAPE = 'triangle-up';
-const EVENT_TIMELINE_HEIGHT = 25;
-const EVENT_TOOLTIP_CENTER_ON_MARK = 5;
+var VIS_LAYER_COLUMN_TYPE = 'vis_layer';
+var EVENT_COLOR = '#D36086'; // This is the value of ouiColorVis2 - we need the raw value so that vega can understand it
+var HOVER_PARAM = 'HOVER';
+var EVENT_MARK_SIZE = 40;
+var EVENT_MARK_SIZE_ENLARGED = 80;
+var EVENT_MARK_SHAPE = 'triangle-up';
+var EVENT_TIMELINE_HEIGHT = 25;
+var EVENT_TOOLTIP_CENTER_ON_MARK = 5;
 
 /***/ }),
 
@@ -948,18 +1054,18 @@ __webpack_require__.r(__webpack_exports__);
  * SPDX-License-Identifier: Apache-2.0
  */
 
-const name = 'vis_layers';
+var name = 'vis_layers';
 // Setting default empty arrays for null & undefined edge cases
-const visLayers = {
-  name,
+var visLayers = {
+  name: name,
   from: {
-    null: () => {
+    "null": function _null() {
       return {
         type: name,
         layers: []
       };
     },
-    undefined: () => {
+    undefined: function undefined() {
       return {
         type: name,
         layers: []
@@ -1195,6 +1301,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _saved_augment_vis__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./saved_augment_vis */ "./public/saved_augment_vis/index.ts");
 /* harmony import */ var _view_events_flyout__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./view_events_flyout */ "./public/view_events_flyout/index.ts");
 /* harmony import */ var _ui_actions_bootstrap__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./ui_actions_bootstrap */ "./public/ui_actions_bootstrap.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -1209,44 +1321,52 @@ __webpack_require__.r(__webpack_exports__);
 
 // eslint-disable-next-line @typescript-eslint/no-empty-interface
 
-class VisAugmenterPlugin {
-  constructor(initializerContext) {}
-  setup(core, {
-    expressions
-  }) {
-    expressions.registerType(_expressions__WEBPACK_IMPORTED_MODULE_0__["visLayers"]);
-    Object(_services__WEBPACK_IMPORTED_MODULE_1__["setUISettings"])(core.uiSettings);
-    return {};
+var VisAugmenterPlugin = /*#__PURE__*/function () {
+  function VisAugmenterPlugin(initializerContext) {
+    _classCallCheck(this, VisAugmenterPlugin);
   }
-  start(core, {
-    uiActions,
-    embeddable,
-    data,
-    visualizations
-  }) {
-    Object(_services__WEBPACK_IMPORTED_MODULE_1__["setUiActions"])(uiActions);
-    Object(_services__WEBPACK_IMPORTED_MODULE_1__["setEmbeddable"])(embeddable);
-    Object(_services__WEBPACK_IMPORTED_MODULE_1__["setQueryService"])(data.query);
-    Object(_services__WEBPACK_IMPORTED_MODULE_1__["setVisualizations"])(visualizations);
-    Object(_services__WEBPACK_IMPORTED_MODULE_1__["setCore"])(core);
-    Object(_view_events_flyout__WEBPACK_IMPORTED_MODULE_3__["setFlyoutState"])(_view_events_flyout__WEBPACK_IMPORTED_MODULE_3__["VIEW_EVENTS_FLYOUT_STATE"].CLOSED);
-    const savedAugmentVisLoader = Object(_saved_augment_vis__WEBPACK_IMPORTED_MODULE_2__["createSavedAugmentVisLoader"])({
-      savedObjectsClient: core.savedObjects.client,
-      indexPatterns: data.indexPatterns,
-      search: data.search,
-      chrome: core.chrome,
-      overlays: core.overlays
-    });
-    Object(_services__WEBPACK_IMPORTED_MODULE_1__["setSavedAugmentVisLoader"])(savedAugmentVisLoader);
+  _createClass(VisAugmenterPlugin, [{
+    key: "setup",
+    value: function setup(core, _ref) {
+      var expressions = _ref.expressions;
+      expressions.registerType(_expressions__WEBPACK_IMPORTED_MODULE_0__["visLayers"]);
+      Object(_services__WEBPACK_IMPORTED_MODULE_1__["setUISettings"])(core.uiSettings);
+      return {};
+    }
+  }, {
+    key: "start",
+    value: function start(core, _ref2) {
+      var uiActions = _ref2.uiActions,
+        embeddable = _ref2.embeddable,
+        data = _ref2.data,
+        visualizations = _ref2.visualizations;
+      Object(_services__WEBPACK_IMPORTED_MODULE_1__["setUiActions"])(uiActions);
+      Object(_services__WEBPACK_IMPORTED_MODULE_1__["setEmbeddable"])(embeddable);
+      Object(_services__WEBPACK_IMPORTED_MODULE_1__["setQueryService"])(data.query);
+      Object(_services__WEBPACK_IMPORTED_MODULE_1__["setVisualizations"])(visualizations);
+      Object(_services__WEBPACK_IMPORTED_MODULE_1__["setCore"])(core);
+      Object(_view_events_flyout__WEBPACK_IMPORTED_MODULE_3__["setFlyoutState"])(_view_events_flyout__WEBPACK_IMPORTED_MODULE_3__["VIEW_EVENTS_FLYOUT_STATE"].CLOSED);
+      var savedAugmentVisLoader = Object(_saved_augment_vis__WEBPACK_IMPORTED_MODULE_2__["createSavedAugmentVisLoader"])({
+        savedObjectsClient: core.savedObjects.client,
+        indexPatterns: data.indexPatterns,
+        search: data.search,
+        chrome: core.chrome,
+        overlays: core.overlays
+      });
+      Object(_services__WEBPACK_IMPORTED_MODULE_1__["setSavedAugmentVisLoader"])(savedAugmentVisLoader);
 
-    // sets up the context mappings and registers any triggers/actions for the plugin
-    Object(_ui_actions_bootstrap__WEBPACK_IMPORTED_MODULE_4__["bootstrapUiActions"])(uiActions);
-    return {
-      savedAugmentVisLoader
-    };
-  }
-  stop() {}
-}
+      // sets up the context mappings and registers any triggers/actions for the plugin
+      Object(_ui_actions_bootstrap__WEBPACK_IMPORTED_MODULE_4__["bootstrapUiActions"])(uiActions);
+      return {
+        savedAugmentVisLoader: savedAugmentVisLoader
+      };
+    }
+  }, {
+    key: "stop",
+    value: function stop() {}
+  }]);
+  return VisAugmenterPlugin;
+}();
 
 /***/ }),
 
@@ -1265,9 +1385,20 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _saved_objects_public__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../../../saved_objects/public */ "plugin/savedObjects/public");
 /* harmony import */ var _saved_objects_public__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_saved_objects_public__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _saved_augment_vis_references__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./saved_augment_vis_references */ "./public/saved_augment_vis/saved_augment_vis_references.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -1281,20 +1412,25 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-const name = 'augment-vis';
+var name = 'augment-vis';
 function createSavedAugmentVisClass(services) {
-  const SavedObjectClass = Object(_saved_objects_public__WEBPACK_IMPORTED_MODULE_1__["createSavedObjectClass"])(services);
-  class SavedAugmentVis extends SavedObjectClass {
-    constructor(opts = {}) {
+  var SavedObjectClass = Object(_saved_objects_public__WEBPACK_IMPORTED_MODULE_1__["createSavedObjectClass"])(services);
+  var SavedAugmentVis = /*#__PURE__*/function (_SavedObjectClass) {
+    _inherits(SavedAugmentVis, _SavedObjectClass);
+    var _super = _createSuper(SavedAugmentVis);
+    function SavedAugmentVis() {
+      var _this;
+      var opts = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
+      _classCallCheck(this, SavedAugmentVis);
       // The default delete() fn from the saved object loader will only
       // pass a string ID. To handle that case here, we embed it within
       // an opts object.
-      if (typeof opts !== 'object') {
+      if (_typeof(opts) !== 'object') {
         opts = {
           id: opts
         };
       }
-      super({
+      _this = _super.call(this, {
         type: SavedAugmentVis.type,
         mapping: SavedAugmentVis.mapping,
         extractReferences: _saved_augment_vis_references__WEBPACK_IMPORTED_MODULE_2__["extractReferences"],
@@ -1309,9 +1445,11 @@ function createSavedAugmentVisClass(services) {
           version: 1
         }
       });
-      this.showInRecentlyAccessed = false;
+      _this.showInRecentlyAccessed = false;
+      return _this;
     }
-  }
+    return _createClass(SavedAugmentVis);
+  }(SavedObjectClass);
   _defineProperty(SavedAugmentVis, "type", name);
   _defineProperty(SavedAugmentVis, "mapping", {
     title: 'text',
@@ -1379,9 +1517,24 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _types__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../types */ "./public/types.ts");
 /* harmony import */ var _services__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../services */ "./public/services.ts");
 /* harmony import */ var _common__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../../common */ "./common/index.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _get() { if (typeof Reflect !== "undefined" && Reflect.get) { _get = Reflect.get.bind(); } else { _get = function _get(target, property, receiver) { var base = _superPropBase(target, property); if (!base) return; var desc = Object.getOwnPropertyDescriptor(base, property); if (desc.get) { return desc.get.call(arguments.length < 3 ? target : receiver); } return desc.value; }; } return _get.apply(this, arguments); }
+function _superPropBase(object, property) { while (!Object.prototype.hasOwnProperty.call(object, property)) { object = _getPrototypeOf(object); if (object === null) break; } return object; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -1396,11 +1549,18 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 // eslint-disable-next-line @typescript-eslint/no-empty-interface
 
-class SavedObjectLoaderAugmentVis extends _saved_objects_public__WEBPACK_IMPORTED_MODULE_1__["SavedObjectLoader"] {
-  constructor(...args) {
-    super(...args);
-    _defineProperty(this, "config", Object(_services__WEBPACK_IMPORTED_MODULE_4__["getUISettings"])());
-    _defineProperty(this, "mapHitSource", (source, id) => {
+var SavedObjectLoaderAugmentVis = /*#__PURE__*/function (_SavedObjectLoader) {
+  _inherits(SavedObjectLoaderAugmentVis, _SavedObjectLoader);
+  var _super = _createSuper(SavedObjectLoaderAugmentVis);
+  function SavedObjectLoaderAugmentVis() {
+    var _this;
+    _classCallCheck(this, SavedObjectLoaderAugmentVis);
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    _this = _super.call.apply(_super, [this].concat(args));
+    _defineProperty(_assertThisInitialized(_this), "config", Object(_services__WEBPACK_IMPORTED_MODULE_4__["getUISettings"])());
+    _defineProperty(_assertThisInitialized(_this), "mapHitSource", function (source, id) {
       source.id = id;
       source.visId = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(source, 'visReference.id', '');
       if (Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isEmpty"])(source.visReference)) {
@@ -1429,66 +1589,84 @@ class SavedObjectLoaderAugmentVis extends _saved_objects_public__WEBPACK_IMPORTE
       }
       return source;
     });
+    return _this;
   }
-  /**
-   * Updates hit.attributes to contain an id related to the referenced visualization
-   * (visId) and returns the updated attributes object.
-   * @param hit
-   * @returns {hit.attributes} The modified hit.attributes object, with an id and url field.
-   */
-  mapSavedObjectApiHits(hit) {
-    // For now we are assuming only one vis reference per saved object.
-    // If we change to multiple, we will need to dynamically handle that
-    const visReference = hit.references[0];
-    return this.mapHitSource({
-      ...hit.attributes,
-      visReference
-    }, hit.id);
-  }
-
-  /**
-   * Retrieve a saved object by id or create new one.
-   * Returns a promise that completes when the object finishes
-   * initializing. Throws exception when the setting is set to false.
-   * @param opts
-   * @returns {Promise<SavedObject>}
-   */
-  get(opts) {
-    this.isAugmentationEnabled();
-    return super.get(opts);
-  }
-
-  /**
-   * TODO: Rather than use a hardcoded limit, implement pagination. See
-   * https://github.com/elastic/kibana/issues/8044 for reference.
-   *
-   * @param search
-   * @param size
-   * @param fields
-   * @param hasReference Optional field to specify a reference
-   * @param searchFields Optional field to specify the search fields in the query
-   * @returns {Promise}
-   */
-  findAll(search = '', size = 100, fields, hasReference, searchFields) {
-    this.isAugmentationEnabled();
-    return super.findAll(search, size, fields, hasReference, searchFields);
-  }
-  find(search = '', size = 100) {
-    this.isAugmentationEnabled();
-    return super.find(search, size);
-  }
-  isAugmentationEnabled() {
-    const isAugmentationEnabled = this.config.get(_common__WEBPACK_IMPORTED_MODULE_5__["PLUGIN_AUGMENTATION_ENABLE_SETTING"], true);
-    if (!isAugmentationEnabled) {
-      throw new Error('Visualization augmentation is disabled, please enable visualization:enablePluginAugmentation.');
+  _createClass(SavedObjectLoaderAugmentVis, [{
+    key: "mapSavedObjectApiHits",
+    value:
+    /**
+     * Updates hit.attributes to contain an id related to the referenced visualization
+     * (visId) and returns the updated attributes object.
+     * @param hit
+     * @returns {hit.attributes} The modified hit.attributes object, with an id and url field.
+     */
+    function mapSavedObjectApiHits(hit) {
+      // For now we are assuming only one vis reference per saved object.
+      // If we change to multiple, we will need to dynamically handle that
+      var visReference = hit.references[0];
+      return this.mapHitSource(_objectSpread(_objectSpread({}, hit.attributes), {}, {
+        visReference: visReference
+      }), hit.id);
     }
-  }
-}
+
+    /**
+     * Retrieve a saved object by id or create new one.
+     * Returns a promise that completes when the object finishes
+     * initializing. Throws exception when the setting is set to false.
+     * @param opts
+     * @returns {Promise<SavedObject>}
+     */
+  }, {
+    key: "get",
+    value: function get(opts) {
+      this.isAugmentationEnabled();
+      return _get(_getPrototypeOf(SavedObjectLoaderAugmentVis.prototype), "get", this).call(this, opts);
+    }
+
+    /**
+     * TODO: Rather than use a hardcoded limit, implement pagination. See
+     * https://github.com/elastic/kibana/issues/8044 for reference.
+     *
+     * @param search
+     * @param size
+     * @param fields
+     * @param hasReference Optional field to specify a reference
+     * @param searchFields Optional field to specify the search fields in the query
+     * @returns {Promise}
+     */
+  }, {
+    key: "findAll",
+    value: function findAll() {
+      var search = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : '';
+      var size = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 100;
+      var fields = arguments.length > 2 ? arguments[2] : undefined;
+      var hasReference = arguments.length > 3 ? arguments[3] : undefined;
+      var searchFields = arguments.length > 4 ? arguments[4] : undefined;
+      this.isAugmentationEnabled();
+      return _get(_getPrototypeOf(SavedObjectLoaderAugmentVis.prototype), "findAll", this).call(this, search, size, fields, hasReference, searchFields);
+    }
+  }, {
+    key: "find",
+    value: function find() {
+      var search = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : '';
+      var size = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 100;
+      this.isAugmentationEnabled();
+      return _get(_getPrototypeOf(SavedObjectLoaderAugmentVis.prototype), "find", this).call(this, search, size);
+    }
+  }, {
+    key: "isAugmentationEnabled",
+    value: function isAugmentationEnabled() {
+      var isAugmentationEnabled = this.config.get(_common__WEBPACK_IMPORTED_MODULE_5__["PLUGIN_AUGMENTATION_ENABLE_SETTING"], true);
+      if (!isAugmentationEnabled) {
+        throw new Error('Visualization augmentation is disabled, please enable visualization:enablePluginAugmentation.');
+      }
+    }
+  }]);
+  return SavedObjectLoaderAugmentVis;
+}(_saved_objects_public__WEBPACK_IMPORTED_MODULE_1__["SavedObjectLoader"]);
 function createSavedAugmentVisLoader(services) {
-  const {
-    savedObjectsClient
-  } = services;
-  const SavedAugmentVis = Object(_saved_augment_vis__WEBPACK_IMPORTED_MODULE_2__["createSavedAugmentVisClass"])(services);
+  var savedObjectsClient = services.savedObjectsClient;
+  var SavedAugmentVis = Object(_saved_augment_vis__WEBPACK_IMPORTED_MODULE_2__["createSavedAugmentVisClass"])(services);
   return new SavedObjectLoaderAugmentVis(SavedAugmentVis, savedObjectsClient);
 }
 
@@ -1506,6 +1684,18 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "VIS_REFERENCE_NAME", function() { return VIS_REFERENCE_NAME; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "extractReferences", function() { return extractReferences; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "injectReferences", function() { return injectReferences; });
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -1526,20 +1716,18 @@ __webpack_require__.r(__webpack_exports__);
  * in the future if we decide to persist multiple visualizations per
  * AugmentVisSavedObject.
  */
-const VIS_REFERENCE_NAME = 'visualization_0';
+var VIS_REFERENCE_NAME = 'visualization_0';
 
 /**
  * Used during creation. Converting from AugmentVisSavedObject to the actual indexed saved object
  * with references.
  */
-function extractReferences({
-  attributes,
-  references = []
-}) {
-  const updatedAttributes = {
-    ...attributes
-  };
-  const updatedReferences = [...references];
+function extractReferences(_ref) {
+  var attributes = _ref.attributes,
+    _ref$references = _ref.references,
+    references = _ref$references === void 0 ? [] : _ref$references;
+  var updatedAttributes = _objectSpread({}, attributes);
+  var updatedReferences = _toConsumableArray(references);
 
   // Extract saved object
   if (updatedAttributes.visId) {
@@ -1563,9 +1751,11 @@ function extractReferences({
  */
 function injectReferences(savedObject, references) {
   if (savedObject.visName) {
-    const visReference = references.find(reference => reference.name === savedObject.visName);
+    var visReference = references.find(function (reference) {
+      return reference.name === savedObject.visName;
+    });
     if (!visReference) {
-      throw new Error(`Could not find visualization reference "${savedObject.visName}"`);
+      throw new Error("Could not find visualization reference \"".concat(savedObject.visName, "\""));
     }
     savedObject.visId = visReference.id;
     delete savedObject.visName;
@@ -1601,6 +1791,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(lodash__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _common_constants__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../../../common/constants */ "./common/constants.ts");
 /* harmony import */ var _services__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../services */ "./public/services.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -1613,30 +1807,68 @@ __webpack_require__.r(__webpack_exports__);
  * Create an augment vis saved object given an object that
  * implements the ISavedAugmentVis interface
  */
-const createAugmentVisSavedObject = async (AugmentVis, savedObjLoader, uiSettings) => {
-  // Using optional services provided, or the built-in services from this plugin
-  const loader = savedObjLoader !== undefined ? savedObjLoader : Object(_services__WEBPACK_IMPORTED_MODULE_2__["getSavedAugmentVisLoader"])();
-  const config = uiSettings !== undefined ? uiSettings : Object(_services__WEBPACK_IMPORTED_MODULE_2__["getUISettings"])();
-  const isAugmentationEnabled = config.get(_common_constants__WEBPACK_IMPORTED_MODULE_1__["PLUGIN_AUGMENTATION_ENABLE_SETTING"]);
-  if (!isAugmentationEnabled) {
-    throw new Error('Visualization augmentation is disabled, please enable visualization:enablePluginAugmentation.');
-  }
-  const maxAssociatedCount = config.get(_common_constants__WEBPACK_IMPORTED_MODULE_1__["PLUGIN_AUGMENTATION_MAX_OBJECTS_SETTING"]);
-  await loader.findAll('', 100, [], {
-    type: 'visualization',
-    id: AugmentVis.visId
-  }).then(async resp => {
-    if (resp !== undefined) {
-      const savedObjectsForThisVisualization = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(resp, 'hits', []);
-      if (maxAssociatedCount <= savedObjectsForThisVisualization.length) {
-        throw new Error(`Cannot associate the plugin resource to the visualization due to the limit of the max
-          amount of associated plugin resources (${maxAssociatedCount}) with
-          ${savedObjectsForThisVisualization.length} associated to the visualization`);
+var createAugmentVisSavedObject = /*#__PURE__*/function () {
+  var _ref = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2(AugmentVis, savedObjLoader, uiSettings) {
+    var loader, config, isAugmentationEnabled, maxAssociatedCount;
+    return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+      while (1) switch (_context2.prev = _context2.next) {
+        case 0:
+          // Using optional services provided, or the built-in services from this plugin
+          loader = savedObjLoader !== undefined ? savedObjLoader : Object(_services__WEBPACK_IMPORTED_MODULE_2__["getSavedAugmentVisLoader"])();
+          config = uiSettings !== undefined ? uiSettings : Object(_services__WEBPACK_IMPORTED_MODULE_2__["getUISettings"])();
+          isAugmentationEnabled = config.get(_common_constants__WEBPACK_IMPORTED_MODULE_1__["PLUGIN_AUGMENTATION_ENABLE_SETTING"]);
+          if (isAugmentationEnabled) {
+            _context2.next = 5;
+            break;
+          }
+          throw new Error('Visualization augmentation is disabled, please enable visualization:enablePluginAugmentation.');
+        case 5:
+          maxAssociatedCount = config.get(_common_constants__WEBPACK_IMPORTED_MODULE_1__["PLUGIN_AUGMENTATION_MAX_OBJECTS_SETTING"]);
+          _context2.next = 8;
+          return loader.findAll('', 100, [], {
+            type: 'visualization',
+            id: AugmentVis.visId
+          }).then( /*#__PURE__*/function () {
+            var _ref2 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(resp) {
+              var savedObjectsForThisVisualization;
+              return _regeneratorRuntime().wrap(function _callee$(_context) {
+                while (1) switch (_context.prev = _context.next) {
+                  case 0:
+                    if (!(resp !== undefined)) {
+                      _context.next = 4;
+                      break;
+                    }
+                    savedObjectsForThisVisualization = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(resp, 'hits', []);
+                    if (!(maxAssociatedCount <= savedObjectsForThisVisualization.length)) {
+                      _context.next = 4;
+                      break;
+                    }
+                    throw new Error("Cannot associate the plugin resource to the visualization due to the limit of the max\n          amount of associated plugin resources (".concat(maxAssociatedCount, ") with\n          ").concat(savedObjectsForThisVisualization.length, " associated to the visualization"));
+                  case 4:
+                  case "end":
+                    return _context.stop();
+                }
+              }, _callee);
+            }));
+            return function (_x4) {
+              return _ref2.apply(this, arguments);
+            };
+          }());
+        case 8:
+          _context2.next = 10;
+          return loader.get(AugmentVis);
+        case 10:
+          return _context2.abrupt("return", _context2.sent);
+        case 11:
+        case "end":
+          return _context2.stop();
       }
-    }
-  });
-  return await loader.get(AugmentVis);
-};
+    }, _callee2);
+  }));
+  return function createAugmentVisSavedObject(_x, _x2, _x3) {
+    return _ref.apply(this, arguments);
+  };
+}();
 
 /***/ }),
 
@@ -1688,41 +1920,44 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const title = 'test-title';
-const version = 1;
-const generateAugmentVisSavedObject = (idArg, exprFnArg, visIdArg, originPluginArg, pluginResourceArg) => {
+var title = 'test-title';
+var version = 1;
+var generateAugmentVisSavedObject = function generateAugmentVisSavedObject(idArg, exprFnArg, visIdArg, originPluginArg, pluginResourceArg) {
   return {
     id: idArg,
-    title,
+    title: title,
     originPlugin: originPluginArg,
     pluginResource: pluginResourceArg,
     visLayerExpressionFn: exprFnArg,
     VIS_REFERENCE_NAME: _saved_augment_vis_references__WEBPACK_IMPORTED_MODULE_1__["VIS_REFERENCE_NAME"],
     visId: visIdArg,
-    version
+    version: version
   };
 };
-const getMockAugmentVisSavedObjectClient = (augmentVisSavedObjs, keepReferences = true) => {
-  const savedObjs = augmentVisSavedObjs = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["cloneDeep"])(augmentVisSavedObjs);
-  const client = {
-    find: jest.fn(() => Promise.resolve({
-      total: savedObjs.length,
-      savedObjects: savedObjs.map(savedObj => {
-        const objVisId = savedObj.visId;
-        const objId = savedObj.id;
-        delete savedObj.visId;
-        delete savedObj.id;
-        return {
-          id: objId,
-          attributes: savedObj,
-          references: keepReferences ? [{
-            name: savedObj.visName,
-            type: 'visualization',
-            id: objVisId
-          }] : []
-        };
-      })
-    }))
+var getMockAugmentVisSavedObjectClient = function getMockAugmentVisSavedObjectClient(augmentVisSavedObjs) {
+  var keepReferences = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : true;
+  var savedObjs = augmentVisSavedObjs = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["cloneDeep"])(augmentVisSavedObjs);
+  var client = {
+    find: jest.fn(function () {
+      return Promise.resolve({
+        total: savedObjs.length,
+        savedObjects: savedObjs.map(function (savedObj) {
+          var objVisId = savedObj.visId;
+          var objId = savedObj.id;
+          delete savedObj.visId;
+          delete savedObj.id;
+          return {
+            id: objId,
+            attributes: savedObj,
+            references: keepReferences ? [{
+              name: savedObj.visName,
+              type: 'visualization',
+              id: objVisId
+            }] : []
+          };
+        })
+      });
+    })
   };
   return client;
 };
@@ -1754,30 +1989,64 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "setCore", function() { return setCore; });
 /* harmony import */ var _opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../opensearch_dashboards_utils/public */ "plugin/opensearchDashboardsUtils/public");
 /* harmony import */ var _opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__);
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
  */
 
 
-const [getSavedAugmentVisLoader, setSavedAugmentVisLoader] = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('savedAugmentVisLoader');
-const [getUISettings, setUISettings] = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('UISettings');
-const [getUiActions, setUiActions] = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('UIActions');
-const [getEmbeddable, setEmbeddable] = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('embeddable');
-const [getQueryService, setQueryService] = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('Query');
-const [getVisualizations, setVisualizations] = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('visualizations');
-const [getCore, setCore] = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('Core');
+var _createGetterSetter = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('savedAugmentVisLoader'),
+  _createGetterSetter2 = _slicedToArray(_createGetterSetter, 2),
+  getSavedAugmentVisLoader = _createGetterSetter2[0],
+  setSavedAugmentVisLoader = _createGetterSetter2[1];
+
+var _createGetterSetter3 = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('UISettings'),
+  _createGetterSetter4 = _slicedToArray(_createGetterSetter3, 2),
+  getUISettings = _createGetterSetter4[0],
+  setUISettings = _createGetterSetter4[1];
+
+var _createGetterSetter5 = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('UIActions'),
+  _createGetterSetter6 = _slicedToArray(_createGetterSetter5, 2),
+  getUiActions = _createGetterSetter6[0],
+  setUiActions = _createGetterSetter6[1];
+
+var _createGetterSetter7 = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('embeddable'),
+  _createGetterSetter8 = _slicedToArray(_createGetterSetter7, 2),
+  getEmbeddable = _createGetterSetter8[0],
+  setEmbeddable = _createGetterSetter8[1];
+
+var _createGetterSetter9 = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('Query'),
+  _createGetterSetter10 = _slicedToArray(_createGetterSetter9, 2),
+  getQueryService = _createGetterSetter10[0],
+  setQueryService = _createGetterSetter10[1];
+
+var _createGetterSetter11 = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('visualizations'),
+  _createGetterSetter12 = _slicedToArray(_createGetterSetter11, 2),
+  getVisualizations = _createGetterSetter12[0],
+  setVisualizations = _createGetterSetter12[1];
+
+var _createGetterSetter13 = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('Core'),
+  _createGetterSetter14 = _slicedToArray(_createGetterSetter13, 2),
+  getCore = _createGetterSetter14[0],
+  setCore = _createGetterSetter14[1];
 
 // This is primarily used for mocking this module and each of its fns in tests.
 // eslint-disable-next-line import/no-default-export
+
 /* harmony default export */ __webpack_exports__["default"] = ({
-  getSavedAugmentVisLoader,
-  getUISettings,
-  getUiActions,
-  getEmbeddable,
-  getQueryService,
-  getVisualizations,
-  getCore
+  getSavedAugmentVisLoader: getSavedAugmentVisLoader,
+  getUISettings: getUISettings,
+  getUiActions: getUiActions,
+  getEmbeddable: getEmbeddable,
+  getQueryService: getQueryService,
+  getVisualizations: getVisualizations,
+  getCore: getCore
 });
 
 /***/ }),
@@ -1821,6 +2090,18 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "TEST_RESULT_SPEC_MULTIPLE_VIS_LAYERS", function() { return TEST_RESULT_SPEC_MULTIPLE_VIS_LAYERS; });
 /* harmony import */ var _vega_constants__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./vega/constants */ "./public/vega/constants.ts");
 /* harmony import */ var ___WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./ */ "./public/index.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -1828,431 +2109,110 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const TEST_X_AXIS_ID = 'test-x-axis-id';
-const TEST_X_AXIS_ID_DIRTY = 'test.x.axis.id';
-const TEST_VALUE_AXIS_ID = 'test-value-axis-id';
-const TEST_VALUE_AXIS_ID_DIRTY = 'test.value.axis.id';
-const TEST_X_AXIS_TITLE = 'time';
-const TEST_VALUE_AXIS_TITLE = 'avg value';
-const TEST_PLUGIN = 'test-plugin';
-const TEST_PLUGIN_EVENT_TYPE = 'test-plugin-event-type';
-const TEST_PLUGIN_EVENT_TYPE_2 = 'test-plugin-event-type-2';
-const TEST_PLUGIN_RESOURCE_TYPE = 'test-resource-type';
-const TEST_PLUGIN_RESOURCE_ID = 'test-resource-id';
-const TEST_PLUGIN_RESOURCE_ID_2 = 'test-resource-id-2';
-const TEST_PLUGIN_RESOURCE_NAME = 'test-resource-name';
-const TEST_PLUGIN_RESOURCE_NAME_2 = 'test-resource-name-2';
-const TEST_PLUGIN_RESOURCE_PATH = `${TEST_PLUGIN}/${TEST_PLUGIN_RESOURCE_TYPE}/${TEST_PLUGIN_RESOURCE_ID}`;
-const TEST_PLUGIN_RESOURCE_PATH_2 = `${TEST_PLUGIN}/${TEST_PLUGIN_RESOURCE_TYPE}/${TEST_PLUGIN_RESOURCE_ID_2}`;
-const TEST_VALUES_SINGLE_ROW_NO_VIS_LAYERS = [{
-  [TEST_X_AXIS_ID]: 0,
-  [TEST_VALUE_AXIS_ID]: 5
-}];
-const TEST_VALUES_SINGLE_ROW_SINGLE_VIS_LAYER = [{
-  [TEST_X_AXIS_ID]: 0,
-  [TEST_VALUE_AXIS_ID]: 5,
-  [TEST_PLUGIN_EVENT_TYPE]: 3
-}];
-const TEST_VALUES_ONLY_VIS_LAYERS = [{
-  [TEST_X_AXIS_ID]: 0,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 5,
-  [TEST_PLUGIN_EVENT_TYPE]: 2
-}, {
-  [TEST_X_AXIS_ID]: 10,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 15,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 20,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 25,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 30,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 35,
-  [TEST_PLUGIN_EVENT_TYPE]: 1
-}, {
-  [TEST_X_AXIS_ID]: 40,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 45,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 50,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}];
-const TEST_VALUES_NO_VIS_LAYERS = [{
-  [TEST_X_AXIS_ID]: 0,
-  [TEST_VALUE_AXIS_ID]: 5
-}, {
-  [TEST_X_AXIS_ID]: 5,
-  [TEST_VALUE_AXIS_ID]: 10
-}, {
-  [TEST_X_AXIS_ID]: 10,
-  [TEST_VALUE_AXIS_ID]: 6
-}, {
-  [TEST_X_AXIS_ID]: 15,
-  [TEST_VALUE_AXIS_ID]: 4
-}, {
-  [TEST_X_AXIS_ID]: 20,
-  [TEST_VALUE_AXIS_ID]: 5
-}, {
-  [TEST_X_AXIS_ID]: 25
-}, {
-  [TEST_X_AXIS_ID]: 30
-}, {
-  [TEST_X_AXIS_ID]: 35
-}, {
-  [TEST_X_AXIS_ID]: 40
-}, {
-  [TEST_X_AXIS_ID]: 45,
-  [TEST_VALUE_AXIS_ID]: 3
-}, {
-  [TEST_X_AXIS_ID]: 50,
-  [TEST_VALUE_AXIS_ID]: 5
-}];
-const TEST_VALUES_SINGLE_VIS_LAYER_EMPTY = [{
-  [TEST_X_AXIS_ID]: 0,
-  [TEST_VALUE_AXIS_ID]: 5,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 5,
-  [TEST_VALUE_AXIS_ID]: 10,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 10,
-  [TEST_VALUE_AXIS_ID]: 6,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 15,
-  [TEST_VALUE_AXIS_ID]: 4,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 20,
-  [TEST_VALUE_AXIS_ID]: 5,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 25,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 30,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 35,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 40,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 45,
-  [TEST_VALUE_AXIS_ID]: 3,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 50,
-  [TEST_VALUE_AXIS_ID]: 5,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}];
-const TEST_VALUES_NO_VIS_LAYERS_DIRTY = [{
-  [TEST_X_AXIS_ID_DIRTY]: 0,
-  [TEST_VALUE_AXIS_ID_DIRTY]: 5
-}, {
-  [TEST_X_AXIS_ID_DIRTY]: 5,
-  [TEST_VALUE_AXIS_ID_DIRTY]: 10
-}, {
-  [TEST_X_AXIS_ID_DIRTY]: 10,
-  [TEST_VALUE_AXIS_ID_DIRTY]: 6
-}, {
-  [TEST_X_AXIS_ID_DIRTY]: 15,
-  [TEST_VALUE_AXIS_ID_DIRTY]: 4
-}, {
-  [TEST_X_AXIS_ID_DIRTY]: 20,
-  [TEST_VALUE_AXIS_ID_DIRTY]: 5
-}, {
-  [TEST_X_AXIS_ID_DIRTY]: 25
-}, {
-  [TEST_X_AXIS_ID_DIRTY]: 30
-}, {
-  [TEST_X_AXIS_ID_DIRTY]: 35
-}, {
-  [TEST_X_AXIS_ID_DIRTY]: 40
-}, {
-  [TEST_X_AXIS_ID_DIRTY]: 45,
-  [TEST_VALUE_AXIS_ID_DIRTY]: 3
-}, {
-  [TEST_X_AXIS_ID_DIRTY]: 50,
-  [TEST_VALUE_AXIS_ID_DIRTY]: 5
-}];
-const TEST_VALUES_SINGLE_VIS_LAYER = [{
-  [TEST_X_AXIS_ID]: 0,
-  [TEST_VALUE_AXIS_ID]: 5,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 5,
-  [TEST_VALUE_AXIS_ID]: 10,
-  [TEST_PLUGIN_EVENT_TYPE]: 2
-}, {
-  [TEST_X_AXIS_ID]: 10,
-  [TEST_VALUE_AXIS_ID]: 6,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 15,
-  [TEST_VALUE_AXIS_ID]: 4,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 20,
-  [TEST_VALUE_AXIS_ID]: 5,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 25,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 30,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 35,
-  [TEST_PLUGIN_EVENT_TYPE]: 1
-}, {
-  [TEST_X_AXIS_ID]: 40,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 45,
-  [TEST_VALUE_AXIS_ID]: 3,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 50,
-  [TEST_VALUE_AXIS_ID]: 5,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}];
-const TEST_VALUES_SINGLE_VIS_LAYER_ON_BOUNDS = [{
-  [TEST_X_AXIS_ID]: 0,
-  [TEST_VALUE_AXIS_ID]: 5,
-  [TEST_PLUGIN_EVENT_TYPE]: 2
-}, {
-  [TEST_X_AXIS_ID]: 5,
-  [TEST_VALUE_AXIS_ID]: 10,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 10,
-  [TEST_VALUE_AXIS_ID]: 6,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 15,
-  [TEST_VALUE_AXIS_ID]: 4,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 20,
-  [TEST_VALUE_AXIS_ID]: 5,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 25,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 30,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 35,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 40,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 45,
-  [TEST_VALUE_AXIS_ID]: 3,
-  [TEST_PLUGIN_EVENT_TYPE]: 0
-}, {
-  [TEST_X_AXIS_ID]: 50,
-  [TEST_VALUE_AXIS_ID]: 5,
-  [TEST_PLUGIN_EVENT_TYPE]: 1
-}];
-const TEST_VALUES_MULTIPLE_VIS_LAYERS = [{
-  [TEST_X_AXIS_ID]: 0,
-  [TEST_VALUE_AXIS_ID]: 5,
-  [TEST_PLUGIN_EVENT_TYPE]: 0,
-  [TEST_PLUGIN_EVENT_TYPE_2]: 0
-}, {
-  [TEST_X_AXIS_ID]: 5,
-  [TEST_VALUE_AXIS_ID]: 10,
-  [TEST_PLUGIN_EVENT_TYPE]: 2,
-  [TEST_PLUGIN_EVENT_TYPE_2]: 1
-}, {
-  [TEST_X_AXIS_ID]: 10,
-  [TEST_VALUE_AXIS_ID]: 6,
-  [TEST_PLUGIN_EVENT_TYPE]: 0,
-  [TEST_PLUGIN_EVENT_TYPE_2]: 0
-}, {
-  [TEST_X_AXIS_ID]: 15,
-  [TEST_VALUE_AXIS_ID]: 4,
-  [TEST_PLUGIN_EVENT_TYPE]: 0,
-  [TEST_PLUGIN_EVENT_TYPE_2]: 1
-}, {
-  [TEST_X_AXIS_ID]: 20,
-  [TEST_VALUE_AXIS_ID]: 5,
-  [TEST_PLUGIN_EVENT_TYPE]: 0,
-  [TEST_PLUGIN_EVENT_TYPE_2]: 0
-}, {
-  [TEST_X_AXIS_ID]: 25,
-  [TEST_PLUGIN_EVENT_TYPE]: 0,
-  [TEST_PLUGIN_EVENT_TYPE_2]: 0
-}, {
-  [TEST_X_AXIS_ID]: 30,
-  [TEST_PLUGIN_EVENT_TYPE]: 0,
-  [TEST_PLUGIN_EVENT_TYPE_2]: 0
-}, {
-  [TEST_X_AXIS_ID]: 35,
-  [TEST_PLUGIN_EVENT_TYPE]: 1,
-  [TEST_PLUGIN_EVENT_TYPE_2]: 0
-}, {
-  [TEST_X_AXIS_ID]: 40,
-  [TEST_PLUGIN_EVENT_TYPE]: 0,
-  [TEST_PLUGIN_EVENT_TYPE_2]: 0
-}, {
-  [TEST_X_AXIS_ID]: 45,
-  [TEST_VALUE_AXIS_ID]: 3,
-  [TEST_PLUGIN_EVENT_TYPE]: 0,
-  [TEST_PLUGIN_EVENT_TYPE_2]: 0
-}, {
-  [TEST_X_AXIS_ID]: 50,
-  [TEST_VALUE_AXIS_ID]: 5,
-  [TEST_PLUGIN_EVENT_TYPE]: 0,
-  [TEST_PLUGIN_EVENT_TYPE_2]: 2
-}];
-const TEST_VALUES_MULTIPLE_VIS_LAYERS_ONE_EMPTY = [{
-  [TEST_X_AXIS_ID]: 0,
-  [TEST_VALUE_AXIS_ID]: 5,
-  [TEST_PLUGIN_EVENT_TYPE]: 0,
-  [TEST_PLUGIN_EVENT_TYPE_2]: 0
-}, {
-  [TEST_X_AXIS_ID]: 5,
-  [TEST_VALUE_AXIS_ID]: 10,
-  [TEST_PLUGIN_EVENT_TYPE]: 2,
-  [TEST_PLUGIN_EVENT_TYPE_2]: 0
-}, {
-  [TEST_X_AXIS_ID]: 10,
-  [TEST_VALUE_AXIS_ID]: 6,
-  [TEST_PLUGIN_EVENT_TYPE]: 0,
-  [TEST_PLUGIN_EVENT_TYPE_2]: 0
-}, {
-  [TEST_X_AXIS_ID]: 15,
-  [TEST_VALUE_AXIS_ID]: 4,
-  [TEST_PLUGIN_EVENT_TYPE]: 0,
-  [TEST_PLUGIN_EVENT_TYPE_2]: 0
-}, {
-  [TEST_X_AXIS_ID]: 20,
-  [TEST_VALUE_AXIS_ID]: 5,
-  [TEST_PLUGIN_EVENT_TYPE]: 0,
-  [TEST_PLUGIN_EVENT_TYPE_2]: 0
-}, {
-  [TEST_X_AXIS_ID]: 25,
-  [TEST_PLUGIN_EVENT_TYPE]: 0,
-  [TEST_PLUGIN_EVENT_TYPE_2]: 0
-}, {
-  [TEST_X_AXIS_ID]: 30,
-  [TEST_PLUGIN_EVENT_TYPE]: 0,
-  [TEST_PLUGIN_EVENT_TYPE_2]: 0
-}, {
-  [TEST_X_AXIS_ID]: 35,
-  [TEST_PLUGIN_EVENT_TYPE]: 1,
-  [TEST_PLUGIN_EVENT_TYPE_2]: 0
-}, {
-  [TEST_X_AXIS_ID]: 40,
-  [TEST_PLUGIN_EVENT_TYPE]: 0,
-  [TEST_PLUGIN_EVENT_TYPE_2]: 0
-}, {
-  [TEST_X_AXIS_ID]: 45,
-  [TEST_VALUE_AXIS_ID]: 3,
-  [TEST_PLUGIN_EVENT_TYPE]: 0,
-  [TEST_PLUGIN_EVENT_TYPE_2]: 0
-}, {
-  [TEST_X_AXIS_ID]: 50,
-  [TEST_VALUE_AXIS_ID]: 5,
-  [TEST_PLUGIN_EVENT_TYPE]: 0,
-  [TEST_PLUGIN_EVENT_TYPE_2]: 0
-}];
-const TEST_COLUMNS_NO_VIS_LAYERS = [{
+var TEST_X_AXIS_ID = 'test-x-axis-id';
+var TEST_X_AXIS_ID_DIRTY = 'test.x.axis.id';
+var TEST_VALUE_AXIS_ID = 'test-value-axis-id';
+var TEST_VALUE_AXIS_ID_DIRTY = 'test.value.axis.id';
+var TEST_X_AXIS_TITLE = 'time';
+var TEST_VALUE_AXIS_TITLE = 'avg value';
+var TEST_PLUGIN = 'test-plugin';
+var TEST_PLUGIN_EVENT_TYPE = 'test-plugin-event-type';
+var TEST_PLUGIN_EVENT_TYPE_2 = 'test-plugin-event-type-2';
+var TEST_PLUGIN_RESOURCE_TYPE = 'test-resource-type';
+var TEST_PLUGIN_RESOURCE_ID = 'test-resource-id';
+var TEST_PLUGIN_RESOURCE_ID_2 = 'test-resource-id-2';
+var TEST_PLUGIN_RESOURCE_NAME = 'test-resource-name';
+var TEST_PLUGIN_RESOURCE_NAME_2 = 'test-resource-name-2';
+var TEST_PLUGIN_RESOURCE_PATH = "".concat(TEST_PLUGIN, "/").concat(TEST_PLUGIN_RESOURCE_TYPE, "/").concat(TEST_PLUGIN_RESOURCE_ID);
+var TEST_PLUGIN_RESOURCE_PATH_2 = "".concat(TEST_PLUGIN, "/").concat(TEST_PLUGIN_RESOURCE_TYPE, "/").concat(TEST_PLUGIN_RESOURCE_ID_2);
+var TEST_VALUES_SINGLE_ROW_NO_VIS_LAYERS = [_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 0), TEST_VALUE_AXIS_ID, 5)];
+var TEST_VALUES_SINGLE_ROW_SINGLE_VIS_LAYER = [_defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 0), TEST_VALUE_AXIS_ID, 5), TEST_PLUGIN_EVENT_TYPE, 3)];
+var TEST_VALUES_ONLY_VIS_LAYERS = [_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 0), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 5), TEST_PLUGIN_EVENT_TYPE, 2), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 10), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 15), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 20), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 25), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 30), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 35), TEST_PLUGIN_EVENT_TYPE, 1), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 40), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 45), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 50), TEST_PLUGIN_EVENT_TYPE, 0)];
+var TEST_VALUES_NO_VIS_LAYERS = [_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 0), TEST_VALUE_AXIS_ID, 5), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 5), TEST_VALUE_AXIS_ID, 10), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 10), TEST_VALUE_AXIS_ID, 6), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 15), TEST_VALUE_AXIS_ID, 4), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 20), TEST_VALUE_AXIS_ID, 5), _defineProperty({}, TEST_X_AXIS_ID, 25), _defineProperty({}, TEST_X_AXIS_ID, 30), _defineProperty({}, TEST_X_AXIS_ID, 35), _defineProperty({}, TEST_X_AXIS_ID, 40), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 45), TEST_VALUE_AXIS_ID, 3), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 50), TEST_VALUE_AXIS_ID, 5)];
+var TEST_VALUES_SINGLE_VIS_LAYER_EMPTY = [_defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 0), TEST_VALUE_AXIS_ID, 5), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 5), TEST_VALUE_AXIS_ID, 10), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 10), TEST_VALUE_AXIS_ID, 6), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 15), TEST_VALUE_AXIS_ID, 4), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 20), TEST_VALUE_AXIS_ID, 5), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 25), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 30), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 35), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 40), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 45), TEST_VALUE_AXIS_ID, 3), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 50), TEST_VALUE_AXIS_ID, 5), TEST_PLUGIN_EVENT_TYPE, 0)];
+var TEST_VALUES_NO_VIS_LAYERS_DIRTY = [_defineProperty(_defineProperty({}, TEST_X_AXIS_ID_DIRTY, 0), TEST_VALUE_AXIS_ID_DIRTY, 5), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID_DIRTY, 5), TEST_VALUE_AXIS_ID_DIRTY, 10), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID_DIRTY, 10), TEST_VALUE_AXIS_ID_DIRTY, 6), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID_DIRTY, 15), TEST_VALUE_AXIS_ID_DIRTY, 4), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID_DIRTY, 20), TEST_VALUE_AXIS_ID_DIRTY, 5), _defineProperty({}, TEST_X_AXIS_ID_DIRTY, 25), _defineProperty({}, TEST_X_AXIS_ID_DIRTY, 30), _defineProperty({}, TEST_X_AXIS_ID_DIRTY, 35), _defineProperty({}, TEST_X_AXIS_ID_DIRTY, 40), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID_DIRTY, 45), TEST_VALUE_AXIS_ID_DIRTY, 3), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID_DIRTY, 50), TEST_VALUE_AXIS_ID_DIRTY, 5)];
+var TEST_VALUES_SINGLE_VIS_LAYER = [_defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 0), TEST_VALUE_AXIS_ID, 5), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 5), TEST_VALUE_AXIS_ID, 10), TEST_PLUGIN_EVENT_TYPE, 2), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 10), TEST_VALUE_AXIS_ID, 6), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 15), TEST_VALUE_AXIS_ID, 4), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 20), TEST_VALUE_AXIS_ID, 5), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 25), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 30), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 35), TEST_PLUGIN_EVENT_TYPE, 1), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 40), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 45), TEST_VALUE_AXIS_ID, 3), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 50), TEST_VALUE_AXIS_ID, 5), TEST_PLUGIN_EVENT_TYPE, 0)];
+var TEST_VALUES_SINGLE_VIS_LAYER_ON_BOUNDS = [_defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 0), TEST_VALUE_AXIS_ID, 5), TEST_PLUGIN_EVENT_TYPE, 2), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 5), TEST_VALUE_AXIS_ID, 10), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 10), TEST_VALUE_AXIS_ID, 6), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 15), TEST_VALUE_AXIS_ID, 4), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 20), TEST_VALUE_AXIS_ID, 5), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 25), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 30), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 35), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 40), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 45), TEST_VALUE_AXIS_ID, 3), TEST_PLUGIN_EVENT_TYPE, 0), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 50), TEST_VALUE_AXIS_ID, 5), TEST_PLUGIN_EVENT_TYPE, 1)];
+var TEST_VALUES_MULTIPLE_VIS_LAYERS = [_defineProperty(_defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 0), TEST_VALUE_AXIS_ID, 5), TEST_PLUGIN_EVENT_TYPE, 0), TEST_PLUGIN_EVENT_TYPE_2, 0), _defineProperty(_defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 5), TEST_VALUE_AXIS_ID, 10), TEST_PLUGIN_EVENT_TYPE, 2), TEST_PLUGIN_EVENT_TYPE_2, 1), _defineProperty(_defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 10), TEST_VALUE_AXIS_ID, 6), TEST_PLUGIN_EVENT_TYPE, 0), TEST_PLUGIN_EVENT_TYPE_2, 0), _defineProperty(_defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 15), TEST_VALUE_AXIS_ID, 4), TEST_PLUGIN_EVENT_TYPE, 0), TEST_PLUGIN_EVENT_TYPE_2, 1), _defineProperty(_defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 20), TEST_VALUE_AXIS_ID, 5), TEST_PLUGIN_EVENT_TYPE, 0), TEST_PLUGIN_EVENT_TYPE_2, 0), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 25), TEST_PLUGIN_EVENT_TYPE, 0), TEST_PLUGIN_EVENT_TYPE_2, 0), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 30), TEST_PLUGIN_EVENT_TYPE, 0), TEST_PLUGIN_EVENT_TYPE_2, 0), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 35), TEST_PLUGIN_EVENT_TYPE, 1), TEST_PLUGIN_EVENT_TYPE_2, 0), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 40), TEST_PLUGIN_EVENT_TYPE, 0), TEST_PLUGIN_EVENT_TYPE_2, 0), _defineProperty(_defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 45), TEST_VALUE_AXIS_ID, 3), TEST_PLUGIN_EVENT_TYPE, 0), TEST_PLUGIN_EVENT_TYPE_2, 0), _defineProperty(_defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 50), TEST_VALUE_AXIS_ID, 5), TEST_PLUGIN_EVENT_TYPE, 0), TEST_PLUGIN_EVENT_TYPE_2, 2)];
+var TEST_VALUES_MULTIPLE_VIS_LAYERS_ONE_EMPTY = [_defineProperty(_defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 0), TEST_VALUE_AXIS_ID, 5), TEST_PLUGIN_EVENT_TYPE, 0), TEST_PLUGIN_EVENT_TYPE_2, 0), _defineProperty(_defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 5), TEST_VALUE_AXIS_ID, 10), TEST_PLUGIN_EVENT_TYPE, 2), TEST_PLUGIN_EVENT_TYPE_2, 0), _defineProperty(_defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 10), TEST_VALUE_AXIS_ID, 6), TEST_PLUGIN_EVENT_TYPE, 0), TEST_PLUGIN_EVENT_TYPE_2, 0), _defineProperty(_defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 15), TEST_VALUE_AXIS_ID, 4), TEST_PLUGIN_EVENT_TYPE, 0), TEST_PLUGIN_EVENT_TYPE_2, 0), _defineProperty(_defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 20), TEST_VALUE_AXIS_ID, 5), TEST_PLUGIN_EVENT_TYPE, 0), TEST_PLUGIN_EVENT_TYPE_2, 0), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 25), TEST_PLUGIN_EVENT_TYPE, 0), TEST_PLUGIN_EVENT_TYPE_2, 0), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 30), TEST_PLUGIN_EVENT_TYPE, 0), TEST_PLUGIN_EVENT_TYPE_2, 0), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 35), TEST_PLUGIN_EVENT_TYPE, 1), TEST_PLUGIN_EVENT_TYPE_2, 0), _defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 40), TEST_PLUGIN_EVENT_TYPE, 0), TEST_PLUGIN_EVENT_TYPE_2, 0), _defineProperty(_defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 45), TEST_VALUE_AXIS_ID, 3), TEST_PLUGIN_EVENT_TYPE, 0), TEST_PLUGIN_EVENT_TYPE_2, 0), _defineProperty(_defineProperty(_defineProperty(_defineProperty({}, TEST_X_AXIS_ID, 50), TEST_VALUE_AXIS_ID, 5), TEST_PLUGIN_EVENT_TYPE, 0), TEST_PLUGIN_EVENT_TYPE_2, 0)];
+var TEST_COLUMNS_NO_VIS_LAYERS = [{
   id: TEST_X_AXIS_ID,
   name: TEST_X_AXIS_TITLE
 }, {
   id: TEST_VALUE_AXIS_ID,
   name: TEST_VALUE_AXIS_TITLE
 }];
-const TEST_COLUMNS_NO_VIS_LAYERS_DIRTY = [{
+var TEST_COLUMNS_NO_VIS_LAYERS_DIRTY = [{
   id: TEST_X_AXIS_ID_DIRTY,
   name: TEST_X_AXIS_TITLE
 }, {
   id: TEST_VALUE_AXIS_ID_DIRTY,
   name: TEST_VALUE_AXIS_TITLE
 }];
-const TEST_COLUMNS_SINGLE_VIS_LAYER = [...TEST_COLUMNS_NO_VIS_LAYERS, {
+var TEST_COLUMNS_SINGLE_VIS_LAYER = [].concat(TEST_COLUMNS_NO_VIS_LAYERS, [{
   id: TEST_PLUGIN_EVENT_TYPE,
-  name: `${TEST_PLUGIN_EVENT_TYPE} count`,
+  name: "".concat(TEST_PLUGIN_EVENT_TYPE, " count"),
   meta: {
     type: ___WEBPACK_IMPORTED_MODULE_1__["VIS_LAYER_COLUMN_TYPE"]
   }
-}];
-const TEST_COLUMNS_MULTIPLE_VIS_LAYERS = [...TEST_COLUMNS_SINGLE_VIS_LAYER, {
+}]);
+var TEST_COLUMNS_MULTIPLE_VIS_LAYERS = [].concat(_toConsumableArray(TEST_COLUMNS_SINGLE_VIS_LAYER), [{
   id: TEST_PLUGIN_EVENT_TYPE_2,
-  name: `${TEST_PLUGIN_EVENT_TYPE_2} count`,
+  name: "".concat(TEST_PLUGIN_EVENT_TYPE_2, " count"),
   meta: {
     type: ___WEBPACK_IMPORTED_MODULE_1__["VIS_LAYER_COLUMN_TYPE"]
   }
-}];
-const TEST_DATATABLE_SINGLE_ROW_NO_VIS_LAYERS = {
+}]);
+var TEST_DATATABLE_SINGLE_ROW_NO_VIS_LAYERS = {
   type: 'opensearch_dashboards_datatable',
   columns: TEST_COLUMNS_NO_VIS_LAYERS,
   rows: TEST_VALUES_SINGLE_ROW_NO_VIS_LAYERS
 };
-const TEST_DATATABLE_SINGLE_ROW_SINGLE_VIS_LAYER = {
+var TEST_DATATABLE_SINGLE_ROW_SINGLE_VIS_LAYER = {
   type: 'opensearch_dashboards_datatable',
   columns: TEST_COLUMNS_SINGLE_VIS_LAYER,
   rows: TEST_VALUES_SINGLE_ROW_SINGLE_VIS_LAYER
 };
-const TEST_DATATABLE_ONLY_VIS_LAYERS = {
+var TEST_DATATABLE_ONLY_VIS_LAYERS = {
   type: 'opensearch_dashboards_datatable',
   columns: TEST_COLUMNS_SINGLE_VIS_LAYER,
   rows: TEST_VALUES_ONLY_VIS_LAYERS
 };
-const TEST_DATATABLE_NO_VIS_LAYERS = {
+var TEST_DATATABLE_NO_VIS_LAYERS = {
   type: 'opensearch_dashboards_datatable',
   columns: TEST_COLUMNS_NO_VIS_LAYERS,
   rows: TEST_VALUES_NO_VIS_LAYERS
 };
-const TEST_DATATABLE_NO_VIS_LAYERS_DIRTY = {
+var TEST_DATATABLE_NO_VIS_LAYERS_DIRTY = {
   type: 'opensearch_dashboards_datatable',
   columns: TEST_COLUMNS_NO_VIS_LAYERS_DIRTY,
   rows: TEST_VALUES_NO_VIS_LAYERS_DIRTY
 };
-const TEST_DATATABLE_SINGLE_VIS_LAYER_EMPTY = {
-  ...TEST_DATATABLE_NO_VIS_LAYERS,
+var TEST_DATATABLE_SINGLE_VIS_LAYER_EMPTY = _objectSpread(_objectSpread({}, TEST_DATATABLE_NO_VIS_LAYERS), {}, {
   columns: TEST_COLUMNS_SINGLE_VIS_LAYER,
   rows: TEST_VALUES_SINGLE_VIS_LAYER_EMPTY
-};
-const TEST_DATATABLE_SINGLE_VIS_LAYER = {
+});
+var TEST_DATATABLE_SINGLE_VIS_LAYER = {
   type: 'opensearch_dashboards_datatable',
   columns: TEST_COLUMNS_SINGLE_VIS_LAYER,
   rows: TEST_VALUES_SINGLE_VIS_LAYER
 };
-const TEST_DATATABLE_SINGLE_VIS_LAYER_ON_BOUNDS = {
+var TEST_DATATABLE_SINGLE_VIS_LAYER_ON_BOUNDS = {
   type: 'opensearch_dashboards_datatable',
   columns: TEST_COLUMNS_SINGLE_VIS_LAYER,
   rows: TEST_VALUES_SINGLE_VIS_LAYER_ON_BOUNDS
 };
-const TEST_DATATABLE_MULTIPLE_VIS_LAYERS = {
+var TEST_DATATABLE_MULTIPLE_VIS_LAYERS = {
   type: 'opensearch_dashboards_datatable',
   columns: TEST_COLUMNS_MULTIPLE_VIS_LAYERS,
   rows: TEST_VALUES_MULTIPLE_VIS_LAYERS
 };
-const TEST_DATATABLE_MULTIPLE_VIS_LAYERS_ONE_EMPTY = {
+var TEST_DATATABLE_MULTIPLE_VIS_LAYERS_ONE_EMPTY = {
   type: 'opensearch_dashboards_datatable',
   columns: TEST_COLUMNS_MULTIPLE_VIS_LAYERS,
   rows: TEST_VALUES_MULTIPLE_VIS_LAYERS_ONE_EMPTY
 };
-const TEST_BASE_CONFIG = {
+var TEST_BASE_CONFIG = {
   view: {
     stroke: null
   },
@@ -2266,7 +2226,7 @@ const TEST_BASE_CONFIG = {
     hideWarnings: true
   }
 };
-const TEST_BASE_VIS_LAYER = {
+var TEST_BASE_VIS_LAYER = {
   mark: {
     type: 'line',
     interpolate: 'linear',
@@ -2307,7 +2267,7 @@ const TEST_BASE_VIS_LAYER = {
     }
   }
 };
-const TEST_SPEC_NO_VIS_LAYERS = {
+var TEST_SPEC_NO_VIS_LAYERS = {
   $schema: 'https://vega.github.io/schema/vega-lite/v5.json',
   data: {
     values: TEST_VALUES_NO_VIS_LAYERS
@@ -2315,21 +2275,17 @@ const TEST_SPEC_NO_VIS_LAYERS = {
   config: TEST_BASE_CONFIG,
   layer: [TEST_BASE_VIS_LAYER]
 };
-const TEST_SPEC_SINGLE_VIS_LAYER = {
-  ...TEST_SPEC_NO_VIS_LAYERS,
-  data: {
-    ...TEST_SPEC_NO_VIS_LAYERS.data,
+var TEST_SPEC_SINGLE_VIS_LAYER = _objectSpread(_objectSpread({}, TEST_SPEC_NO_VIS_LAYERS), {}, {
+  data: _objectSpread(_objectSpread({}, TEST_SPEC_NO_VIS_LAYERS.data), {}, {
     values: TEST_VALUES_SINGLE_VIS_LAYER
-  }
-};
-const TEST_SPEC_MULTIPLE_VIS_LAYERS = {
-  ...TEST_SPEC_NO_VIS_LAYERS,
-  data: {
-    ...TEST_SPEC_NO_VIS_LAYERS.data,
+  })
+});
+var TEST_SPEC_MULTIPLE_VIS_LAYERS = _objectSpread(_objectSpread({}, TEST_SPEC_NO_VIS_LAYERS), {}, {
+  data: _objectSpread(_objectSpread({}, TEST_SPEC_NO_VIS_LAYERS.data), {}, {
     values: TEST_VALUES_MULTIPLE_VIS_LAYERS
-  }
-};
-const TEST_DIMENSIONS = {
+  })
+});
+var TEST_DIMENSIONS = {
   x: {
     params: {
       interval: 5,
@@ -2341,7 +2297,7 @@ const TEST_DIMENSIONS = {
     label: TEST_X_AXIS_TITLE
   }
 };
-const TEST_DIMENSIONS_SINGLE_ROW = {
+var TEST_DIMENSIONS_SINGLE_ROW = {
   x: {
     params: {
       interval: 5,
@@ -2353,7 +2309,7 @@ const TEST_DIMENSIONS_SINGLE_ROW = {
     label: TEST_X_AXIS_TITLE
   }
 };
-const TEST_DIMENSIONS_INVALID_BOUNDS = {
+var TEST_DIMENSIONS_INVALID_BOUNDS = {
   x: {
     params: {
       interval: 5,
@@ -2365,7 +2321,7 @@ const TEST_DIMENSIONS_INVALID_BOUNDS = {
     label: TEST_X_AXIS_TITLE
   }
 };
-const TEST_VIS_LAYERS_SINGLE = [{
+var TEST_VIS_LAYERS_SINGLE = [{
   originPlugin: TEST_PLUGIN,
   type: ___WEBPACK_IMPORTED_MODULE_1__["VisLayerTypes"].PointInTimeEvents,
   pluginResource: {
@@ -2392,7 +2348,7 @@ const TEST_VIS_LAYERS_SINGLE = [{
     }
   }]
 }];
-const TEST_VIS_LAYERS_SINGLE_INVALID_BOUNDS = [{
+var TEST_VIS_LAYERS_SINGLE_INVALID_BOUNDS = [{
   originPlugin: TEST_PLUGIN,
   type: ___WEBPACK_IMPORTED_MODULE_1__["VisLayerTypes"].PointInTimeEvents,
   pluginResource: {
@@ -2419,7 +2375,7 @@ const TEST_VIS_LAYERS_SINGLE_INVALID_BOUNDS = [{
     }
   }]
 }];
-const TEST_VIS_LAYERS_SINGLE_ON_BOUNDS = [{
+var TEST_VIS_LAYERS_SINGLE_ON_BOUNDS = [{
   originPlugin: TEST_PLUGIN,
   type: ___WEBPACK_IMPORTED_MODULE_1__["VisLayerTypes"].PointInTimeEvents,
   pluginResource: {
@@ -2446,7 +2402,7 @@ const TEST_VIS_LAYERS_SINGLE_ON_BOUNDS = [{
     }
   }]
 }];
-const TEST_VIS_LAYERS_MULTIPLE = [...TEST_VIS_LAYERS_SINGLE, {
+var TEST_VIS_LAYERS_MULTIPLE = [].concat(TEST_VIS_LAYERS_SINGLE, [{
   originPlugin: TEST_PLUGIN,
   type: ___WEBPACK_IMPORTED_MODULE_1__["VisLayerTypes"].PointInTimeEvents,
   pluginResource: {
@@ -2477,8 +2433,8 @@ const TEST_VIS_LAYERS_MULTIPLE = [...TEST_VIS_LAYERS_SINGLE, {
       pluginResourceId: TEST_PLUGIN_RESOURCE_ID_2
     }
   }]
-}];
-const TEST_VIS_LAYERS_MULTIPLE_ONE_EMPTY = [...TEST_VIS_LAYERS_SINGLE, {
+}]);
+var TEST_VIS_LAYERS_MULTIPLE_ONE_EMPTY = [].concat(TEST_VIS_LAYERS_SINGLE, [{
   originPlugin: TEST_PLUGIN,
   type: ___WEBPACK_IMPORTED_MODULE_1__["VisLayerTypes"].PointInTimeEvents,
   pluginResource: {
@@ -2489,15 +2445,15 @@ const TEST_VIS_LAYERS_MULTIPLE_ONE_EMPTY = [...TEST_VIS_LAYERS_SINGLE, {
   },
   pluginEventType: TEST_PLUGIN_EVENT_TYPE_2,
   events: []
-}];
-const TEST_RULE_LAYER_SINGLE_VIS_LAYER = {
+}]);
+var TEST_RULE_LAYER_SINGLE_VIS_LAYER = {
   mark: {
     type: 'rule',
     color: ___WEBPACK_IMPORTED_MODULE_1__["EVENT_COLOR"],
     opacity: 1
   },
   transform: [{
-    filter: `datum['${TEST_PLUGIN_EVENT_TYPE}'] > 0`
+    filter: "datum['".concat(TEST_PLUGIN_EVENT_TYPE, "'] > 0")
   }],
   encoding: {
     x: {
@@ -2514,13 +2470,12 @@ const TEST_RULE_LAYER_SINGLE_VIS_LAYER = {
     }
   }
 };
-const TEST_RULE_LAYER_MULTIPLE_VIS_LAYERS = {
-  ...TEST_RULE_LAYER_SINGLE_VIS_LAYER,
+var TEST_RULE_LAYER_MULTIPLE_VIS_LAYERS = _objectSpread(_objectSpread({}, TEST_RULE_LAYER_SINGLE_VIS_LAYER), {}, {
   transform: [{
-    filter: `datum['${TEST_PLUGIN_EVENT_TYPE}'] > 0 || datum['${TEST_PLUGIN_EVENT_TYPE_2}'] > 0`
+    filter: "datum['".concat(TEST_PLUGIN_EVENT_TYPE, "'] > 0 || datum['").concat(TEST_PLUGIN_EVENT_TYPE_2, "'] > 0")
   }]
-};
-const TEST_EVENTS_LAYER_SINGLE_VIS_LAYER = {
+});
+var TEST_EVENTS_LAYER_SINGLE_VIS_LAYER = {
   height: 25,
   mark: {
     type: 'point',
@@ -2529,13 +2484,13 @@ const TEST_EVENTS_LAYER_SINGLE_VIS_LAYER = {
     fillOpacity: 1,
     stroke: ___WEBPACK_IMPORTED_MODULE_1__["EVENT_COLOR"],
     strokeOpacity: 1,
-    style: [`${_vega_constants__WEBPACK_IMPORTED_MODULE_0__["VisAnnotationType"].POINT_IN_TIME_ANNOTATION}`],
+    style: ["".concat(_vega_constants__WEBPACK_IMPORTED_MODULE_0__["VisAnnotationType"].POINT_IN_TIME_ANNOTATION)],
     tooltip: true
   },
   transform: [{
-    filter: `datum['${TEST_PLUGIN_EVENT_TYPE}'] > 0`
+    filter: "datum['".concat(TEST_PLUGIN_EVENT_TYPE, "'] > 0")
   }, {
-    calculate: `'${_vega_constants__WEBPACK_IMPORTED_MODULE_0__["VisAnnotationType"].POINT_IN_TIME_ANNOTATION}'`,
+    calculate: "'".concat(_vega_constants__WEBPACK_IMPORTED_MODULE_0__["VisAnnotationType"].POINT_IN_TIME_ANNOTATION, "'"),
     as: 'annotationType'
   }],
   params: [{
@@ -2589,73 +2544,64 @@ const TEST_EVENTS_LAYER_SINGLE_VIS_LAYER = {
     }]
   }
 };
-const TEST_EVENTS_LAYER_MULTIPLE_VIS_LAYERS = {
-  ...TEST_EVENTS_LAYER_SINGLE_VIS_LAYER,
+var TEST_EVENTS_LAYER_MULTIPLE_VIS_LAYERS = _objectSpread(_objectSpread({}, TEST_EVENTS_LAYER_SINGLE_VIS_LAYER), {}, {
   transform: [{
-    filter: `datum['${TEST_PLUGIN_EVENT_TYPE}'] > 0 || datum['${TEST_PLUGIN_EVENT_TYPE_2}'] > 0`
+    filter: "datum['".concat(TEST_PLUGIN_EVENT_TYPE, "'] > 0 || datum['").concat(TEST_PLUGIN_EVENT_TYPE_2, "'] > 0")
   }, {
-    calculate: `'${_vega_constants__WEBPACK_IMPORTED_MODULE_0__["VisAnnotationType"].POINT_IN_TIME_ANNOTATION}'`,
+    calculate: "'".concat(_vega_constants__WEBPACK_IMPORTED_MODULE_0__["VisAnnotationType"].POINT_IN_TIME_ANNOTATION, "'"),
     as: 'annotationType'
   }],
-  encoding: {
-    ...TEST_EVENTS_LAYER_SINGLE_VIS_LAYER.encoding,
+  encoding: _objectSpread(_objectSpread({}, TEST_EVENTS_LAYER_SINGLE_VIS_LAYER.encoding), {}, {
     tooltip: [{
       field: TEST_PLUGIN_EVENT_TYPE
     }, {
       field: TEST_PLUGIN_EVENT_TYPE_2
     }]
-  }
-};
-const TEST_RESULT_SPEC_SINGLE_VIS_LAYER = {
+  })
+});
+var TEST_RESULT_SPEC_SINGLE_VIS_LAYER = {
   $schema: 'https://vega.github.io/schema/vega-lite/v5.json',
   data: {
     values: TEST_VALUES_SINGLE_VIS_LAYER
   },
   config: TEST_BASE_CONFIG,
   vconcat: [{
-    layer: [{
-      ...TEST_BASE_VIS_LAYER,
-      encoding: {
-        ...TEST_BASE_VIS_LAYER.encoding,
-        x: {
-          ...TEST_BASE_VIS_LAYER.encoding.x,
+    layer: [_objectSpread(_objectSpread({}, TEST_BASE_VIS_LAYER), {}, {
+      encoding: _objectSpread(_objectSpread({}, TEST_BASE_VIS_LAYER.encoding), {}, {
+        x: _objectSpread(_objectSpread({}, TEST_BASE_VIS_LAYER.encoding.x), {}, {
           axis: {
             title: null,
             grid: false,
             labels: false
           }
-        }
-      }
-    }, TEST_RULE_LAYER_SINGLE_VIS_LAYER]
+        })
+      })
+    }), TEST_RULE_LAYER_SINGLE_VIS_LAYER]
   }, TEST_EVENTS_LAYER_SINGLE_VIS_LAYER]
 };
-const TEST_RESULT_SPEC_SINGLE_VIS_LAYER_EMPTY = {
-  ...TEST_RESULT_SPEC_SINGLE_VIS_LAYER,
+var TEST_RESULT_SPEC_SINGLE_VIS_LAYER_EMPTY = _objectSpread(_objectSpread({}, TEST_RESULT_SPEC_SINGLE_VIS_LAYER), {}, {
   data: {
     values: TEST_VALUES_NO_VIS_LAYERS
   }
-};
-const TEST_RESULT_SPEC_MULTIPLE_VIS_LAYERS = {
+});
+var TEST_RESULT_SPEC_MULTIPLE_VIS_LAYERS = {
   $schema: 'https://vega.github.io/schema/vega-lite/v5.json',
   data: {
     values: TEST_VALUES_MULTIPLE_VIS_LAYERS
   },
   config: TEST_BASE_CONFIG,
   vconcat: [{
-    layer: [{
-      ...TEST_BASE_VIS_LAYER,
-      encoding: {
-        ...TEST_BASE_VIS_LAYER.encoding,
-        x: {
-          ...TEST_BASE_VIS_LAYER.encoding.x,
+    layer: [_objectSpread(_objectSpread({}, TEST_BASE_VIS_LAYER), {}, {
+      encoding: _objectSpread(_objectSpread({}, TEST_BASE_VIS_LAYER.encoding), {}, {
+        x: _objectSpread(_objectSpread({}, TEST_BASE_VIS_LAYER.encoding.x), {}, {
           axis: {
             title: null,
             grid: false,
             labels: false
           }
-        }
-      }
-    }, TEST_RULE_LAYER_MULTIPLE_VIS_LAYERS]
+        })
+      })
+    }), TEST_RULE_LAYER_MULTIPLE_VIS_LAYERS]
   }, TEST_EVENTS_LAYER_MULTIPLE_VIS_LAYERS]
 };
 
@@ -2703,8 +2649,8 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const PLUGIN_RESOURCE_DELETE_TRIGGER = 'PLUGIN_RESOURCE_DELETE_TRIGGER';
-const pluginResourceDeleteTrigger = {
+var PLUGIN_RESOURCE_DELETE_TRIGGER = 'PLUGIN_RESOURCE_DELETE_TRIGGER';
+var pluginResourceDeleteTrigger = {
   id: PLUGIN_RESOURCE_DELETE_TRIGGER,
   title: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visAugmenter.triggers.pluginResourceDeleteTitle', {
     defaultMessage: 'Plugin resource delete'
@@ -2736,23 +2682,23 @@ __webpack_require__.r(__webpack_exports__);
  * SPDX-License-Identifier: Apache-2.0
  */
 
-let VisLayerTypes = /*#__PURE__*/function (VisLayerTypes) {
+var VisLayerTypes = /*#__PURE__*/function (VisLayerTypes) {
   VisLayerTypes["PointInTimeEvents"] = "PointInTimeEvents";
   return VisLayerTypes;
 }({});
-let VisLayerErrorTypes = /*#__PURE__*/function (VisLayerErrorTypes) {
+var VisLayerErrorTypes = /*#__PURE__*/function (VisLayerErrorTypes) {
   VisLayerErrorTypes["PERMISSIONS_FAILURE"] = "PERMISSIONS_FAILURE";
   VisLayerErrorTypes["FETCH_FAILURE"] = "FETCH_FAILURE";
   VisLayerErrorTypes["RESOURCE_DELETED"] = "RESOURCE_DELETED";
   return VisLayerErrorTypes;
 }({});
-let VisFlyoutContext = /*#__PURE__*/function (VisFlyoutContext) {
+var VisFlyoutContext = /*#__PURE__*/function (VisFlyoutContext) {
   VisFlyoutContext["BASE_VIS"] = "BASE_VIS";
   VisFlyoutContext["EVENT_VIS"] = "EVENT_VIS";
   VisFlyoutContext["TIMELINE_VIS"] = "TIMELINE_VIS";
   return VisFlyoutContext;
 }({});
-const isPointInTimeEventsVisLayer = obj => {
+var isPointInTimeEventsVisLayer = function isPointInTimeEventsVisLayer(obj) {
   return (obj === null || obj === void 0 ? void 0 : obj.type) === VisLayerTypes.PointInTimeEvents;
 };
 
@@ -2760,14 +2706,16 @@ const isPointInTimeEventsVisLayer = obj => {
  * Used to determine if a given saved obj has a valid type and can
  * be converted into a VisLayer
  */
-const isValidVisLayer = obj => {
+var isValidVisLayer = function isValidVisLayer(obj) {
   return (obj === null || obj === void 0 ? void 0 : obj.type) in VisLayerTypes;
 };
 
 /**
  * Used for checking if an existing VisLayer has a populated error field or not
  */
-const isVisLayerWithError = visLayer => visLayer.error !== undefined;
+var isVisLayerWithError = function isVisLayerWithError(visLayer) {
+  return visLayer.error !== undefined;
+};
 // We need to have some extra config in order to render the charts correctly in different contexts.
 // For example, we use the same base vis and modify it within the view events flyout to hide
 // axes, only show events, only show timeline, add custom padding, etc.
@@ -2810,11 +2758,11 @@ __webpack_require__.r(__webpack_exports__);
 // Overriding the mappings defined in UIActions plugin so that
 // the new trigger and action definitions resolve.
 // This is a common pattern among internal Dashboards plugins.
-const bootstrapUiActions = uiActions => {
-  const openEventsFlyoutAction = new _view_events_flyout__WEBPACK_IMPORTED_MODULE_0__["OpenEventsFlyoutAction"]();
-  const viewEventsOptionAction = new _view_events_flyout__WEBPACK_IMPORTED_MODULE_0__["ViewEventsOptionAction"]();
-  const savedObjectDeleteAction = new _actions__WEBPACK_IMPORTED_MODULE_4__["SavedObjectDeleteAction"]();
-  const pluginResourceDeleteAction = new _actions__WEBPACK_IMPORTED_MODULE_4__["PluginResourceDeleteAction"]();
+var bootstrapUiActions = function bootstrapUiActions(uiActions) {
+  var openEventsFlyoutAction = new _view_events_flyout__WEBPACK_IMPORTED_MODULE_0__["OpenEventsFlyoutAction"]();
+  var viewEventsOptionAction = new _view_events_flyout__WEBPACK_IMPORTED_MODULE_0__["ViewEventsOptionAction"]();
+  var savedObjectDeleteAction = new _actions__WEBPACK_IMPORTED_MODULE_4__["SavedObjectDeleteAction"]();
+  var pluginResourceDeleteAction = new _actions__WEBPACK_IMPORTED_MODULE_4__["PluginResourceDeleteAction"]();
   uiActions.registerAction(openEventsFlyoutAction);
   uiActions.registerAction(viewEventsOptionAction);
   uiActions.registerAction(savedObjectDeleteAction);
@@ -2886,6 +2834,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var ___WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../ */ "./public/index.ts");
 /* harmony import */ var _common_constants__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../../common/constants */ "./common/constants.ts");
 /* harmony import */ var _services__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../services */ "./public/services.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -2896,29 +2854,31 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const isEligibleForVisLayers = (vis, uiSettingsClient) => {
+var isEligibleForVisLayers = function isEligibleForVisLayers(vis, uiSettingsClient) {
   var _vis$data, _vis$data$byTypeName, _vis$params, _xAxis$, _aggs;
   // Only support a date histogram
-  const dateHistograms = (_vis$data = vis.data) === null || _vis$data === void 0 || (_vis$data = _vis$data.aggs) === null || _vis$data === void 0 || (_vis$data$byTypeName = _vis$data.byTypeName) === null || _vis$data$byTypeName === void 0 ? void 0 : _vis$data$byTypeName.call(_vis$data, 'date_histogram');
+  var dateHistograms = (_vis$data = vis.data) === null || _vis$data === void 0 || (_vis$data = _vis$data.aggs) === null || _vis$data === void 0 || (_vis$data$byTypeName = _vis$data.byTypeName) === null || _vis$data$byTypeName === void 0 ? void 0 : _vis$data$byTypeName.call(_vis$data, 'date_histogram');
   if (!Array.isArray(dateHistograms) || dateHistograms.length !== 1) return false;
 
   // Ensure there is only 1 x-axis and it has to be on the bottom
-  const xAxis = (_vis$params = vis.params) === null || _vis$params === void 0 ? void 0 : _vis$params.categoryAxes;
+  var xAxis = (_vis$params = vis.params) === null || _vis$params === void 0 ? void 0 : _vis$params.categoryAxes;
   if (!Array.isArray(xAxis) || xAxis.length !== 1 || ((_xAxis$ = xAxis[0]) === null || _xAxis$ === void 0 ? void 0 : _xAxis$.position) !== 'bottom') return false;
 
   // Additionally, to have a valid x-axis, there needs to be a segment aggregation
-  const segmentAggs = vis.data.aggs.bySchemaName('segment');
+  var segmentAggs = vis.data.aggs.bySchemaName('segment');
   if (!Array.isArray(segmentAggs) || segmentAggs.length === 0) return false;
 
   // Require metrics for multiple supported y-axis only and no other aggregation types
-  const metricAggs = vis.data.aggs.bySchemaName('metric');
+  var metricAggs = vis.data.aggs.bySchemaName('metric');
   if (!Array.isArray(metricAggs) || metricAggs.length === 0 || metricAggs.length !== ((_aggs = vis.data.aggs.aggs) === null || _aggs === void 0 ? void 0 : _aggs.length) - 1) return false;
 
   // Must have only line series
-  if (!Array.isArray(vis.params.seriesParams) || vis.params.type !== 'line' || vis.params.seriesParams.some(seriesParam => seriesParam.type !== 'line')) return false;
+  if (!Array.isArray(vis.params.seriesParams) || vis.params.type !== 'line' || vis.params.seriesParams.some(function (seriesParam) {
+    return seriesParam.type !== 'line';
+  })) return false;
 
   // Checks if the augmentation setting is enabled
-  const config = uiSettingsClient !== null && uiSettingsClient !== void 0 ? uiSettingsClient : Object(_services__WEBPACK_IMPORTED_MODULE_4__["getUISettings"])();
+  var config = uiSettingsClient !== null && uiSettingsClient !== void 0 ? uiSettingsClient : Object(_services__WEBPACK_IMPORTED_MODULE_4__["getUISettings"])();
   return config.get(_common_constants__WEBPACK_IMPORTED_MODULE_3__["PLUGIN_AUGMENTATION_ENABLE_SETTING"]);
 };
 
@@ -2927,26 +2887,47 @@ const isEligibleForVisLayers = (vis, uiSettingsClient) => {
  * Filter by vis ID by passing in a 'hasReferences' obj with the vis ID to the findAll() fn call,
  * and optionally by plugin resource ID list, if specified.
  */
-const getAugmentVisSavedObjs = async (visId, loader, uiSettings, pluginResourceIds) => {
-  // Using optional services provided, or the built-in services from this plugin
-  const config = uiSettings !== undefined ? uiSettings : Object(_services__WEBPACK_IMPORTED_MODULE_4__["getUISettings"])();
-  const isAugmentationEnabled = config.get(_common_constants__WEBPACK_IMPORTED_MODULE_3__["PLUGIN_AUGMENTATION_ENABLE_SETTING"]);
-  if (!isAugmentationEnabled) {
-    throw new Error('Visualization augmentation is disabled, please enable visualization:enablePluginAugmentation.');
-  }
-  try {
-    // If there are any plugin resource IDs specified, add a search string and search field
-    // into findAll() call
-    const pluginResourceIdsSpecified = Array.isArray(pluginResourceIds) && pluginResourceIds.length > 0;
-    const resp = await (loader === null || loader === void 0 ? void 0 : loader.findAll(pluginResourceIdsSpecified ? pluginResourceIds.join('|') : '', 100, undefined, {
-      type: 'visualization',
-      id: visId
-    }, pluginResourceIdsSpecified ? ['pluginResource.id'] : undefined));
-    return Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(resp, 'hits', []);
-  } catch (e) {
-    return [];
-  }
-};
+var getAugmentVisSavedObjs = /*#__PURE__*/function () {
+  var _ref = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(visId, loader, uiSettings, pluginResourceIds) {
+    var config, isAugmentationEnabled, pluginResourceIdsSpecified, resp;
+    return _regeneratorRuntime().wrap(function _callee$(_context) {
+      while (1) switch (_context.prev = _context.next) {
+        case 0:
+          // Using optional services provided, or the built-in services from this plugin
+          config = uiSettings !== undefined ? uiSettings : Object(_services__WEBPACK_IMPORTED_MODULE_4__["getUISettings"])();
+          isAugmentationEnabled = config.get(_common_constants__WEBPACK_IMPORTED_MODULE_3__["PLUGIN_AUGMENTATION_ENABLE_SETTING"]);
+          if (isAugmentationEnabled) {
+            _context.next = 4;
+            break;
+          }
+          throw new Error('Visualization augmentation is disabled, please enable visualization:enablePluginAugmentation.');
+        case 4:
+          _context.prev = 4;
+          // If there are any plugin resource IDs specified, add a search string and search field
+          // into findAll() call
+          pluginResourceIdsSpecified = Array.isArray(pluginResourceIds) && pluginResourceIds.length > 0;
+          _context.next = 8;
+          return loader === null || loader === void 0 ? void 0 : loader.findAll(pluginResourceIdsSpecified ? pluginResourceIds.join('|') : '', 100, undefined, {
+            type: 'visualization',
+            id: visId
+          }, pluginResourceIdsSpecified ? ['pluginResource.id'] : undefined);
+        case 8:
+          resp = _context.sent;
+          return _context.abrupt("return", Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(resp, 'hits', []));
+        case 12:
+          _context.prev = 12;
+          _context.t0 = _context["catch"](4);
+          return _context.abrupt("return", []);
+        case 15:
+        case "end":
+          return _context.stop();
+      }
+    }, _callee, null, [[4, 12]]);
+  }));
+  return function getAugmentVisSavedObjs(_x, _x2, _x3, _x4) {
+    return _ref.apply(this, arguments);
+  };
+}();
 
 /**
  * Given an array of augment-vis saved objects that contain expression function details,
@@ -2955,10 +2936,12 @@ const getAugmentVisSavedObjs = async (visId, loader, uiSettings, pluginResourceI
  * in the current output and appending its results to it, such that the end result
  * contains the results from each expression function that was ran.
  */
-const buildPipelineFromAugmentVisSavedObjs = objs => {
+var buildPipelineFromAugmentVisSavedObjs = function buildPipelineFromAugmentVisSavedObjs(objs) {
   try {
-    const visLayerExpressionFns = objs.map(obj => Object(_plugins_expressions_public__WEBPACK_IMPORTED_MODULE_1__["buildExpressionFunction"])(obj.visLayerExpressionFn.name, obj.visLayerExpressionFn.args));
-    const ast = Object(_plugins_expressions_public__WEBPACK_IMPORTED_MODULE_1__["buildExpression"])(visLayerExpressionFns).toAst();
+    var visLayerExpressionFns = objs.map(function (obj) {
+      return Object(_plugins_expressions_public__WEBPACK_IMPORTED_MODULE_1__["buildExpressionFunction"])(obj.visLayerExpressionFn.name, obj.visLayerExpressionFn.args);
+    });
+    var ast = Object(_plugins_expressions_public__WEBPACK_IMPORTED_MODULE_1__["buildExpression"])(visLayerExpressionFns).toAst();
     return Object(_plugins_expressions_public__WEBPACK_IMPORTED_MODULE_1__["formatExpression"])(ast);
   } catch (e) {
     throw new Error('Expression function from augment-vis saved objects could not be generated');
@@ -2969,24 +2952,30 @@ const buildPipelineFromAugmentVisSavedObjs = objs => {
  * Returns an error with an aggregated message about all of the
  * errors found in the set of VisLayers. If no errors, returns undefined.
  */
-const getAnyErrors = (visLayers, visTitle) => {
-  const visLayersWithErrors = visLayers.filter(visLayer => Object(___WEBPACK_IMPORTED_MODULE_2__["isVisLayerWithError"])(visLayer));
+var getAnyErrors = function getAnyErrors(visLayers, visTitle) {
+  var visLayersWithErrors = visLayers.filter(function (visLayer) {
+    return Object(___WEBPACK_IMPORTED_MODULE_2__["isVisLayerWithError"])(visLayer);
+  });
   if (!Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isEmpty"])(visLayersWithErrors)) {
     // Aggregate by unique plugin resource type
-    const resourceTypes = [...new Set(visLayersWithErrors.map(visLayer => visLayer.pluginResource.type))];
-    let msgDetails = '';
-    resourceTypes.forEach((type, index) => {
-      const matchingVisLayers = visLayersWithErrors.filter(visLayer => visLayer.pluginResource.type === type);
+    var resourceTypes = _toConsumableArray(new Set(visLayersWithErrors.map(function (visLayer) {
+      return visLayer.pluginResource.type;
+    })));
+    var msgDetails = '';
+    resourceTypes.forEach(function (type, index) {
+      var matchingVisLayers = visLayersWithErrors.filter(function (visLayer) {
+        return visLayer.pluginResource.type === type;
+      });
       if (index !== 0) msgDetails += '\n\n\n';
-      msgDetails += `-----${type}-----`;
-      matchingVisLayers.forEach((visLayer, idx) => {
+      msgDetails += "-----".concat(type, "-----");
+      matchingVisLayers.forEach(function (visLayer, idx) {
         var _visLayer$error;
         if (idx !== 0) msgDetails += '\n';
-        msgDetails += `\nID: ${visLayer.pluginResource.id}`;
-        msgDetails += `\nMessage: "${(_visLayer$error = visLayer.error) === null || _visLayer$error === void 0 ? void 0 : _visLayer$error.message}"`;
+        msgDetails += "\nID: ".concat(visLayer.pluginResource.id);
+        msgDetails += "\nMessage: \"".concat((_visLayer$error = visLayer.error) === null || _visLayer$error === void 0 ? void 0 : _visLayer$error.message, "\"");
       });
     });
-    const err = new Error(`Certain plugin resources failed to load on the ${visTitle} chart`);
+    var err = new Error("Certain plugin resources failed to load on the ".concat(visTitle, " chart"));
     // We set as the stack here so it can be parsed and shown cleanly in the details modal coming from the error toast notification.
     err.stack = msgDetails;
     return err;
@@ -3004,21 +2993,25 @@ const getAnyErrors = (visLayers, visTitle) => {
  * @param visualizationsLoader the visualizations saved object loader to handle deletion
  */
 
-const cleanupStaleObjects = (augmentVisSavedObjs, visLayers, loader) => {
-  const staleVisLayers = visLayers.filter(visLayer => Object(___WEBPACK_IMPORTED_MODULE_2__["isVisLayerWithError"])(visLayer)).filter(visLayerWithError => {
+var cleanupStaleObjects = function cleanupStaleObjects(augmentVisSavedObjs, visLayers, loader) {
+  var staleVisLayers = visLayers.filter(function (visLayer) {
+    return Object(___WEBPACK_IMPORTED_MODULE_2__["isVisLayerWithError"])(visLayer);
+  }).filter(function (visLayerWithError) {
     var _visLayerWithError$er;
     return ((_visLayerWithError$er = visLayerWithError.error) === null || _visLayerWithError$er === void 0 ? void 0 : _visLayerWithError$er.type) === ___WEBPACK_IMPORTED_MODULE_2__["VisLayerErrorTypes"].RESOURCE_DELETED;
   });
   if (!Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isEmpty"])(staleVisLayers)) {
-    const objIdsToDelete = [];
-    staleVisLayers.forEach(staleVisLayer => {
+    var objIdsToDelete = [];
+    staleVisLayers.forEach(function (staleVisLayer) {
       var _augmentVisSavedObjs$;
       // Match the VisLayer to its origin saved obj to extract the to-be-deleted saved obj ID
-      const deletedPluginResourceId = staleVisLayer.pluginResource.id;
-      const savedObjId = (_augmentVisSavedObjs$ = augmentVisSavedObjs.find(savedObj => savedObj.pluginResource.id === deletedPluginResourceId)) === null || _augmentVisSavedObjs$ === void 0 ? void 0 : _augmentVisSavedObjs$.id;
+      var deletedPluginResourceId = staleVisLayer.pluginResource.id;
+      var savedObjId = (_augmentVisSavedObjs$ = augmentVisSavedObjs.find(function (savedObj) {
+        return savedObj.pluginResource.id === deletedPluginResourceId;
+      })) === null || _augmentVisSavedObjs$ === void 0 ? void 0 : _augmentVisSavedObjs$.id;
       if (savedObjId !== undefined) objIdsToDelete.push(savedObjId);
     });
-    loader === null || loader === void 0 || loader.delete(objIdsToDelete);
+    loader === null || loader === void 0 || loader["delete"](objIdsToDelete);
   }
 };
 
@@ -3039,7 +3032,7 @@ __webpack_require__.r(__webpack_exports__);
  * SPDX-License-Identifier: Apache-2.0
  */
 
-let VisAnnotationType = /*#__PURE__*/function (VisAnnotationType) {
+var VisAnnotationType = /*#__PURE__*/function (VisAnnotationType) {
   VisAnnotationType["POINT_IN_TIME_ANNOTATION"] = "POINT_IN_TIME_ANNOTATION";
   return VisAnnotationType;
 }({});
@@ -3072,6 +3065,18 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(lodash__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var ___WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../ */ "./public/index.ts");
 /* harmony import */ var _constants__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./constants */ "./public/vega/constants.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -3084,62 +3089,59 @@ __webpack_require__.r(__webpack_exports__);
 
 // Given any visLayers, create a map to indicate which VisLayer types are present.
 // Convert to an array since ES6 Maps cannot be stringified.
-const enableVisLayersInSpecConfig = (spec, visLayers) => {
-  const config = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(spec, 'config', {
+var enableVisLayersInSpecConfig = function enableVisLayersInSpecConfig(spec, visLayers) {
+  var config = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(spec, 'config', {
     kibana: {}
   });
-  const visibleVisLayers = new Map();
+  var visibleVisLayers = new Map();
 
   // Currently only support PointInTimeEventsVisLayers. Set the flag to true
   // if there are any
-  const pointInTimeEventsVisLayers = visLayers.filter(visLayer => Object(___WEBPACK_IMPORTED_MODULE_2__["isPointInTimeEventsVisLayer"])(visLayer));
+  var pointInTimeEventsVisLayers = visLayers.filter(function (visLayer) {
+    return Object(___WEBPACK_IMPORTED_MODULE_2__["isPointInTimeEventsVisLayer"])(visLayer);
+  });
   if (!Object(lodash__WEBPACK_IMPORTED_MODULE_1__["isEmpty"])(pointInTimeEventsVisLayers)) {
     visibleVisLayers.set(___WEBPACK_IMPORTED_MODULE_2__["VisLayerTypes"].PointInTimeEvents, true);
   }
-  return {
-    ...config,
-    kibana: {
-      ...config.kibana,
-      visibleVisLayers: [...visibleVisLayers]
-    }
-  };
+  return _objectSpread(_objectSpread({}, config), {}, {
+    kibana: _objectSpread(_objectSpread({}, config.kibana), {}, {
+      visibleVisLayers: _toConsumableArray(visibleVisLayers)
+    })
+  });
 };
 
 /**
  * Adds the signals which vega will use to trigger required events on the point in time annotation marks
  */
-const addVisEventSignalsToSpecConfig = spec => {
-  const config = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(spec, 'config', {
+var addVisEventSignalsToSpecConfig = function addVisEventSignalsToSpecConfig(spec) {
+  var config = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(spec, 'config', {
     kibana: {}
   });
-  const signals = {
-    ...(config.kibana.signals || {}),
-    [`${_constants__WEBPACK_IMPORTED_MODULE_3__["VisAnnotationType"].POINT_IN_TIME_ANNOTATION}`]: [{
-      name: 'PointInTimeAnnotationVisEvent',
-      on: [{
-        events: 'click',
-        update: 'opensearchDashboardsVisEventTriggered(event, datum)'
-      }]
+  var signals = _objectSpread(_objectSpread({}, config.kibana.signals || {}), {}, _defineProperty({}, "".concat(_constants__WEBPACK_IMPORTED_MODULE_3__["VisAnnotationType"].POINT_IN_TIME_ANNOTATION), [{
+    name: 'PointInTimeAnnotationVisEvent',
+    on: [{
+      events: 'click',
+      update: 'opensearchDashboardsVisEventTriggered(event, datum)'
     }]
-  };
-  return {
-    ...config,
-    kibana: {
-      ...config.kibana,
-      signals,
+  }]));
+  return _objectSpread(_objectSpread({}, config), {}, {
+    kibana: _objectSpread(_objectSpread({}, config.kibana), {}, {
+      signals: signals,
       tooltips: {
         centerOnMark: ___WEBPACK_IMPORTED_MODULE_2__["EVENT_TOOLTIP_CENTER_ON_MARK"]
       }
-    }
-  };
+    })
+  });
 };
 
 // Get the first xaxis field as only 1 setup of X Axis will be supported and
 // there won't be support for split series and split chart
-const getXAxisId = (dimensions, columns) => {
-  return columns.filter(column => column.name === dimensions.x.label)[0].id;
+var getXAxisId = function getXAxisId(dimensions, columns) {
+  return columns.filter(function (column) {
+    return column.name === dimensions.x.label;
+  })[0].id;
 };
-const isVisLayerColumn = column => {
+var isVisLayerColumn = function isVisLayerColumn(column) {
   var _column$meta;
   return ((_column$meta = column.meta) === null || _column$meta === void 0 ? void 0 : _column$meta.type) === ___WEBPACK_IMPORTED_MODULE_2__["VIS_LAYER_COLUMN_TYPE"];
 };
@@ -3151,8 +3153,8 @@ const isVisLayerColumn = column => {
  * So, we convert to a vega-lite Date Time object and pass that instead.
  * See https://vega.github.io/vega-lite/docs/datetime.html for details on Date Time.
  */
-const convertToDateTimeObj = timestamp => {
-  const momentObj = moment__WEBPACK_IMPORTED_MODULE_0___default()(timestamp);
+var convertToDateTimeObj = function convertToDateTimeObj(timestamp) {
+  var momentObj = moment__WEBPACK_IMPORTED_MODULE_0___default()(timestamp);
   return {
     year: Number(momentObj.format('YYYY')),
     month: momentObj.format('MMMM'),
@@ -3163,17 +3165,19 @@ const convertToDateTimeObj = timestamp => {
     milliseconds: momentObj.milliseconds()
   };
 };
-const generateVisLayerFilterString = visLayerColumnIds => {
+var generateVisLayerFilterString = function generateVisLayerFilterString(visLayerColumnIds) {
   if (!Object(lodash__WEBPACK_IMPORTED_MODULE_1__["isEmpty"])(visLayerColumnIds)) {
-    const filterString = visLayerColumnIds.map(visLayerColumnId => `datum['${visLayerColumnId}'] > 0`);
+    var filterString = visLayerColumnIds.map(function (visLayerColumnId) {
+      return "datum['".concat(visLayerColumnId, "'] > 0");
+    });
     return filterString.join(' || ');
   } else {
     // if there is no VisLayers to display, then filter out everything by always returning false
     return 'false';
   }
 };
-const generateVisLayerTooltipFields = visLayerColumnIds => {
-  return visLayerColumnIds.map(id => {
+var generateVisLayerTooltipFields = function generateVisLayerTooltipFields(visLayerColumnIds) {
+  return visLayerColumnIds.map(function (id) {
     return {
       field: id
     };
@@ -3197,36 +3201,30 @@ const generateVisLayerTooltipFields = visLayerColumnIds => {
  * limitation, it is possible that charted events may not be put into the most precise
  * bucket based on their raw event timestamps, if there is missing / sparse source data.
  */
-const addMissingRowsToTableBounds = (datatable, dimensions) => {
-  const augmentedTable = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["cloneDeep"])(datatable);
-  const intervalMillis = moment__WEBPACK_IMPORTED_MODULE_0___default.a.duration(dimensions.x.params.interval).asMilliseconds();
-  const xAxisId = getXAxisId(dimensions, augmentedTable.columns);
-  const chartStartTime = new Date(dimensions.x.params.bounds.min).valueOf();
-  const chartEndTime = new Date(dimensions.x.params.bounds.max).valueOf();
+var addMissingRowsToTableBounds = function addMissingRowsToTableBounds(datatable, dimensions) {
+  var augmentedTable = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["cloneDeep"])(datatable);
+  var intervalMillis = moment__WEBPACK_IMPORTED_MODULE_0___default.a.duration(dimensions.x.params.interval).asMilliseconds();
+  var xAxisId = getXAxisId(dimensions, augmentedTable.columns);
+  var chartStartTime = new Date(dimensions.x.params.bounds.min).valueOf();
+  var chartEndTime = new Date(dimensions.x.params.bounds.max).valueOf();
   if (!Object(lodash__WEBPACK_IMPORTED_MODULE_1__["isEmpty"])(augmentedTable.rows)) {
-    const dataStartTime = augmentedTable.rows[0][xAxisId];
-    const dataEndTime = augmentedTable.rows[augmentedTable.rows.length - 1][xAxisId];
-    let curStartTime = dataStartTime;
+    var dataStartTime = augmentedTable.rows[0][xAxisId];
+    var dataEndTime = augmentedTable.rows[augmentedTable.rows.length - 1][xAxisId];
+    var curStartTime = dataStartTime;
     while (curStartTime > chartStartTime) {
       curStartTime -= intervalMillis;
-      augmentedTable.rows.unshift({
-        [xAxisId]: curStartTime
-      });
+      augmentedTable.rows.unshift(_defineProperty({}, xAxisId, curStartTime));
     }
-    let curEndTime = dataEndTime;
+    var curEndTime = dataEndTime;
     while (curEndTime < chartEndTime) {
       curEndTime += intervalMillis;
-      augmentedTable.rows.push({
-        [xAxisId]: curEndTime
-      });
+      augmentedTable.rows.push(_defineProperty({}, xAxisId, curEndTime));
     }
   } else {
     // if there's no existing rows, create them all
-    let curTime = chartStartTime;
+    var curTime = chartStartTime;
     while (curTime <= chartEndTime) {
-      augmentedTable.rows.push({
-        [xAxisId]: curTime
-      });
+      augmentedTable.rows.push(_defineProperty({}, xAxisId, curTime));
       curTime += intervalMillis;
     }
   }
@@ -3238,42 +3236,38 @@ const addMissingRowsToTableBounds = (datatable, dimensions) => {
  * based on the table. As of now only results from
  * PointInTimeEventsVisLayers are supported
  */
-const addPointInTimeEventsLayersToTable = (datatable, dimensions, visLayers) => {
-  const augmentedTable = addMissingRowsToTableBounds(datatable, dimensions);
-  const xAxisId = getXAxisId(dimensions, augmentedTable.columns);
+var addPointInTimeEventsLayersToTable = function addPointInTimeEventsLayersToTable(datatable, dimensions, visLayers) {
+  var augmentedTable = addMissingRowsToTableBounds(datatable, dimensions);
+  var xAxisId = getXAxisId(dimensions, augmentedTable.columns);
   if (Object(lodash__WEBPACK_IMPORTED_MODULE_1__["isEmpty"])(visLayers) || augmentedTable.rows.length === 0) return augmentedTable;
 
   // Create columns for every unique event type. This is so we can aggregate on the different event types
   // (e.g., 'Anomalies', 'Alerts')
-  [...new Set(visLayers.map(visLayer => visLayer.pluginEventType))].forEach(pluginEventType => {
+  _toConsumableArray(new Set(visLayers.map(function (visLayer) {
+    return visLayer.pluginEventType;
+  }))).forEach(function (pluginEventType) {
     augmentedTable.columns.push({
       id: pluginEventType,
-      name: `${pluginEventType} count`,
+      name: "".concat(pluginEventType, " count"),
       meta: {
         type: ___WEBPACK_IMPORTED_MODULE_2__["VIS_LAYER_COLUMN_TYPE"]
       }
     });
   });
-  visLayers.forEach(visLayer => {
-    const visLayerColumnId = `${visLayer.pluginEventType}`;
+  visLayers.forEach(function (visLayer) {
+    var visLayerColumnId = "".concat(visLayer.pluginEventType);
 
     // Add placeholder values of 0 for every event value. This is so the tooltip
     // can render correctly without showing the 'undefined' string
-    let row = 0;
+    var row = 0;
     while (row < augmentedTable.rows.length) {
-      augmentedTable.rows[row] = {
-        ...augmentedTable.rows[row],
-        [visLayerColumnId]: Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(augmentedTable.rows[row], visLayerColumnId, 0)
-      };
+      augmentedTable.rows[row] = _objectSpread(_objectSpread({}, augmentedTable.rows[row]), {}, _defineProperty({}, visLayerColumnId, Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(augmentedTable.rows[row], visLayerColumnId, 0)));
       row++;
     }
 
     // if only one row / one datapoint, put all events into this bucket
     if (augmentedTable.rows.length === 1) {
-      augmentedTable.rows[0] = {
-        ...augmentedTable.rows[0],
-        [visLayerColumnId]: Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(augmentedTable.rows[0], visLayerColumnId, 0) + visLayer.events.length
-      };
+      augmentedTable.rows[0] = _objectSpread(_objectSpread({}, augmentedTable.rows[0]), {}, _defineProperty({}, visLayerColumnId, Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(augmentedTable.rows[0], visLayerColumnId, 0) + visLayer.events.length));
       return;
     }
 
@@ -3283,15 +3277,21 @@ const addPointInTimeEventsLayersToTable = (datatable, dimensions, visLayers) => 
     // There could be some optimizations, such as binary search + dynamically
     // changing the bounds, but performance benefits would be very minimal
     // if any, given the upper bounds limit on n already due to chart constraints.
-    let rowIndex = 0;
-    const minVal = augmentedTable.rows[0][xAxisId];
-    const maxVal = augmentedTable.rows[augmentedTable.rows.length - 1][xAxisId] + moment__WEBPACK_IMPORTED_MODULE_0___default.a.duration(dimensions.x.params.interval).asMilliseconds();
-    const sortedTimestamps = visLayer.events.map(event => event.timestamp).filter(timestamp => timestamp >= minVal && timestamp <= maxVal).sort((n1, n2) => n1 - n2);
-    sortedTimestamps.forEach(timestamp => {
+    var rowIndex = 0;
+    var minVal = augmentedTable.rows[0][xAxisId];
+    var maxVal = augmentedTable.rows[augmentedTable.rows.length - 1][xAxisId] + moment__WEBPACK_IMPORTED_MODULE_0___default.a.duration(dimensions.x.params.interval).asMilliseconds();
+    var sortedTimestamps = visLayer.events.map(function (event) {
+      return event.timestamp;
+    }).filter(function (timestamp) {
+      return timestamp >= minVal && timestamp <= maxVal;
+    }).sort(function (n1, n2) {
+      return n1 - n2;
+    });
+    sortedTimestamps.forEach(function (timestamp) {
       while (rowIndex < augmentedTable.rows.length - 1) {
-        const smallerVal = augmentedTable.rows[rowIndex][xAxisId];
-        const higherVal = augmentedTable.rows[rowIndex + 1][xAxisId];
-        let rowIndexToInsert;
+        var smallerVal = augmentedTable.rows[rowIndex][xAxisId];
+        var higherVal = augmentedTable.rows[rowIndex + 1][xAxisId];
+        var rowIndexToInsert = void 0;
 
         // timestamp is on the left bounds of the chart
         if (timestamp === smallerVal) {
@@ -3299,8 +3299,8 @@ const addPointInTimeEventsLayersToTable = (datatable, dimensions, visLayers) => 
 
           // timestamp is in between the right 2 buckets. determine which one it is closer to
         } else if (timestamp <= higherVal) {
-          const smallerValDiff = Math.abs(timestamp - smallerVal);
-          const higherValDiff = Math.abs(timestamp - higherVal);
+          var smallerValDiff = Math.abs(timestamp - smallerVal);
+          var higherValDiff = Math.abs(timestamp - higherVal);
           rowIndexToInsert = smallerValDiff <= higherValDiff ? rowIndex : rowIndex + 1;
         }
 
@@ -3327,23 +3327,26 @@ const addPointInTimeEventsLayersToTable = (datatable, dimensions, visLayers) => 
  * PointInTimeEventsVisLayers. It is assumed the datatable has already been
  * augmented with columns and row data containing the vis layers.
  */
-const addPointInTimeEventsLayersToSpec = (datatable, dimensions, spec) => {
-  const newSpec = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["cloneDeep"])(spec);
-  const xAxisId = getXAxisId(dimensions, datatable.columns);
-  const xAxisTitle = dimensions.x.label.replaceAll('"', '');
-  const bucketStartTime = convertToDateTimeObj(datatable.rows[0][xAxisId]);
-  const bucketEndTime = convertToDateTimeObj(datatable.rows[datatable.rows.length - 1][xAxisId]);
-  const visLayerColumns = datatable.columns.filter(column => isVisLayerColumn(column));
-  const visLayerColumnIds = visLayerColumns.map(column => column.id);
+var addPointInTimeEventsLayersToSpec = function addPointInTimeEventsLayersToSpec(datatable, dimensions, spec) {
+  var newSpec = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["cloneDeep"])(spec);
+  var xAxisId = getXAxisId(dimensions, datatable.columns);
+  var xAxisTitle = dimensions.x.label.replaceAll('"', '');
+  var bucketStartTime = convertToDateTimeObj(datatable.rows[0][xAxisId]);
+  var bucketEndTime = convertToDateTimeObj(datatable.rows[datatable.rows.length - 1][xAxisId]);
+  var visLayerColumns = datatable.columns.filter(function (column) {
+    return isVisLayerColumn(column);
+  });
+  var visLayerColumnIds = visLayerColumns.map(function (column) {
+    return column.id;
+  });
 
   // Hide x axes text on existing chart so they are only visible on the event chart
-  newSpec.layer.forEach(dataSeries => {
+  newSpec.layer.forEach(function (dataSeries) {
     if (Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(dataSeries, 'encoding.x.axis', null) !== null) {
-      dataSeries.encoding.x.axis = {
-        ...dataSeries.encoding.x.axis,
+      dataSeries.encoding.x.axis = _objectSpread(_objectSpread({}, dataSeries.encoding.x.axis), {}, {
         labels: false,
         title: null
-      };
+      });
     }
   });
 
@@ -3392,13 +3395,13 @@ const addPointInTimeEventsLayersToSpec = (datatable, dimensions, spec) => {
       fillOpacity: 1,
       // This style is only used to locate this mark when trying to add signals in the compiled vega spec.
       // @see @method vega_parser._compileVegaLite
-      style: [`${_constants__WEBPACK_IMPORTED_MODULE_3__["VisAnnotationType"].POINT_IN_TIME_ANNOTATION}`],
+      style: ["".concat(_constants__WEBPACK_IMPORTED_MODULE_3__["VisAnnotationType"].POINT_IN_TIME_ANNOTATION)],
       tooltip: true
     },
     transform: [{
       filter: generateVisLayerFilterString(visLayerColumnIds)
     }, {
-      calculate: `'${_constants__WEBPACK_IMPORTED_MODULE_3__["VisAnnotationType"].POINT_IN_TIME_ANNOTATION}'`,
+      calculate: "'".concat(_constants__WEBPACK_IMPORTED_MODULE_3__["VisAnnotationType"].POINT_IN_TIME_ANNOTATION, "'"),
       as: 'annotationType'
     }],
     params: [{
@@ -3439,9 +3442,9 @@ const addPointInTimeEventsLayersToSpec = (datatable, dimensions, spec) => {
 
 // This is the total y-axis padding such that if this is added to the "padding" value of the view, if there is no axis,
 // it will align values on the x-axis
-const calculateYAxisPadding = config => {
+var calculateYAxisPadding = function calculateYAxisPadding(config) {
   // TODO: figure out where this value is coming from
-  const defaultPadding = 3;
+  var defaultPadding = 3;
   return Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(config, 'minExtent', 0) + Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(config, 'offset', 0) + Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(config, 'translate', 0) + Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(config, 'domainWidth', 0) + Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(config, 'labelPadding', 0) + Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(config, 'titlePadding', 0) + Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(config, 'tickOffset', 0) + Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(config, 'tickSize', 0) + defaultPadding;
 };
 
@@ -3449,23 +3452,22 @@ const calculateYAxisPadding = config => {
 // This includes potentially removing the original vis data, hiding axes, moving the legend, etc.
 // Primarily used within the view events flyout to render the charts in different ways, and to
 // ensure the stacked event charts are aligned with the base vis chart.
-const augmentEventChartSpec = (config, origSpec) => {
-  const inFlyout = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(config, 'inFlyout', false);
-  const flyoutContext = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(config, 'flyoutContext', ___WEBPACK_IMPORTED_MODULE_2__["VisFlyoutContext"].BASE_VIS);
-  const newVconcat = [];
+var augmentEventChartSpec = function augmentEventChartSpec(config, origSpec) {
+  var inFlyout = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(config, 'inFlyout', false);
+  var flyoutContext = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(config, 'flyoutContext', ___WEBPACK_IMPORTED_MODULE_2__["VisFlyoutContext"].BASE_VIS);
+  var newVconcat = [];
   // @ts-ignore
-  const newConfig = origSpec === null || origSpec === void 0 ? void 0 : origSpec.config;
-  const visChart = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(origSpec, 'vconcat[0]', {});
-  const eventChart = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(origSpec, 'vconcat[1]', {});
+  var newConfig = origSpec === null || origSpec === void 0 ? void 0 : origSpec.config;
+  var visChart = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(origSpec, 'vconcat[0]', {});
+  var eventChart = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(origSpec, 'vconcat[1]', {});
   if (inFlyout) {
     switch (flyoutContext) {
       case ___WEBPACK_IMPORTED_MODULE_2__["VisFlyoutContext"].BASE_VIS:
-        newConfig.legend = {
-          ...newConfig.legend,
+        newConfig.legend = _objectSpread(_objectSpread({}, newConfig.legend), {}, {
           orient: 'top',
           // need to set offset to 0 so we don't cut off the chart canvas within the embeddable
           offset: 0
-        };
+        });
         break;
       case ___WEBPACK_IMPORTED_MODULE_2__["VisFlyoutContext"].EVENT_VIS:
         eventChart.encoding.x.axis = {
@@ -3505,11 +3507,10 @@ const augmentEventChartSpec = (config, origSpec) => {
     newVconcat.push(visChart);
   }
   newVconcat.push(eventChart);
-  return {
-    ...Object(lodash__WEBPACK_IMPORTED_MODULE_1__["cloneDeep"])(origSpec),
+  return _objectSpread(_objectSpread({}, Object(lodash__WEBPACK_IMPORTED_MODULE_1__["cloneDeep"])(origSpec)), {}, {
     config: newConfig,
     vconcat: newVconcat
-  };
+  });
 };
 
 /***/ }),
@@ -3601,6 +3602,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _components__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../components */ "./public/view_events_flyout/components/index.ts");
 /* harmony import */ var _flyout_state__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../flyout_state */ "./public/view_events_flyout/flyout_state.ts");
 /* harmony import */ var _services__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../services */ "./public/services.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -3610,20 +3615,35 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-async function openViewEventsFlyout(props) {
-  Object(_flyout_state__WEBPACK_IMPORTED_MODULE_3__["setFlyoutState"])(_flyout_state__WEBPACK_IMPORTED_MODULE_3__["VIEW_EVENTS_FLYOUT_STATE"].OPEN);
-  const flyoutSession = Object(_services__WEBPACK_IMPORTED_MODULE_4__["getCore"])().overlays.openFlyout(Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_1__["toMountPoint"])( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_components__WEBPACK_IMPORTED_MODULE_2__["ViewEventsFlyout"], {
-    onClose: () => {
-      if (flyoutSession) {
-        flyoutSession.close();
-        Object(_flyout_state__WEBPACK_IMPORTED_MODULE_3__["setFlyoutState"])(_flyout_state__WEBPACK_IMPORTED_MODULE_3__["VIEW_EVENTS_FLYOUT_STATE"].CLOSED);
+function openViewEventsFlyout(_x) {
+  return _openViewEventsFlyout.apply(this, arguments);
+}
+function _openViewEventsFlyout() {
+  _openViewEventsFlyout = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(props) {
+    var flyoutSession;
+    return _regeneratorRuntime().wrap(function _callee$(_context) {
+      while (1) switch (_context.prev = _context.next) {
+        case 0:
+          Object(_flyout_state__WEBPACK_IMPORTED_MODULE_3__["setFlyoutState"])(_flyout_state__WEBPACK_IMPORTED_MODULE_3__["VIEW_EVENTS_FLYOUT_STATE"].OPEN);
+          flyoutSession = Object(_services__WEBPACK_IMPORTED_MODULE_4__["getCore"])().overlays.openFlyout(Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_1__["toMountPoint"])( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_components__WEBPACK_IMPORTED_MODULE_2__["ViewEventsFlyout"], {
+            onClose: function onClose() {
+              if (flyoutSession) {
+                flyoutSession.close();
+                Object(_flyout_state__WEBPACK_IMPORTED_MODULE_3__["setFlyoutState"])(_flyout_state__WEBPACK_IMPORTED_MODULE_3__["VIEW_EVENTS_FLYOUT_STATE"].CLOSED);
+              }
+            },
+            savedObjectId: props.savedObjectId
+          })), {
+            'data-test-subj': 'viewEventsFlyout',
+            ownFocus: true
+          });
+        case 2:
+        case "end":
+          return _context.stop();
       }
-    },
-    savedObjectId: props.savedObjectId
-  })), {
-    'data-test-subj': 'viewEventsFlyout',
-    ownFocus: true
-  });
+    }, _callee);
+  }));
+  return _openViewEventsFlyout.apply(this, arguments);
 }
 
 /***/ }),
@@ -3645,9 +3665,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _ui_actions_public__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_ui_actions_public__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _open_events_flyout__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./open_events_flyout */ "./public/view_events_flyout/actions/open_events_flyout.tsx");
 /* harmony import */ var _flyout_state__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../flyout_state */ "./public/view_events_flyout/flyout_state.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -3657,7 +3684,7 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-const OPEN_EVENTS_FLYOUT_ACTION = 'OPEN_EVENTS_FLYOUT_ACTION';
+var OPEN_EVENTS_FLYOUT_ACTION = 'OPEN_EVENTS_FLYOUT_ACTION';
 
 /**
  * This action is identical to VIEW_EVENTS_OPTION_ACTION, but with different context.
@@ -3667,46 +3694,89 @@ const OPEN_EVENTS_FLYOUT_ACTION = 'OPEN_EVENTS_FLYOUT_ACTION';
  * which is just a saved object ID.
  */
 
-class OpenEventsFlyoutAction {
-  constructor() {
+var OpenEventsFlyoutAction = /*#__PURE__*/function () {
+  function OpenEventsFlyoutAction() {
+    _classCallCheck(this, OpenEventsFlyoutAction);
     _defineProperty(this, "type", OPEN_EVENTS_FLYOUT_ACTION);
     _defineProperty(this, "id", OPEN_EVENTS_FLYOUT_ACTION);
     _defineProperty(this, "order", 1);
   }
-  getIconType() {
-    return undefined;
-  }
-  getDisplayName() {
-    return _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('dashboard.actions.viewEvents.displayName', {
-      defaultMessage: 'View Events'
-    });
-  }
-  async isCompatible({
-    savedObjectId
-  }) {
-    // checks for null / undefined / empty string
-    return savedObjectId ? true : false;
-  }
-  async execute({
-    savedObjectId
-  }) {
-    if (!(await this.isCompatible({
-      savedObjectId
-    }))) {
-      throw new _ui_actions_public__WEBPACK_IMPORTED_MODULE_1__["IncompatibleActionError"]();
+  _createClass(OpenEventsFlyoutAction, [{
+    key: "getIconType",
+    value: function getIconType() {
+      return undefined;
     }
-
-    // This action may get triggered even when the flyout is already open (e.g.,
-    // clicking on an annotation point within a chart displayed in the flyout).
-    // In such case, we want to ignore it such that users can't keep endlessly
-    // re-opening it.
-    if (Object(_flyout_state__WEBPACK_IMPORTED_MODULE_3__["getFlyoutState"])() === _flyout_state__WEBPACK_IMPORTED_MODULE_3__["VIEW_EVENTS_FLYOUT_STATE"].CLOSED) {
-      Object(_open_events_flyout__WEBPACK_IMPORTED_MODULE_2__["openViewEventsFlyout"])({
-        savedObjectId
+  }, {
+    key: "getDisplayName",
+    value: function getDisplayName() {
+      return _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('dashboard.actions.viewEvents.displayName', {
+        defaultMessage: 'View Events'
       });
     }
-  }
-}
+  }, {
+    key: "isCompatible",
+    value: function () {
+      var _isCompatible = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(_ref) {
+        var savedObjectId;
+        return _regeneratorRuntime().wrap(function _callee$(_context) {
+          while (1) switch (_context.prev = _context.next) {
+            case 0:
+              savedObjectId = _ref.savedObjectId;
+              return _context.abrupt("return", savedObjectId ? true : false);
+            case 2:
+            case "end":
+              return _context.stop();
+          }
+        }, _callee);
+      }));
+      function isCompatible(_x) {
+        return _isCompatible.apply(this, arguments);
+      }
+      return isCompatible;
+    }()
+  }, {
+    key: "execute",
+    value: function () {
+      var _execute = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2(_ref2) {
+        var savedObjectId;
+        return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+          while (1) switch (_context2.prev = _context2.next) {
+            case 0:
+              savedObjectId = _ref2.savedObjectId;
+              _context2.next = 3;
+              return this.isCompatible({
+                savedObjectId: savedObjectId
+              });
+            case 3:
+              if (_context2.sent) {
+                _context2.next = 5;
+                break;
+              }
+              throw new _ui_actions_public__WEBPACK_IMPORTED_MODULE_1__["IncompatibleActionError"]();
+            case 5:
+              // This action may get triggered even when the flyout is already open (e.g.,
+              // clicking on an annotation point within a chart displayed in the flyout).
+              // In such case, we want to ignore it such that users can't keep endlessly
+              // re-opening it.
+              if (Object(_flyout_state__WEBPACK_IMPORTED_MODULE_3__["getFlyoutState"])() === _flyout_state__WEBPACK_IMPORTED_MODULE_3__["VIEW_EVENTS_FLYOUT_STATE"].CLOSED) {
+                Object(_open_events_flyout__WEBPACK_IMPORTED_MODULE_2__["openViewEventsFlyout"])({
+                  savedObjectId: savedObjectId
+                });
+              }
+            case 6:
+            case "end":
+              return _context2.stop();
+          }
+        }, _callee2, this);
+      }));
+      function execute(_x2) {
+        return _execute.apply(this, arguments);
+      }
+      return execute;
+    }()
+  }]);
+  return OpenEventsFlyoutAction;
+}();
 
 /***/ }),
 
@@ -3730,9 +3800,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _open_events_flyout__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./open_events_flyout */ "./public/view_events_flyout/actions/open_events_flyout.tsx");
 /* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../utils */ "./public/utils/index.ts");
 /* harmony import */ var _flyout_state__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../flyout_state */ "./public/view_events_flyout/flyout_state.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -3744,9 +3821,10 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-const VIEW_EVENTS_OPTION_ACTION = 'VIEW_EVENTS_OPTION_ACTION';
-class ViewEventsOptionAction {
-  constructor() {
+var VIEW_EVENTS_OPTION_ACTION = 'VIEW_EVENTS_OPTION_ACTION';
+var ViewEventsOptionAction = /*#__PURE__*/function () {
+  function ViewEventsOptionAction() {
+    _classCallCheck(this, ViewEventsOptionAction);
     _defineProperty(this, "type", VIEW_EVENTS_OPTION_ACTION);
     _defineProperty(this, "id", VIEW_EVENTS_OPTION_ACTION);
     _defineProperty(this, "order", 1);
@@ -3758,42 +3836,84 @@ class ViewEventsOptionAction {
       order: 10
     }]);
   }
-  getIconType() {
-    return 'inspect';
-  }
-  getDisplayName() {
-    return _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('dashboard.actions.viewEvents.displayName', {
-      defaultMessage: 'View Events'
-    });
-  }
-  async isCompatible({
-    embeddable
-  }) {
-    const vis = embeddable.vis;
-    return vis !== undefined && Object(_utils__WEBPACK_IMPORTED_MODULE_4__["isEligibleForVisLayers"])(vis) && !Object(lodash__WEBPACK_IMPORTED_MODULE_1__["isEmpty"])(embeddable.visLayers);
-  }
-  async execute({
-    embeddable
-  }) {
-    if (!(await this.isCompatible({
-      embeddable
-    }))) {
-      throw new _ui_actions_public__WEBPACK_IMPORTED_MODULE_2__["IncompatibleActionError"]();
+  _createClass(ViewEventsOptionAction, [{
+    key: "getIconType",
+    value: function getIconType() {
+      return 'inspect';
     }
-    const visEmbeddable = embeddable;
-    const savedObjectId = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(visEmbeddable.getInput(), 'savedObjectId', '');
-
-    // This action may get triggered even when the flyout is already open (e.g.,
-    // clicking on an annotation point within a chart displayed in the flyout).
-    // In such case, we want to ignore it such that users can't keep endlessly
-    // re-opening it.
-    if (Object(_flyout_state__WEBPACK_IMPORTED_MODULE_5__["getFlyoutState"])() === _flyout_state__WEBPACK_IMPORTED_MODULE_5__["VIEW_EVENTS_FLYOUT_STATE"].CLOSED) {
-      Object(_open_events_flyout__WEBPACK_IMPORTED_MODULE_3__["openViewEventsFlyout"])({
-        savedObjectId
+  }, {
+    key: "getDisplayName",
+    value: function getDisplayName() {
+      return _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('dashboard.actions.viewEvents.displayName', {
+        defaultMessage: 'View Events'
       });
     }
-  }
-}
+  }, {
+    key: "isCompatible",
+    value: function () {
+      var _isCompatible = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(_ref) {
+        var embeddable, vis;
+        return _regeneratorRuntime().wrap(function _callee$(_context) {
+          while (1) switch (_context.prev = _context.next) {
+            case 0:
+              embeddable = _ref.embeddable;
+              vis = embeddable.vis;
+              return _context.abrupt("return", vis !== undefined && Object(_utils__WEBPACK_IMPORTED_MODULE_4__["isEligibleForVisLayers"])(vis) && !Object(lodash__WEBPACK_IMPORTED_MODULE_1__["isEmpty"])(embeddable.visLayers));
+            case 3:
+            case "end":
+              return _context.stop();
+          }
+        }, _callee);
+      }));
+      function isCompatible(_x) {
+        return _isCompatible.apply(this, arguments);
+      }
+      return isCompatible;
+    }()
+  }, {
+    key: "execute",
+    value: function () {
+      var _execute = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2(_ref2) {
+        var embeddable, visEmbeddable, savedObjectId;
+        return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+          while (1) switch (_context2.prev = _context2.next) {
+            case 0:
+              embeddable = _ref2.embeddable;
+              _context2.next = 3;
+              return this.isCompatible({
+                embeddable: embeddable
+              });
+            case 3:
+              if (_context2.sent) {
+                _context2.next = 5;
+                break;
+              }
+              throw new _ui_actions_public__WEBPACK_IMPORTED_MODULE_2__["IncompatibleActionError"]();
+            case 5:
+              visEmbeddable = embeddable;
+              savedObjectId = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(visEmbeddable.getInput(), 'savedObjectId', ''); // This action may get triggered even when the flyout is already open (e.g.,
+              // clicking on an annotation point within a chart displayed in the flyout).
+              // In such case, we want to ignore it such that users can't keep endlessly
+              // re-opening it.
+              if (Object(_flyout_state__WEBPACK_IMPORTED_MODULE_5__["getFlyoutState"])() === _flyout_state__WEBPACK_IMPORTED_MODULE_5__["VIEW_EVENTS_FLYOUT_STATE"].CLOSED) {
+                Object(_open_events_flyout__WEBPACK_IMPORTED_MODULE_3__["openViewEventsFlyout"])({
+                  savedObjectId: savedObjectId
+                });
+              }
+            case 8:
+            case "end":
+              return _context2.stop();
+          }
+        }, _callee2, this);
+      }));
+      function execute(_x2) {
+        return _execute.apply(this, arguments);
+      }
+      return execute;
+    }()
+  }]);
+  return ViewEventsOptionAction;
+}();
 
 /***/ }),
 
@@ -3824,7 +3944,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function BaseVisItem(props) {
-  const PanelComponent = Object(_services__WEBPACK_IMPORTED_MODULE_2__["getEmbeddable"])().getEmbeddablePanel();
+  var PanelComponent = Object(_services__WEBPACK_IMPORTED_MODULE_2__["getEmbeddable"])().getEmbeddablePanel();
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexGroup"], {
     direction: "row",
     gutterSize: "s"
@@ -3862,6 +3982,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _view_events_flyout__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./view_events_flyout */ "./public/view_events_flyout/components/view_events_flyout.tsx");
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -3872,8 +3998,11 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function DateRangeItem(props) {
-  const [lastUpdatedTime, setLastUpdatedTime] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(moment__WEBPACK_IMPORTED_MODULE_1___default()(Date.now()).format(_view_events_flyout__WEBPACK_IMPORTED_MODULE_3__["DATE_RANGE_FORMAT"]));
-  const durationText = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["prettyDuration"])(props.timeRange.from, props.timeRange.to, [], _view_events_flyout__WEBPACK_IMPORTED_MODULE_3__["DATE_RANGE_FORMAT"]);
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(moment__WEBPACK_IMPORTED_MODULE_1___default()(Date.now()).format(_view_events_flyout__WEBPACK_IMPORTED_MODULE_3__["DATE_RANGE_FORMAT"])),
+    _useState2 = _slicedToArray(_useState, 2),
+    lastUpdatedTime = _useState2[0],
+    setLastUpdatedTime = _useState2[1];
+  var durationText = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["prettyDuration"])(props.timeRange.from, props.timeRange.to, [], _view_events_flyout__WEBPACK_IMPORTED_MODULE_3__["DATE_RANGE_FORMAT"]);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexGroup"], {
     direction: "row",
     gutterSize: "m",
@@ -3891,7 +4020,7 @@ function DateRangeItem(props) {
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiButton"], {
     iconType: 'refresh',
     isDisabled: false,
-    onClick: () => {
+    onClick: function onClick() {
       props.reload();
       setLastUpdatedTime(moment__WEBPACK_IMPORTED_MODULE_1___default()(Date.now()).format(_view_events_flyout__WEBPACK_IMPORTED_MODULE_3__["DATE_RANGE_FORMAT"]));
     },
@@ -3905,8 +4034,7 @@ function DateRangeItem(props) {
     style: {
       whiteSpace: 'pre-line'
     }
-  }, `This view is not updated to load the latest events automatically.
-         Last updated: ${lastUpdatedTime}`)));
+  }, "This view is not updated to load the latest events automatically.\n         Last updated: ".concat(lastUpdatedTime))));
 }
 
 /***/ }),
@@ -3976,10 +4104,10 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function EventVisItem(props) {
-  const PanelComponent = Object(_services__WEBPACK_IMPORTED_MODULE_3__["getEmbeddable"])().getEmbeddablePanel();
-  const baseUrl = Object(_services__WEBPACK_IMPORTED_MODULE_3__["getCore"])().http.basePath;
-  const name = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(props, 'item.visLayer.pluginResource.name', '');
-  const urlPath = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(props, 'item.visLayer.pluginResource.urlPath', '');
+  var PanelComponent = Object(_services__WEBPACK_IMPORTED_MODULE_3__["getEmbeddable"])().getEmbeddablePanel();
+  var baseUrl = Object(_services__WEBPACK_IMPORTED_MODULE_3__["getCore"])().http.basePath;
+  var name = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(props, 'item.visLayer.pluginResource.name', '');
+  var urlPath = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(props, 'item.visLayer.pluginResource.urlPath', '');
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexGroup"], {
     direction: "row",
     gutterSize: "s"
@@ -3990,7 +4118,7 @@ function EventVisItem(props) {
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexGroup"], {
     alignItems: "center"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiLink"], {
-    href: `${baseUrl.prepend(`${urlPath}`)}`,
+    href: "".concat(baseUrl.prepend("".concat(urlPath))),
     target: "_blank"
   }, name)), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_event_vis_item_icon__WEBPACK_IMPORTED_MODULE_5__["EventVisItemIcon"], {
     visLayer: props.item.visLayer
@@ -4027,6 +4155,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _styles_scss__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./styles.scss */ "./public/view_events_flyout/components/styles.scss");
 /* harmony import */ var _styles_scss__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_styles_scss__WEBPACK_IMPORTED_MODULE_3__);
 /* harmony import */ var ___WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../ */ "./public/index.ts");
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -4042,13 +4176,22 @@ __webpack_require__.r(__webpack_exports__);
  * are currently supported), or an error icon which can be clicked to view the error message.
  */
 function EventVisItemIcon(props) {
-  const [isErrorPopoverOpen, setIsErrorPopoverOpen] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false);
-  const onButtonClick = () => setIsErrorPopoverOpen(isOpen => !isOpen);
-  const closeErrorPopover = () => setIsErrorPopoverOpen(false);
-  const errorMsg = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(props, 'visLayer.error.message', undefined);
-  const isError = errorMsg !== undefined;
-  const showEventCount = props.visLayer.type === ___WEBPACK_IMPORTED_MODULE_4__["VisLayerTypes"].PointInTimeEvents && !isError;
-  const dangerButton = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiButtonIcon"], {
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false),
+    _useState2 = _slicedToArray(_useState, 2),
+    isErrorPopoverOpen = _useState2[0],
+    setIsErrorPopoverOpen = _useState2[1];
+  var onButtonClick = function onButtonClick() {
+    return setIsErrorPopoverOpen(function (isOpen) {
+      return !isOpen;
+    });
+  };
+  var closeErrorPopover = function closeErrorPopover() {
+    return setIsErrorPopoverOpen(false);
+  };
+  var errorMsg = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(props, 'visLayer.error.message', undefined);
+  var isError = errorMsg !== undefined;
+  var showEventCount = props.visLayer.type === ___WEBPACK_IMPORTED_MODULE_4__["VisLayerTypes"].PointInTimeEvents && !isError;
+  var dangerButton = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiButtonIcon"], {
     "data-test-subj": "dangerButton",
     "aria-label": "Open error details",
     className: "error-icon-padding",
@@ -4102,7 +4245,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function EventsPanel(props) {
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, Array.from(props.eventVisEmbeddablesMap.keys()).map((key, index) => {
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, Array.from(props.eventVisEmbeddablesMap.keys()).map(function (key, index) {
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
       key: index
     }, index !== 0 ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
@@ -4218,10 +4361,12 @@ function PluginEventsPanel(props) {
     style: {
       fontWeight: 'bold'
     }
-  }, props.pluginTitle)), props.items.map((item, index) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_event_vis_item__WEBPACK_IMPORTED_MODULE_3__["EventVisItem"], {
-    key: index,
-    item: item
-  })));
+  }, props.pluginTitle)), props.items.map(function (item, index) {
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_event_vis_item__WEBPACK_IMPORTED_MODULE_3__["EventVisItem"], {
+      key: index,
+      item: item
+    });
+  }));
 }
 
 /***/ }),
@@ -4393,7 +4538,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function TimelinePanel(props) {
-  const PanelComponent = Object(_services__WEBPACK_IMPORTED_MODULE_2__["getEmbeddable"])().getEmbeddablePanel();
+  var PanelComponent = Object(_services__WEBPACK_IMPORTED_MODULE_2__["getEmbeddable"])().getEmbeddablePanel();
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexGroup"], {
     direction: "row",
     gutterSize: "s"
@@ -4447,6 +4592,15 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _embeddable_public__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_embeddable_public__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _services__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../services */ "./public/services.ts");
 /* harmony import */ var _types__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../../types */ "./public/types.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -4466,11 +4620,13 @@ function getErrorMessage(errorEmbeddable) {
  * charts in the flyout appropriately.
  */
 function getValueAxisPositions(embeddable) {
-  let hasLeftValueAxis = false;
-  let hasRightValueAxis = false;
+  var hasLeftValueAxis = false;
+  var hasRightValueAxis = false;
   if (embeddable !== undefined) {
-    const valueAxes = embeddable.vis.params.valueAxes;
-    const positions = valueAxes.map(valueAxis => valueAxis.position);
+    var valueAxes = embeddable.vis.params.valueAxes;
+    var positions = valueAxes.map(function (valueAxis) {
+      return valueAxis.position;
+    });
     hasLeftValueAxis = positions.includes('left');
     hasRightValueAxis = positions.includes('right');
   }
@@ -4487,36 +4643,8 @@ function getValueAxisPositions(embeddable) {
  * @param embeddableStart Optional EmbeddableStart passed in for plugins to utilize the function
  * @param queryServiceLoader Optional QueryStart passed in for plugins to utilize the function
  */
-async function fetchVisEmbeddable(savedObjectId, embeddableStart, queryStart) {
-  const embeddableLoader = embeddableStart !== null && embeddableStart !== void 0 ? embeddableStart : Object(_services__WEBPACK_IMPORTED_MODULE_2__["getEmbeddable"])();
-  const embeddableVisFactory = embeddableLoader.getEmbeddableFactory('visualization');
-  const queryService = queryStart !== null && queryStart !== void 0 ? queryStart : Object(_services__WEBPACK_IMPORTED_MODULE_2__["getQueryService"])();
-  const contextInput = {
-    filters: queryService.filterManager.getFilters(),
-    query: queryService.queryString.getQuery(),
-    timeRange: queryService.timefilter.timefilter.getTime()
-  };
-  const embeddable = await (embeddableVisFactory === null || embeddableVisFactory === void 0 ? void 0 : embeddableVisFactory.createFromSavedObject(savedObjectId, {
-    ...contextInput,
-    visAugmenterConfig: {
-      inFlyout: true,
-      flyoutContext: _types__WEBPACK_IMPORTED_MODULE_3__["VisFlyoutContext"].BASE_VIS
-    }
-  }));
-  if (embeddable instanceof _embeddable_public__WEBPACK_IMPORTED_MODULE_1__["ErrorEmbeddable"]) {
-    throw getErrorMessage(embeddable);
-  }
-  embeddable.updateInput({
-    // @ts-ignore
-    refreshConfig: {
-      value: 0,
-      pause: true
-    }
-  });
-
-  // By waiting for this to complete, embeddable.visLayers will be populated
-  await embeddable.populateVisLayers();
-  return embeddable;
+function fetchVisEmbeddable(_x, _x2, _x3) {
+  return _fetchVisEmbeddable.apply(this, arguments);
 }
 
 /**
@@ -4527,14 +4655,58 @@ async function fetchVisEmbeddable(savedObjectId, embeddableStart, queryStart) {
  * @param setVisEmbeddable custom hook used in base component
  * @param setErrorMessage custom hook used in base component
  */
-async function fetchVisEmbeddableWithSetters(savedObjectId, setTimeRange, setVisEmbeddable, setErrorMessage) {
-  try {
-    const embeddable = await fetchVisEmbeddable(savedObjectId);
-    setTimeRange(Object(_services__WEBPACK_IMPORTED_MODULE_2__["getQueryService"])().timefilter.timefilter.getTime());
-    setVisEmbeddable(embeddable);
-  } catch (err) {
-    setErrorMessage(String(err));
-  }
+function _fetchVisEmbeddable() {
+  _fetchVisEmbeddable = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(savedObjectId, embeddableStart, queryStart) {
+    var embeddableLoader, embeddableVisFactory, queryService, contextInput, embeddable;
+    return _regeneratorRuntime().wrap(function _callee$(_context) {
+      while (1) switch (_context.prev = _context.next) {
+        case 0:
+          embeddableLoader = embeddableStart !== null && embeddableStart !== void 0 ? embeddableStart : Object(_services__WEBPACK_IMPORTED_MODULE_2__["getEmbeddable"])();
+          embeddableVisFactory = embeddableLoader.getEmbeddableFactory('visualization');
+          queryService = queryStart !== null && queryStart !== void 0 ? queryStart : Object(_services__WEBPACK_IMPORTED_MODULE_2__["getQueryService"])();
+          contextInput = {
+            filters: queryService.filterManager.getFilters(),
+            query: queryService.queryString.getQuery(),
+            timeRange: queryService.timefilter.timefilter.getTime()
+          };
+          _context.next = 6;
+          return embeddableVisFactory === null || embeddableVisFactory === void 0 ? void 0 : embeddableVisFactory.createFromSavedObject(savedObjectId, _objectSpread(_objectSpread({}, contextInput), {}, {
+            visAugmenterConfig: {
+              inFlyout: true,
+              flyoutContext: _types__WEBPACK_IMPORTED_MODULE_3__["VisFlyoutContext"].BASE_VIS
+            }
+          }));
+        case 6:
+          embeddable = _context.sent;
+          if (!(embeddable instanceof _embeddable_public__WEBPACK_IMPORTED_MODULE_1__["ErrorEmbeddable"])) {
+            _context.next = 9;
+            break;
+          }
+          throw getErrorMessage(embeddable);
+        case 9:
+          embeddable.updateInput({
+            // @ts-ignore
+            refreshConfig: {
+              value: 0,
+              pause: true
+            }
+          });
+
+          // By waiting for this to complete, embeddable.visLayers will be populated
+          _context.next = 12;
+          return embeddable.populateVisLayers();
+        case 12:
+          return _context.abrupt("return", embeddable);
+        case 13:
+        case "end":
+          return _context.stop();
+      }
+    }, _callee);
+  }));
+  return _fetchVisEmbeddable.apply(this, arguments);
+}
+function fetchVisEmbeddableWithSetters(_x4, _x5, _x6, _x7) {
+  return _fetchVisEmbeddableWithSetters.apply(this, arguments);
 }
 
 /**
@@ -4547,57 +4719,35 @@ async function fetchVisEmbeddableWithSetters(savedObjectId, setTimeRange, setVis
  * @param setEventVisEmbeddablesMap custom hook used in base component
  * @param setErrorMessage custom hook used in base component
  */
-async function createEventEmbeddables(savedObjectId, embeddable, setEventVisEmbeddablesMap, setErrorMessage) {
-  const embeddableVisFactory = Object(_services__WEBPACK_IMPORTED_MODULE_2__["getEmbeddable"])().getEmbeddableFactory('visualization');
-  try {
-    const {
-      left,
-      right
-    } = getValueAxisPositions(embeddable);
-    const map = new Map();
-    // Currently only support PointInTimeEventVisLayers. Different layer types
-    // may require different logic in here
-    const visLayers = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(embeddable, 'visLayers', []).filter(visLayer => Object(_types__WEBPACK_IMPORTED_MODULE_3__["isPointInTimeEventsVisLayer"])(visLayer));
-    if (visLayers !== undefined) {
-      const contextInput = {
-        filters: embeddable.getInput().filters,
-        query: embeddable.getInput().query,
-        timeRange: embeddable.getInput().timeRange
-      };
-      await Promise.all(visLayers.map(async visLayer => {
-        const pluginResourceType = visLayer.pluginResource.type;
-        const eventEmbeddable = await (embeddableVisFactory === null || embeddableVisFactory === void 0 ? void 0 : embeddableVisFactory.createFromSavedObject(savedObjectId, {
-          ...contextInput,
-          visAugmenterConfig: {
-            visLayerResourceIds: [visLayer.pluginResource.id],
-            inFlyout: true,
-            flyoutContext: _types__WEBPACK_IMPORTED_MODULE_3__["VisFlyoutContext"].EVENT_VIS,
-            leftValueAxisPadding: left,
-            rightValueAxisPadding: right
-          }
-        }));
-        if (eventEmbeddable instanceof _embeddable_public__WEBPACK_IMPORTED_MODULE_1__["ErrorEmbeddable"]) {
-          throw getErrorMessage(eventEmbeddable);
-        }
-        eventEmbeddable.updateInput({
-          // @ts-ignore
-          refreshConfig: {
-            value: 0,
-            pause: true
-          }
-        });
-        const curList = map.get(pluginResourceType) === undefined ? [] : map.get(pluginResourceType);
-        curList.push({
-          visLayer,
-          embeddable: eventEmbeddable
-        });
-        map.set(pluginResourceType, curList);
-      }));
-      setEventVisEmbeddablesMap(map);
-    }
-  } catch (err) {
-    setErrorMessage(String(err));
-  }
+function _fetchVisEmbeddableWithSetters() {
+  _fetchVisEmbeddableWithSetters = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2(savedObjectId, setTimeRange, setVisEmbeddable, setErrorMessage) {
+    var embeddable;
+    return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+      while (1) switch (_context2.prev = _context2.next) {
+        case 0:
+          _context2.prev = 0;
+          _context2.next = 3;
+          return fetchVisEmbeddable(savedObjectId);
+        case 3:
+          embeddable = _context2.sent;
+          setTimeRange(Object(_services__WEBPACK_IMPORTED_MODULE_2__["getQueryService"])().timefilter.timefilter.getTime());
+          setVisEmbeddable(embeddable);
+          _context2.next = 11;
+          break;
+        case 8:
+          _context2.prev = 8;
+          _context2.t0 = _context2["catch"](0);
+          setErrorMessage(String(_context2.t0));
+        case 11:
+        case "end":
+          return _context2.stop();
+      }
+    }, _callee2, null, [[0, 8]]);
+  }));
+  return _fetchVisEmbeddableWithSetters.apply(this, arguments);
+}
+function createEventEmbeddables(_x8, _x9, _x10, _x11) {
+  return _createEventEmbeddables.apply(this, arguments);
 }
 
 /**
@@ -4608,41 +4758,150 @@ async function createEventEmbeddables(savedObjectId, embeddable, setEventVisEmbe
  * @param setTimelineVisEmbeddable custom hook used in base component
  * @param setErrorMessage custom hook used in base component
  */
-async function createTimelineEmbeddable(savedObjectId, embeddable, setTimelineVisEmbeddable, setErrorMessage) {
-  const embeddableVisFactory = Object(_services__WEBPACK_IMPORTED_MODULE_2__["getEmbeddable"])().getEmbeddableFactory('visualization');
-  try {
-    const {
-      left,
-      right
-    } = getValueAxisPositions(embeddable);
-    const contextInput = {
-      filters: embeddable.getInput().filters,
-      query: embeddable.getInput().query,
-      timeRange: embeddable.getInput().timeRange
-    };
-    const timelineEmbeddable = await (embeddableVisFactory === null || embeddableVisFactory === void 0 ? void 0 : embeddableVisFactory.createFromSavedObject(savedObjectId, {
-      ...contextInput,
-      visAugmenterConfig: {
-        inFlyout: true,
-        flyoutContext: _types__WEBPACK_IMPORTED_MODULE_3__["VisFlyoutContext"].TIMELINE_VIS,
-        leftValueAxisPadding: left,
-        rightValueAxisPadding: right
+function _createEventEmbeddables() {
+  _createEventEmbeddables = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee4(savedObjectId, embeddable, setEventVisEmbeddablesMap, setErrorMessage) {
+    var embeddableVisFactory, _getValueAxisPosition, left, right, map, visLayers, contextInput;
+    return _regeneratorRuntime().wrap(function _callee4$(_context4) {
+      while (1) switch (_context4.prev = _context4.next) {
+        case 0:
+          embeddableVisFactory = Object(_services__WEBPACK_IMPORTED_MODULE_2__["getEmbeddable"])().getEmbeddableFactory('visualization');
+          _context4.prev = 1;
+          _getValueAxisPosition = getValueAxisPositions(embeddable), left = _getValueAxisPosition.left, right = _getValueAxisPosition.right;
+          map = new Map(); // Currently only support PointInTimeEventVisLayers. Different layer types
+          // may require different logic in here
+          visLayers = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(embeddable, 'visLayers', []).filter(function (visLayer) {
+            return Object(_types__WEBPACK_IMPORTED_MODULE_3__["isPointInTimeEventsVisLayer"])(visLayer);
+          });
+          if (!(visLayers !== undefined)) {
+            _context4.next = 10;
+            break;
+          }
+          contextInput = {
+            filters: embeddable.getInput().filters,
+            query: embeddable.getInput().query,
+            timeRange: embeddable.getInput().timeRange
+          };
+          _context4.next = 9;
+          return Promise.all(visLayers.map( /*#__PURE__*/function () {
+            var _ref = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee3(visLayer) {
+              var pluginResourceType, eventEmbeddable, curList;
+              return _regeneratorRuntime().wrap(function _callee3$(_context3) {
+                while (1) switch (_context3.prev = _context3.next) {
+                  case 0:
+                    pluginResourceType = visLayer.pluginResource.type;
+                    _context3.next = 3;
+                    return embeddableVisFactory === null || embeddableVisFactory === void 0 ? void 0 : embeddableVisFactory.createFromSavedObject(savedObjectId, _objectSpread(_objectSpread({}, contextInput), {}, {
+                      visAugmenterConfig: {
+                        visLayerResourceIds: [visLayer.pluginResource.id],
+                        inFlyout: true,
+                        flyoutContext: _types__WEBPACK_IMPORTED_MODULE_3__["VisFlyoutContext"].EVENT_VIS,
+                        leftValueAxisPadding: left,
+                        rightValueAxisPadding: right
+                      }
+                    }));
+                  case 3:
+                    eventEmbeddable = _context3.sent;
+                    if (!(eventEmbeddable instanceof _embeddable_public__WEBPACK_IMPORTED_MODULE_1__["ErrorEmbeddable"])) {
+                      _context3.next = 6;
+                      break;
+                    }
+                    throw getErrorMessage(eventEmbeddable);
+                  case 6:
+                    eventEmbeddable.updateInput({
+                      // @ts-ignore
+                      refreshConfig: {
+                        value: 0,
+                        pause: true
+                      }
+                    });
+                    curList = map.get(pluginResourceType) === undefined ? [] : map.get(pluginResourceType);
+                    curList.push({
+                      visLayer: visLayer,
+                      embeddable: eventEmbeddable
+                    });
+                    map.set(pluginResourceType, curList);
+                  case 10:
+                  case "end":
+                    return _context3.stop();
+                }
+              }, _callee3);
+            }));
+            return function (_x16) {
+              return _ref.apply(this, arguments);
+            };
+          }()));
+        case 9:
+          setEventVisEmbeddablesMap(map);
+        case 10:
+          _context4.next = 15;
+          break;
+        case 12:
+          _context4.prev = 12;
+          _context4.t0 = _context4["catch"](1);
+          setErrorMessage(String(_context4.t0));
+        case 15:
+        case "end":
+          return _context4.stop();
       }
-    }));
-    if (timelineEmbeddable instanceof _embeddable_public__WEBPACK_IMPORTED_MODULE_1__["ErrorEmbeddable"]) {
-      throw getErrorMessage(timelineEmbeddable);
-    }
-    timelineEmbeddable.updateInput({
-      // @ts-ignore
-      refreshConfig: {
-        value: 0,
-        pause: true
+    }, _callee4, null, [[1, 12]]);
+  }));
+  return _createEventEmbeddables.apply(this, arguments);
+}
+function createTimelineEmbeddable(_x12, _x13, _x14, _x15) {
+  return _createTimelineEmbeddable.apply(this, arguments);
+}
+function _createTimelineEmbeddable() {
+  _createTimelineEmbeddable = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee5(savedObjectId, embeddable, setTimelineVisEmbeddable, setErrorMessage) {
+    var embeddableVisFactory, _getValueAxisPosition2, left, right, contextInput, timelineEmbeddable;
+    return _regeneratorRuntime().wrap(function _callee5$(_context5) {
+      while (1) switch (_context5.prev = _context5.next) {
+        case 0:
+          embeddableVisFactory = Object(_services__WEBPACK_IMPORTED_MODULE_2__["getEmbeddable"])().getEmbeddableFactory('visualization');
+          _context5.prev = 1;
+          _getValueAxisPosition2 = getValueAxisPositions(embeddable), left = _getValueAxisPosition2.left, right = _getValueAxisPosition2.right;
+          contextInput = {
+            filters: embeddable.getInput().filters,
+            query: embeddable.getInput().query,
+            timeRange: embeddable.getInput().timeRange
+          };
+          _context5.next = 6;
+          return embeddableVisFactory === null || embeddableVisFactory === void 0 ? void 0 : embeddableVisFactory.createFromSavedObject(savedObjectId, _objectSpread(_objectSpread({}, contextInput), {}, {
+            visAugmenterConfig: {
+              inFlyout: true,
+              flyoutContext: _types__WEBPACK_IMPORTED_MODULE_3__["VisFlyoutContext"].TIMELINE_VIS,
+              leftValueAxisPadding: left,
+              rightValueAxisPadding: right
+            }
+          }));
+        case 6:
+          timelineEmbeddable = _context5.sent;
+          if (!(timelineEmbeddable instanceof _embeddable_public__WEBPACK_IMPORTED_MODULE_1__["ErrorEmbeddable"])) {
+            _context5.next = 9;
+            break;
+          }
+          throw getErrorMessage(timelineEmbeddable);
+        case 9:
+          timelineEmbeddable.updateInput({
+            // @ts-ignore
+            refreshConfig: {
+              value: 0,
+              pause: true
+            }
+          });
+          setTimelineVisEmbeddable(timelineEmbeddable);
+          _context5.next = 16;
+          break;
+        case 13:
+          _context5.prev = 13;
+          _context5.t0 = _context5["catch"](1);
+          setErrorMessage(String(_context5.t0));
+        case 16:
+        case "end":
+          return _context5.stop();
       }
-    });
-    setTimelineVisEmbeddable(timelineEmbeddable);
-  } catch (err) {
-    setErrorMessage(String(err));
-  }
+    }, _callee5, null, [[1, 13]]);
+  }));
+  return _createTimelineEmbeddable.apply(this, arguments);
 }
 
 /***/ }),
@@ -4671,6 +4930,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _events_panel__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./events_panel */ "./public/view_events_flyout/components/events_panel.tsx");
 /* harmony import */ var _timeline_panel__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./timeline_panel */ "./public/view_events_flyout/components/timeline_panel.tsx");
 /* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./utils */ "./public/view_events_flyout/components/utils.tsx");
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -4686,37 +4951,55 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const DATE_RANGE_FORMAT = 'MM/DD/YYYY HH:mm';
+var DATE_RANGE_FORMAT = 'MM/DD/YYYY HH:mm';
 function ViewEventsFlyout(props) {
-  const [visEmbeddable, setVisEmbeddable] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(undefined);
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(undefined),
+    _useState2 = _slicedToArray(_useState, 2),
+    visEmbeddable = _useState2[0],
+    setVisEmbeddable = _useState2[1];
   // This map persists a plugin resource type -> a list of vis embeddables
   // for each VisLayer of that type
-  const [eventVisEmbeddablesMap, setEventVisEmbeddablesMap] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(undefined);
-  const [timelineVisEmbeddable, setTimelineVisEmbeddable] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(undefined);
-  const [timeRange, setTimeRange] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(undefined);
-  const [isLoading, setIsLoading] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(true);
-  const [errorMessage, setErrorMessage] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(undefined);
+  var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(undefined),
+    _useState4 = _slicedToArray(_useState3, 2),
+    eventVisEmbeddablesMap = _useState4[0],
+    setEventVisEmbeddablesMap = _useState4[1];
+  var _useState5 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(undefined),
+    _useState6 = _slicedToArray(_useState5, 2),
+    timelineVisEmbeddable = _useState6[0],
+    setTimelineVisEmbeddable = _useState6[1];
+  var _useState7 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(undefined),
+    _useState8 = _slicedToArray(_useState7, 2),
+    timeRange = _useState8[0],
+    setTimeRange = _useState8[1];
+  var _useState9 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(true),
+    _useState10 = _slicedToArray(_useState9, 2),
+    isLoading = _useState10[0],
+    setIsLoading = _useState10[1];
+  var _useState11 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(undefined),
+    _useState12 = _slicedToArray(_useState11, 2),
+    errorMessage = _useState12[0],
+    setErrorMessage = _useState12[1];
   function reload() {
     visEmbeddable === null || visEmbeddable === void 0 || visEmbeddable.reload();
-    eventVisEmbeddablesMap === null || eventVisEmbeddablesMap === void 0 || eventVisEmbeddablesMap.forEach(embeddableItems => {
-      embeddableItems.forEach(embeddableItem => {
+    eventVisEmbeddablesMap === null || eventVisEmbeddablesMap === void 0 || eventVisEmbeddablesMap.forEach(function (embeddableItems) {
+      embeddableItems.forEach(function (embeddableItem) {
         embeddableItem.embeddable.reload();
       });
     });
   }
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     Object(_utils__WEBPACK_IMPORTED_MODULE_9__["fetchVisEmbeddableWithSetters"])(props.savedObjectId, setTimeRange, setVisEmbeddable, setErrorMessage);
     // adding all of the values to the deps array cause a circular re-render. we don't want
     // to keep re-fetching the visEmbeddable after it is set.
     /* eslint-disable react-hooks/exhaustive-deps */
   }, [props.savedObjectId]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     if (visEmbeddable !== null && visEmbeddable !== void 0 && visEmbeddable.visLayers) {
       Object(_utils__WEBPACK_IMPORTED_MODULE_9__["createEventEmbeddables"])(props.savedObjectId, visEmbeddable, setEventVisEmbeddablesMap, setErrorMessage);
       Object(_utils__WEBPACK_IMPORTED_MODULE_9__["createTimelineEmbeddable"])(props.savedObjectId, visEmbeddable, setTimelineVisEmbeddable, setErrorMessage);
     }
   }, [visEmbeddable === null || visEmbeddable === void 0 ? void 0 : visEmbeddable.visLayers]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     if (visEmbeddable !== undefined && eventVisEmbeddablesMap !== undefined && timeRange !== undefined && timelineVisEmbeddable !== undefined) {
       setIsLoading(false);
     }
@@ -4730,7 +5013,7 @@ function ViewEventsFlyout(props) {
     size: "m"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h1", null, isLoading ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiLoadingContent"], {
     lines: 1
-  }) : errorMessage ? 'Error fetching events' : `${visEmbeddable === null || visEmbeddable === void 0 ? void 0 : visEmbeddable.getTitle()}`))), errorMessage ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_error_flyout_body__WEBPACK_IMPORTED_MODULE_6__["ErrorFlyoutBody"], {
+  }) : errorMessage ? 'Error fetching events' : "".concat(visEmbeddable === null || visEmbeddable === void 0 ? void 0 : visEmbeddable.getTitle())))), errorMessage ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_error_flyout_body__WEBPACK_IMPORTED_MODULE_6__["ErrorFlyoutBody"], {
     errorMessage: errorMessage
   }) : isLoading ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_loading_flyout_body__WEBPACK_IMPORTED_MODULE_5__["LoadingFlyoutBody"], null) : /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlyoutBody"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexGroup"], {
     className: "view-events-flyout__content",
@@ -4778,25 +5061,35 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "setFlyoutState", function() { return setFlyoutState; });
 /* harmony import */ var _opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../../opensearch_dashboards_utils/public */ "plugin/opensearchDashboardsUtils/public");
 /* harmony import */ var _opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__);
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
  */
 
 
-let VIEW_EVENTS_FLYOUT_STATE = /*#__PURE__*/function (VIEW_EVENTS_FLYOUT_STATE) {
+var VIEW_EVENTS_FLYOUT_STATE = /*#__PURE__*/function (VIEW_EVENTS_FLYOUT_STATE) {
   VIEW_EVENTS_FLYOUT_STATE["OPEN"] = "OPEN";
   VIEW_EVENTS_FLYOUT_STATE["CLOSED"] = "CLOSED";
   return VIEW_EVENTS_FLYOUT_STATE;
 }({});
-const [getFlyoutState, setFlyoutState] = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])(VIEW_EVENTS_FLYOUT_STATE.CLOSED);
+var _createGetterSetter = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])(VIEW_EVENTS_FLYOUT_STATE.CLOSED),
+  _createGetterSetter2 = _slicedToArray(_createGetterSetter, 2),
+  getFlyoutState = _createGetterSetter2[0],
+  setFlyoutState = _createGetterSetter2[1];
 
 // This is primarily used for mocking this module and each of its fns in tests.
 // eslint-disable-next-line import/no-default-export
+
 /* harmony default export */ __webpack_exports__["default"] = ({
-  VIEW_EVENTS_FLYOUT_STATE,
-  getFlyoutState,
-  setFlyoutState
+  VIEW_EVENTS_FLYOUT_STATE: VIEW_EVENTS_FLYOUT_STATE,
+  getFlyoutState: getFlyoutState,
+  setFlyoutState: setFlyoutState
 });
 
 /***/ }),

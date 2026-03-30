@@ -4842,7 +4842,7 @@
         "affectsGlobalScope": false
       },
       "../../public/chrome/ui/header/collapsible_nav.tsx": {
-        "version": "a74bfcb2bd695c5afb7c394abaacad042c8f151fc12200cfe8d313f2041ebee6",
+        "version": "608c1fad5db0de786595eba573ce6935b07d145341180c0c0ca1264c6fa220b4",
         "signature": "f93f4bc244304eeff954be644a3031a44829ffe7fff707c19b71237cbef0be15",
         "affectsGlobalScope": false
       },

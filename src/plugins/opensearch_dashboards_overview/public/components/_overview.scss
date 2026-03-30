@@ -39,6 +39,11 @@
   }
 }
 
+// Overview header: white title text over the green background bar
+.osdOverviewWrapper #osdOverviewPageHeader__title.euiTitle--medium {
+  color: #ffffff;
+}
+
 .osdOverviewContent {
   margin: 0 auto;
   max-width: 1200px;

@@ -14,6 +14,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "getEditBreadcrumbs", function() { return getEditBreadcrumbs; });
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_0__);
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -25,22 +31,22 @@ function getListBreadcrumbs() {
     text: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('dataSourcesManagement.dataSources.listBreadcrumb', {
       defaultMessage: 'Data sources'
     }),
-    href: `/`
+    href: "/"
   }];
 }
 function getCreateBreadcrumbs() {
-  return [...getListBreadcrumbs(), {
+  return [].concat(_toConsumableArray(getListBreadcrumbs()), [{
     text: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('dataSourcesManagement.dataSources.createBreadcrumb', {
       defaultMessage: 'Create data source'
     }),
-    href: `/create`
-  }];
+    href: "/create"
+  }]);
 }
 function getEditBreadcrumbs(dataSource) {
-  return [...getListBreadcrumbs(), {
+  return [].concat(_toConsumableArray(getListBreadcrumbs()), [{
     text: dataSource.title,
-    href: `/${dataSource.id}`
-  }];
+    href: "/".concat(dataSource.id)
+  }]);
 }
 
 /***/ }),
@@ -69,15 +75,16 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const CreateButton = ({
-  history,
-  isEmptyState,
-  dataTestSubj
-}) => {
+var CreateButton = function CreateButton(_ref) {
+  var history = _ref.history,
+    isEmptyState = _ref.isEmptyState,
+    dataTestSubj = _ref.dataTestSubj;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButton"], {
     "data-test-subj": dataTestSubj,
     fill: isEmptyState ? false : true,
-    onClick: () => history.push('/create')
+    onClick: function onClick() {
+      return history.push('/create');
+    }
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
     id: "dataSourcesManagement.dataSourceListing.createButton",
     defaultMessage: "Create data source connection"
@@ -133,9 +140,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_7__);
 /* harmony import */ var _validation__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../../../validation */ "./public/components/validation/index.ts");
 /* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../../../utils */ "./public/components/utils.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -151,260 +171,236 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-class CreateDataSourceForm extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Component {
-  constructor(props, context) {
-    super(props, context);
-    _defineProperty(this, "context", void 0);
-    _defineProperty(this, "authOptions", []);
-    _defineProperty(this, "isNoAuthOptionEnabled", void 0);
-    _defineProperty(this, "authenticationMethodRegistery", void 0);
+var CreateDataSourceForm = /*#__PURE__*/function (_React$Component) {
+  _inherits(CreateDataSourceForm, _React$Component);
+  var _super = _createSuper(CreateDataSourceForm);
+  function CreateDataSourceForm(props, context) {
+    var _this;
+    _classCallCheck(this, CreateDataSourceForm);
+    _this = _super.call(this, props, context);
+    _defineProperty(_assertThisInitialized(_this), "context", void 0);
+    _defineProperty(_assertThisInitialized(_this), "authOptions", []);
+    _defineProperty(_assertThisInitialized(_this), "isNoAuthOptionEnabled", void 0);
+    _defineProperty(_assertThisInitialized(_this), "authenticationMethodRegistery", void 0);
     /* Validations */
-    _defineProperty(this, "isFormValid", () => {
-      return Object(_validation__WEBPACK_IMPORTED_MODULE_8__["performDataSourceFormValidation"])(this.state, this.props.existingDatasourceNamesList, '', this.authenticationMethodRegistery);
+    _defineProperty(_assertThisInitialized(_this), "isFormValid", function () {
+      return Object(_validation__WEBPACK_IMPORTED_MODULE_8__["performDataSourceFormValidation"])(_this.state, _this.props.existingDatasourceNamesList, '', _this.authenticationMethodRegistery);
     });
     /* Events */
-    _defineProperty(this, "onChangeTitle", e => {
-      this.setState({
+    _defineProperty(_assertThisInitialized(_this), "onChangeTitle", function (e) {
+      _this.setState({
         title: e.target.value
       });
     });
-    _defineProperty(this, "validateTitle", () => {
-      const isValid = Object(_validation__WEBPACK_IMPORTED_MODULE_8__["isTitleValid"])(this.state.title, this.props.existingDatasourceNamesList, '');
-      this.setState({
-        formErrorsByField: {
-          ...this.state.formErrorsByField,
+    _defineProperty(_assertThisInitialized(_this), "validateTitle", function () {
+      var isValid = Object(_validation__WEBPACK_IMPORTED_MODULE_8__["isTitleValid"])(_this.state.title, _this.props.existingDatasourceNamesList, '');
+      _this.setState({
+        formErrorsByField: _objectSpread(_objectSpread({}, _this.state.formErrorsByField), {}, {
           title: isValid.valid ? [] : [isValid.error]
-        }
+        })
       });
     });
-    _defineProperty(this, "onChangeDescription", e => {
-      this.setState({
+    _defineProperty(_assertThisInitialized(_this), "onChangeDescription", function (e) {
+      _this.setState({
         description: e.target.value
       });
     });
-    _defineProperty(this, "onChangeEndpoint", e => {
-      this.setState({
+    _defineProperty(_assertThisInitialized(_this), "onChangeEndpoint", function (e) {
+      _this.setState({
         endpoint: e.target.value
       });
     });
-    _defineProperty(this, "validateEndpoint", () => {
-      const isValid = Object(_utils__WEBPACK_IMPORTED_MODULE_9__["isValidUrl"])(this.state.endpoint);
-      this.setState({
-        formErrorsByField: {
-          ...this.state.formErrorsByField,
+    _defineProperty(_assertThisInitialized(_this), "validateEndpoint", function () {
+      var isValid = Object(_utils__WEBPACK_IMPORTED_MODULE_9__["isValidUrl"])(_this.state.endpoint);
+      _this.setState({
+        formErrorsByField: _objectSpread(_objectSpread({}, _this.state.formErrorsByField), {}, {
           endpoint: isValid ? [] : ['']
-        }
+        })
       });
     });
-    _defineProperty(this, "onChangeAuthType", authType => {
-      const credentials = this.state.auth.credentials;
-      const registeredAuthCredentials = Object(_utils__WEBPACK_IMPORTED_MODULE_9__["extractRegisteredAuthTypeCredentials"])(credentials !== null && credentials !== void 0 ? credentials : {}, authType, this.authenticationMethodRegistery);
-      this.setState({
-        auth: {
-          ...this.state.auth,
+    _defineProperty(_assertThisInitialized(_this), "onChangeAuthType", function (authType) {
+      var credentials = _this.state.auth.credentials;
+      var registeredAuthCredentials = Object(_utils__WEBPACK_IMPORTED_MODULE_9__["extractRegisteredAuthTypeCredentials"])(credentials !== null && credentials !== void 0 ? credentials : {}, authType, _this.authenticationMethodRegistery);
+      _this.setState({
+        auth: _objectSpread(_objectSpread({}, _this.state.auth), {}, {
           type: authType,
-          credentials: {
-            ...registeredAuthCredentials
-          }
-        }
+          credentials: _objectSpread({}, registeredAuthCredentials)
+        })
       });
     });
-    _defineProperty(this, "onChangeSigV4ServiceName", service => {
-      this.setState({
-        auth: {
-          ...this.state.auth,
-          credentials: {
-            ...this.state.auth.credentials,
-            service
-          }
-        }
+    _defineProperty(_assertThisInitialized(_this), "onChangeSigV4ServiceName", function (service) {
+      _this.setState({
+        auth: _objectSpread(_objectSpread({}, _this.state.auth), {}, {
+          credentials: _objectSpread(_objectSpread({}, _this.state.auth.credentials), {}, {
+            service: service
+          })
+        })
       });
     });
-    _defineProperty(this, "onChangeUsername", e => {
-      this.setState({
-        auth: {
-          ...this.state.auth,
-          credentials: {
-            ...this.state.auth.credentials,
+    _defineProperty(_assertThisInitialized(_this), "onChangeUsername", function (e) {
+      _this.setState({
+        auth: _objectSpread(_objectSpread({}, _this.state.auth), {}, {
+          credentials: _objectSpread(_objectSpread({}, _this.state.auth.credentials), {}, {
             username: e.target.value
-          }
-        }
+          })
+        })
       });
     });
-    _defineProperty(this, "validateUsername", () => {
+    _defineProperty(_assertThisInitialized(_this), "validateUsername", function () {
       var _this$state$auth$cred;
-      const isValid = !!((_this$state$auth$cred = this.state.auth.credentials.username) !== null && _this$state$auth$cred !== void 0 && _this$state$auth$cred.trim().length);
-      this.setState({
-        formErrorsByField: {
-          ...this.state.formErrorsByField,
-          createCredential: {
-            ...this.state.formErrorsByField.createCredential,
+      var isValid = !!((_this$state$auth$cred = _this.state.auth.credentials.username) !== null && _this$state$auth$cred !== void 0 && _this$state$auth$cred.trim().length);
+      _this.setState({
+        formErrorsByField: _objectSpread(_objectSpread({}, _this.state.formErrorsByField), {}, {
+          createCredential: _objectSpread(_objectSpread({}, _this.state.formErrorsByField.createCredential), {}, {
             username: isValid ? [] : ['']
-          }
-        }
+          })
+        })
       });
     });
-    _defineProperty(this, "onChangePassword", e => {
-      this.setState({
-        auth: {
-          ...this.state.auth,
-          credentials: {
-            ...this.state.auth.credentials,
+    _defineProperty(_assertThisInitialized(_this), "onChangePassword", function (e) {
+      _this.setState({
+        auth: _objectSpread(_objectSpread({}, _this.state.auth), {}, {
+          credentials: _objectSpread(_objectSpread({}, _this.state.auth.credentials), {}, {
             password: e.target.value
-          }
-        }
+          })
+        })
       });
     });
-    _defineProperty(this, "validatePassword", () => {
-      const isValid = !!this.state.auth.credentials.password;
-      this.setState({
-        formErrorsByField: {
-          ...this.state.formErrorsByField,
-          createCredential: {
-            ...this.state.formErrorsByField.createCredential,
+    _defineProperty(_assertThisInitialized(_this), "validatePassword", function () {
+      var isValid = !!_this.state.auth.credentials.password;
+      _this.setState({
+        formErrorsByField: _objectSpread(_objectSpread({}, _this.state.formErrorsByField), {}, {
+          createCredential: _objectSpread(_objectSpread({}, _this.state.formErrorsByField.createCredential), {}, {
             password: isValid ? [] : ['']
-          }
-        }
+          })
+        })
       });
     });
-    _defineProperty(this, "onChangeRegion", e => {
-      this.setState({
-        auth: {
-          ...this.state.auth,
-          credentials: {
-            ...this.state.auth.credentials,
+    _defineProperty(_assertThisInitialized(_this), "onChangeRegion", function (e) {
+      _this.setState({
+        auth: _objectSpread(_objectSpread({}, _this.state.auth), {}, {
+          credentials: _objectSpread(_objectSpread({}, _this.state.auth.credentials), {}, {
             region: e.target.value
-          }
-        }
+          })
+        })
       });
     });
-    _defineProperty(this, "validateRegion", () => {
+    _defineProperty(_assertThisInitialized(_this), "validateRegion", function () {
       var _this$state$auth$cred2;
-      const isValid = !!((_this$state$auth$cred2 = this.state.auth.credentials.region) !== null && _this$state$auth$cred2 !== void 0 && _this$state$auth$cred2.trim().length);
-      this.setState({
-        formErrorsByField: {
-          ...this.state.formErrorsByField,
-          awsCredential: {
-            ...this.state.formErrorsByField.awsCredential,
+      var isValid = !!((_this$state$auth$cred2 = _this.state.auth.credentials.region) !== null && _this$state$auth$cred2 !== void 0 && _this$state$auth$cred2.trim().length);
+      _this.setState({
+        formErrorsByField: _objectSpread(_objectSpread({}, _this.state.formErrorsByField), {}, {
+          awsCredential: _objectSpread(_objectSpread({}, _this.state.formErrorsByField.awsCredential), {}, {
             region: isValid ? [] : ['']
-          }
-        }
+          })
+        })
       });
     });
-    _defineProperty(this, "onChangeAccessKey", e => {
-      this.setState({
-        auth: {
-          ...this.state.auth,
-          credentials: {
-            ...this.state.auth.credentials,
+    _defineProperty(_assertThisInitialized(_this), "onChangeAccessKey", function (e) {
+      _this.setState({
+        auth: _objectSpread(_objectSpread({}, _this.state.auth), {}, {
+          credentials: _objectSpread(_objectSpread({}, _this.state.auth.credentials), {}, {
             accessKey: e.target.value
-          }
-        }
+          })
+        })
       });
     });
-    _defineProperty(this, "validateAccessKey", () => {
-      const isValid = !!this.state.auth.credentials.accessKey;
-      this.setState({
-        formErrorsByField: {
-          ...this.state.formErrorsByField,
-          awsCredential: {
-            ...this.state.formErrorsByField.awsCredential,
+    _defineProperty(_assertThisInitialized(_this), "validateAccessKey", function () {
+      var isValid = !!_this.state.auth.credentials.accessKey;
+      _this.setState({
+        formErrorsByField: _objectSpread(_objectSpread({}, _this.state.formErrorsByField), {}, {
+          awsCredential: _objectSpread(_objectSpread({}, _this.state.formErrorsByField.awsCredential), {}, {
             accessKey: isValid ? [] : ['']
-          }
-        }
+          })
+        })
       });
     });
-    _defineProperty(this, "onChangeSecretKey", e => {
-      this.setState({
-        auth: {
-          ...this.state.auth,
-          credentials: {
-            ...this.state.auth.credentials,
+    _defineProperty(_assertThisInitialized(_this), "onChangeSecretKey", function (e) {
+      _this.setState({
+        auth: _objectSpread(_objectSpread({}, _this.state.auth), {}, {
+          credentials: _objectSpread(_objectSpread({}, _this.state.auth.credentials), {}, {
             secretKey: e.target.value
-          }
-        }
+          })
+        })
       });
     });
-    _defineProperty(this, "validateSecretKey", () => {
-      const isValid = !!this.state.auth.credentials.secretKey;
-      this.setState({
-        formErrorsByField: {
-          ...this.state.formErrorsByField,
-          awsCredential: {
-            ...this.state.formErrorsByField.awsCredential,
+    _defineProperty(_assertThisInitialized(_this), "validateSecretKey", function () {
+      var isValid = !!_this.state.auth.credentials.secretKey;
+      _this.setState({
+        formErrorsByField: _objectSpread(_objectSpread({}, _this.state.formErrorsByField), {}, {
+          awsCredential: _objectSpread(_objectSpread({}, _this.state.formErrorsByField.awsCredential), {}, {
             secretKey: isValid ? [] : ['']
-          }
-        }
+          })
+        })
       });
     });
-    _defineProperty(this, "onClickCreateNewDataSource", () => {
-      if (this.isFormValid()) {
-        const formValues = this.getFormValues();
+    _defineProperty(_assertThisInitialized(_this), "onClickCreateNewDataSource", function () {
+      if (_this.isFormValid()) {
+        var _formValues = _this.getFormValues();
 
         /* Remove credentials object for NoAuth */
-        if (this.state.auth.type === _types__WEBPACK_IMPORTED_MODULE_5__["AuthType"].NoAuth) {
-          delete formValues.auth.credentials;
+        if (_this.state.auth.type === _types__WEBPACK_IMPORTED_MODULE_5__["AuthType"].NoAuth) {
+          delete _formValues.auth.credentials;
         }
         /* Submit */
-        this.props.handleSubmit(formValues);
+        _this.props.handleSubmit(_formValues);
       }
     });
-    _defineProperty(this, "onClickTestConnection", () => {
-      if (this.isFormValid()) {
+    _defineProperty(_assertThisInitialized(_this), "onClickTestConnection", function () {
+      if (_this.isFormValid()) {
         /* Submit */
-        this.props.handleTestConnection(this.getFormValues());
+        _this.props.handleTestConnection(_this.getFormValues());
       }
     });
-    _defineProperty(this, "getFormValues", () => {
-      let credentials = this.state.auth.credentials;
-      const authType = this.state.auth.type;
+    _defineProperty(_assertThisInitialized(_this), "getFormValues", function () {
+      var credentials = _this.state.auth.credentials;
+      var authType = _this.state.auth.type;
       if (authType === _types__WEBPACK_IMPORTED_MODULE_5__["AuthType"].NoAuth) {
         credentials = {};
       } else if (authType === _types__WEBPACK_IMPORTED_MODULE_5__["AuthType"].UsernamePasswordType) {
         credentials = {
-          username: this.state.auth.credentials.username,
-          password: this.state.auth.credentials.password
+          username: _this.state.auth.credentials.username,
+          password: _this.state.auth.credentials.password
         };
       } else if (authType === _types__WEBPACK_IMPORTED_MODULE_5__["AuthType"].SigV4) {
         credentials = {
-          region: this.state.auth.credentials.region,
-          accessKey: this.state.auth.credentials.accessKey,
-          secretKey: this.state.auth.credentials.secretKey,
-          service: this.state.auth.credentials.service || _data_source_common_data_sources__WEBPACK_IMPORTED_MODULE_4__["SigV4ServiceName"].OpenSearch
+          region: _this.state.auth.credentials.region,
+          accessKey: _this.state.auth.credentials.accessKey,
+          secretKey: _this.state.auth.credentials.secretKey,
+          service: _this.state.auth.credentials.service || _data_source_common_data_sources__WEBPACK_IMPORTED_MODULE_4__["SigV4ServiceName"].OpenSearch
         };
       } else {
         var _credentials;
-        const currentCredentials = (_credentials = credentials) !== null && _credentials !== void 0 ? _credentials : {};
-        credentials = Object(_utils__WEBPACK_IMPORTED_MODULE_9__["extractRegisteredAuthTypeCredentials"])(currentCredentials, authType, this.authenticationMethodRegistery);
+        var currentCredentials = (_credentials = credentials) !== null && _credentials !== void 0 ? _credentials : {};
+        credentials = Object(_utils__WEBPACK_IMPORTED_MODULE_9__["extractRegisteredAuthTypeCredentials"])(currentCredentials, authType, _this.authenticationMethodRegistery);
       }
       return {
-        title: this.state.title,
-        description: this.state.description,
-        endpoint: this.state.endpoint,
-        auth: {
-          ...this.state.auth,
-          credentials
-        }
+        title: _this.state.title,
+        description: _this.state.description,
+        endpoint: _this.state.endpoint,
+        auth: _objectSpread(_objectSpread({}, _this.state.auth), {}, {
+          credentials: credentials
+        })
       };
     });
-    _defineProperty(this, "handleStateChange", state => {
-      this.setState(state);
+    _defineProperty(_assertThisInitialized(_this), "handleStateChange", function (state) {
+      _this.setState(state);
     });
-    _defineProperty(this, "getCredentialFormFromRegistry", authType => {
-      const registeredAuthMethod = this.authenticationMethodRegistery.getAuthenticationMethod(authType);
-      const authCredentialForm = registeredAuthMethod === null || registeredAuthMethod === void 0 ? void 0 : registeredAuthMethod.credentialForm;
+    _defineProperty(_assertThisInitialized(_this), "getCredentialFormFromRegistry", function (authType) {
+      var registeredAuthMethod = _this.authenticationMethodRegistery.getAuthenticationMethod(authType);
+      var authCredentialForm = registeredAuthMethod === null || registeredAuthMethod === void 0 ? void 0 : registeredAuthMethod.credentialForm;
       if (authCredentialForm !== undefined) {
-        return authCredentialForm(this.state, this.handleStateChange);
+        return authCredentialForm(_this.state, _this.handleStateChange);
       }
       return null;
     });
     /* Render methods */
     /* Render header*/
-    _defineProperty(this, "renderHeader", () => {
+    _defineProperty(_assertThisInitialized(_this), "renderHeader", function () {
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_header__WEBPACK_IMPORTED_MODULE_6__["Header"], null);
     });
     /* Render Section header*/
-    _defineProperty(this, "renderSectionHeader", (i18nId, defaultMessage) => {
+    _defineProperty(_assertThisInitialized(_this), "renderSectionHeader", function (i18nId, defaultMessage) {
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiText"], {
         grow: false
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h4", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
@@ -413,7 +409,7 @@ class CreateDataSourceForm extends react__WEBPACK_IMPORTED_MODULE_0___default.a.
       }))));
     });
     /* Render field label with Optional text*/
-    _defineProperty(this, "renderFieldLabelAsOptional", (i18nId, defaultMessage) => {
+    _defineProperty(_assertThisInitialized(_this), "renderFieldLabelAsOptional", function (i18nId, defaultMessage) {
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
         id: i18nId,
         defaultMessage: defaultMessage
@@ -427,7 +423,7 @@ class CreateDataSourceForm extends react__WEBPACK_IMPORTED_MODULE_0___default.a.
       })));
     });
     /* Render create new credentials*/
-    _defineProperty(this, "renderCreateNewCredentialsForm", type => {
+    _defineProperty(_assertThisInitialized(_this), "renderCreateNewCredentialsForm", function (type) {
       switch (type) {
         case _types__WEBPACK_IMPORTED_MODULE_5__["AuthType"].NoAuth:
           return null;
@@ -436,32 +432,32 @@ class CreateDataSourceForm extends react__WEBPACK_IMPORTED_MODULE_0___default.a.
             label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.createDataSource.username', {
               defaultMessage: 'Username'
             }),
-            isInvalid: !!this.state.formErrorsByField.createCredential.username.length,
-            error: this.state.formErrorsByField.createCredential.username
+            isInvalid: !!_this.state.formErrorsByField.createCredential.username.length,
+            error: _this.state.formErrorsByField.createCredential.username
           }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldText"], {
             placeholder: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.createDataSource.usernamePlaceholder', {
               defaultMessage: 'Username to connect to data source'
             }),
-            isInvalid: !!this.state.formErrorsByField.createCredential.username.length,
-            value: this.state.auth.credentials.username || '',
-            onChange: this.onChangeUsername,
-            onBlur: this.validateUsername,
+            isInvalid: !!_this.state.formErrorsByField.createCredential.username.length,
+            value: _this.state.auth.credentials.username || '',
+            onChange: _this.onChangeUsername,
+            onBlur: _this.validateUsername,
             "data-test-subj": "createDataSourceFormUsernameField"
           })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
             label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.createDataSource.password', {
               defaultMessage: 'Password'
             }),
-            isInvalid: !!this.state.formErrorsByField.createCredential.password.length,
-            error: this.state.formErrorsByField.createCredential.password
+            isInvalid: !!_this.state.formErrorsByField.createCredential.password.length,
+            error: _this.state.formErrorsByField.createCredential.password
           }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldPassword"], {
-            isInvalid: !!this.state.formErrorsByField.createCredential.password.length,
+            isInvalid: !!_this.state.formErrorsByField.createCredential.password.length,
             placeholder: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.createDataSource.passwordPlaceholder', {
               defaultMessage: 'Password to connect to data source'
             }),
             type: 'dual',
-            value: this.state.auth.credentials.password || '',
-            onChange: this.onChangePassword,
-            onBlur: this.validatePassword,
+            value: _this.state.auth.credentials.password || '',
+            onChange: _this.onChangePassword,
+            onBlur: _this.validatePassword,
             spellCheck: false,
             "data-test-subj": "createDataSourceFormPasswordField"
           })));
@@ -470,16 +466,16 @@ class CreateDataSourceForm extends react__WEBPACK_IMPORTED_MODULE_0___default.a.
             label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.createDataSource.region', {
               defaultMessage: 'Region'
             }),
-            isInvalid: !!this.state.formErrorsByField.awsCredential.region.length,
-            error: this.state.formErrorsByField.awsCredential.region
+            isInvalid: !!_this.state.formErrorsByField.awsCredential.region.length,
+            error: _this.state.formErrorsByField.awsCredential.region
           }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldText"], {
             placeholder: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.createDataSource.regionPlaceholder', {
               defaultMessage: 'AWS Region, e.g. us-west-2'
             }),
-            isInvalid: !!this.state.formErrorsByField.awsCredential.region.length,
-            value: this.state.auth.credentials.region || '',
-            onChange: this.onChangeRegion,
-            onBlur: this.validateRegion,
+            isInvalid: !!_this.state.formErrorsByField.awsCredential.region.length,
+            value: _this.state.auth.credentials.region || '',
+            onChange: _this.onChangeRegion,
+            onBlur: _this.validateRegion,
             "data-test-subj": "createDataSourceFormRegionField"
           })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
             label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.createDataSource.serviceName', {
@@ -487,129 +483,133 @@ class CreateDataSourceForm extends react__WEBPACK_IMPORTED_MODULE_0___default.a.
             })
           }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSuperSelect"], {
             options: _types__WEBPACK_IMPORTED_MODULE_5__["sigV4ServiceOptions"],
-            valueOfSelected: this.state.auth.credentials.service,
-            onChange: value => this.onChangeSigV4ServiceName(value),
+            valueOfSelected: _this.state.auth.credentials.service,
+            onChange: function onChange(value) {
+              return _this.onChangeSigV4ServiceName(value);
+            },
             name: "ServiceName",
             "data-test-subj": "createDataSourceFormSigV4ServiceTypeSelect"
           })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
             label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.createDataSource.accessKey', {
               defaultMessage: 'Access Key'
             }),
-            isInvalid: !!this.state.formErrorsByField.awsCredential.accessKey.length,
-            error: this.state.formErrorsByField.awsCredential.accessKey
+            isInvalid: !!_this.state.formErrorsByField.awsCredential.accessKey.length,
+            error: _this.state.formErrorsByField.awsCredential.accessKey
           }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldPassword"], {
-            isInvalid: !!this.state.formErrorsByField.awsCredential.accessKey.length,
+            isInvalid: !!_this.state.formErrorsByField.awsCredential.accessKey.length,
             placeholder: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.createDataSource.accessKeyPlaceholder', {
               defaultMessage: 'AWS access key'
             }),
             type: 'dual',
-            value: this.state.auth.credentials.accessKey || '',
-            onChange: this.onChangeAccessKey,
-            onBlur: this.validateAccessKey,
+            value: _this.state.auth.credentials.accessKey || '',
+            onChange: _this.onChangeAccessKey,
+            onBlur: _this.validateAccessKey,
             spellCheck: false,
             "data-test-subj": "createDataSourceFormAccessKeyField"
           })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
             label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.createDataSource.secretKey', {
               defaultMessage: 'Secret Key'
             }),
-            isInvalid: !!this.state.formErrorsByField.awsCredential.secretKey.length,
-            error: this.state.formErrorsByField.awsCredential.secretKey
+            isInvalid: !!_this.state.formErrorsByField.awsCredential.secretKey.length,
+            error: _this.state.formErrorsByField.awsCredential.secretKey
           }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldPassword"], {
-            isInvalid: !!this.state.formErrorsByField.awsCredential.secretKey.length,
+            isInvalid: !!_this.state.formErrorsByField.awsCredential.secretKey.length,
             placeholder: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.createDataSource.secretKeyPlaceholder', {
               defaultMessage: 'AWS secret key'
             }),
             type: 'dual',
-            value: this.state.auth.credentials.secretKey || '',
-            onChange: this.onChangeSecretKey,
-            onBlur: this.validateSecretKey,
+            value: _this.state.auth.credentials.secretKey || '',
+            onChange: _this.onChangeSecretKey,
+            onBlur: _this.validateSecretKey,
             spellCheck: false,
             "data-test-subj": "createDataSourceFormSecretKeyField"
           })));
         default:
-          return this.getCredentialFormFromRegistry(type);
+          return _this.getCredentialFormFromRegistry(type);
       }
     });
-    _defineProperty(this, "renderContent", () => {
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiPageContent"], null, this.renderHeader(), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
+    _defineProperty(_assertThisInitialized(_this), "renderContent", function () {
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiPageContent"], null, _this.renderHeader(), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
         size: "m"
       }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiForm"], {
         "data-test-subj": "data-source-creation"
-      }, this.renderSectionHeader('dataSourceManagement.connectToDataSource.connectionDetails', 'Connection Details'), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
+      }, _this.renderSectionHeader('dataSourceManagement.connectToDataSource.connectionDetails', 'Connection Details'), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
         size: "s"
       }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
         label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.createDataSource.title', {
           defaultMessage: 'Title'
         }),
-        isInvalid: !!this.state.formErrorsByField.title.length,
-        error: this.state.formErrorsByField.title
+        isInvalid: !!_this.state.formErrorsByField.title.length,
+        error: _this.state.formErrorsByField.title
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldText"], {
         name: "dataSourceTitle",
-        value: this.state.title || '',
+        value: _this.state.title || '',
         placeholder: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.createDataSource.titlePlaceHolder', {
           defaultMessage: 'Title'
         }),
-        isInvalid: !!this.state.formErrorsByField.title.length,
-        onChange: this.onChangeTitle,
-        onBlur: this.validateTitle,
+        isInvalid: !!_this.state.formErrorsByField.title.length,
+        onChange: _this.onChangeTitle,
+        onBlur: _this.validateTitle,
         "data-test-subj": "createDataSourceFormTitleField"
       })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
-        label: this.renderFieldLabelAsOptional('dataSourceManagement.createDataSource.description', 'Description')
+        label: _this.renderFieldLabelAsOptional('dataSourceManagement.createDataSource.description', 'Description')
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldText"], {
         name: "dataSourceDescription",
-        value: this.state.description || '',
+        value: _this.state.description || '',
         placeholder: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.createDataSource.descriptionPlaceholder', {
           defaultMessage: 'Description of the data source'
         }),
-        onChange: this.onChangeDescription,
+        onChange: _this.onChangeDescription,
         "data-test-subj": "createDataSourceFormDescriptionField"
       })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
         label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.createDataSource.endpointURL', {
           defaultMessage: 'Endpoint URL'
         }),
-        isInvalid: !!this.state.formErrorsByField.endpoint.length,
-        error: this.state.formErrorsByField.endpoint
+        isInvalid: !!_this.state.formErrorsByField.endpoint.length,
+        error: _this.state.formErrorsByField.endpoint
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldText"], {
         name: "endpoint",
-        value: this.state.endpoint || '',
+        value: _this.state.endpoint || '',
         placeholder: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.createDataSource.endpointPlaceholder', {
           defaultMessage: 'https://connectionurl.com'
         }),
-        isInvalid: !!this.state.formErrorsByField.endpoint.length,
-        onChange: this.onChangeEndpoint,
-        onBlur: this.validateEndpoint,
+        isInvalid: !!_this.state.formErrorsByField.endpoint.length,
+        onChange: _this.onChangeEndpoint,
+        onBlur: _this.validateEndpoint,
         "data-test-subj": "createDataSourceFormEndpointField"
       })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
         size: "xl"
-      }), this.renderSectionHeader('dataSourceManagement.connectToDataSource.authenticationHeader', 'Authentication Method'), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
+      }), _this.renderSectionHeader('dataSourceManagement.connectToDataSource.authenticationHeader', 'Authentication Method'), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
         size: "m"
       }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiText"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
         id: "dataSourcesManagement.createDataSource.authenticationMethodDescription",
         defaultMessage: "Enter the authentication details to access the endpoint."
-      }), this.isNoAuthOptionEnabled && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
+      }), _this.isNoAuthOptionEnabled && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
         id: "dataSourcesManagement.createDataSource.authenticationMethodDescription",
         defaultMessage: " If no authentication is required, select "
-      }), this.isNoAuthOptionEnabled && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("b", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
+      }), _this.isNoAuthOptionEnabled && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("b", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
         id: "dataSourcesManagement.createDataSource.noAuthentication",
         defaultMessage: "No authentication"
       })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
         size: "l"
       }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSuperSelect"], {
-        options: this.authOptions,
-        valueOfSelected: this.state.auth.type,
-        onChange: value => this.onChangeAuthType(value),
-        disabled: this.authOptions.length <= 1,
+        options: _this.authOptions,
+        valueOfSelected: _this.state.auth.type,
+        onChange: function onChange(value) {
+          return _this.onChangeAuthType(value);
+        },
+        disabled: _this.authOptions.length <= 1,
         name: "Credential",
         "data-test-subj": "createDataSourceFormAuthTypeSelect"
-      })), this.renderCreateNewCredentialsForm(this.state.auth.type), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
+      })), _this.renderCreateNewCredentialsForm(_this.state.auth.type), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
         size: "xl"
       }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexGroup"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], {
         grow: false
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButton"], {
         type: "submit",
         fill: false,
-        disabled: !this.isFormValid(),
-        onClick: this.onClickTestConnection,
+        disabled: !_this.isFormValid(),
+        onClick: _this.onClickTestConnection,
         "data-test-subj": "createDataSourceTestConnectionButton"
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
         id: "dataSourcesManagement.createDataSource.testConnectionButton",
@@ -618,9 +618,9 @@ class CreateDataSourceForm extends react__WEBPACK_IMPORTED_MODULE_0___default.a.
         size: "xxl"
       }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
         size: "xl"
-      }), this.renderBottomBar());
+      }), _this.renderBottomBar());
     });
-    _defineProperty(this, "renderBottomBar", () => {
+    _defineProperty(_assertThisInitialized(_this), "renderBottomBar", function () {
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiBottomBar"], {
         "data-test-subj": "datasource-create-bottomBar",
         affordForDisplacement: true
@@ -635,7 +635,7 @@ class CreateDataSourceForm extends react__WEBPACK_IMPORTED_MODULE_0___default.a.
         color: "ghost",
         size: "s",
         iconType: "cross",
-        onClick: this.props.handleCancel,
+        onClick: _this.props.handleCancel,
         "aria-describedby": "aria-describedby.countOfUnsavedSettings",
         "data-test-subj": "cancelCreateDataSourceButton"
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
@@ -645,44 +645,45 @@ class CreateDataSourceForm extends react__WEBPACK_IMPORTED_MODULE_0___default.a.
         grow: false
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButton"], {
         className: "mgtAdvancedSettingsForm__button",
-        disabled: !this.isFormValid(),
+        disabled: !_this.isFormValid(),
         color: "secondary",
-        fill: this.isFormValid(),
+        fill: _this.isFormValid(),
         size: "s",
         iconType: "check",
-        onClick: this.onClickCreateNewDataSource,
+        onClick: _this.onClickCreateNewDataSource,
         "data-test-subj": "createDataSourceButton"
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
         id: "dataSourcesManagement.createDataSource.createButtonLabel",
         defaultMessage: "Create data source"
       })))));
     });
-    this.authenticationMethodRegistery = context.services.authenticationMethodRegistery;
-    const registeredAuthMethods = this.authenticationMethodRegistery.getAllAuthenticationMethods();
-    const initialSelectedAuthMethod = Object(_utils__WEBPACK_IMPORTED_MODULE_9__["getDefaultAuthMethod"])(this.authenticationMethodRegistery);
-    this.isNoAuthOptionEnabled = this.authenticationMethodRegistery.getAuthenticationMethod(_types__WEBPACK_IMPORTED_MODULE_5__["AuthType"].NoAuth) !== undefined;
-    this.authOptions = registeredAuthMethods.map(authMethod => {
+    _this.authenticationMethodRegistery = context.services.authenticationMethodRegistery;
+    var registeredAuthMethods = _this.authenticationMethodRegistery.getAllAuthenticationMethods();
+    var initialSelectedAuthMethod = Object(_utils__WEBPACK_IMPORTED_MODULE_9__["getDefaultAuthMethod"])(_this.authenticationMethodRegistery);
+    _this.isNoAuthOptionEnabled = _this.authenticationMethodRegistery.getAuthenticationMethod(_types__WEBPACK_IMPORTED_MODULE_5__["AuthType"].NoAuth) !== undefined;
+    _this.authOptions = registeredAuthMethods.map(function (authMethod) {
       return authMethod.credentialSourceOption;
     });
-    this.state = {
-      formErrorsByField: {
-        ..._validation__WEBPACK_IMPORTED_MODULE_8__["defaultValidation"]
-      },
+    _this.state = {
+      formErrorsByField: _objectSpread({}, _validation__WEBPACK_IMPORTED_MODULE_8__["defaultValidation"]),
       title: '',
       description: '',
       endpoint: '',
       auth: {
         type: initialSelectedAuthMethod === null || initialSelectedAuthMethod === void 0 ? void 0 : initialSelectedAuthMethod.name,
-        credentials: {
-          ...(initialSelectedAuthMethod === null || initialSelectedAuthMethod === void 0 ? void 0 : initialSelectedAuthMethod.credentialFormField)
-        }
+        credentials: _objectSpread({}, initialSelectedAuthMethod === null || initialSelectedAuthMethod === void 0 ? void 0 : initialSelectedAuthMethod.credentialFormField)
       }
     };
+    return _this;
   }
-  render() {
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, this.renderContent());
-  }
-}
+  _createClass(CreateDataSourceForm, [{
+    key: "render",
+    value: function render() {
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, this.renderContent());
+    }
+  }]);
+  return CreateDataSourceForm;
+}(react__WEBPACK_IMPORTED_MODULE_0___default.a.Component);
 _defineProperty(CreateDataSourceForm, "contextType", _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_7__["context"]);
 
 /***/ }),
@@ -738,8 +739,8 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const Header = () => {
-  const changeTitle = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__["useOpenSearchDashboards"])().services.chrome.docTitle.change;
+var Header = function Header() {
+  var changeTitle = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__["useOpenSearchDashboards"])().services.chrome.docTitle.change;
   changeTitle(_osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.createDataSourceHeader', {
     defaultMessage: 'Create data source connection'
   }));
@@ -808,6 +809,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _components_create_form__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./components/create_form */ "./public/components/create_data_source_wizard/components/create_form/index.ts");
 /* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../utils */ "./public/components/utils.ts");
 /* harmony import */ var _loading_mask__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../loading_mask */ "./public/components/loading_mask/index.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -822,113 +833,181 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const CreateDataSourceWizard = props => {
+var CreateDataSourceWizard = function CreateDataSourceWizard(props) {
   /* Initialization */
-  const {
-    savedObjects,
-    setBreadcrumbs,
-    http,
-    notifications: {
-      toasts
-    }
-  } = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__["useOpenSearchDashboards"])().services;
+  var _useOpenSearchDashboa = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__["useOpenSearchDashboards"])().services,
+    savedObjects = _useOpenSearchDashboa.savedObjects,
+    setBreadcrumbs = _useOpenSearchDashboa.setBreadcrumbs,
+    http = _useOpenSearchDashboa.http,
+    toasts = _useOpenSearchDashboa.notifications.toasts;
 
   /* State Variables */
-  const [existingDatasourceNamesList, setExistingDatasourceNamesList] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])([]);
-  const [isLoading, setIsLoading] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false);
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])([]),
+    _useState2 = _slicedToArray(_useState, 2),
+    existingDatasourceNamesList = _useState2[0],
+    setExistingDatasourceNamesList = _useState2[1];
+  var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false),
+    _useState4 = _slicedToArray(_useState3, 2),
+    isLoading = _useState4[0],
+    setIsLoading = _useState4[1];
 
   /* Set breadcrumb */
-  Object(react_use__WEBPACK_IMPORTED_MODULE_2__["useEffectOnce"])(() => {
+  Object(react_use__WEBPACK_IMPORTED_MODULE_2__["useEffectOnce"])(function () {
     setBreadcrumbs(Object(_breadcrumbs__WEBPACK_IMPORTED_MODULE_5__["getCreateBreadcrumbs"])());
     getExistingDataSourceNames();
   });
 
   /* fetch datasources */
-  const getExistingDataSourceNames = async () => {
-    setIsLoading(true);
-    try {
-      const listOfDataSources = await Object(_utils__WEBPACK_IMPORTED_MODULE_7__["getDataSources"])(savedObjects.client);
-      if (Array.isArray(listOfDataSources) && listOfDataSources.length) {
-        setExistingDatasourceNamesList(listOfDataSources.map(datasource => {
-          var _datasource$title;
-          return (_datasource$title = datasource.title) === null || _datasource$title === void 0 ? void 0 : _datasource$title.toLowerCase();
-        }));
-      }
-    } catch (e) {
-      handleDisplayToastMessage({
-        id: 'dataSourcesManagement.createDataSource.existingDatasourceNames',
-        defaultMessage: 'Unable to fetch some resources.'
-      });
-      props.history.push('');
-    } finally {
-      setIsLoading(false);
-    }
-  };
+  var getExistingDataSourceNames = /*#__PURE__*/function () {
+    var _ref = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee() {
+      var listOfDataSources;
+      return _regeneratorRuntime().wrap(function _callee$(_context) {
+        while (1) switch (_context.prev = _context.next) {
+          case 0:
+            setIsLoading(true);
+            _context.prev = 1;
+            _context.next = 4;
+            return Object(_utils__WEBPACK_IMPORTED_MODULE_7__["getDataSources"])(savedObjects.client);
+          case 4:
+            listOfDataSources = _context.sent;
+            if (Array.isArray(listOfDataSources) && listOfDataSources.length) {
+              setExistingDatasourceNamesList(listOfDataSources.map(function (datasource) {
+                var _datasource$title;
+                return (_datasource$title = datasource.title) === null || _datasource$title === void 0 ? void 0 : _datasource$title.toLowerCase();
+              }));
+            }
+            _context.next = 12;
+            break;
+          case 8:
+            _context.prev = 8;
+            _context.t0 = _context["catch"](1);
+            handleDisplayToastMessage({
+              id: 'dataSourcesManagement.createDataSource.existingDatasourceNames',
+              defaultMessage: 'Unable to fetch some resources.'
+            });
+            props.history.push('');
+          case 12:
+            _context.prev = 12;
+            setIsLoading(false);
+            return _context.finish(12);
+          case 15:
+          case "end":
+            return _context.stop();
+        }
+      }, _callee, null, [[1, 8, 12, 15]]);
+    }));
+    return function getExistingDataSourceNames() {
+      return _ref.apply(this, arguments);
+    };
+  }();
 
   /* Handle submit - create data source*/
-  const handleSubmit = async attributes => {
-    setIsLoading(true);
-    try {
-      const version = await Object(_utils__WEBPACK_IMPORTED_MODULE_7__["fetchDataSourceVersion"])(http, attributes);
-      attributes.dataSourceVersion = version.dataSourceVersion;
-      await Object(_utils__WEBPACK_IMPORTED_MODULE_7__["createSingleDataSource"])(savedObjects.client, attributes);
-      props.history.push('');
-    } catch (e) {
-      setIsLoading(false);
-      handleDisplayToastMessage({
-        id: 'dataSourcesManagement.createDataSource.createDataSourceFailMsg',
-        defaultMessage: 'Creation of the Data Source failed with some errors.'
-      });
-    }
-  };
+  var handleSubmit = /*#__PURE__*/function () {
+    var _ref2 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2(attributes) {
+      var version;
+      return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+        while (1) switch (_context2.prev = _context2.next) {
+          case 0:
+            setIsLoading(true);
+            _context2.prev = 1;
+            _context2.next = 4;
+            return Object(_utils__WEBPACK_IMPORTED_MODULE_7__["fetchDataSourceVersion"])(http, attributes);
+          case 4:
+            version = _context2.sent;
+            attributes.dataSourceVersion = version.dataSourceVersion;
+            _context2.next = 8;
+            return Object(_utils__WEBPACK_IMPORTED_MODULE_7__["createSingleDataSource"])(savedObjects.client, attributes);
+          case 8:
+            props.history.push('');
+            _context2.next = 15;
+            break;
+          case 11:
+            _context2.prev = 11;
+            _context2.t0 = _context2["catch"](1);
+            setIsLoading(false);
+            handleDisplayToastMessage({
+              id: 'dataSourcesManagement.createDataSource.createDataSourceFailMsg',
+              defaultMessage: 'Creation of the Data Source failed with some errors.'
+            });
+          case 15:
+          case "end":
+            return _context2.stop();
+        }
+      }, _callee2, null, [[1, 11]]);
+    }));
+    return function handleSubmit(_x) {
+      return _ref2.apply(this, arguments);
+    };
+  }();
 
   /* Handle submit - create data source*/
-  const handleTestConnection = async attributes => {
-    setIsLoading(true);
-    try {
-      await Object(_utils__WEBPACK_IMPORTED_MODULE_7__["testConnection"])(http, attributes);
-      handleDisplayToastMessage({
-        id: 'dataSourcesManagement.createDataSource.testConnectionSuccessMsg',
-        defaultMessage: 'Connecting to the endpoint using the provided authentication method was successful.',
-        success: true
-      });
-    } catch (e) {
-      handleDisplayToastMessage({
-        id: 'dataSourcesManagement.createDataSource.testConnectionFailMsg',
-        defaultMessage: 'Failed Connecting to the endpoint using the provided authentication method.'
-      });
-    } finally {
-      setIsLoading(false);
-    }
-  };
-  const handleDisplayToastMessage = ({
-    id,
-    defaultMessage,
-    success
-  }) => {
+  var handleTestConnection = /*#__PURE__*/function () {
+    var _ref3 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee3(attributes) {
+      return _regeneratorRuntime().wrap(function _callee3$(_context3) {
+        while (1) switch (_context3.prev = _context3.next) {
+          case 0:
+            setIsLoading(true);
+            _context3.prev = 1;
+            _context3.next = 4;
+            return Object(_utils__WEBPACK_IMPORTED_MODULE_7__["testConnection"])(http, attributes);
+          case 4:
+            handleDisplayToastMessage({
+              id: 'dataSourcesManagement.createDataSource.testConnectionSuccessMsg',
+              defaultMessage: 'Connecting to the endpoint using the provided authentication method was successful.',
+              success: true
+            });
+            _context3.next = 10;
+            break;
+          case 7:
+            _context3.prev = 7;
+            _context3.t0 = _context3["catch"](1);
+            handleDisplayToastMessage({
+              id: 'dataSourcesManagement.createDataSource.testConnectionFailMsg',
+              defaultMessage: 'Failed Connecting to the endpoint using the provided authentication method.'
+            });
+          case 10:
+            _context3.prev = 10;
+            setIsLoading(false);
+            return _context3.finish(10);
+          case 13:
+          case "end":
+            return _context3.stop();
+        }
+      }, _callee3, null, [[1, 7, 10, 13]]);
+    }));
+    return function handleTestConnection(_x2) {
+      return _ref3.apply(this, arguments);
+    };
+  }();
+  var handleDisplayToastMessage = function handleDisplayToastMessage(_ref4) {
+    var id = _ref4.id,
+      defaultMessage = _ref4.defaultMessage,
+      success = _ref4.success;
     if (success) {
       toasts.addSuccess(_osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate(id, {
-        defaultMessage
+        defaultMessage: defaultMessage
       }));
     } else {
       toasts.addDanger(_osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate(id, {
-        defaultMessage
+        defaultMessage: defaultMessage
       }));
     }
   };
 
   /* Render the creation wizard */
-  const renderContent = () => {
+  var renderContent = function renderContent() {
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_components_create_form__WEBPACK_IMPORTED_MODULE_6__["CreateDataSourceForm"], {
       handleSubmit: handleSubmit,
       handleTestConnection: handleTestConnection,
-      handleCancel: () => props.history.push(''),
+      handleCancel: function handleCancel() {
+        return props.history.push('');
+      },
       existingDatasourceNamesList: existingDatasourceNamesList
     }), isLoading ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_loading_mask__WEBPACK_IMPORTED_MODULE_8__["LoadingMask"], null) : null);
   };
   return renderContent();
 };
-const CreateDataSourceWizardWithRouter = Object(react_router_dom__WEBPACK_IMPORTED_MODULE_1__["withRouter"])(CreateDataSourceWizard);
+var CreateDataSourceWizardWithRouter = Object(react_router_dom__WEBPACK_IMPORTED_MODULE_1__["withRouter"])(CreateDataSourceWizard);
 
 /***/ }),
 
@@ -983,6 +1062,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../utils */ "./public/components/utils.ts");
 /* harmony import */ var _loading_mask__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../loading_mask */ "./public/components/loading_mask/index.ts");
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -1001,37 +1086,48 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 /* Table config */
-const pagination = {
+var pagination = {
   initialPageSize: 10,
   pageSizeOptions: [5, 10, 25, 50]
 };
-const sorting = {
+var sorting = {
   sort: {
     field: 'title',
     direction: 'asc'
   }
 };
-const DataSourceTable = ({
-  history
-}) => {
-  const {
-    chrome,
-    setBreadcrumbs,
-    savedObjects,
-    notifications: {
-      toasts
-    }
-  } = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_7__["useOpenSearchDashboards"])().services;
+var DataSourceTable = function DataSourceTable(_ref) {
+  var history = _ref.history;
+  var _useOpenSearchDashboa = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_7__["useOpenSearchDashboards"])().services,
+    chrome = _useOpenSearchDashboa.chrome,
+    setBreadcrumbs = _useOpenSearchDashboa.setBreadcrumbs,
+    savedObjects = _useOpenSearchDashboa.savedObjects,
+    toasts = _useOpenSearchDashboa.notifications.toasts;
 
   /* Component state variables */
-  const [dataSources, setDataSources] = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])([]);
-  const [selectedDataSources, setSelectedDataSources] = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])([]);
-  const [isLoading, setIsLoading] = react__WEBPACK_IMPORTED_MODULE_1___default.a.useState(false);
-  const [isDeleting, setIsDeleting] = react__WEBPACK_IMPORTED_MODULE_1___default.a.useState(false);
-  const [confirmDeleteVisible, setConfirmDeleteVisible] = react__WEBPACK_IMPORTED_MODULE_1___default.a.useState(false);
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])([]),
+    _useState2 = _slicedToArray(_useState, 2),
+    dataSources = _useState2[0],
+    setDataSources = _useState2[1];
+  var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])([]),
+    _useState4 = _slicedToArray(_useState3, 2),
+    selectedDataSources = _useState4[0],
+    setSelectedDataSources = _useState4[1];
+  var _React$useState = react__WEBPACK_IMPORTED_MODULE_1___default.a.useState(false),
+    _React$useState2 = _slicedToArray(_React$useState, 2),
+    isLoading = _React$useState2[0],
+    setIsLoading = _React$useState2[1];
+  var _React$useState3 = react__WEBPACK_IMPORTED_MODULE_1___default.a.useState(false),
+    _React$useState4 = _slicedToArray(_React$useState3, 2),
+    isDeleting = _React$useState4[0],
+    setIsDeleting = _React$useState4[1];
+  var _React$useState5 = react__WEBPACK_IMPORTED_MODULE_1___default.a.useState(false),
+    _React$useState6 = _slicedToArray(_React$useState5, 2),
+    confirmDeleteVisible = _React$useState6[0],
+    setConfirmDeleteVisible = _React$useState6[1];
 
   /* useEffectOnce hook to avoid these methods called multiple times when state is updated. */
-  Object(react_use__WEBPACK_IMPORTED_MODULE_3__["useEffectOnce"])(() => {
+  Object(react_use__WEBPACK_IMPORTED_MODULE_3__["useEffectOnce"])(function () {
     /* Update breadcrumb*/
     setBreadcrumbs(Object(_breadcrumbs__WEBPACK_IMPORTED_MODULE_6__["getListBreadcrumbs"])());
 
@@ -1043,39 +1139,39 @@ const DataSourceTable = ({
     /* fetch data sources*/
     fetchDataSources();
   });
-  const fetchDataSources = () => {
+  var fetchDataSources = function fetchDataSources() {
     setIsLoading(true);
-    Object(_utils__WEBPACK_IMPORTED_MODULE_9__["getDataSources"])(savedObjects.client).then(response => {
+    Object(_utils__WEBPACK_IMPORTED_MODULE_9__["getDataSources"])(savedObjects.client).then(function (response) {
       setDataSources(response);
-    }).catch(() => {
+    })["catch"](function () {
       setDataSources([]);
       handleDisplayToastMessage({
         id: 'dataSourcesManagement.dataSourceListing.fetchDataSourceFailMsg',
         defaultMessage: 'Error occurred while fetching the records for Data sources.'
       });
-    }).finally(() => {
+    })["finally"](function () {
       setIsLoading(false);
     });
   };
 
   /* Table search config */
-  const renderDeleteButton = () => {
+  var renderDeleteButton = function renderDeleteButton() {
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_0__["EuiButton"], {
       color: "danger",
-      onClick: () => {
+      onClick: function onClick() {
         setConfirmDeleteVisible(true);
       },
       "data-test-subj": "deleteDataSourceConnections",
       disabled: selectedDataSources.length === 0
     }, "Delete ", selectedDataSources.length || '', " ", selectedDataSources.length ? 'connection' : '', selectedDataSources.length >= 2 ? 's' : '');
   };
-  const renderToolsRight = () => {
+  var renderToolsRight = function renderToolsRight() {
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_0__["EuiFlexItem"], {
       key: "delete",
       grow: false
     }, renderDeleteButton());
   };
-  const search = {
+  var search = {
     toolsRight: renderToolsRight(),
     box: {
       incremental: true,
@@ -1090,16 +1186,19 @@ const DataSourceTable = ({
   };
 
   /* Table columns */
-  const columns = [{
+  var columns = [{
     field: 'title',
     name: 'Title',
-    render: (name, index) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_0__["EuiButtonEmpty"], _extends({
-      size: "xs"
-    }, Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_7__["reactRouterNavigate"])(history, `${index.id}`)), name)),
+    render: function render(name, index) {
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_0__["EuiButtonEmpty"], _extends({
+        size: "xs"
+      }, Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_7__["reactRouterNavigate"])(history, "".concat(index.id))), name));
+    },
     dataType: 'string',
-    sortable: ({
-      title
-    }) => title
+    sortable: function sortable(_ref2) {
+      var title = _ref2.title;
+      return title;
+    }
   }, {
     field: 'description',
     name: 'Description',
@@ -1108,21 +1207,22 @@ const DataSourceTable = ({
       show: false
     },
     dataType: 'string',
-    sortable: ({
-      description
-    }) => description
+    sortable: function sortable(_ref3) {
+      var description = _ref3.description;
+      return description;
+    }
   }];
 
   /* render delete modal*/
-  const tableRenderDeleteModal = () => {
+  var tableRenderDeleteModal = function tableRenderDeleteModal() {
     return confirmDeleteVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_0__["EuiConfirmModal"], {
       title: _osd_i18n__WEBPACK_IMPORTED_MODULE_4__["i18n"].translate('dataSourcesManagement.dataSourcesTable.multiDeleteTitle', {
         defaultMessage: 'Delete data source connection(s)'
       }),
-      onCancel: () => {
+      onCancel: function onCancel() {
         setConfirmDeleteVisible(false);
       },
-      onConfirm: () => {
+      onConfirm: function onConfirm() {
         setConfirmDeleteVisible(false);
         onClickDelete();
       },
@@ -1147,56 +1247,55 @@ const DataSourceTable = ({
   };
 
   /* Delete selected data sources*/
-  const onClickDelete = () => {
+  var onClickDelete = function onClickDelete() {
     setIsDeleting(true);
-    Object(_utils__WEBPACK_IMPORTED_MODULE_9__["deleteMultipleDataSources"])(savedObjects.client, selectedDataSources).then(() => {
+    Object(_utils__WEBPACK_IMPORTED_MODULE_9__["deleteMultipleDataSources"])(savedObjects.client, selectedDataSources).then(function () {
       setSelectedDataSources([]);
       // Fetch data sources
       fetchDataSources();
       setConfirmDeleteVisible(false);
-    }).catch(() => {
+    })["catch"](function () {
       handleDisplayToastMessage({
         id: 'dataSourcesManagement.dataSourceListing.deleteDataSourceFailMsg',
         defaultMessage: 'Error occurred while deleting selected records for Data sources. Please try it again'
       });
-    }).finally(() => {
+    })["finally"](function () {
       setIsDeleting(false);
     });
   };
 
   /* Table selection handlers */
-  const onSelectionChange = selected => {
+  var onSelectionChange = function onSelectionChange(selected) {
     setSelectedDataSources(selected);
   };
-  const selection = {
-    onSelectionChange
+  var selection = {
+    onSelectionChange: onSelectionChange
   };
 
   /* Toast Handlers */
 
-  const handleDisplayToastMessage = ({
-    id,
-    defaultMessage
-  }) => {
+  var handleDisplayToastMessage = function handleDisplayToastMessage(_ref4) {
+    var id = _ref4.id,
+      defaultMessage = _ref4.defaultMessage;
     toasts.addDanger(_osd_i18n__WEBPACK_IMPORTED_MODULE_4__["i18n"].translate(id, {
-      defaultMessage
+      defaultMessage: defaultMessage
     }));
   };
 
   /* Render Ui elements*/
   /* Create Data Source button */
-  const createButton = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_create_button__WEBPACK_IMPORTED_MODULE_8__["CreateButton"], {
+  var createButton = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_create_button__WEBPACK_IMPORTED_MODULE_8__["CreateButton"], {
     history: history,
     dataTestSubj: "createDataSourceButton"
   });
-  const createButtonEmptyState = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_create_button__WEBPACK_IMPORTED_MODULE_8__["CreateButton"], {
+  var createButtonEmptyState = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_create_button__WEBPACK_IMPORTED_MODULE_8__["CreateButton"], {
     history: history,
     isEmptyState: true,
     dataTestSubj: "createDataSourceButtonEmptyState"
   });
 
   /* Render header*/
-  const renderHeader = () => {
+  var renderHeader = function renderHeader() {
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_0__["EuiFlexGroup"], {
       justifyContent: "spaceBetween"
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_0__["EuiFlexItem"], {
@@ -1215,7 +1314,7 @@ const DataSourceTable = ({
   };
 
   /* Render table */
-  const renderTableContent = () => {
+  var renderTableContent = function renderTableContent() {
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_0__["EuiInMemoryTable"], {
       allowNeutralSort: false,
       itemId: "id",
@@ -1229,7 +1328,7 @@ const DataSourceTable = ({
       loading: isLoading
     }));
   };
-  const renderEmptyState = () => {
+  var renderEmptyState = function renderEmptyState() {
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_0__["EuiSpacer"], {
       size: "l"
     }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_0__["EuiPanel"], {
@@ -1246,7 +1345,7 @@ const DataSourceTable = ({
       size: "l"
     }));
   };
-  const renderContent = () => {
+  var renderContent = function renderContent() {
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_0__["EuiPageContent"], {
       "data-test-subj": "dataSourceTable",
       role: "region",
@@ -1257,7 +1356,7 @@ const DataSourceTable = ({
   };
   return renderContent();
 };
-const DataSourceTableWithRouter = Object(react_router_dom__WEBPACK_IMPORTED_MODULE_2__["withRouter"])(DataSourceTable);
+var DataSourceTableWithRouter = Object(react_router_dom__WEBPACK_IMPORTED_MODULE_2__["withRouter"])(DataSourceTable);
 
 /***/ }),
 
@@ -1310,9 +1409,25 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _update_password_modal__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../update_password_modal */ "./public/components/edit_data_source/components/update_password_modal/index.ts");
 /* harmony import */ var _update_aws_credential_modal__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../update_aws_credential_modal */ "./public/components/edit_data_source/components/update_aws_credential_modal/index.ts");
 /* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ../../../utils */ "./public/components/utils.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -1330,464 +1445,529 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-class EditDataSourceForm extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Component {
-  constructor(props, context) {
-    super(props, context);
-    _defineProperty(this, "context", void 0);
-    _defineProperty(this, "maskedPassword", '********');
-    _defineProperty(this, "authOptions", []);
-    _defineProperty(this, "authenticationMethodRegistery", void 0);
-    _defineProperty(this, "resetFormValues", () => {
-      this.setFormValuesForEditMode();
-      this.setState({
+var EditDataSourceForm = /*#__PURE__*/function (_React$Component) {
+  _inherits(EditDataSourceForm, _React$Component);
+  var _super = _createSuper(EditDataSourceForm);
+  function EditDataSourceForm(props, context) {
+    var _this;
+    _classCallCheck(this, EditDataSourceForm);
+    _this = _super.call(this, props, context);
+    _defineProperty(_assertThisInitialized(_this), "context", void 0);
+    _defineProperty(_assertThisInitialized(_this), "maskedPassword", '********');
+    _defineProperty(_assertThisInitialized(_this), "authOptions", []);
+    _defineProperty(_assertThisInitialized(_this), "authenticationMethodRegistery", void 0);
+    _defineProperty(_assertThisInitialized(_this), "resetFormValues", function () {
+      _this.setFormValuesForEditMode();
+      _this.setState({
         showUpdateOptions: false
       });
     });
     /* Validations */
-    _defineProperty(this, "isFormValid", () => {
-      return Object(_validation__WEBPACK_IMPORTED_MODULE_8__["performDataSourceFormValidation"])(this.state, this.props.existingDatasourceNamesList, this.props.existingDataSource.title, this.authenticationMethodRegistery);
+    _defineProperty(_assertThisInitialized(_this), "isFormValid", function () {
+      return Object(_validation__WEBPACK_IMPORTED_MODULE_8__["performDataSourceFormValidation"])(_this.state, _this.props.existingDatasourceNamesList, _this.props.existingDataSource.title, _this.authenticationMethodRegistery);
     });
     /* Events */
-    _defineProperty(this, "onChangeTitle", e => {
-      this.setState({
+    _defineProperty(_assertThisInitialized(_this), "onChangeTitle", function (e) {
+      _this.setState({
         title: e.target.value
       });
     });
-    _defineProperty(this, "validateTitle", () => {
-      const isValid = Object(_validation__WEBPACK_IMPORTED_MODULE_8__["isTitleValid"])(this.state.title, this.props.existingDatasourceNamesList, this.props.existingDataSource.title);
-      this.setState({
-        formErrorsByField: {
-          ...this.state.formErrorsByField,
+    _defineProperty(_assertThisInitialized(_this), "validateTitle", function () {
+      var isValid = Object(_validation__WEBPACK_IMPORTED_MODULE_8__["isTitleValid"])(_this.state.title, _this.props.existingDatasourceNamesList, _this.props.existingDataSource.title);
+      _this.setState({
+        formErrorsByField: _objectSpread(_objectSpread({}, _this.state.formErrorsByField), {}, {
           title: isValid.valid ? [] : [isValid.error]
-        }
+        })
       });
     });
-    _defineProperty(this, "onChangeAuthType", authType => {
+    _defineProperty(_assertThisInitialized(_this), "onChangeAuthType", function (authType) {
       /* If the selected authentication type matches, utilize the existing data source's credentials directly.*/
-      const credentials = this.props.existingDataSource && authType === this.props.existingDataSource.auth.type ? this.props.existingDataSource.auth.credentials : this.state.auth.credentials;
-      const registeredAuthCredentials = Object(_utils__WEBPACK_IMPORTED_MODULE_11__["extractRegisteredAuthTypeCredentials"])(credentials !== null && credentials !== void 0 ? credentials : {}, authType, this.authenticationMethodRegistery);
-      this.setState({
-        auth: {
-          ...this.state.auth,
+      var credentials = _this.props.existingDataSource && authType === _this.props.existingDataSource.auth.type ? _this.props.existingDataSource.auth.credentials : _this.state.auth.credentials;
+      var registeredAuthCredentials = Object(_utils__WEBPACK_IMPORTED_MODULE_11__["extractRegisteredAuthTypeCredentials"])(credentials !== null && credentials !== void 0 ? credentials : {}, authType, _this.authenticationMethodRegistery);
+      _this.setState({
+        auth: _objectSpread(_objectSpread({}, _this.state.auth), {}, {
           type: authType,
-          credentials: {
-            ...registeredAuthCredentials
-          }
-        }
-      }, () => {
-        this.onChangeFormValues();
+          credentials: _objectSpread({}, registeredAuthCredentials)
+        })
+      }, function () {
+        _this.onChangeFormValues();
       });
     });
-    _defineProperty(this, "onChangeDescription", e => {
-      this.setState({
+    _defineProperty(_assertThisInitialized(_this), "onChangeDescription", function (e) {
+      _this.setState({
         description: e.target.value
       });
     });
-    _defineProperty(this, "onChangeUsername", e => {
-      this.setState({
-        auth: {
-          ...this.state.auth,
-          credentials: {
-            ...this.state.auth.credentials,
+    _defineProperty(_assertThisInitialized(_this), "onChangeUsername", function (e) {
+      _this.setState({
+        auth: _objectSpread(_objectSpread({}, _this.state.auth), {}, {
+          credentials: _objectSpread(_objectSpread({}, _this.state.auth.credentials), {}, {
             username: e.target.value
-          }
-        }
+          })
+        })
       });
     });
-    _defineProperty(this, "validateUsername", () => {
+    _defineProperty(_assertThisInitialized(_this), "validateUsername", function () {
       var _this$state$auth$cred;
-      const isValid = !!((_this$state$auth$cred = this.state.auth.credentials.username) !== null && _this$state$auth$cred !== void 0 && _this$state$auth$cred.trim().length);
-      this.setState({
-        formErrorsByField: {
-          ...this.state.formErrorsByField,
-          createCredential: {
-            ...this.state.formErrorsByField.createCredential,
+      var isValid = !!((_this$state$auth$cred = _this.state.auth.credentials.username) !== null && _this$state$auth$cred !== void 0 && _this$state$auth$cred.trim().length);
+      _this.setState({
+        formErrorsByField: _objectSpread(_objectSpread({}, _this.state.formErrorsByField), {}, {
+          createCredential: _objectSpread(_objectSpread({}, _this.state.formErrorsByField.createCredential), {}, {
             username: isValid ? [] : ['']
-          }
-        }
+          })
+        })
       });
     });
-    _defineProperty(this, "validatePassword", () => {
-      const isValid = !!this.state.auth.credentials.password;
-      this.setState({
-        formErrorsByField: {
-          ...this.state.formErrorsByField,
-          createCredential: {
-            ...this.state.formErrorsByField.createCredential,
+    _defineProperty(_assertThisInitialized(_this), "validatePassword", function () {
+      var isValid = !!_this.state.auth.credentials.password;
+      _this.setState({
+        formErrorsByField: _objectSpread(_objectSpread({}, _this.state.formErrorsByField), {}, {
+          createCredential: _objectSpread(_objectSpread({}, _this.state.formErrorsByField.createCredential), {}, {
             password: isValid ? [] : ['']
-          }
-        }
+          })
+        })
       });
     });
-    _defineProperty(this, "onChangePassword", e => {
-      this.setState({
-        auth: {
-          ...this.state.auth,
-          credentials: {
-            ...this.state.auth.credentials,
+    _defineProperty(_assertThisInitialized(_this), "onChangePassword", function (e) {
+      _this.setState({
+        auth: _objectSpread(_objectSpread({}, _this.state.auth), {}, {
+          credentials: _objectSpread(_objectSpread({}, _this.state.auth.credentials), {}, {
             password: e.target.value
-          }
-        }
+          })
+        })
       });
     });
-    _defineProperty(this, "onChangeSigV4ServiceName", service => {
-      this.setState({
-        auth: {
-          ...this.state.auth,
-          credentials: {
-            ...this.state.auth.credentials,
-            service
-          }
-        }
+    _defineProperty(_assertThisInitialized(_this), "onChangeSigV4ServiceName", function (service) {
+      _this.setState({
+        auth: _objectSpread(_objectSpread({}, _this.state.auth), {}, {
+          credentials: _objectSpread(_objectSpread({}, _this.state.auth.credentials), {}, {
+            service: service
+          })
+        })
       });
     });
-    _defineProperty(this, "onChangeRegion", e => {
-      this.setState({
-        auth: {
-          ...this.state.auth,
-          credentials: {
-            ...this.state.auth.credentials,
+    _defineProperty(_assertThisInitialized(_this), "onChangeRegion", function (e) {
+      _this.setState({
+        auth: _objectSpread(_objectSpread({}, _this.state.auth), {}, {
+          credentials: _objectSpread(_objectSpread({}, _this.state.auth.credentials), {}, {
             region: e.target.value
-          }
-        }
+          })
+        })
       });
     });
-    _defineProperty(this, "validateRegion", () => {
+    _defineProperty(_assertThisInitialized(_this), "validateRegion", function () {
       var _this$state$auth$cred2;
-      const isValid = !!((_this$state$auth$cred2 = this.state.auth.credentials.region) !== null && _this$state$auth$cred2 !== void 0 && _this$state$auth$cred2.trim().length);
-      this.setState({
-        formErrorsByField: {
-          ...this.state.formErrorsByField,
-          awsCredential: {
-            ...this.state.formErrorsByField.awsCredential,
+      var isValid = !!((_this$state$auth$cred2 = _this.state.auth.credentials.region) !== null && _this$state$auth$cred2 !== void 0 && _this$state$auth$cred2.trim().length);
+      _this.setState({
+        formErrorsByField: _objectSpread(_objectSpread({}, _this.state.formErrorsByField), {}, {
+          awsCredential: _objectSpread(_objectSpread({}, _this.state.formErrorsByField.awsCredential), {}, {
             region: isValid ? [] : ['']
-          }
-        }
+          })
+        })
       });
     });
-    _defineProperty(this, "onChangeAccessKey", e => {
-      this.setState({
-        auth: {
-          ...this.state.auth,
-          credentials: {
-            ...this.state.auth.credentials,
+    _defineProperty(_assertThisInitialized(_this), "onChangeAccessKey", function (e) {
+      _this.setState({
+        auth: _objectSpread(_objectSpread({}, _this.state.auth), {}, {
+          credentials: _objectSpread(_objectSpread({}, _this.state.auth.credentials), {}, {
             accessKey: e.target.value
-          }
-        }
+          })
+        })
       });
     });
-    _defineProperty(this, "validateAccessKey", () => {
+    _defineProperty(_assertThisInitialized(_this), "validateAccessKey", function () {
       var _this$state$auth$cred3;
-      const isValid = !!((_this$state$auth$cred3 = this.state.auth.credentials) !== null && _this$state$auth$cred3 !== void 0 && _this$state$auth$cred3.accessKey);
-      this.setState({
-        formErrorsByField: {
-          ...this.state.formErrorsByField,
-          awsCredential: {
-            ...this.state.formErrorsByField.awsCredential,
+      var isValid = !!((_this$state$auth$cred3 = _this.state.auth.credentials) !== null && _this$state$auth$cred3 !== void 0 && _this$state$auth$cred3.accessKey);
+      _this.setState({
+        formErrorsByField: _objectSpread(_objectSpread({}, _this.state.formErrorsByField), {}, {
+          awsCredential: _objectSpread(_objectSpread({}, _this.state.formErrorsByField.awsCredential), {}, {
             accessKey: isValid ? [] : ['']
-          }
-        }
+          })
+        })
       });
     });
-    _defineProperty(this, "onChangeSecretKey", e => {
-      this.setState({
-        auth: {
-          ...this.state.auth,
-          credentials: {
-            ...this.state.auth.credentials,
+    _defineProperty(_assertThisInitialized(_this), "onChangeSecretKey", function (e) {
+      _this.setState({
+        auth: _objectSpread(_objectSpread({}, _this.state.auth), {}, {
+          credentials: _objectSpread(_objectSpread({}, _this.state.auth.credentials), {}, {
             secretKey: e.target.value
-          }
-        }
+          })
+        })
       });
     });
-    _defineProperty(this, "validateSecretKey", () => {
+    _defineProperty(_assertThisInitialized(_this), "validateSecretKey", function () {
       var _this$state$auth$cred4;
-      const isValid = !!((_this$state$auth$cred4 = this.state.auth.credentials) !== null && _this$state$auth$cred4 !== void 0 && _this$state$auth$cred4.secretKey);
-      this.setState({
-        formErrorsByField: {
-          ...this.state.formErrorsByField,
-          awsCredential: {
-            ...this.state.formErrorsByField.awsCredential,
+      var isValid = !!((_this$state$auth$cred4 = _this.state.auth.credentials) !== null && _this$state$auth$cred4 !== void 0 && _this$state$auth$cred4.secretKey);
+      _this.setState({
+        formErrorsByField: _objectSpread(_objectSpread({}, _this.state.formErrorsByField), {}, {
+          awsCredential: _objectSpread(_objectSpread({}, _this.state.formErrorsByField.awsCredential), {}, {
             secretKey: isValid ? [] : ['']
-          }
-        }
+          })
+        })
       });
     });
-    _defineProperty(this, "onClickUpdateDataSource", async () => {
+    _defineProperty(_assertThisInitialized(_this), "onClickUpdateDataSource", /*#__PURE__*/_asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee() {
       var _formValues$auth$cred, _formValues$auth$cred2, _formValues$auth$cred5, _formValues$auth$cred6, _formValues$auth$cred7, _formValues$auth$cred8, _this$state$auth$cred5;
-      if (this.isFormValid()) {
-        // update data source endpoint is currently not supported/allowed
-        const formValues = {
-          title: this.state.title,
-          description: this.state.description,
-          auth: this.state.auth
-        };
-        switch (this.state.auth.type) {
-          case _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].NoAuth:
-            delete formValues.auth.credentials;
-            break;
-          case _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].SigV4:
-            (_formValues$auth$cred = formValues.auth.credentials) === null || _formValues$auth$cred === void 0 || delete _formValues$auth$cred.username;
-            (_formValues$auth$cred2 = formValues.auth.credentials) === null || _formValues$auth$cred2 === void 0 || delete _formValues$auth$cred2.password;
-            /* Remove access key and secret key if previously & currently SigV4 auth method is selected*/
-            if (this.props.existingDataSource.auth.type === this.state.auth.type) {
-              var _formValues$auth$cred3, _formValues$auth$cred4;
-              (_formValues$auth$cred3 = formValues.auth.credentials) === null || _formValues$auth$cred3 === void 0 || delete _formValues$auth$cred3.accessKey;
-              (_formValues$auth$cred4 = formValues.auth.credentials) === null || _formValues$auth$cred4 === void 0 || delete _formValues$auth$cred4.secretKey;
+      var _formValues, _formValues$auth$cred3, _formValues$auth$cred4, currentCredentials;
+      return _regeneratorRuntime().wrap(function _callee$(_context) {
+        while (1) switch (_context.prev = _context.next) {
+          case 0:
+            if (!_this.isFormValid()) {
+              _context.next = 33;
+              break;
             }
+            // update data source endpoint is currently not supported/allowed
+            _formValues = {
+              title: _this.state.title,
+              description: _this.state.description,
+              auth: _this.state.auth
+            };
+            _context.t0 = _this.state.auth.type;
+            _context.next = _context.t0 === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].NoAuth ? 5 : _context.t0 === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].SigV4 ? 7 : _context.t0 === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].UsernamePasswordType ? 11 : 16;
             break;
-          case _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].UsernamePasswordType:
-            (_formValues$auth$cred5 = formValues.auth.credentials) === null || _formValues$auth$cred5 === void 0 || delete _formValues$auth$cred5.accessKey;
-            (_formValues$auth$cred6 = formValues.auth.credentials) === null || _formValues$auth$cred6 === void 0 || delete _formValues$auth$cred6.secretKey;
-            (_formValues$auth$cred7 = formValues.auth.credentials) === null || _formValues$auth$cred7 === void 0 || delete _formValues$auth$cred7.region;
+          case 5:
+            delete _formValues.auth.credentials;
+            return _context.abrupt("break", 19);
+          case 7:
+            (_formValues$auth$cred = _formValues.auth.credentials) === null || _formValues$auth$cred === void 0 || delete _formValues$auth$cred.username;
+            (_formValues$auth$cred2 = _formValues.auth.credentials) === null || _formValues$auth$cred2 === void 0 || delete _formValues$auth$cred2.password;
+            /* Remove access key and secret key if previously & currently SigV4 auth method is selected*/
+            if (_this.props.existingDataSource.auth.type === _this.state.auth.type) {
+              (_formValues$auth$cred3 = _formValues.auth.credentials) === null || _formValues$auth$cred3 === void 0 || delete _formValues$auth$cred3.accessKey;
+              (_formValues$auth$cred4 = _formValues.auth.credentials) === null || _formValues$auth$cred4 === void 0 || delete _formValues$auth$cred4.secretKey;
+            }
+            return _context.abrupt("break", 19);
+          case 11:
+            (_formValues$auth$cred5 = _formValues.auth.credentials) === null || _formValues$auth$cred5 === void 0 || delete _formValues$auth$cred5.accessKey;
+            (_formValues$auth$cred6 = _formValues.auth.credentials) === null || _formValues$auth$cred6 === void 0 || delete _formValues$auth$cred6.secretKey;
+            (_formValues$auth$cred7 = _formValues.auth.credentials) === null || _formValues$auth$cred7 === void 0 || delete _formValues$auth$cred7.region;
             /* Remove password if previously & currently username & password auth method is selected*/
-            if (this.props.existingDataSource.auth.type === this.state.auth.type) (_formValues$auth$cred8 = formValues.auth.credentials) === null || _formValues$auth$cred8 === void 0 || delete _formValues$auth$cred8.password;
+            if (_this.props.existingDataSource.auth.type === _this.state.auth.type) (_formValues$auth$cred8 = _formValues.auth.credentials) === null || _formValues$auth$cred8 === void 0 || delete _formValues$auth$cred8.password;
+            return _context.abrupt("break", 19);
+          case 16:
+            currentCredentials = (_this$state$auth$cred5 = _this.state.auth.credentials) !== null && _this$state$auth$cred5 !== void 0 ? _this$state$auth$cred5 : {};
+            _formValues.auth.credentials = Object(_utils__WEBPACK_IMPORTED_MODULE_11__["extractRegisteredAuthTypeCredentials"])(currentCredentials, _this.state.auth.type, _this.authenticationMethodRegistery);
+            return _context.abrupt("break", 19);
+          case 19:
+            /* Submit */
+            _this.setState({
+              isLoading: true
+            });
+            _context.prev = 20;
+            _context.next = 23;
+            return _this.props.handleSubmit(_formValues);
+          case 23:
+            _this.setState({
+              showUpdateOptions: false
+            });
+            _this.setFormValuesForEditMode();
+            _context.next = 30;
             break;
-          default:
-            const currentCredentials = (_this$state$auth$cred5 = this.state.auth.credentials) !== null && _this$state$auth$cred5 !== void 0 ? _this$state$auth$cred5 : {};
-            formValues.auth.credentials = Object(_utils__WEBPACK_IMPORTED_MODULE_11__["extractRegisteredAuthTypeCredentials"])(currentCredentials, this.state.auth.type, this.authenticationMethodRegistery);
-            break;
+          case 27:
+            _context.prev = 27;
+            _context.t1 = _context["catch"](20);
+            _this.props.displayToastMessage({
+              id: 'dataSourcesManagement.editDataSource.editDataSourceFailMsg',
+              defaultMessage: 'Updating the Data Source failed with some errors.'
+            });
+          case 30:
+            _context.prev = 30;
+            _this.setState({
+              isLoading: false
+            });
+            return _context.finish(30);
+          case 33:
+          case "end":
+            return _context.stop();
         }
-
-        /* Submit */
-        this.setState({
-          isLoading: true
-        });
-        try {
-          await this.props.handleSubmit(formValues);
-          this.setState({
-            showUpdateOptions: false
-          });
-          this.setFormValuesForEditMode();
-        } catch (e) {
-          this.props.displayToastMessage({
-            id: 'dataSourcesManagement.editDataSource.editDataSourceFailMsg',
-            defaultMessage: 'Updating the Data Source failed with some errors.'
-          });
-        } finally {
-          this.setState({
-            isLoading: false
-          });
+      }, _callee, null, [[20, 27, 30, 33]]);
+    })));
+    _defineProperty(_assertThisInitialized(_this), "onClickDeleteDataSource", /*#__PURE__*/_asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2() {
+      return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+        while (1) switch (_context2.prev = _context2.next) {
+          case 0:
+            if (!_this.props.onDeleteDataSource) {
+              _context2.next = 3;
+              break;
+            }
+            _context2.next = 3;
+            return _this.props.onDeleteDataSource();
+          case 3:
+          case "end":
+            return _context2.stop();
         }
-      }
-    });
-    _defineProperty(this, "onClickDeleteDataSource", async () => {
-      if (this.props.onDeleteDataSource) {
-        await this.props.onDeleteDataSource();
-      }
-    });
-    _defineProperty(this, "setDefaultDataSource", async () => {
-      if (this.props.onSetDefaultDataSource) {
-        await this.props.onSetDefaultDataSource();
-      }
-    });
-    _defineProperty(this, "onClickTestConnection", async () => {
+      }, _callee2);
+    })));
+    _defineProperty(_assertThisInitialized(_this), "setDefaultDataSource", /*#__PURE__*/_asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee3() {
+      return _regeneratorRuntime().wrap(function _callee3$(_context3) {
+        while (1) switch (_context3.prev = _context3.next) {
+          case 0:
+            if (!_this.props.onSetDefaultDataSource) {
+              _context3.next = 3;
+              break;
+            }
+            _context3.next = 3;
+            return _this.props.onSetDefaultDataSource();
+          case 3:
+          case "end":
+            return _context3.stop();
+        }
+      }, _callee3);
+    })));
+    _defineProperty(_assertThisInitialized(_this), "onClickTestConnection", /*#__PURE__*/_asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee4() {
       var _this$state$auth$cred6, _this$state$auth$cred7, _this$state$auth$cred8, _this$state$auth$cred9, _this$state$auth$cred10, _this$state$auth$cred11, _this$state$auth$cred12;
-      this.setState({
-        isLoading: true
-      });
-      const isNewCredential = !!(this.state.auth.type !== this.props.existingDataSource.auth.type);
-      let credentials = this.state.auth.credentials;
-      switch (this.state.auth.type) {
-        case _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].UsernamePasswordType:
-          credentials = {
-            username: (_this$state$auth$cred6 = this.state.auth.credentials) === null || _this$state$auth$cred6 === void 0 ? void 0 : _this$state$auth$cred6.username,
-            password: isNewCredential ? (_this$state$auth$cred7 = this.state.auth.credentials) === null || _this$state$auth$cred7 === void 0 ? void 0 : _this$state$auth$cred7.password : ''
-          };
-          break;
-        case _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].SigV4:
-          credentials = {
-            service: (_this$state$auth$cred8 = this.state.auth.credentials) === null || _this$state$auth$cred8 === void 0 ? void 0 : _this$state$auth$cred8.service,
-            region: (_this$state$auth$cred9 = this.state.auth.credentials) === null || _this$state$auth$cred9 === void 0 ? void 0 : _this$state$auth$cred9.region,
-            accessKey: isNewCredential ? (_this$state$auth$cred10 = this.state.auth.credentials) === null || _this$state$auth$cred10 === void 0 ? void 0 : _this$state$auth$cred10.accessKey : '',
-            secretKey: isNewCredential ? (_this$state$auth$cred11 = this.state.auth.credentials) === null || _this$state$auth$cred11 === void 0 ? void 0 : _this$state$auth$cred11.secretKey : ''
-          };
-          break;
-        case _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].NoAuth:
-          credentials = undefined;
-          break;
-        default:
-          const currentCredentials = (_this$state$auth$cred12 = this.state.auth.credentials) !== null && _this$state$auth$cred12 !== void 0 ? _this$state$auth$cred12 : {};
-          credentials = Object(_utils__WEBPACK_IMPORTED_MODULE_11__["extractRegisteredAuthTypeCredentials"])(currentCredentials, this.state.auth.type, this.authenticationMethodRegistery);
-          break;
-      }
-      const formValues = {
-        title: this.state.title,
-        description: this.state.description,
-        endpoint: this.state.endpoint,
-        auth: {
-          ...this.state.auth,
-          credentials
+      var isNewCredential, credentials, currentCredentials, formValues;
+      return _regeneratorRuntime().wrap(function _callee4$(_context4) {
+        while (1) switch (_context4.prev = _context4.next) {
+          case 0:
+            _this.setState({
+              isLoading: true
+            });
+            isNewCredential = !!(_this.state.auth.type !== _this.props.existingDataSource.auth.type);
+            credentials = _this.state.auth.credentials;
+            _context4.t0 = _this.state.auth.type;
+            _context4.next = _context4.t0 === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].UsernamePasswordType ? 6 : _context4.t0 === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].SigV4 ? 8 : _context4.t0 === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].NoAuth ? 10 : 12;
+            break;
+          case 6:
+            credentials = {
+              username: (_this$state$auth$cred6 = _this.state.auth.credentials) === null || _this$state$auth$cred6 === void 0 ? void 0 : _this$state$auth$cred6.username,
+              password: isNewCredential ? (_this$state$auth$cred7 = _this.state.auth.credentials) === null || _this$state$auth$cred7 === void 0 ? void 0 : _this$state$auth$cred7.password : ''
+            };
+            return _context4.abrupt("break", 15);
+          case 8:
+            credentials = {
+              service: (_this$state$auth$cred8 = _this.state.auth.credentials) === null || _this$state$auth$cred8 === void 0 ? void 0 : _this$state$auth$cred8.service,
+              region: (_this$state$auth$cred9 = _this.state.auth.credentials) === null || _this$state$auth$cred9 === void 0 ? void 0 : _this$state$auth$cred9.region,
+              accessKey: isNewCredential ? (_this$state$auth$cred10 = _this.state.auth.credentials) === null || _this$state$auth$cred10 === void 0 ? void 0 : _this$state$auth$cred10.accessKey : '',
+              secretKey: isNewCredential ? (_this$state$auth$cred11 = _this.state.auth.credentials) === null || _this$state$auth$cred11 === void 0 ? void 0 : _this$state$auth$cred11.secretKey : ''
+            };
+            return _context4.abrupt("break", 15);
+          case 10:
+            credentials = undefined;
+            return _context4.abrupt("break", 15);
+          case 12:
+            currentCredentials = (_this$state$auth$cred12 = _this.state.auth.credentials) !== null && _this$state$auth$cred12 !== void 0 ? _this$state$auth$cred12 : {};
+            credentials = Object(_utils__WEBPACK_IMPORTED_MODULE_11__["extractRegisteredAuthTypeCredentials"])(currentCredentials, _this.state.auth.type, _this.authenticationMethodRegistery);
+            return _context4.abrupt("break", 15);
+          case 15:
+            formValues = {
+              title: _this.state.title,
+              description: _this.state.description,
+              endpoint: _this.state.endpoint,
+              auth: _objectSpread(_objectSpread({}, _this.state.auth), {}, {
+                credentials: credentials
+              })
+            };
+            _context4.prev = 16;
+            _context4.next = 19;
+            return _this.props.handleTestConnection(formValues);
+          case 19:
+            _this.props.displayToastMessage({
+              id: 'dataSourcesManagement.editDataSource.testConnectionSuccessMsg',
+              defaultMessage: 'Connecting to the endpoint using the provided authentication method was successful.',
+              success: true
+            });
+            _context4.next = 25;
+            break;
+          case 22:
+            _context4.prev = 22;
+            _context4.t1 = _context4["catch"](16);
+            _this.props.displayToastMessage({
+              id: 'dataSourcesManagement.editDataSource.testConnectionFailMsg',
+              defaultMessage: 'Failed Connecting to the endpoint using the provided authentication method.'
+            });
+          case 25:
+            _context4.prev = 25;
+            _this.setState({
+              isLoading: false
+            });
+            return _context4.finish(25);
+          case 28:
+          case "end":
+            return _context4.stop();
         }
-      };
-      try {
-        await this.props.handleTestConnection(formValues);
-        this.props.displayToastMessage({
-          id: 'dataSourcesManagement.editDataSource.testConnectionSuccessMsg',
-          defaultMessage: 'Connecting to the endpoint using the provided authentication method was successful.',
-          success: true
-        });
-      } catch (e) {
-        this.props.displayToastMessage({
-          id: 'dataSourcesManagement.editDataSource.testConnectionFailMsg',
-          defaultMessage: 'Failed Connecting to the endpoint using the provided authentication method.'
-        });
-      } finally {
-        this.setState({
-          isLoading: false
-        });
-      }
-    });
-    _defineProperty(this, "onChangeFormValues", () => {
-      setTimeout(() => {
-        this.didFormValuesChange();
+      }, _callee4, null, [[16, 22, 25, 28]]);
+    })));
+    _defineProperty(_assertThisInitialized(_this), "onChangeFormValues", function () {
+      setTimeout(function () {
+        _this.didFormValuesChange();
       }, 0);
     });
     /* Create new credentials*/
-    _defineProperty(this, "onClickUpdatePassword", () => {
-      this.setState({
+    _defineProperty(_assertThisInitialized(_this), "onClickUpdatePassword", function () {
+      _this.setState({
         showUpdatePasswordModal: true
       });
     });
-    _defineProperty(this, "onClickUpdateAwsCredential", () => {
-      this.setState({
+    _defineProperty(_assertThisInitialized(_this), "onClickUpdateAwsCredential", function () {
+      _this.setState({
         showUpdateAwsCredentialModal: true
       });
     });
     /* Update password */
-    _defineProperty(this, "updatePassword", async password => {
-      const {
-        title,
-        description,
-        auth
-      } = this.props.existingDataSource;
-      const updateAttributes = {
-        title,
-        description,
-        endpoint: undefined,
-        auth: {
-          type: auth.type,
-          credentials: {
-            username: auth.credentials ? auth.credentials.username : '',
-            password
+    _defineProperty(_assertThisInitialized(_this), "updatePassword", /*#__PURE__*/function () {
+      var _ref5 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee5(password) {
+        var _this$props$existingD, title, description, auth, updateAttributes;
+        return _regeneratorRuntime().wrap(function _callee5$(_context5) {
+          while (1) switch (_context5.prev = _context5.next) {
+            case 0:
+              _this$props$existingD = _this.props.existingDataSource, title = _this$props$existingD.title, description = _this$props$existingD.description, auth = _this$props$existingD.auth;
+              updateAttributes = {
+                title: title,
+                description: description,
+                endpoint: undefined,
+                auth: {
+                  type: auth.type,
+                  credentials: {
+                    username: auth.credentials ? auth.credentials.username : '',
+                    password: password
+                  }
+                }
+              };
+              _this.closePasswordModal();
+              _context5.prev = 3;
+              _context5.next = 6;
+              return _this.props.handleSubmit(updateAttributes);
+            case 6:
+              _this.props.displayToastMessage({
+                id: 'dataSourcesManagement.editDataSource.updatePasswordSuccessMsg',
+                defaultMessage: 'Password updated successfully.',
+                success: true
+              });
+              _context5.next = 12;
+              break;
+            case 9:
+              _context5.prev = 9;
+              _context5.t0 = _context5["catch"](3);
+              _this.props.displayToastMessage({
+                id: 'dataSourcesManagement.editDataSource.updatePasswordFailMsg',
+                defaultMessage: 'Updating the stored password failed with some errors.'
+              });
+            case 12:
+            case "end":
+              return _context5.stop();
           }
-        }
+        }, _callee5, null, [[3, 9]]);
+      }));
+      return function (_x) {
+        return _ref5.apply(this, arguments);
       };
-      this.closePasswordModal();
-      try {
-        await this.props.handleSubmit(updateAttributes);
-        this.props.displayToastMessage({
-          id: 'dataSourcesManagement.editDataSource.updatePasswordSuccessMsg',
-          defaultMessage: 'Password updated successfully.',
-          success: true
-        });
-      } catch (e) {
-        this.props.displayToastMessage({
-          id: 'dataSourcesManagement.editDataSource.updatePasswordFailMsg',
-          defaultMessage: 'Updating the stored password failed with some errors.'
-        });
-      }
-    });
+    }());
     /* Update aws credential */
-    _defineProperty(this, "updateAwsCredential", async (accessKey, secretKey) => {
-      const {
-        title,
-        description,
-        auth
-      } = this.props.existingDataSource;
-      const updateAttributes = {
-        title,
-        description,
-        endpoint: undefined,
-        auth: {
-          type: auth.type,
-          credentials: {
-            region: auth.credentials ? auth.credentials.region : '',
-            accessKey,
-            secretKey
+    _defineProperty(_assertThisInitialized(_this), "updateAwsCredential", /*#__PURE__*/function () {
+      var _ref6 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee6(accessKey, secretKey) {
+        var _this$props$existingD2, title, description, auth, updateAttributes;
+        return _regeneratorRuntime().wrap(function _callee6$(_context6) {
+          while (1) switch (_context6.prev = _context6.next) {
+            case 0:
+              _this$props$existingD2 = _this.props.existingDataSource, title = _this$props$existingD2.title, description = _this$props$existingD2.description, auth = _this$props$existingD2.auth;
+              updateAttributes = {
+                title: title,
+                description: description,
+                endpoint: undefined,
+                auth: {
+                  type: auth.type,
+                  credentials: {
+                    region: auth.credentials ? auth.credentials.region : '',
+                    accessKey: accessKey,
+                    secretKey: secretKey
+                  }
+                }
+              };
+              _this.closeAwsCredentialModal();
+              _context6.prev = 3;
+              _context6.next = 6;
+              return _this.props.handleSubmit(updateAttributes);
+            case 6:
+              _this.props.displayToastMessage({
+                id: 'dataSourcesManagement.editDataSource.updatePasswordSuccessMsg',
+                defaultMessage: 'Password updated successfully.',
+                success: true
+              });
+              _context6.next = 12;
+              break;
+            case 9:
+              _context6.prev = 9;
+              _context6.t0 = _context6["catch"](3);
+              _this.props.displayToastMessage({
+                id: 'dataSourcesManagement.editDataSource.updatePasswordFailMsg',
+                defaultMessage: 'Updating the stored password failed with some errors.'
+              });
+            case 12:
+            case "end":
+              return _context6.stop();
           }
-        }
+        }, _callee6, null, [[3, 9]]);
+      }));
+      return function (_x2, _x3) {
+        return _ref6.apply(this, arguments);
       };
-      this.closeAwsCredentialModal();
-      try {
-        await this.props.handleSubmit(updateAttributes);
-        this.props.displayToastMessage({
-          id: 'dataSourcesManagement.editDataSource.updatePasswordSuccessMsg',
-          defaultMessage: 'Password updated successfully.',
-          success: true
-        });
-      } catch (e) {
-        this.props.displayToastMessage({
-          id: 'dataSourcesManagement.editDataSource.updatePasswordFailMsg',
-          defaultMessage: 'Updating the stored password failed with some errors.'
-        });
-      }
+    }());
+    _defineProperty(_assertThisInitialized(_this), "handleStateChange", function (state) {
+      _this.setState(state);
     });
-    _defineProperty(this, "handleStateChange", state => {
-      this.setState(state);
-    });
-    _defineProperty(this, "getCredentialFormFromRegistry", authType => {
-      const registeredAuthMethod = this.authenticationMethodRegistery.getAuthenticationMethod(authType);
-      const authCredentialForm = registeredAuthMethod === null || registeredAuthMethod === void 0 ? void 0 : registeredAuthMethod.credentialForm;
+    _defineProperty(_assertThisInitialized(_this), "getCredentialFormFromRegistry", function (authType) {
+      var registeredAuthMethod = _this.authenticationMethodRegistery.getAuthenticationMethod(authType);
+      var authCredentialForm = registeredAuthMethod === null || registeredAuthMethod === void 0 ? void 0 : registeredAuthMethod.credentialForm;
       if (authCredentialForm !== undefined) {
-        return authCredentialForm(this.state, this.handleStateChange);
+        return authCredentialForm(_this.state, _this.handleStateChange);
       }
       return null;
     });
     /* Render methods */
     /* Render modal for new credential */
-    _defineProperty(this, "closePasswordModal", () => {
-      this.setState({
+    _defineProperty(_assertThisInitialized(_this), "closePasswordModal", function () {
+      _this.setState({
         showUpdatePasswordModal: false
       });
     });
-    _defineProperty(this, "closeAwsCredentialModal", () => {
-      this.setState({
+    _defineProperty(_assertThisInitialized(_this), "closeAwsCredentialModal", function () {
+      _this.setState({
         showUpdateAwsCredentialModal: false
       });
     });
-    _defineProperty(this, "renderUpdatePasswordModal", () => {
+    _defineProperty(_assertThisInitialized(_this), "renderUpdatePasswordModal", function () {
       var _this$state$auth;
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButton"], {
-        onClick: this.onClickUpdatePassword,
+        onClick: _this.onClickUpdatePassword,
         "data-test-subj": "editDatasourceUpdatePasswordBtn"
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
         id: "dataSourcesManagement.editDataSource.updateStoredPassword",
         defaultMessage: "Update stored password"
-      })), this.state.showUpdatePasswordModal ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_update_password_modal__WEBPACK_IMPORTED_MODULE_9__["UpdatePasswordModal"], {
-        username: ((_this$state$auth = this.state.auth) === null || _this$state$auth === void 0 || (_this$state$auth = _this$state$auth.credentials) === null || _this$state$auth === void 0 ? void 0 : _this$state$auth.username) || '',
-        handleUpdatePassword: this.updatePassword,
-        closeUpdatePasswordModal: this.closePasswordModal
+      })), _this.state.showUpdatePasswordModal ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_update_password_modal__WEBPACK_IMPORTED_MODULE_9__["UpdatePasswordModal"], {
+        username: ((_this$state$auth = _this.state.auth) === null || _this$state$auth === void 0 || (_this$state$auth = _this$state$auth.credentials) === null || _this$state$auth === void 0 ? void 0 : _this$state$auth.username) || '',
+        handleUpdatePassword: _this.updatePassword,
+        closeUpdatePasswordModal: _this.closePasswordModal
       }) : null);
     });
-    _defineProperty(this, "renderUpdateAwsCredentialModal", () => {
+    _defineProperty(_assertThisInitialized(_this), "renderUpdateAwsCredentialModal", function () {
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButton"], {
-        onClick: this.onClickUpdateAwsCredential,
+        onClick: _this.onClickUpdateAwsCredential,
         "data-test-subj": "editDatasourceUpdateAwsCredentialBtn"
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
         id: "dataSourcesManagement.editDataSource.updateStoredAwsCredential",
         defaultMessage: "Update stored AWS credential"
-      })), this.state.showUpdateAwsCredentialModal ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_update_aws_credential_modal__WEBPACK_IMPORTED_MODULE_10__["UpdateAwsCredentialModal"], {
-        region: this.state.auth.credentials.region,
-        service: this.state.auth.credentials.service,
-        handleUpdateAwsCredential: this.updateAwsCredential,
-        closeUpdateAwsCredentialModal: this.closeAwsCredentialModal
+      })), _this.state.showUpdateAwsCredentialModal ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_update_aws_credential_modal__WEBPACK_IMPORTED_MODULE_10__["UpdateAwsCredentialModal"], {
+        region: _this.state.auth.credentials.region,
+        service: _this.state.auth.credentials.service,
+        handleUpdateAwsCredential: _this.updateAwsCredential,
+        closeUpdateAwsCredentialModal: _this.closeAwsCredentialModal
       }) : null);
     });
     /* Render header*/
-    _defineProperty(this, "renderHeader", () => {
+    _defineProperty(_assertThisInitialized(_this), "renderHeader", function () {
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_header__WEBPACK_IMPORTED_MODULE_5__["Header"], {
         showDeleteIcon: true,
-        isFormValid: this.isFormValid(),
-        onClickDeleteIcon: this.onClickDeleteDataSource,
-        dataSourceName: this.props.existingDataSource.title,
-        onClickTestConnection: this.onClickTestConnection,
-        onClickSetDefault: this.setDefaultDataSource,
-        isDefault: this.props.isDefault
+        isFormValid: _this.isFormValid(),
+        onClickDeleteIcon: _this.onClickDeleteDataSource,
+        dataSourceName: _this.props.existingDataSource.title,
+        onClickTestConnection: _this.onClickTestConnection,
+        onClickSetDefault: _this.setDefaultDataSource,
+        isDefault: _this.props.isDefault
       });
     });
     /* Render field label with Optional text*/
-    _defineProperty(this, "renderFieldLabelAsOptional", (i18nId, defaultMessage) => {
+    _defineProperty(_assertThisInitialized(_this), "renderFieldLabelAsOptional", function (i18nId, defaultMessage) {
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
         id: i18nId,
         defaultMessage: defaultMessage
@@ -1801,7 +1981,7 @@ class EditDataSourceForm extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Co
       })));
     });
     /* Render Connection Details Panel */
-    _defineProperty(this, "renderConnectionDetailsSection", () => {
+    _defineProperty(_assertThisInitialized(_this), "renderConnectionDetailsSection", function () {
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiPanel"], {
         paddingSize: "m"
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiText"], {
@@ -1824,32 +2004,32 @@ class EditDataSourceForm extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Co
         label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.editDataSource.title', {
           defaultMessage: 'Title'
         }),
-        isInvalid: !!this.state.formErrorsByField.title.length,
-        error: this.state.formErrorsByField.title,
+        isInvalid: !!_this.state.formErrorsByField.title.length,
+        error: _this.state.formErrorsByField.title,
         "data-test-subj": "editDataSourceTitleFormRow"
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldText"], {
         name: "dataSourceTitle",
-        value: this.state.title || '',
+        value: _this.state.title || '',
         placeholder: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.editDataSource.titlePlaceHolder', {
           defaultMessage: 'Title'
         }),
-        isInvalid: !!this.state.formErrorsByField.title.length,
-        onChange: this.onChangeTitle,
-        onBlur: this.validateTitle
+        isInvalid: !!_this.state.formErrorsByField.title.length,
+        onChange: _this.onChangeTitle,
+        onBlur: _this.validateTitle
       })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
-        label: this.renderFieldLabelAsOptional('dataSourceManagement.editDataSource.description', 'Description'),
+        label: _this.renderFieldLabelAsOptional('dataSourceManagement.editDataSource.description', 'Description'),
         "data-test-subj": "editDataSourceDescriptionFormRow"
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldText"], {
         name: "dataSourceDescription",
-        value: this.state.description || '',
+        value: _this.state.description || '',
         placeholder: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.editDataSource.descriptionPlaceholder', {
           defaultMessage: 'Description of the data source'
         }),
-        onChange: this.onChangeDescription
+        onChange: _this.onChangeDescription
       }))));
     });
     /* Render Connection Details Panel */
-    _defineProperty(this, "renderEndpointSection", () => {
+    _defineProperty(_assertThisInitialized(_this), "renderEndpointSection", function () {
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiPanel"], {
         paddingSize: "m"
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiText"], {
@@ -1866,7 +2046,7 @@ class EditDataSourceForm extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Co
         })
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldText"], {
         name: "endpoint",
-        value: this.props.existingDataSource.endpoint,
+        value: _this.props.existingDataSource.endpoint,
         disabled: true,
         fullWidth: true,
         "aria-disabled": true,
@@ -1874,7 +2054,7 @@ class EditDataSourceForm extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Co
       })));
     });
     /* Render Connection Details Panel */
-    _defineProperty(this, "renderAuthenticationSection", () => {
+    _defineProperty(_assertThisInitialized(_this), "renderAuthenticationSection", function () {
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiPanel"], {
         paddingSize: "m"
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiText"], {
@@ -1889,51 +2069,53 @@ class EditDataSourceForm extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Co
           id: "dataSourcesManagement.editDataSource.authenticationMethod",
           defaultMessage: "Authentication Method"
         }))
-      }, this.renderCredentialsSection()));
+      }, _this.renderCredentialsSection()));
     });
     /* Render Credentials Existing & new */
-    _defineProperty(this, "renderCredentialsSection", () => {
+    _defineProperty(_assertThisInitialized(_this), "renderCredentialsSection", function () {
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
         label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.editDataSource.credential', {
           defaultMessage: 'Credential'
         })
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSuperSelect"], {
-        options: this.authOptions,
-        valueOfSelected: this.state.auth.type,
-        onChange: value => this.onChangeAuthType(value),
-        disabled: this.authOptions.length <= 1,
+        options: _this.authOptions,
+        valueOfSelected: _this.state.auth.type,
+        onChange: function onChange(value) {
+          return _this.onChangeAuthType(value);
+        },
+        disabled: _this.authOptions.length <= 1,
         name: "Credential",
         "data-test-subj": "editDataSourceSelectAuthType"
-      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], null), this.renderSelectedAuthType(this.state.auth.type));
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], null), _this.renderSelectedAuthType(_this.state.auth.type));
     });
-    _defineProperty(this, "renderSelectedAuthType", type => {
+    _defineProperty(_assertThisInitialized(_this), "renderSelectedAuthType", function (type) {
       switch (type) {
         case _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].NoAuth:
           return null;
         case _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].UsernamePasswordType:
-          return this.renderUsernamePasswordFields();
+          return _this.renderUsernamePasswordFields();
         case _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].SigV4:
-          return this.renderSigV4ContentFields();
+          return _this.renderSigV4ContentFields();
         default:
-          return this.getCredentialFormFromRegistry(type);
+          return _this.getCredentialFormFromRegistry(type);
       }
     });
-    _defineProperty(this, "renderSigV4ContentFields", () => {
+    _defineProperty(_assertThisInitialized(_this), "renderSigV4ContentFields", function () {
       var _this$state$auth$cred13, _this$state$auth$cred14, _this$state$auth$cred15, _this$state$auth$cred16;
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
         label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.createDataSource.region', {
           defaultMessage: 'Region'
         }),
-        isInvalid: !!this.state.formErrorsByField.awsCredential.region.length,
-        error: this.state.formErrorsByField.awsCredential.region
+        isInvalid: !!_this.state.formErrorsByField.awsCredential.region.length,
+        error: _this.state.formErrorsByField.awsCredential.region
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldText"], {
         placeholder: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.createDataSource.regionPlaceholder', {
           defaultMessage: 'AWS Region, e.g. us-west-2'
         }),
-        isInvalid: !!this.state.formErrorsByField.awsCredential.region.length,
-        value: ((_this$state$auth$cred13 = this.state.auth.credentials) === null || _this$state$auth$cred13 === void 0 ? void 0 : _this$state$auth$cred13.region) || '',
-        onChange: this.onChangeRegion,
-        onBlur: this.validateRegion,
+        isInvalid: !!_this.state.formErrorsByField.awsCredential.region.length,
+        value: ((_this$state$auth$cred13 = _this.state.auth.credentials) === null || _this$state$auth$cred13 === void 0 ? void 0 : _this$state$auth$cred13.region) || '',
+        onChange: _this.onChangeRegion,
+        onBlur: _this.validateRegion,
         "data-test-subj": "editDataSourceFormRegionField"
       })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
         label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.createDataSource.serviceName', {
@@ -1941,126 +2123,125 @@ class EditDataSourceForm extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Co
         })
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSuperSelect"], {
         options: _types__WEBPACK_IMPORTED_MODULE_6__["sigV4ServiceOptions"],
-        valueOfSelected: (_this$state$auth$cred14 = this.state.auth.credentials) === null || _this$state$auth$cred14 === void 0 ? void 0 : _this$state$auth$cred14.service,
-        onChange: value => this.onChangeSigV4ServiceName(value),
+        valueOfSelected: (_this$state$auth$cred14 = _this.state.auth.credentials) === null || _this$state$auth$cred14 === void 0 ? void 0 : _this$state$auth$cred14.service,
+        onChange: function onChange(value) {
+          return _this.onChangeSigV4ServiceName(value);
+        },
         name: "ServiceName",
         "data-test-subj": "editDataSourceFormSigV4ServiceTypeSelect"
       })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
         label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.createDataSource.accessKey', {
           defaultMessage: 'Access Key'
         }),
-        isInvalid: !!this.state.formErrorsByField.awsCredential.accessKey.length,
-        error: this.state.formErrorsByField.awsCredential.accessKey
+        isInvalid: !!_this.state.formErrorsByField.awsCredential.accessKey.length,
+        error: _this.state.formErrorsByField.awsCredential.accessKey
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldPassword"], {
-        isInvalid: !!this.state.formErrorsByField.awsCredential.accessKey.length,
+        isInvalid: !!_this.state.formErrorsByField.awsCredential.accessKey.length,
         placeholder: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.createDataSource.accessKeyPlaceholder', {
           defaultMessage: 'AWS access key'
         }),
         type: 'dual',
-        value: this.props.existingDataSource.auth.type === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].SigV4 ? this.maskedPassword : (_this$state$auth$cred15 = this.state.auth.credentials) === null || _this$state$auth$cred15 === void 0 ? void 0 : _this$state$auth$cred15.accessKey,
-        onChange: this.onChangeAccessKey,
-        onBlur: this.validateAccessKey,
+        value: _this.props.existingDataSource.auth.type === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].SigV4 ? _this.maskedPassword : (_this$state$auth$cred15 = _this.state.auth.credentials) === null || _this$state$auth$cred15 === void 0 ? void 0 : _this$state$auth$cred15.accessKey,
+        onChange: _this.onChangeAccessKey,
+        onBlur: _this.validateAccessKey,
         spellCheck: false,
-        disabled: this.props.existingDataSource.auth.type === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].SigV4,
+        disabled: _this.props.existingDataSource.auth.type === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].SigV4,
         "data-test-subj": "editDataSourceFormAccessKeyField"
       })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
         label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.createDataSource.secretKey', {
           defaultMessage: 'Secret Key'
         }),
-        isInvalid: !!this.state.formErrorsByField.awsCredential.secretKey.length,
-        error: this.state.formErrorsByField.awsCredential.secretKey
+        isInvalid: !!_this.state.formErrorsByField.awsCredential.secretKey.length,
+        error: _this.state.formErrorsByField.awsCredential.secretKey
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldPassword"], {
-        isInvalid: !!this.state.formErrorsByField.awsCredential.secretKey.length,
+        isInvalid: !!_this.state.formErrorsByField.awsCredential.secretKey.length,
         placeholder: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.createDataSource.secretKeyPlaceholder', {
           defaultMessage: 'AWS secret key'
         }),
         type: 'dual',
-        value: this.props.existingDataSource.auth.type === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].SigV4 ? this.maskedPassword : (_this$state$auth$cred16 = this.state.auth.credentials) === null || _this$state$auth$cred16 === void 0 ? void 0 : _this$state$auth$cred16.secretKey,
-        onChange: this.onChangeSecretKey,
-        onBlur: this.validateSecretKey,
+        value: _this.props.existingDataSource.auth.type === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].SigV4 ? _this.maskedPassword : (_this$state$auth$cred16 = _this.state.auth.credentials) === null || _this$state$auth$cred16 === void 0 ? void 0 : _this$state$auth$cred16.secretKey,
+        onChange: _this.onChangeSecretKey,
+        onBlur: _this.validateSecretKey,
         spellCheck: false,
-        disabled: this.props.existingDataSource.auth.type === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].SigV4,
+        disabled: _this.props.existingDataSource.auth.type === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].SigV4,
         "data-test-subj": "editDataSourceFormSecretKeyField"
-      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], null), this.props.existingDataSource.auth.type === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].SigV4 ? this.renderUpdateAwsCredentialModal() : null);
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], null), _this.props.existingDataSource.auth.type === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].SigV4 ? _this.renderUpdateAwsCredentialModal() : null);
     });
-    _defineProperty(this, "renderUsernamePasswordFields", () => {
+    _defineProperty(_assertThisInitialized(_this), "renderUsernamePasswordFields", function () {
       var _this$state$formError, _this$state$auth$cred17, _this$state$formError2, _this$state$formError3, _this$state$auth$cred18, _this$state$formError4;
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
         label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.editDataSource.username', {
           defaultMessage: 'Username'
         }),
-        isInvalid: !!((_this$state$formError = this.state.formErrorsByField.createCredential) !== null && _this$state$formError !== void 0 && (_this$state$formError = _this$state$formError.username) !== null && _this$state$formError !== void 0 && _this$state$formError.length),
+        isInvalid: !!((_this$state$formError = _this.state.formErrorsByField.createCredential) !== null && _this$state$formError !== void 0 && (_this$state$formError = _this$state$formError.username) !== null && _this$state$formError !== void 0 && _this$state$formError.length),
         "data-test-subj": "editDatasourceUsernameFormRow"
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldText"], {
         name: "datasourceUsername",
         placeholder: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.editDataSource.usernamePlaceholder', {
           defaultMessage: 'Username to connect to data source'
         }),
-        value: ((_this$state$auth$cred17 = this.state.auth.credentials) === null || _this$state$auth$cred17 === void 0 ? void 0 : _this$state$auth$cred17.username) || '',
-        isInvalid: !!((_this$state$formError2 = this.state.formErrorsByField.createCredential) !== null && _this$state$formError2 !== void 0 && (_this$state$formError2 = _this$state$formError2.username) !== null && _this$state$formError2 !== void 0 && _this$state$formError2.length),
-        onChange: this.onChangeUsername,
-        onBlur: this.validateUsername
+        value: ((_this$state$auth$cred17 = _this.state.auth.credentials) === null || _this$state$auth$cred17 === void 0 ? void 0 : _this$state$auth$cred17.username) || '',
+        isInvalid: !!((_this$state$formError2 = _this.state.formErrorsByField.createCredential) !== null && _this$state$formError2 !== void 0 && (_this$state$formError2 = _this$state$formError2.username) !== null && _this$state$formError2 !== void 0 && _this$state$formError2.length),
+        onChange: _this.onChangeUsername,
+        onBlur: _this.validateUsername
       })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
         label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.editDataSource.password', {
           defaultMessage: 'Password'
         }),
-        isInvalid: !!((_this$state$formError3 = this.state.formErrorsByField.createCredential) !== null && _this$state$formError3 !== void 0 && (_this$state$formError3 = _this$state$formError3.password) !== null && _this$state$formError3 !== void 0 && _this$state$formError3.length)
+        isInvalid: !!((_this$state$formError3 = _this.state.formErrorsByField.createCredential) !== null && _this$state$formError3 !== void 0 && (_this$state$formError3 = _this$state$formError3.password) !== null && _this$state$formError3 !== void 0 && _this$state$formError3.length)
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexGroup"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldPassword"], {
         placeholder: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.editDataSource.passwordPlaceholder', {
           defaultMessage: 'Password to connect to data source'
         }),
         type: 'dual',
-        value: this.props.existingDataSource.auth.type === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].UsernamePasswordType ? this.maskedPassword : (_this$state$auth$cred18 = this.state.auth.credentials) === null || _this$state$auth$cred18 === void 0 ? void 0 : _this$state$auth$cred18.password,
-        isInvalid: !!((_this$state$formError4 = this.state.formErrorsByField.createCredential) !== null && _this$state$formError4 !== void 0 && (_this$state$formError4 = _this$state$formError4.password) !== null && _this$state$formError4 !== void 0 && _this$state$formError4.length),
+        value: _this.props.existingDataSource.auth.type === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].UsernamePasswordType ? _this.maskedPassword : (_this$state$auth$cred18 = _this.state.auth.credentials) === null || _this$state$auth$cred18 === void 0 ? void 0 : _this$state$auth$cred18.password,
+        isInvalid: !!((_this$state$formError4 = _this.state.formErrorsByField.createCredential) !== null && _this$state$formError4 !== void 0 && (_this$state$formError4 = _this$state$formError4.password) !== null && _this$state$formError4 !== void 0 && _this$state$formError4.length),
         spellCheck: false,
-        onChange: this.onChangePassword,
-        onBlur: this.validatePassword,
-        disabled: this.props.existingDataSource.auth.type === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].UsernamePasswordType,
+        onChange: _this.onChangePassword,
+        onBlur: _this.validatePassword,
+        disabled: _this.props.existingDataSource.auth.type === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].UsernamePasswordType,
         "data-test-subj": "updateDataSourceFormPasswordField"
-      })), this.props.existingDataSource.auth.type === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].UsernamePasswordType ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], null, this.renderUpdatePasswordModal()) : null)));
+      })), _this.props.existingDataSource.auth.type === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].UsernamePasswordType ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], null, _this.renderUpdatePasswordModal()) : null)));
     });
-    _defineProperty(this, "didFormValuesChange", () => {
+    _defineProperty(_assertThisInitialized(_this), "didFormValuesChange", function () {
       var _formValues$auth$cred9, _auth$credentials, _formValues$auth$cred10, _auth$credentials2, _formValues$auth$cred11, _auth$credentials3;
-      const formValues = {
-        title: this.state.title,
-        description: this.state.description,
-        endpoint: this.props.existingDataSource.endpoint,
-        auth: this.state.auth
+      var formValues = {
+        title: _this.state.title,
+        description: _this.state.description,
+        endpoint: _this.props.existingDataSource.endpoint,
+        auth: _this.state.auth
       };
-      const {
-        title,
-        description,
-        auth
-      } = this.props.existingDataSource;
-      const isUsernameChanged = auth.type === formValues.auth.type && auth.type === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].UsernamePasswordType && ((_formValues$auth$cred9 = formValues.auth.credentials) === null || _formValues$auth$cred9 === void 0 ? void 0 : _formValues$auth$cred9.username) !== ((_auth$credentials = auth.credentials) === null || _auth$credentials === void 0 ? void 0 : _auth$credentials.username);
-      const isAuthTypeSigV4Unchanged = auth.type === formValues.auth.type && auth.type === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].SigV4;
-      const isRegionChanged = isAuthTypeSigV4Unchanged && ((_formValues$auth$cred10 = formValues.auth.credentials) === null || _formValues$auth$cred10 === void 0 ? void 0 : _formValues$auth$cred10.region) !== ((_auth$credentials2 = auth.credentials) === null || _auth$credentials2 === void 0 ? void 0 : _auth$credentials2.region);
-      const isServiceNameChanged = isAuthTypeSigV4Unchanged && ((_formValues$auth$cred11 = formValues.auth.credentials) === null || _formValues$auth$cred11 === void 0 ? void 0 : _formValues$auth$cred11.service) !== ((_auth$credentials3 = auth.credentials) === null || _auth$credentials3 === void 0 ? void 0 : _auth$credentials3.service);
-      const isRegisteredAuthCredentialChanged = this.isRegisteredAuthCredentialUpdated();
+      var _this$props$existingD3 = _this.props.existingDataSource,
+        title = _this$props$existingD3.title,
+        description = _this$props$existingD3.description,
+        auth = _this$props$existingD3.auth;
+      var isUsernameChanged = auth.type === formValues.auth.type && auth.type === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].UsernamePasswordType && ((_formValues$auth$cred9 = formValues.auth.credentials) === null || _formValues$auth$cred9 === void 0 ? void 0 : _formValues$auth$cred9.username) !== ((_auth$credentials = auth.credentials) === null || _auth$credentials === void 0 ? void 0 : _auth$credentials.username);
+      var isAuthTypeSigV4Unchanged = auth.type === formValues.auth.type && auth.type === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].SigV4;
+      var isRegionChanged = isAuthTypeSigV4Unchanged && ((_formValues$auth$cred10 = formValues.auth.credentials) === null || _formValues$auth$cred10 === void 0 ? void 0 : _formValues$auth$cred10.region) !== ((_auth$credentials2 = auth.credentials) === null || _auth$credentials2 === void 0 ? void 0 : _auth$credentials2.region);
+      var isServiceNameChanged = isAuthTypeSigV4Unchanged && ((_formValues$auth$cred11 = formValues.auth.credentials) === null || _formValues$auth$cred11 === void 0 ? void 0 : _formValues$auth$cred11.service) !== ((_auth$credentials3 = auth.credentials) === null || _auth$credentials3 === void 0 ? void 0 : _auth$credentials3.service);
+      var isRegisteredAuthCredentialChanged = _this.isRegisteredAuthCredentialUpdated();
       if (formValues.title !== title || formValues.description !== description || formValues.auth.type !== auth.type || isUsernameChanged || isRegionChanged || isServiceNameChanged || isRegisteredAuthCredentialChanged) {
-        this.setState({
+        _this.setState({
           showUpdateOptions: true
         });
       } else {
-        this.setState({
+        _this.setState({
           showUpdateOptions: false
         });
       }
     });
-    _defineProperty(this, "isRegisteredAuthCredentialUpdated", () => {
+    _defineProperty(_assertThisInitialized(_this), "isRegisteredAuthCredentialUpdated", function () {
       var _auth$credentials4, _currentAuth$credenti;
-      const {
-        auth
-      } = this.props.existingDataSource;
-      const currentAuth = this.state.auth;
+      var auth = _this.props.existingDataSource.auth;
+      var currentAuth = _this.state.auth;
       if (currentAuth.type === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].NoAuth || currentAuth.type === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].UsernamePasswordType || currentAuth.type === _types__WEBPACK_IMPORTED_MODULE_6__["AuthType"].SigV4) {
         return false;
       }
-      const existingAuthCredentials = Object(_utils__WEBPACK_IMPORTED_MODULE_11__["extractRegisteredAuthTypeCredentials"])((_auth$credentials4 = auth === null || auth === void 0 ? void 0 : auth.credentials) !== null && _auth$credentials4 !== void 0 ? _auth$credentials4 : {}, currentAuth.type, this.authenticationMethodRegistery);
-      const registeredAuthCredentials = Object(_utils__WEBPACK_IMPORTED_MODULE_11__["extractRegisteredAuthTypeCredentials"])((_currentAuth$credenti = currentAuth === null || currentAuth === void 0 ? void 0 : currentAuth.credentials) !== null && _currentAuth$credenti !== void 0 ? _currentAuth$credenti : {}, currentAuth.type, this.authenticationMethodRegistery);
+      var existingAuthCredentials = Object(_utils__WEBPACK_IMPORTED_MODULE_11__["extractRegisteredAuthTypeCredentials"])((_auth$credentials4 = auth === null || auth === void 0 ? void 0 : auth.credentials) !== null && _auth$credentials4 !== void 0 ? _auth$credentials4 : {}, currentAuth.type, _this.authenticationMethodRegistery);
+      var registeredAuthCredentials = Object(_utils__WEBPACK_IMPORTED_MODULE_11__["extractRegisteredAuthTypeCredentials"])((_currentAuth$credenti = currentAuth === null || currentAuth === void 0 ? void 0 : currentAuth.credentials) !== null && _currentAuth$credenti !== void 0 ? _currentAuth$credenti : {}, currentAuth.type, _this.authenticationMethodRegistery);
       return !fast_deep_equal__WEBPACK_IMPORTED_MODULE_4___default()(existingAuthCredentials, registeredAuthCredentials);
     });
-    _defineProperty(this, "renderBottomBar", () => {
+    _defineProperty(_assertThisInitialized(_this), "renderBottomBar", function () {
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiBottomBar"], {
         "data-test-subj": "datasource-edit-bottomBar",
         affordForDisplacement: true
@@ -2075,7 +2256,9 @@ class EditDataSourceForm extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Co
         color: "ghost",
         size: "s",
         iconType: "cross",
-        onClick: () => this.resetFormValues(),
+        onClick: function onClick() {
+          return _this.resetFormValues();
+        },
         "aria-describedby": "aria-describedby.countOfUnsavedSettings",
         "data-test-subj": "datasource-edit-cancelButton"
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
@@ -2085,87 +2268,91 @@ class EditDataSourceForm extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Co
         grow: false
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButton"], {
         className: "mgtAdvancedSettingsForm__button",
-        disabled: !this.isFormValid(),
+        disabled: !_this.isFormValid(),
         color: "secondary",
         fill: true,
         size: "s",
         iconType: "check",
-        isLoading: this.state.isLoading,
-        onClick: this.onClickUpdateDataSource,
+        isLoading: _this.state.isLoading,
+        onClick: _this.onClickUpdateDataSource,
         "data-test-subj": "datasource-edit-saveButton"
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
         id: "dataSourcesManagement.editDataSource.saveButtonLabel",
         defaultMessage: "Save changes"
       })))));
     });
-    _defineProperty(this, "renderContent", () => {
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, this.renderHeader(), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiForm"], {
-        onChange: () => this.onChangeFormValues(),
+    _defineProperty(_assertThisInitialized(_this), "renderContent", function () {
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, _this.renderHeader(), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiForm"], {
+        onChange: function onChange() {
+          return _this.onChangeFormValues();
+        },
         "data-test-subj": "data-source-edit"
-      }, this.renderConnectionDetailsSection(), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
+      }, _this.renderConnectionDetailsSection(), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
         size: "m"
-      }), this.renderEndpointSection(), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
+      }), _this.renderEndpointSection(), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
         size: "m"
-      }), this.renderAuthenticationSection()), this.state.showUpdateOptions ? this.renderBottomBar() : null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
+      }), _this.renderAuthenticationSection()), _this.state.showUpdateOptions ? _this.renderBottomBar() : null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
         size: "xl"
       }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
         size: "xl"
       }));
     });
-    this.authenticationMethodRegistery = context.services.authenticationMethodRegistery;
-    this.authOptions = this.authenticationMethodRegistery.getAllAuthenticationMethods().map(authMethod => {
+    _this.authenticationMethodRegistery = context.services.authenticationMethodRegistery;
+    _this.authOptions = _this.authenticationMethodRegistery.getAllAuthenticationMethods().map(function (authMethod) {
       return authMethod.credentialSourceOption;
     });
-    const initialSelectedAuthMethod = Object(_utils__WEBPACK_IMPORTED_MODULE_11__["getDefaultAuthMethod"])(this.authenticationMethodRegistery);
-    this.state = {
-      formErrorsByField: {
-        ..._validation__WEBPACK_IMPORTED_MODULE_8__["defaultValidation"]
-      },
+    var initialSelectedAuthMethod = Object(_utils__WEBPACK_IMPORTED_MODULE_11__["getDefaultAuthMethod"])(_this.authenticationMethodRegistery);
+    _this.state = {
+      formErrorsByField: _objectSpread({}, _validation__WEBPACK_IMPORTED_MODULE_8__["defaultValidation"]),
       title: '',
       description: '',
       endpoint: '',
       auth: {
         type: initialSelectedAuthMethod === null || initialSelectedAuthMethod === void 0 ? void 0 : initialSelectedAuthMethod.name,
-        credentials: {
-          ...(initialSelectedAuthMethod === null || initialSelectedAuthMethod === void 0 ? void 0 : initialSelectedAuthMethod.credentialFormField)
-        }
+        credentials: _objectSpread({}, initialSelectedAuthMethod === null || initialSelectedAuthMethod === void 0 ? void 0 : initialSelectedAuthMethod.credentialFormField)
       },
       showUpdatePasswordModal: false,
       showUpdateAwsCredentialModal: false,
       showUpdateOptions: false,
       isLoading: false
     };
+    return _this;
   }
-  componentDidMount() {
-    this.setFormValuesForEditMode();
-  }
-  setFormValuesForEditMode() {
-    if (this.props.existingDataSource) {
-      var _auth$credentials5;
-      const {
-        title,
-        description,
-        endpoint,
-        auth
-      } = this.props.existingDataSource;
-      const registeredAuthCredentials = Object(_utils__WEBPACK_IMPORTED_MODULE_11__["extractRegisteredAuthTypeCredentials"])((_auth$credentials5 = auth.credentials) !== null && _auth$credentials5 !== void 0 ? _auth$credentials5 : {}, auth.type, this.authenticationMethodRegistery);
-      this.setState({
-        title,
-        description: description || '',
-        endpoint,
-        auth: {
-          type: auth.type,
-          credentials: {
-            ...registeredAuthCredentials
-          }
-        }
-      });
+  _createClass(EditDataSourceForm, [{
+    key: "componentDidMount",
+    value: function componentDidMount() {
+      this.setFormValuesForEditMode();
     }
-  }
-  render() {
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, this.renderContent());
-  }
-}
+  }, {
+    key: "setFormValuesForEditMode",
+    value: function setFormValuesForEditMode() {
+      if (this.props.existingDataSource) {
+        var _auth$credentials5;
+        var _this$props$existingD4 = this.props.existingDataSource,
+          title = _this$props$existingD4.title,
+          description = _this$props$existingD4.description,
+          endpoint = _this$props$existingD4.endpoint,
+          auth = _this$props$existingD4.auth;
+        var registeredAuthCredentials = Object(_utils__WEBPACK_IMPORTED_MODULE_11__["extractRegisteredAuthTypeCredentials"])((_auth$credentials5 = auth.credentials) !== null && _auth$credentials5 !== void 0 ? _auth$credentials5 : {}, auth.type, this.authenticationMethodRegistery);
+        this.setState({
+          title: title,
+          description: description || '',
+          endpoint: endpoint,
+          auth: {
+            type: auth.type,
+            credentials: _objectSpread({}, registeredAuthCredentials)
+          }
+        });
+      }
+    }
+  }, {
+    key: "render",
+    value: function render() {
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, this.renderContent());
+    }
+  }]);
+  return EditDataSourceForm;
+}(react__WEBPACK_IMPORTED_MODULE_0___default.a.Component);
 _defineProperty(EditDataSourceForm, "contextType", _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_7__["context"]);
 
 /***/ }),
@@ -2190,6 +2377,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__);
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../../../../../opensearch_dashboards_react/public */ "plugin/opensearchDashboardsReact/public");
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__);
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -2200,26 +2393,31 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const Header = ({
-  showDeleteIcon,
-  isFormValid,
-  onClickDeleteIcon,
-  onClickTestConnection,
-  onClickSetDefault,
-  dataSourceName,
-  isDefault
-}) => {
+var Header = function Header(_ref) {
+  var showDeleteIcon = _ref.showDeleteIcon,
+    isFormValid = _ref.isFormValid,
+    onClickDeleteIcon = _ref.onClickDeleteIcon,
+    onClickTestConnection = _ref.onClickTestConnection,
+    onClickSetDefault = _ref.onClickSetDefault,
+    dataSourceName = _ref.dataSourceName,
+    isDefault = _ref.isDefault;
   /* State Variables */
-  const [isDeleteModalVisible, setIsDeleteModalVisible] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false);
-  const [isDefaultDataSourceState, setIsDefaultDataSourceState] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(isDefault);
-  const changeTitle = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__["useOpenSearchDashboards"])().services.chrome.docTitle.change;
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false),
+    _useState2 = _slicedToArray(_useState, 2),
+    isDeleteModalVisible = _useState2[0],
+    setIsDeleteModalVisible = _useState2[1];
+  var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(isDefault),
+    _useState4 = _slicedToArray(_useState3, 2),
+    isDefaultDataSourceState = _useState4[0],
+    setIsDefaultDataSourceState = _useState4[1];
+  var changeTitle = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__["useOpenSearchDashboards"])().services.chrome.docTitle.change;
   changeTitle(dataSourceName);
-  const setDefaultAriaLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.editDataSource.setDefaultDataSource', {
+  var setDefaultAriaLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.editDataSource.setDefaultDataSource', {
     defaultMessage: 'Set as a default Data Source.'
   });
-  const renderDefaultIcon = () => {
+  var renderDefaultIcon = function renderDefaultIcon() {
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButtonEmpty"], {
-      onClick: () => {
+      onClick: function onClick() {
         onClickSetDefault();
         setIsDefaultDataSourceState(!isDefaultDataSourceState);
       },
@@ -2229,7 +2427,7 @@ const Header = ({
       "data-test-subj": "editSetDefaultDataSource"
     }, isDefaultDataSourceState ? 'Default' : 'Set as default');
   };
-  const renderDeleteButton = () => {
+  var renderDeleteButton = function renderDeleteButton() {
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiToolTip"], {
       content: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.editDataSource.deleteThisDataSource', {
         defaultMessage: 'Delete this Data Source'
@@ -2237,7 +2435,7 @@ const Header = ({
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButtonIcon"], {
       color: "danger",
       "data-test-subj": "editDatasourceDeleteIcon",
-      onClick: () => {
+      onClick: function onClick() {
         setIsDeleteModalVisible(true);
       },
       iconType: "trash",
@@ -2250,10 +2448,10 @@ const Header = ({
       title: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.editDataSource.deleteTitle', {
         defaultMessage: 'Delete data source connection'
       }),
-      onCancel: () => {
+      onCancel: function onCancel() {
         setIsDeleteModalVisible(false);
       },
-      onConfirm: () => {
+      onConfirm: function onConfirm() {
         setIsDeleteModalVisible(false);
         onClickDeleteIcon();
       },
@@ -2274,12 +2472,12 @@ const Header = ({
       defaultMessage: "This action cannot be undone."
     }))) : null);
   };
-  const renderTestConnectionButton = () => {
+  var renderTestConnectionButton = function renderTestConnectionButton() {
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButton"], {
       type: "submit",
       fill: false,
       disabled: !isFormValid,
-      onClick: () => {
+      onClick: function onClick() {
         onClickTestConnection();
       },
       "data-test-subj": "datasource-edit-testConnectionButton"
@@ -2374,6 +2572,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @osd/i18n/react */ "@osd/i18n/react");
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__);
 /* harmony import */ var _data_source_management_public_types__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../../../../../data_source_management/public/types */ "./public/types.ts");
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -2384,32 +2588,43 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const UpdateAwsCredentialModal = ({
-  region,
-  service,
-  handleUpdateAwsCredential,
-  closeUpdateAwsCredentialModal
-}) => {
+var UpdateAwsCredentialModal = function UpdateAwsCredentialModal(_ref) {
+  var region = _ref.region,
+    service = _ref.service,
+    handleUpdateAwsCredential = _ref.handleUpdateAwsCredential,
+    closeUpdateAwsCredentialModal = _ref.closeUpdateAwsCredentialModal;
   /* State Variables */
-  const [newAccessKey, setNewAccessKey] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])('');
-  const [isNewAccessKeyValid, setIsNewAccessKeyValid] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(true);
-  const [newSecretKey, setNewSecretKey] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])('');
-  const [isNewSecretKeyValid, setIsNewSecretKeyValid] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(true);
-  const onClickUpdateAwsCredential = () => {
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(''),
+    _useState2 = _slicedToArray(_useState, 2),
+    newAccessKey = _useState2[0],
+    setNewAccessKey = _useState2[1];
+  var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(true),
+    _useState4 = _slicedToArray(_useState3, 2),
+    isNewAccessKeyValid = _useState4[0],
+    setIsNewAccessKeyValid = _useState4[1];
+  var _useState5 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(''),
+    _useState6 = _slicedToArray(_useState5, 2),
+    newSecretKey = _useState6[0],
+    setNewSecretKey = _useState6[1];
+  var _useState7 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(true),
+    _useState8 = _slicedToArray(_useState7, 2),
+    isNewSecretKeyValid = _useState8[0],
+    setIsNewSecretKeyValid = _useState8[1];
+  var onClickUpdateAwsCredential = function onClickUpdateAwsCredential() {
     if (isFormValid()) {
       handleUpdateAwsCredential(newAccessKey, newSecretKey);
     }
   };
-  const isFormValid = () => {
+  var isFormValid = function isFormValid() {
     return !!(newAccessKey && newSecretKey);
   };
-  const validateNewAccessKey = () => {
+  var validateNewAccessKey = function validateNewAccessKey() {
     setIsNewAccessKeyValid(!!newAccessKey);
   };
-  const validateNewSecretKey = () => {
+  var validateNewSecretKey = function validateNewSecretKey() {
     setIsNewSecretKeyValid(!!newSecretKey);
   };
-  const renderUpdateAwsCredentialModal = () => {
+  var renderUpdateAwsCredentialModal = function renderUpdateAwsCredentialModal() {
     var _sigV4ServiceOptions$;
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiModal"], {
       onClose: closeUpdateAwsCredentialModal
@@ -2435,7 +2650,9 @@ const UpdateAwsCredentialModal = ({
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiText"], {
       size: "s",
       "data-test-subj": "data-source-update-credential-service-name"
-    }, (_sigV4ServiceOptions$ = _data_source_management_public_types__WEBPACK_IMPORTED_MODULE_4__["sigV4ServiceOptions"].find(option => option.value === service)) === null || _sigV4ServiceOptions$ === void 0 ? void 0 : _sigV4ServiceOptions$.text)), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
+    }, (_sigV4ServiceOptions$ = _data_source_management_public_types__WEBPACK_IMPORTED_MODULE_4__["sigV4ServiceOptions"].find(function (option) {
+      return option.value === service;
+    })) === null || _sigV4ServiceOptions$ === void 0 ? void 0 : _sigV4ServiceOptions$.text)), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
       label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.editDataSource.region', {
         defaultMessage: 'Region'
       })
@@ -2457,7 +2674,9 @@ const UpdateAwsCredentialModal = ({
       value: newAccessKey,
       isInvalid: !isNewAccessKeyValid,
       spellCheck: false,
-      onChange: e => setNewAccessKey(e.target.value),
+      onChange: function onChange(e) {
+        return setNewAccessKey(e.target.value);
+      },
       onBlur: validateNewAccessKey
     })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
       label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.editDataSource.newSecretKey', {
@@ -2474,7 +2693,9 @@ const UpdateAwsCredentialModal = ({
       value: newSecretKey,
       isInvalid: !isNewSecretKeyValid,
       spellCheck: false,
-      onChange: e => setNewSecretKey(e.target.value),
+      onChange: function onChange(e) {
+        return setNewSecretKey(e.target.value);
+      },
       onBlur: validateNewSecretKey
     })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiModalFooter"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButtonEmpty"], {
       "data-test-subj": "updateStoredAwsCredentialCancelBtn",
@@ -2538,6 +2759,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @osd/i18n/react */ "@osd/i18n/react");
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__);
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -2547,29 +2774,40 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const UpdatePasswordModal = ({
-  username,
-  handleUpdatePassword,
-  closeUpdatePasswordModal
-}) => {
+var UpdatePasswordModal = function UpdatePasswordModal(_ref) {
+  var username = _ref.username,
+    handleUpdatePassword = _ref.handleUpdatePassword,
+    closeUpdatePasswordModal = _ref.closeUpdatePasswordModal;
   /* State Variables */
-  const [newPassword, setNewPassword] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])('');
-  const [confirmNewPassword, setConfirmNewPassword] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])('');
-  const [isNewPasswordValid, setIsNewPasswordValid] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(true);
-  const [isConfirmNewPasswordValid, setIsConfirmNewPasswordValid] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])([]);
-  const onClickUpdatePassword = () => {
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(''),
+    _useState2 = _slicedToArray(_useState, 2),
+    newPassword = _useState2[0],
+    setNewPassword = _useState2[1];
+  var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(''),
+    _useState4 = _slicedToArray(_useState3, 2),
+    confirmNewPassword = _useState4[0],
+    setConfirmNewPassword = _useState4[1];
+  var _useState5 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(true),
+    _useState6 = _slicedToArray(_useState5, 2),
+    isNewPasswordValid = _useState6[0],
+    setIsNewPasswordValid = _useState6[1];
+  var _useState7 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])([]),
+    _useState8 = _slicedToArray(_useState7, 2),
+    isConfirmNewPasswordValid = _useState8[0],
+    setIsConfirmNewPasswordValid = _useState8[1];
+  var onClickUpdatePassword = function onClickUpdatePassword() {
     if (isFormValid()) {
       handleUpdatePassword(newPassword);
     }
   };
-  const isFormValid = () => {
+  var isFormValid = function isFormValid() {
     return !!(newPassword && confirmNewPassword && confirmNewPassword === newPassword);
   };
-  const validateNewPassword = () => {
+  var validateNewPassword = function validateNewPassword() {
     setIsNewPasswordValid(!!newPassword);
   };
-  const validateConfirmNewPassword = () => {
-    const invalidReason = [];
+  var validateConfirmNewPassword = function validateConfirmNewPassword() {
+    var invalidReason = [];
     if (!confirmNewPassword) {
       invalidReason.push('');
     } else if (confirmNewPassword !== newPassword) {
@@ -2579,7 +2817,7 @@ const UpdatePasswordModal = ({
     }
     setIsConfirmNewPasswordValid(invalidReason);
   };
-  const renderUpdatePasswordModal = () => {
+  var renderUpdatePasswordModal = function renderUpdatePasswordModal() {
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiModal"], {
       onClose: closeUpdatePasswordModal
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiModalHeader"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiModalHeaderTitle"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h1", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
@@ -2619,7 +2857,9 @@ const UpdatePasswordModal = ({
       value: newPassword,
       isInvalid: !isNewPasswordValid,
       spellCheck: false,
-      onChange: e => setNewPassword(e.target.value),
+      onChange: function onChange(e) {
+        return setNewPassword(e.target.value);
+      },
       onBlur: validateNewPassword
     })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
       label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('dataSourcesManagement.editDataSource.confirmNewPassword', {
@@ -2637,7 +2877,9 @@ const UpdatePasswordModal = ({
       value: confirmNewPassword,
       isInvalid: !!isConfirmNewPasswordValid.length,
       spellCheck: false,
-      onChange: e => setConfirmNewPassword(e.target.value),
+      onChange: function onChange(e) {
+        return setConfirmNewPassword(e.target.value);
+      },
       onBlur: validateConfirmNewPassword
     })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiModalFooter"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButtonEmpty"], {
       "data-test-subj": "updateStoredPasswordCancelBtn",
@@ -2692,6 +2934,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _components_edit_form_edit_data_source_form__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./components/edit_form/edit_data_source_form */ "./public/components/edit_data_source/components/edit_form/edit_data_source_form.tsx");
 /* harmony import */ var _loading_mask__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../loading_mask */ "./public/components/loading_mask/index.ts");
 /* harmony import */ var _types__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ../../types */ "./public/types.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -2709,7 +2961,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const defaultDataSource = {
+var defaultDataSource = {
   title: '',
   description: '',
   endpoint: '',
@@ -2718,104 +2970,205 @@ const defaultDataSource = {
     credentials: undefined
   }
 };
-const EditDataSource = props => {
+var EditDataSource = function EditDataSource(props) {
   /* Initialization */
-  const {
-    uiSettings,
-    savedObjects,
-    setBreadcrumbs,
-    http,
-    notifications: {
-      toasts
-    }
-  } = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_6__["useOpenSearchDashboards"])().services;
-  const dataSourceID = props.match.params.id;
+  var _useOpenSearchDashboa = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_6__["useOpenSearchDashboards"])().services,
+    uiSettings = _useOpenSearchDashboa.uiSettings,
+    savedObjects = _useOpenSearchDashboa.savedObjects,
+    setBreadcrumbs = _useOpenSearchDashboa.setBreadcrumbs,
+    http = _useOpenSearchDashboa.http,
+    toasts = _useOpenSearchDashboa.notifications.toasts;
+  var dataSourceID = props.match.params.id;
 
   /* State Variables */
-  const [dataSource, setDataSource] = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])(defaultDataSource);
-  const [existingDatasourceNamesList, setExistingDatasourceNamesList] = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])([]);
-  const [isLoading, setIsLoading] = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])(false);
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])(defaultDataSource),
+    _useState2 = _slicedToArray(_useState, 2),
+    dataSource = _useState2[0],
+    setDataSource = _useState2[1];
+  var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])([]),
+    _useState4 = _slicedToArray(_useState3, 2),
+    existingDatasourceNamesList = _useState4[0],
+    setExistingDatasourceNamesList = _useState4[1];
+  var _useState5 = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])(false),
+    _useState6 = _slicedToArray(_useState5, 2),
+    isLoading = _useState6[0],
+    setIsLoading = _useState6[1];
 
   /* Fetch data source by id*/
-  Object(react_use__WEBPACK_IMPORTED_MODULE_2__["useEffectOnce"])(() => {
-    (async function () {
-      await fetchDataSourceDetailsByID();
-    })();
+  Object(react_use__WEBPACK_IMPORTED_MODULE_2__["useEffectOnce"])(function () {
+    _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee() {
+      return _regeneratorRuntime().wrap(function _callee$(_context) {
+        while (1) switch (_context.prev = _context.next) {
+          case 0:
+            _context.next = 2;
+            return fetchDataSourceDetailsByID();
+          case 2:
+          case "end":
+            return _context.stop();
+        }
+      }, _callee);
+    }))();
   });
-  const fetchDataSourceDetailsByID = async () => {
-    setIsLoading(true);
-    try {
-      const fetchDataSourceById = await Object(_utils__WEBPACK_IMPORTED_MODULE_7__["getDataSourceById"])(dataSourceID, savedObjects.client);
-      const listOfDataSources = await Object(_utils__WEBPACK_IMPORTED_MODULE_7__["getDataSources"])(savedObjects.client);
-      if (fetchDataSourceById) {
-        setDataSource(fetchDataSourceById);
-        setBreadcrumbs(Object(_breadcrumbs__WEBPACK_IMPORTED_MODULE_8__["getEditBreadcrumbs"])(fetchDataSourceById));
-      }
-      if (Array.isArray(listOfDataSources) && listOfDataSources.length) {
-        setExistingDatasourceNamesList(listOfDataSources.map(datasource => {
-          var _datasource$title;
-          return (_datasource$title = datasource.title) === null || _datasource$title === void 0 ? void 0 : _datasource$title.toLowerCase();
-        }));
-      }
-    } catch (e) {
-      setDataSource(defaultDataSource);
-      handleDisplayToastMessage({
-        id: 'dataSourcesManagement.editDataSource.fetchDataSourceFailMsg',
-        defaultMessage: 'Unable to find the Data Source.'
-      });
-      props.history.push('');
-    } finally {
-      setIsLoading(false);
-    }
-  };
-  const handleSetDefault = async () => {
-    await uiSettings.set('defaultDataSource', dataSourceID);
-  };
-  const isDefaultDataSource = uiSettings.get('defaultDataSource', null) === dataSourceID;
+  var fetchDataSourceDetailsByID = /*#__PURE__*/function () {
+    var _ref2 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2() {
+      var fetchDataSourceById, listOfDataSources;
+      return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+        while (1) switch (_context2.prev = _context2.next) {
+          case 0:
+            setIsLoading(true);
+            _context2.prev = 1;
+            _context2.next = 4;
+            return Object(_utils__WEBPACK_IMPORTED_MODULE_7__["getDataSourceById"])(dataSourceID, savedObjects.client);
+          case 4:
+            fetchDataSourceById = _context2.sent;
+            _context2.next = 7;
+            return Object(_utils__WEBPACK_IMPORTED_MODULE_7__["getDataSources"])(savedObjects.client);
+          case 7:
+            listOfDataSources = _context2.sent;
+            if (fetchDataSourceById) {
+              setDataSource(fetchDataSourceById);
+              setBreadcrumbs(Object(_breadcrumbs__WEBPACK_IMPORTED_MODULE_8__["getEditBreadcrumbs"])(fetchDataSourceById));
+            }
+            if (Array.isArray(listOfDataSources) && listOfDataSources.length) {
+              setExistingDatasourceNamesList(listOfDataSources.map(function (datasource) {
+                var _datasource$title;
+                return (_datasource$title = datasource.title) === null || _datasource$title === void 0 ? void 0 : _datasource$title.toLowerCase();
+              }));
+            }
+            _context2.next = 17;
+            break;
+          case 12:
+            _context2.prev = 12;
+            _context2.t0 = _context2["catch"](1);
+            setDataSource(defaultDataSource);
+            handleDisplayToastMessage({
+              id: 'dataSourcesManagement.editDataSource.fetchDataSourceFailMsg',
+              defaultMessage: 'Unable to find the Data Source.'
+            });
+            props.history.push('');
+          case 17:
+            _context2.prev = 17;
+            setIsLoading(false);
+            return _context2.finish(17);
+          case 20:
+          case "end":
+            return _context2.stop();
+        }
+      }, _callee2, null, [[1, 12, 17, 20]]);
+    }));
+    return function fetchDataSourceDetailsByID() {
+      return _ref2.apply(this, arguments);
+    };
+  }();
+  var handleSetDefault = /*#__PURE__*/function () {
+    var _ref3 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee3() {
+      return _regeneratorRuntime().wrap(function _callee3$(_context3) {
+        while (1) switch (_context3.prev = _context3.next) {
+          case 0:
+            _context3.next = 2;
+            return uiSettings.set('defaultDataSource', dataSourceID);
+          case 2:
+          case "end":
+            return _context3.stop();
+        }
+      }, _callee3);
+    }));
+    return function handleSetDefault() {
+      return _ref3.apply(this, arguments);
+    };
+  }();
+  var isDefaultDataSource = uiSettings.get('defaultDataSource', null) === dataSourceID;
 
   /* Handle submit - create data source*/
-  const handleSubmit = async attributes => {
-    await Object(_utils__WEBPACK_IMPORTED_MODULE_7__["updateDataSourceById"])(savedObjects.client, dataSourceID, attributes);
-    await fetchDataSourceDetailsByID();
-  };
-  const handleDisplayToastMessage = ({
-    id,
-    defaultMessage,
-    success
-  }) => {
+  var handleSubmit = /*#__PURE__*/function () {
+    var _ref4 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee4(attributes) {
+      return _regeneratorRuntime().wrap(function _callee4$(_context4) {
+        while (1) switch (_context4.prev = _context4.next) {
+          case 0:
+            _context4.next = 2;
+            return Object(_utils__WEBPACK_IMPORTED_MODULE_7__["updateDataSourceById"])(savedObjects.client, dataSourceID, attributes);
+          case 2:
+            _context4.next = 4;
+            return fetchDataSourceDetailsByID();
+          case 4:
+          case "end":
+            return _context4.stop();
+        }
+      }, _callee4);
+    }));
+    return function handleSubmit(_x) {
+      return _ref4.apply(this, arguments);
+    };
+  }();
+  var handleDisplayToastMessage = function handleDisplayToastMessage(_ref5) {
+    var id = _ref5.id,
+      defaultMessage = _ref5.defaultMessage,
+      success = _ref5.success;
     if (success) {
       toasts.addSuccess(_osd_i18n__WEBPACK_IMPORTED_MODULE_4__["i18n"].translate(id, {
-        defaultMessage
+        defaultMessage: defaultMessage
       }));
     } else {
       toasts.addWarning(_osd_i18n__WEBPACK_IMPORTED_MODULE_4__["i18n"].translate(id, {
-        defaultMessage
+        defaultMessage: defaultMessage
       }));
     }
   };
 
   /* Handle delete - data source*/
-  const handleDelete = async () => {
-    setIsLoading(true);
-    try {
-      await Object(_utils__WEBPACK_IMPORTED_MODULE_7__["deleteDataSourceById"])(props.match.params.id, savedObjects.client);
-      props.history.push('');
-    } catch (e) {
-      setIsLoading(false);
-      handleDisplayToastMessage({
-        id: 'dataSourcesManagement.editDataSource.deleteDataSourceFailMsg',
-        defaultMessage: 'Unable to delete the Data Source due to some errors. Please try it again.'
-      });
-    }
-  };
+  var handleDelete = /*#__PURE__*/function () {
+    var _ref6 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee5() {
+      return _regeneratorRuntime().wrap(function _callee5$(_context5) {
+        while (1) switch (_context5.prev = _context5.next) {
+          case 0:
+            setIsLoading(true);
+            _context5.prev = 1;
+            _context5.next = 4;
+            return Object(_utils__WEBPACK_IMPORTED_MODULE_7__["deleteDataSourceById"])(props.match.params.id, savedObjects.client);
+          case 4:
+            props.history.push('');
+            _context5.next = 11;
+            break;
+          case 7:
+            _context5.prev = 7;
+            _context5.t0 = _context5["catch"](1);
+            setIsLoading(false);
+            handleDisplayToastMessage({
+              id: 'dataSourcesManagement.editDataSource.deleteDataSourceFailMsg',
+              defaultMessage: 'Unable to delete the Data Source due to some errors. Please try it again.'
+            });
+          case 11:
+          case "end":
+            return _context5.stop();
+        }
+      }, _callee5, null, [[1, 7]]);
+    }));
+    return function handleDelete() {
+      return _ref6.apply(this, arguments);
+    };
+  }();
 
   /* Handle Test connection */
-  const handleTestConnection = async attributes => {
-    await Object(_utils__WEBPACK_IMPORTED_MODULE_7__["testConnection"])(http, attributes, dataSourceID);
-  };
+  var handleTestConnection = /*#__PURE__*/function () {
+    var _ref7 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee6(attributes) {
+      return _regeneratorRuntime().wrap(function _callee6$(_context6) {
+        while (1) switch (_context6.prev = _context6.next) {
+          case 0:
+            _context6.next = 2;
+            return Object(_utils__WEBPACK_IMPORTED_MODULE_7__["testConnection"])(http, attributes, dataSourceID);
+          case 2:
+          case "end":
+            return _context6.stop();
+        }
+      }, _callee6);
+    }));
+    return function handleTestConnection(_x2) {
+      return _ref7.apply(this, arguments);
+    };
+  }();
 
   /* Render the edit wizard */
-  const renderContent = () => {
+  var renderContent = function renderContent() {
     if (!isLoading && (!dataSource || !dataSource.id)) {
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("h1", {
         "data-test-subj": "dataSourceNotFound"
@@ -2842,7 +3195,7 @@ const EditDataSource = props => {
     size: "m"
   }), renderContent());
 };
-const EditDataSourceWithRouter = Object(react_router_dom__WEBPACK_IMPORTED_MODULE_0__["withRouter"])(EditDataSource);
+var EditDataSourceWithRouter = Object(react_router_dom__WEBPACK_IMPORTED_MODULE_0__["withRouter"])(EditDataSource);
 
 /***/ }),
 
@@ -2909,7 +3262,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const LoadingMask = () => {
+var LoadingMask = function LoadingMask() {
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiOverlayMask"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiLoadingSpinner"], {
     size: "xl"
   }));
@@ -2941,7 +3294,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const defaultValidation = {
+var defaultValidation = {
   title: [],
   endpoint: [],
   createCredential: {
@@ -2955,9 +3308,9 @@ const defaultValidation = {
     service: []
   }
 };
-const isTitleValid = (title, existingDatasourceNamesList, existingTitle) => {
+var isTitleValid = function isTitleValid(title, existingDatasourceNamesList, existingTitle) {
   var _title$trim;
-  const isValid = {
+  var isValid = {
     valid: true,
     error: ''
   };
@@ -2973,10 +3326,10 @@ const isTitleValid = (title, existingDatasourceNamesList, existingTitle) => {
   }
   return isValid;
 };
-const performDataSourceFormValidation = (formValues, existingDatasourceNamesList, existingTitle, authenticationMethodRegistery) => {
+var performDataSourceFormValidation = function performDataSourceFormValidation(formValues, existingDatasourceNamesList, existingTitle, authenticationMethodRegistery) {
   var _formValues$auth, _formValues$auth2, _formValues$auth3;
   /* Title validation */
-  const titleValid = isTitleValid(formValues === null || formValues === void 0 ? void 0 : formValues.title, existingDatasourceNamesList, existingTitle);
+  var titleValid = isTitleValid(formValues === null || formValues === void 0 ? void 0 : formValues.title, existingDatasourceNamesList, existingTitle);
   if (!titleValid.valid) {
     return false;
   }
@@ -3024,8 +3377,9 @@ const performDataSourceFormValidation = (formValues, existingDatasourceNamesList
     }
   } else {
     var _formValues$auth$cred7, _formValues$auth4, _formValues$auth$type, _formValues$auth5;
-    const registeredCredentials = Object(_utils__WEBPACK_IMPORTED_MODULE_1__["extractRegisteredAuthTypeCredentials"])((_formValues$auth$cred7 = formValues === null || formValues === void 0 || (_formValues$auth4 = formValues.auth) === null || _formValues$auth4 === void 0 ? void 0 : _formValues$auth4.credentials) !== null && _formValues$auth$cred7 !== void 0 ? _formValues$auth$cred7 : {}, (_formValues$auth$type = formValues === null || formValues === void 0 || (_formValues$auth5 = formValues.auth) === null || _formValues$auth5 === void 0 ? void 0 : _formValues$auth5.type) !== null && _formValues$auth$type !== void 0 ? _formValues$auth$type : '', authenticationMethodRegistery);
-    for (const credentialValue of Object.values(registeredCredentials)) {
+    var registeredCredentials = Object(_utils__WEBPACK_IMPORTED_MODULE_1__["extractRegisteredAuthTypeCredentials"])((_formValues$auth$cred7 = formValues === null || formValues === void 0 || (_formValues$auth4 = formValues.auth) === null || _formValues$auth4 === void 0 ? void 0 : _formValues$auth4.credentials) !== null && _formValues$auth$cred7 !== void 0 ? _formValues$auth$cred7 : {}, (_formValues$auth$type = formValues === null || formValues === void 0 || (_formValues$auth5 = formValues.auth) === null || _formValues$auth5 === void 0 ? void 0 : _formValues$auth5.type) !== null && _formValues$auth$type !== void 0 ? _formValues$auth$type : '', authenticationMethodRegistery);
+    for (var _i = 0, _Object$values = Object.values(registeredCredentials); _i < _Object$values.length; _i++) {
+      var credentialValue = _Object$values[_i];
       if (credentialValue.trim().length === 0) {
         return false;
       }
@@ -3105,6 +3459,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _components_create_data_source_wizard__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../components/create_data_source_wizard */ "./public/components/create_data_source_wizard/index.ts");
 /* harmony import */ var _components_data_source_table__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../components/data_source_table */ "./public/components/data_source_table/index.ts");
 /* harmony import */ var _components_edit_data_source__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../components/edit_data_source */ "./public/components/edit_data_source/index.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -3118,44 +3482,63 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-async function mountManagementSection(getStartServices, params, authMethodsRegistry) {
-  const [{
-    chrome,
-    application,
-    savedObjects,
-    uiSettings,
-    notifications,
-    overlays,
-    http,
-    docLinks
-  }] = await getStartServices();
-  const deps = {
-    chrome,
-    application,
-    savedObjects,
-    uiSettings,
-    notifications,
-    overlays,
-    http,
-    docLinks,
-    setBreadcrumbs: params.setBreadcrumbs,
-    authenticationMethodRegistery: authMethodsRegistry
-  };
-  react_dom__WEBPACK_IMPORTED_MODULE_2___default.a.render( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__["OpenSearchDashboardsContextProvider"], {
-    services: deps
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_0__["I18nProvider"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react_router_dom__WEBPACK_IMPORTED_MODULE_3__["Router"], {
-    history: params.history
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react_router_dom__WEBPACK_IMPORTED_MODULE_3__["Switch"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react_router_dom__WEBPACK_IMPORTED_MODULE_3__["Route"], {
-    path: ['/create']
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_components_create_data_source_wizard__WEBPACK_IMPORTED_MODULE_5__["CreateDataSourceWizardWithRouter"], null)), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react_router_dom__WEBPACK_IMPORTED_MODULE_3__["Route"], {
-    path: ['/:id']
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_components_edit_data_source__WEBPACK_IMPORTED_MODULE_7__["EditDataSourceWithRouter"], null)), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react_router_dom__WEBPACK_IMPORTED_MODULE_3__["Route"], {
-    path: ['/']
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_components_data_source_table__WEBPACK_IMPORTED_MODULE_6__["DataSourceTableWithRouter"], null)))))), params.element);
-  return () => {
-    chrome.docTitle.reset();
-    react_dom__WEBPACK_IMPORTED_MODULE_2___default.a.unmountComponentAtNode(params.element);
-  };
+function mountManagementSection(_x, _x2, _x3) {
+  return _mountManagementSection.apply(this, arguments);
+}
+function _mountManagementSection() {
+  _mountManagementSection = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(getStartServices, params, authMethodsRegistry) {
+    var _yield$getStartServic, _yield$getStartServic2, _yield$getStartServic3, chrome, application, savedObjects, uiSettings, notifications, overlays, http, docLinks, deps;
+    return _regeneratorRuntime().wrap(function _callee$(_context) {
+      while (1) switch (_context.prev = _context.next) {
+        case 0:
+          _context.next = 2;
+          return getStartServices();
+        case 2:
+          _yield$getStartServic = _context.sent;
+          _yield$getStartServic2 = _slicedToArray(_yield$getStartServic, 1);
+          _yield$getStartServic3 = _yield$getStartServic2[0];
+          chrome = _yield$getStartServic3.chrome;
+          application = _yield$getStartServic3.application;
+          savedObjects = _yield$getStartServic3.savedObjects;
+          uiSettings = _yield$getStartServic3.uiSettings;
+          notifications = _yield$getStartServic3.notifications;
+          overlays = _yield$getStartServic3.overlays;
+          http = _yield$getStartServic3.http;
+          docLinks = _yield$getStartServic3.docLinks;
+          deps = {
+            chrome: chrome,
+            application: application,
+            savedObjects: savedObjects,
+            uiSettings: uiSettings,
+            notifications: notifications,
+            overlays: overlays,
+            http: http,
+            docLinks: docLinks,
+            setBreadcrumbs: params.setBreadcrumbs,
+            authenticationMethodRegistery: authMethodsRegistry
+          };
+          react_dom__WEBPACK_IMPORTED_MODULE_2___default.a.render( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__["OpenSearchDashboardsContextProvider"], {
+            services: deps
+          }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_0__["I18nProvider"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react_router_dom__WEBPACK_IMPORTED_MODULE_3__["Router"], {
+            history: params.history
+          }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react_router_dom__WEBPACK_IMPORTED_MODULE_3__["Switch"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react_router_dom__WEBPACK_IMPORTED_MODULE_3__["Route"], {
+            path: ['/create']
+          }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_components_create_data_source_wizard__WEBPACK_IMPORTED_MODULE_5__["CreateDataSourceWizardWithRouter"], null)), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react_router_dom__WEBPACK_IMPORTED_MODULE_3__["Route"], {
+            path: ['/:id']
+          }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_components_edit_data_source__WEBPACK_IMPORTED_MODULE_7__["EditDataSourceWithRouter"], null)), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react_router_dom__WEBPACK_IMPORTED_MODULE_3__["Route"], {
+            path: ['/']
+          }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_components_data_source_table__WEBPACK_IMPORTED_MODULE_6__["DataSourceTableWithRouter"], null)))))), params.element);
+          return _context.abrupt("return", function () {
+            chrome.docTitle.reset();
+            react_dom__WEBPACK_IMPORTED_MODULE_2___default.a.unmountComponentAtNode(params.element);
+          });
+        case 16:
+        case "end":
+          return _context.stop();
+      }
+    }, _callee);
+  }));
+  return _mountManagementSection.apply(this, arguments);
 }
 
 /***/ })

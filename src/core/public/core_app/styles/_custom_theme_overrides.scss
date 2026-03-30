@@ -19,17 +19,25 @@ $osdCustomPrimaryTextOnDark: #000000;
 }
 
 // Primary empty buttons (including header actions)
-.euiButtonEmpty--primary,
+
 .homHeader__actions .euiButtonEmpty {
-  color: $osdCustomPrimary !important;
+  color: white !important;
 
   &:hover,
   &:focus {
-    color: $osdCustomPrimaryDark !important;
+    color: white !important;
   }
 
   .euiIcon {
-    fill: $osdCustomPrimary !important;
+    fill: white !important;
+  }
+}
+
+.euiButtonEmpty--primary{
+  color: $osdCustomPrimary !important;
+  &:hover,
+  &:focus {
+    color: $osdCustomPrimaryDark !important;
   }
 }
 

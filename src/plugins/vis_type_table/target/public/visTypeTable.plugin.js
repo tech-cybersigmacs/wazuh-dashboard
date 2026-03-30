@@ -202,9 +202,9 @@
 /******/ ({
 
 /***/ "../../../node_modules/@elastic/filesaver/file-saver.js":
-/*!**********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/@elastic/filesaver/file-saver.js ***!
-  \**********************************************************************************************************/
+/*!****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/@elastic/filesaver/file-saver.js ***!
+  \****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -470,9 +470,9 @@ if ( true && module.exports) {
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/components/table_vis_app.scss?v7dark":
-/*!************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-0-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-0-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-0-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-0-4!./public/components/table_vis_app.scss?v7dark ***!
-  \************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-0-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-0-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-0-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-0-4!./public/components/table_vis_app.scss?v7dark ***!
+  \************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -487,7 +487,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.visTable{flex:1 0 0;overflow:auto;scrollbar-width:thin}.visTable::-webkit-scrollbar{width:16px;height:16px}.visTable::-webkit-scrollbar-thumb{background-color:rgba(152,162,179,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.visTable::-webkit-scrollbar-corner,.visTable::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.visTable__group{flex:0 0 auto}\n", "",{"version":3,"sources":["webpack://./public/components/table_vis_app.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,UAAU,UAAU,CAAC,aAAa,CAAC,oBAAoB,CAAC,6BAA6B,UAAU,CAAC,WAAW,CAAC,mCAAmC,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,uEAAuE,8BAA8B,CAAC,iBAAiB,aAAa","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.visTable{flex:1 0 0;overflow:auto;scrollbar-width:thin}.visTable::-webkit-scrollbar{width:16px;height:16px}.visTable::-webkit-scrollbar-thumb{background-color:rgba(152,162,179,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.visTable::-webkit-scrollbar-corner,.visTable::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.visTable__group{flex:0 0 auto}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.visTable{flex:1 0 0;overflow:auto;scrollbar-width:thin}.visTable::-webkit-scrollbar{width:16px;height:16px}.visTable::-webkit-scrollbar-thumb{background-color:rgba(152,162,179,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.visTable::-webkit-scrollbar-corner,.visTable::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.visTable__group{flex:0 0 auto}\n", "",{"version":3,"sources":["webpack://./public/components/table_vis_app.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,UAAU,UAAU,CAAC,aAAa,CAAC,oBAAoB,CAAC,6BAA6B,UAAU,CAAC,WAAW,CAAC,mCAAmC,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,uEAAuE,8BAA8B,CAAC,iBAAiB,aAAa","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.visTable{flex:1 0 0;overflow:auto;scrollbar-width:thin}.visTable::-webkit-scrollbar{width:16px;height:16px}.visTable::-webkit-scrollbar-thumb{background-color:rgba(152,162,179,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.visTable::-webkit-scrollbar-corner,.visTable::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.visTable__group{flex:0 0 auto}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -495,9 +495,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/components/table_vis_app.scss?v7light":
-/*!*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-1-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-1-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-1-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-1-4!./public/components/table_vis_app.scss?v7light ***!
-  \*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-1-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-1-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-1-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-1-4!./public/components/table_vis_app.scss?v7light ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -512,7 +512,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.visTable{flex:1 0 0;overflow:auto;scrollbar-width:thin}.visTable::-webkit-scrollbar{width:16px;height:16px}.visTable::-webkit-scrollbar-thumb{background-color:rgba(105,112,125,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.visTable::-webkit-scrollbar-corner,.visTable::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.visTable__group{flex:0 0 auto}\n", "",{"version":3,"sources":["webpack://./public/components/table_vis_app.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,UAAU,UAAU,CAAC,aAAa,CAAC,oBAAoB,CAAC,6BAA6B,UAAU,CAAC,WAAW,CAAC,mCAAmC,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,uEAAuE,8BAA8B,CAAC,iBAAiB,aAAa","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.visTable{flex:1 0 0;overflow:auto;scrollbar-width:thin}.visTable::-webkit-scrollbar{width:16px;height:16px}.visTable::-webkit-scrollbar-thumb{background-color:rgba(105,112,125,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.visTable::-webkit-scrollbar-corner,.visTable::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.visTable__group{flex:0 0 auto}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.visTable{flex:1 0 0;overflow:auto;scrollbar-width:thin}.visTable::-webkit-scrollbar{width:16px;height:16px}.visTable::-webkit-scrollbar-thumb{background-color:rgba(105,112,125,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.visTable::-webkit-scrollbar-corner,.visTable::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.visTable__group{flex:0 0 auto}\n", "",{"version":3,"sources":["webpack://./public/components/table_vis_app.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,UAAU,UAAU,CAAC,aAAa,CAAC,oBAAoB,CAAC,6BAA6B,UAAU,CAAC,WAAW,CAAC,mCAAmC,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,uEAAuE,8BAA8B,CAAC,iBAAiB,aAAa","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.visTable{flex:1 0 0;overflow:auto;scrollbar-width:thin}.visTable::-webkit-scrollbar{width:16px;height:16px}.visTable::-webkit-scrollbar-thumb{background-color:rgba(105,112,125,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.visTable::-webkit-scrollbar-corner,.visTable::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.visTable__group{flex:0 0 auto}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -520,9 +520,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/components/table_vis_app.scss?v8dark":
-/*!************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-2-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-2-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-2-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-2-4!./public/components/table_vis_app.scss?v8dark ***!
-  \************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-2-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-2-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-2-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-2-4!./public/components/table_vis_app.scss?v8dark ***!
+  \************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -537,7 +537,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.visTable{flex:1 0 0;overflow:auto;scrollbar-width:thin}.visTable::-webkit-scrollbar{width:16px;height:16px}.visTable::-webkit-scrollbar-thumb{background-color:rgba(141,152,163,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.visTable::-webkit-scrollbar-corner,.visTable::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.visTable__group{flex:0 0 auto}\n", "",{"version":3,"sources":["webpack://./public/components/table_vis_app.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,UAAU,UAAU,CAAC,aAAa,CAAC,oBAAoB,CAAC,6BAA6B,UAAU,CAAC,WAAW,CAAC,mCAAmC,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,uEAAuE,8BAA8B,CAAC,iBAAiB,aAAa","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.visTable{flex:1 0 0;overflow:auto;scrollbar-width:thin}.visTable::-webkit-scrollbar{width:16px;height:16px}.visTable::-webkit-scrollbar-thumb{background-color:rgba(141,152,163,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.visTable::-webkit-scrollbar-corner,.visTable::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.visTable__group{flex:0 0 auto}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.visTable{flex:1 0 0;overflow:auto;scrollbar-width:thin}.visTable::-webkit-scrollbar{width:16px;height:16px}.visTable::-webkit-scrollbar-thumb{background-color:rgba(141,152,163,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.visTable::-webkit-scrollbar-corner,.visTable::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.visTable__group{flex:0 0 auto}\n", "",{"version":3,"sources":["webpack://./public/components/table_vis_app.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,UAAU,UAAU,CAAC,aAAa,CAAC,oBAAoB,CAAC,6BAA6B,UAAU,CAAC,WAAW,CAAC,mCAAmC,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,uEAAuE,8BAA8B,CAAC,iBAAiB,aAAa","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.visTable{flex:1 0 0;overflow:auto;scrollbar-width:thin}.visTable::-webkit-scrollbar{width:16px;height:16px}.visTable::-webkit-scrollbar-thumb{background-color:rgba(141,152,163,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.visTable::-webkit-scrollbar-corner,.visTable::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.visTable__group{flex:0 0 auto}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -545,9 +545,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/components/table_vis_app.scss?v8light":
-/*!*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-3-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-3-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-3-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-3-4!./public/components/table_vis_app.scss?v8light ***!
-  \*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-3-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-3-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-3-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-3-4!./public/components/table_vis_app.scss?v8light ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -562,7 +562,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.visTable{flex:1 0 0;overflow:auto;scrollbar-width:thin}.visTable::-webkit-scrollbar{width:16px;height:16px}.visTable::-webkit-scrollbar-thumb{background-color:rgba(90,104,117,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.visTable::-webkit-scrollbar-corner,.visTable::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.visTable__group{flex:0 0 auto}\n", "",{"version":3,"sources":["webpack://./public/components/table_vis_app.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,UAAU,UAAU,CAAC,aAAa,CAAC,oBAAoB,CAAC,6BAA6B,UAAU,CAAC,WAAW,CAAC,mCAAmC,oCAAoC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,uEAAuE,8BAA8B,CAAC,iBAAiB,aAAa","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.visTable{flex:1 0 0;overflow:auto;scrollbar-width:thin}.visTable::-webkit-scrollbar{width:16px;height:16px}.visTable::-webkit-scrollbar-thumb{background-color:rgba(90,104,117,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.visTable::-webkit-scrollbar-corner,.visTable::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.visTable__group{flex:0 0 auto}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.visTable{flex:1 0 0;overflow:auto;scrollbar-width:thin}.visTable::-webkit-scrollbar{width:16px;height:16px}.visTable::-webkit-scrollbar-thumb{background-color:rgba(90,104,117,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.visTable::-webkit-scrollbar-corner,.visTable::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.visTable__group{flex:0 0 auto}\n", "",{"version":3,"sources":["webpack://./public/components/table_vis_app.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,UAAU,UAAU,CAAC,aAAa,CAAC,oBAAoB,CAAC,6BAA6B,UAAU,CAAC,WAAW,CAAC,mCAAmC,oCAAoC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,uEAAuE,8BAA8B,CAAC,iBAAiB,aAAa","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.visTable{flex:1 0 0;overflow:auto;scrollbar-width:thin}.visTable::-webkit-scrollbar{width:16px;height:16px}.visTable::-webkit-scrollbar-thumb{background-color:rgba(90,104,117,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.visTable::-webkit-scrollbar-corner,.visTable::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}.visTable__group{flex:0 0 auto}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -570,9 +570,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/runtime/api.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/runtime/api.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/runtime/api.js ***!
+  \**************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -647,9 +647,9 @@ module.exports = function (cssWithMappingToString) {
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/runtime/cssWithMappingToString.js":
-/*!***************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/runtime/cssWithMappingToString.js ***!
-  \***************************************************************************************************************************/
+/*!*********************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/runtime/cssWithMappingToString.js ***!
+  \*********************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -694,9 +694,9 @@ module.exports = function cssWithMappingToString(item) {
 /***/ }),
 
 /***/ "../../../node_modules/dompurify/dist/purify.js":
-/*!**************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/dompurify/dist/purify.js ***!
-  \**************************************************************************************************/
+/*!********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/dompurify/dist/purify.js ***!
+  \********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2402,9 +2402,9 @@ module.exports = function cssWithMappingToString(item) {
 /***/ }),
 
 /***/ "../../../node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js":
-/*!*******************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js ***!
-  \*******************************************************************************************************************************/
+/*!*************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js ***!
+  \*************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2682,9 +2682,9 @@ module.exports = function (list, options) {
 /***/ }),
 
 /***/ "../../../node_modules/val-loader/dist/cjs.js?key=visTypeTable!../../../packages/osd-ui-shared-deps/public_path_module_creator.js":
-/*!********************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/val-loader/dist/cjs.js?key=visTypeTable!/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
-  \********************************************************************************************************************************************************************************************************************************/
+/*!********************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/val-loader/dist/cjs.js?key=visTypeTable!/home/openserach-123/Documents/wazuh-dashboard/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
+  \********************************************************************************************************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2721,9 +2721,9 @@ module.exports = __webpack_amd_options__;
 /***/ }),
 
 /***/ "../../../packages/osd-optimizer/target/worker/entry_point_creator.js":
-/*!************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
-  \************************************************************************************************************************/
+/*!******************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
+  \******************************************************************************************************************/
 /*! no exports provided */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -2911,21 +2911,19 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const TableVisApp = ({
-  services,
-  visData: {
-    table,
-    tableGroups,
-    direction
-  },
-  visConfig,
-  handlers
-}) => {
+var TableVisApp = function TableVisApp(_ref) {
+  var services = _ref.services,
+    _ref$visData = _ref.visData,
+    table = _ref$visData.table,
+    tableGroups = _ref$visData.tableGroups,
+    direction = _ref$visData.direction,
+    visConfig = _ref.visConfig,
+    handlers = _ref.handlers;
   // Rendering is asynchronous, completed by handlers.done()
-  Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(function () {
     handlers.done();
   }, [handlers]);
-  const tableUiState = Object(_utils__WEBPACK_IMPORTED_MODULE_7__["getTableUIState"])(handlers.uiState);
+  var tableUiState = Object(_utils__WEBPACK_IMPORTED_MODULE_7__["getTableUIState"])(handlers.uiState);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["I18nProvider"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__["OpenSearchDashboardsContextProvider"], {
     services: services
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexGroup"], {
@@ -2969,38 +2967,41 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const getTableVisCellValue = (sortedRows, columns) => ({
-  rowIndex,
-  columnId
-}) => {
-  if (rowIndex < 0 || rowIndex >= sortedRows.length) {
-    return null;
-  }
-  const row = sortedRows[rowIndex];
-  if (!row || !row.hasOwnProperty(columnId)) {
-    return null;
-  }
-  const rawContent = row[columnId];
-  const colIndex = columns.findIndex(col => col.id === columnId);
-  const htmlContent = columns[colIndex].formatter.convert(rawContent, 'html');
-  const formattedContent =
-  /*#__PURE__*/
-  /*
-   * Justification for dangerouslySetInnerHTML:
-   * This is one of the visualizations which makes use of the HTML field formatters.
-   * Since these formatters produce raw HTML, this visualization needs to be able to render them as-is, relying
-   * on the field formatter to only produce safe HTML.
-   * `htmlContent` is created by converting raw data via HTML field formatter, so we need to make sure this value never contains
-   * any unsafe HTML (e.g. by bypassing the field formatter).
-   */
-  react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
-    dangerouslySetInnerHTML: {
-      __html: dompurify__WEBPACK_IMPORTED_MODULE_1___default.a.sanitize(htmlContent)
+var getTableVisCellValue = function getTableVisCellValue(sortedRows, columns) {
+  return function (_ref) {
+    var rowIndex = _ref.rowIndex,
+      columnId = _ref.columnId;
+    if (rowIndex < 0 || rowIndex >= sortedRows.length) {
+      return null;
     }
-  }) // eslint-disable-line react/no-danger
-  ;
+    var row = sortedRows[rowIndex];
+    if (!row || !row.hasOwnProperty(columnId)) {
+      return null;
+    }
+    var rawContent = row[columnId];
+    var colIndex = columns.findIndex(function (col) {
+      return col.id === columnId;
+    });
+    var htmlContent = columns[colIndex].formatter.convert(rawContent, 'html');
+    var formattedContent =
+    /*#__PURE__*/
+    /*
+     * Justification for dangerouslySetInnerHTML:
+     * This is one of the visualizations which makes use of the HTML field formatters.
+     * Since these formatters produce raw HTML, this visualization needs to be able to render them as-is, relying
+     * on the field formatter to only produce safe HTML.
+     * `htmlContent` is created by converting raw data via HTML field formatter, so we need to make sure this value never contains
+     * any unsafe HTML (e.g. by bypassing the field formatter).
+     */
+    react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+      dangerouslySetInnerHTML: {
+        __html: dompurify__WEBPACK_IMPORTED_MODULE_1___default.a.sanitize(htmlContent)
+      }
+    }) // eslint-disable-line react/no-danger
+    ;
 
-  return formattedContent || null;
+    return formattedContent || null;
+  };
 };
 
 /***/ }),
@@ -3037,43 +3038,41 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const TableVisComponent = ({
-  title,
-  table,
-  visConfig,
-  event,
-  uiState: {
-    sort,
-    setSort,
-    colWidth,
-    setWidth
-  }
-}) => {
-  const {
-    rows,
-    columns,
-    formattedColumns
-  } = table;
-  const pagination = Object(_utils__WEBPACK_IMPORTED_MODULE_5__["usePagination"])(visConfig, rows.length);
-  const sortedRows = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => {
+var TableVisComponent = function TableVisComponent(_ref) {
+  var title = _ref.title,
+    table = _ref.table,
+    visConfig = _ref.visConfig,
+    event = _ref.event,
+    _ref$uiState = _ref.uiState,
+    sort = _ref$uiState.sort,
+    setSort = _ref$uiState.setSort,
+    colWidth = _ref$uiState.colWidth,
+    setWidth = _ref$uiState.setWidth;
+  var rows = table.rows,
+    columns = table.columns,
+    formattedColumns = table.formattedColumns;
+  var pagination = Object(_utils__WEBPACK_IMPORTED_MODULE_5__["usePagination"])(visConfig, rows.length);
+  var sortedRows = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
     var _formattedColumns$sor;
-    const sortColumnId = sort.colIndex !== null && sort.colIndex !== undefined ? (_formattedColumns$sor = formattedColumns[sort.colIndex]) === null || _formattedColumns$sor === void 0 ? void 0 : _formattedColumns$sor.id : undefined;
+    var sortColumnId = sort.colIndex !== null && sort.colIndex !== undefined ? (_formattedColumns$sor = formattedColumns[sort.colIndex]) === null || _formattedColumns$sor === void 0 ? void 0 : _formattedColumns$sor.id : undefined;
     if (sortColumnId && sort.direction) {
       return Object(lodash__WEBPACK_IMPORTED_MODULE_1__["orderBy"])(rows, sortColumnId, sort.direction);
     } else {
       return rows;
     }
   }, [formattedColumns, rows, sort]);
-  const renderCellValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => Object(_table_vis_cell__WEBPACK_IMPORTED_MODULE_4__["getTableVisCellValue"])(sortedRows, formattedColumns), [sortedRows, formattedColumns]);
-  const sortedTable = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => {
+  var renderCellValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    return Object(_table_vis_cell__WEBPACK_IMPORTED_MODULE_4__["getTableVisCellValue"])(sortedRows, formattedColumns);
+  }, [sortedRows, formattedColumns]);
+  var sortedTable = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
     return {
       rows: sortedRows,
-      columns,
-      formattedColumns
+      columns: columns,
+      formattedColumns: formattedColumns
     };
   }, [sortedRows, columns, formattedColumns]);
-  const dataGridColumns = Object(_table_vis_grid_columns__WEBPACK_IMPORTED_MODULE_3__["getDataGridColumns"])(sortedTable, event, colWidth);
-  const sortedColumns = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => {
+  var dataGridColumns = Object(_table_vis_grid_columns__WEBPACK_IMPORTED_MODULE_3__["getDataGridColumns"])(sortedTable, event, colWidth);
+  var sortedColumns = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
     if (sort.colIndex !== null && sort.colIndex !== undefined && dataGridColumns[sort.colIndex].id && sort.direction) {
       return [{
         id: dataGridColumns[sort.colIndex].id,
@@ -3083,32 +3082,36 @@ const TableVisComponent = ({
       return [];
     }
   }, [dataGridColumns, sort]);
-  const onSort = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(sortingCols => {
-    const nextSortValue = sortingCols[sortingCols.length - 1];
-    const nextSort = sortingCols.length > 0 ? {
-      colIndex: dataGridColumns.findIndex(col => col.id === (nextSortValue === null || nextSortValue === void 0 ? void 0 : nextSortValue.id)),
+  var onSort = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (sortingCols) {
+    var nextSortValue = sortingCols[sortingCols.length - 1];
+    var nextSort = sortingCols.length > 0 ? {
+      colIndex: dataGridColumns.findIndex(function (col) {
+        return col.id === (nextSortValue === null || nextSortValue === void 0 ? void 0 : nextSortValue.id);
+      }),
       direction: nextSortValue.direction
     } : [];
     setSort(nextSort);
     return nextSort;
   }, [dataGridColumns, setSort]);
-  const onColumnResize = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(({
-    columnId,
-    width
-  }) => {
-    const colIndex = formattedColumns.findIndex(col => col.id === columnId);
+  var onColumnResize = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (_ref2) {
+    var columnId = _ref2.columnId,
+      width = _ref2.width;
+    var colIndex = formattedColumns.findIndex(function (col) {
+      return col.id === columnId;
+    });
     // update width in uiState
     setWidth({
-      colIndex,
-      width
+      colIndex: colIndex,
+      width: width
     });
   }, [formattedColumns, setWidth]);
-  const ariaLabel = title || visConfig.title || 'tableVis';
-  const footerCellValue = visConfig.showTotal ? ({
-    columnId
-  }) => {
+  var ariaLabel = title || visConfig.title || 'tableVis';
+  var footerCellValue = visConfig.showTotal ? function (_ref3) {
     var _formattedColumns$fin;
-    return ((_formattedColumns$fin = formattedColumns.find(col => col.id === columnId)) === null || _formattedColumns$fin === void 0 ? void 0 : _formattedColumns$fin.formattedTotal) || null;
+    var columnId = _ref3.columnId;
+    return ((_formattedColumns$fin = formattedColumns.find(function (col) {
+      return col.id === columnId;
+    })) === null || _formattedColumns$fin === void 0 ? void 0 : _formattedColumns$fin.formattedTotal) || null;
   } : undefined;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], null, title && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiTitle"], {
     size: "xs",
@@ -3117,16 +3120,17 @@ const TableVisComponent = ({
     "aria-label": ariaLabel,
     columns: dataGridColumns,
     columnVisibility: {
-      visibleColumns: formattedColumns.map(({
-        id
-      }) => id),
-      setVisibleColumns: () => {}
+      visibleColumns: formattedColumns.map(function (_ref4) {
+        var id = _ref4.id;
+        return id;
+      }),
+      setVisibleColumns: function setVisibleColumns() {}
     },
     rowCount: rows.length,
     renderCellValue: renderCellValue,
     sorting: {
       columns: sortedColumns,
-      onSort
+      onSort: onSort
     },
     onColumnResize: onColumnResize,
     pagination: pagination,
@@ -3175,26 +3179,26 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const TableVisComponentGroup = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["memo"])(({
-  tableGroups,
-  visConfig,
-  event,
-  uiState
-}) => {
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, tableGroups.map(({
-    table,
-    title
-  }) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], {
-    key: title,
-    className: "visTable__group",
-    grow: false
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_table_vis_component__WEBPACK_IMPORTED_MODULE_2__["TableVisComponent"], {
-    title: title,
-    table: table,
-    visConfig: visConfig,
-    event: event,
-    uiState: uiState
-  }))));
+var TableVisComponentGroup = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["memo"])(function (_ref) {
+  var tableGroups = _ref.tableGroups,
+    visConfig = _ref.visConfig,
+    event = _ref.event,
+    uiState = _ref.uiState;
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, tableGroups.map(function (_ref2) {
+    var table = _ref2.table,
+      title = _ref2.title;
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], {
+      key: title,
+      className: "visTable__group",
+      grow: false
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_table_vis_component__WEBPACK_IMPORTED_MODULE_2__["TableVisComponent"], {
+      title: title,
+      table: table,
+      visConfig: visConfig,
+      event: event,
+      uiState: uiState
+    }));
+  }));
 });
 
 /***/ }),
@@ -3216,6 +3220,18 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _utils_convert_to_csv_data__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../utils/convert_to_csv_data */ "./public/utils/convert_to_csv_data.ts");
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../../../opensearch_dashboards_react/public */ "plugin/opensearchDashboardsReact/public");
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_3__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -3225,37 +3241,45 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const TableVisControl = props => {
-  const {
-    services: {
-      uiSettings
-    }
-  } = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_3__["useOpenSearchDashboards"])();
-  const [isPopoverOpen, setPopover] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false);
+var TableVisControl = function TableVisControl(props) {
+  var _useOpenSearchDashboa = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_3__["useOpenSearchDashboards"])(),
+    uiSettings = _useOpenSearchDashboa.services.uiSettings;
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false),
+    _useState2 = _slicedToArray(_useState, 2),
+    isPopoverOpen = _useState2[0],
+    setPopover = _useState2[1];
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiPopover"], {
     id: "dataTableExportData",
     button: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButtonEmpty"], {
       size: "xs",
       iconType: "download",
-      onClick: () => setPopover(open => !open)
+      onClick: function onClick() {
+        return setPopover(function (open) {
+          return !open;
+        });
+      }
     }),
     isOpen: isPopoverOpen,
-    closePopover: () => setPopover(false),
+    closePopover: function closePopover() {
+      return setPopover(false);
+    },
     panelPaddingSize: "none"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiContextMenuPanel"], {
     size: "s",
     items: [/*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiContextMenuItem"], {
       key: "rawCsv",
-      onClick: () => Object(_utils_convert_to_csv_data__WEBPACK_IMPORTED_MODULE_2__["exportAsCsv"])(false, {
-        ...props,
-        uiSettings
-      })
+      onClick: function onClick() {
+        return Object(_utils_convert_to_csv_data__WEBPACK_IMPORTED_MODULE_2__["exportAsCsv"])(false, _objectSpread(_objectSpread({}, props), {}, {
+          uiSettings: uiSettings
+        }));
+      }
     }, "Raw"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiContextMenuItem"], {
       key: "formattedCsv",
-      onClick: () => Object(_utils_convert_to_csv_data__WEBPACK_IMPORTED_MODULE_2__["exportAsCsv"])(true, {
-        ...props,
-        uiSettings
-      })
+      onClick: function onClick() {
+        return Object(_utils_convert_to_csv_data__WEBPACK_IMPORTED_MODULE_2__["exportAsCsv"])(true, _objectSpread(_objectSpread({}, props), {}, {
+          uiSettings: uiSettings
+        }));
+      }
     }, "Formatted")]
   }));
 };
@@ -3283,45 +3307,48 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const getDataGridColumns = (table, event, columnWidths) => {
-  const formattedColumnIds = table.formattedColumns.map(column => column.id);
-  const filterBucket = (rowIndex, columnIndex, negate) => {
+var getDataGridColumns = function getDataGridColumns(table, event, columnWidths) {
+  var formattedColumnIds = table.formattedColumns.map(function (column) {
+    return column.id;
+  });
+  var filterBucket = function filterBucket(rowIndex, columnIndex, negate) {
     event({
       name: 'filterBucket',
       data: {
         data: [{
           table: {
-            columns: table.columns.filter(column => formattedColumnIds.includes(column.id)),
+            columns: table.columns.filter(function (column) {
+              return formattedColumnIds.includes(column.id);
+            }),
             rows: table.rows
           },
           row: rowIndex,
           column: columnIndex
         }],
-        negate
+        negate: negate
       }
     });
   };
-  return table.formattedColumns.map((col, colIndex) => {
-    const cellActions = col.filterable ? [({
-      rowIndex,
-      columnId,
-      Component,
-      closePopover
-    }) => {
+  return table.formattedColumns.map(function (col, colIndex) {
+    var cellActions = col.filterable ? [function (_ref) {
       var _col$formatter;
-      const filterValue = table.rows[rowIndex][columnId];
-      const filterContent = (_col$formatter = col.formatter) === null || _col$formatter === void 0 ? void 0 : _col$formatter.convert(filterValue);
-      const filterForValueText = _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeTable.tableVisFilter.filterForValue', {
+      var rowIndex = _ref.rowIndex,
+        columnId = _ref.columnId,
+        Component = _ref.Component,
+        closePopover = _ref.closePopover;
+      var filterValue = table.rows[rowIndex][columnId];
+      var filterContent = (_col$formatter = col.formatter) === null || _col$formatter === void 0 ? void 0 : _col$formatter.convert(filterValue);
+      var filterForValueText = _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeTable.tableVisFilter.filterForValue', {
         defaultMessage: 'Filter for value'
       });
-      const filterForValueLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeTable.tableVisFilter.filterForValueLabel', {
+      var filterForValueLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeTable.tableVisFilter.filterForValueLabel', {
         defaultMessage: 'Filter for value: {filterContent}',
         values: {
-          filterContent
+          filterContent: filterContent
         }
       });
       return filterValue != null && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(Component, {
-        onClick: () => {
+        onClick: function onClick() {
           filterBucket(rowIndex, colIndex, false);
           closePopover();
         },
@@ -3329,26 +3356,25 @@ const getDataGridColumns = (table, event, columnWidths) => {
         "aria-label": filterForValueLabel,
         "data-test-subj": "filterForValue"
       }, filterForValueText);
-    }, ({
-      rowIndex,
-      columnId,
-      Component,
-      closePopover
-    }) => {
+    }, function (_ref2) {
       var _col$formatter2;
-      const filterValue = table.rows[rowIndex][columnId];
-      const filterContent = (_col$formatter2 = col.formatter) === null || _col$formatter2 === void 0 ? void 0 : _col$formatter2.convert(filterValue);
-      const filterOutValueText = _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeTable.tableVisFilter.filterOutValue', {
+      var rowIndex = _ref2.rowIndex,
+        columnId = _ref2.columnId,
+        Component = _ref2.Component,
+        closePopover = _ref2.closePopover;
+      var filterValue = table.rows[rowIndex][columnId];
+      var filterContent = (_col$formatter2 = col.formatter) === null || _col$formatter2 === void 0 ? void 0 : _col$formatter2.convert(filterValue);
+      var filterOutValueText = _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeTable.tableVisFilter.filterOutValue', {
         defaultMessage: 'Filter out value'
       });
-      const filterOutValueLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeTable.tableVisFilter.filterOutValueLabel', {
+      var filterOutValueLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeTable.tableVisFilter.filterOutValueLabel', {
         defaultMessage: 'Filter out value: {filterContent}',
         values: {
-          filterContent
+          filterContent: filterContent
         }
       });
       return filterValue != null && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(Component, {
-        onClick: () => {
+        onClick: function onClick() {
           filterBucket(rowIndex, colIndex, true);
           closePopover();
         },
@@ -3357,8 +3383,10 @@ const getDataGridColumns = (table, event, columnWidths) => {
         "data-test-subj": "filterOutValue"
       }, filterOutValueText);
     }] : undefined;
-    const initialWidth = columnWidths.find(c => c.colIndex === colIndex);
-    const dataGridColumn = {
+    var initialWidth = columnWidths.find(function (c) {
+      return c.colIndex === colIndex;
+    });
+    var dataGridColumn = {
       id: col.id,
       display: col.title,
       displayAsText: col.title,
@@ -3377,7 +3405,7 @@ const getDataGridColumns = (table, event, columnWidths) => {
           })
         }
       },
-      cellActions
+      cellActions: cellActions
     };
     if (initialWidth) {
       dataGridColumn.initialWidth = initialWidth.width;
@@ -3434,10 +3462,14 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const TableOptionsComponent = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["lazy"])(() => __webpack_require__.e(/*! import() */ 0).then(__webpack_require__.bind(null, /*! ./table_vis_options */ "./public/components/table_vis_options.tsx")));
-const TableOptions = props => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Suspense"], {
-  fallback: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiLoadingSpinner"], null)
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(TableOptionsComponent, props));
+var TableOptionsComponent = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["lazy"])(function () {
+  return __webpack_require__.e(/*! import() */ 0).then(__webpack_require__.bind(null, /*! ./table_vis_options */ "./public/components/table_vis_options.tsx"));
+});
+var TableOptions = function TableOptions(props) {
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Suspense"], {
+    fallback: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiLoadingSpinner"], null)
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(TableOptionsComponent, props));
+};
 
 /***/ }),
 
@@ -3484,9 +3516,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _table_vis_type__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./table_vis_type */ "./public/table_vis_type.ts");
 /* harmony import */ var _services__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./services */ "./public/services.ts");
 /* harmony import */ var _table_vis_renderer__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./table_vis_renderer */ "./public/table_vis_renderer.tsx");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -3496,29 +3541,66 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-const setupTableVis = async (core, {
-  expressions,
-  visualizations
-}) => {
-  const [coreStart] = await core.getStartServices();
-  expressions.registerFunction(_table_vis_fn__WEBPACK_IMPORTED_MODULE_0__["createTableVisFn"]);
-  expressions.registerRenderer(Object(_table_vis_renderer__WEBPACK_IMPORTED_MODULE_3__["getTableVisRenderer"])(coreStart));
-  visualizations.createBaseVisualization(Object(_table_vis_type__WEBPACK_IMPORTED_MODULE_1__["getTableVisTypeDefinition"])());
-};
-class TableVisPlugin {
-  constructor(initializerContext) {
+var setupTableVis = /*#__PURE__*/function () {
+  var _ref2 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(core, _ref) {
+    var expressions, visualizations, _yield$core$getStartS, _yield$core$getStartS2, coreStart;
+    return _regeneratorRuntime().wrap(function _callee$(_context) {
+      while (1) switch (_context.prev = _context.next) {
+        case 0:
+          expressions = _ref.expressions, visualizations = _ref.visualizations;
+          _context.next = 3;
+          return core.getStartServices();
+        case 3:
+          _yield$core$getStartS = _context.sent;
+          _yield$core$getStartS2 = _slicedToArray(_yield$core$getStartS, 1);
+          coreStart = _yield$core$getStartS2[0];
+          expressions.registerFunction(_table_vis_fn__WEBPACK_IMPORTED_MODULE_0__["createTableVisFn"]);
+          expressions.registerRenderer(Object(_table_vis_renderer__WEBPACK_IMPORTED_MODULE_3__["getTableVisRenderer"])(coreStart));
+          visualizations.createBaseVisualization(Object(_table_vis_type__WEBPACK_IMPORTED_MODULE_1__["getTableVisTypeDefinition"])());
+        case 9:
+        case "end":
+          return _context.stop();
+      }
+    }, _callee);
+  }));
+  return function setupTableVis(_x, _x2) {
+    return _ref2.apply(this, arguments);
+  };
+}();
+var TableVisPlugin = /*#__PURE__*/function () {
+  function TableVisPlugin(initializerContext) {
+    _classCallCheck(this, TableVisPlugin);
     _defineProperty(this, "initializerContext", void 0);
     this.initializerContext = initializerContext;
   }
-  async setup(core, dependencies) {
-    setupTableVis(core, dependencies);
-  }
-  start(core, {
-    data
-  }) {
-    Object(_services__WEBPACK_IMPORTED_MODULE_2__["setFormatService"])(data.fieldFormats);
-  }
-}
+  _createClass(TableVisPlugin, [{
+    key: "setup",
+    value: function () {
+      var _setup = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2(core, dependencies) {
+        return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+          while (1) switch (_context2.prev = _context2.next) {
+            case 0:
+              setupTableVis(core, dependencies);
+            case 1:
+            case "end":
+              return _context2.stop();
+          }
+        }, _callee2);
+      }));
+      function setup(_x3, _x4) {
+        return _setup.apply(this, arguments);
+      }
+      return setup;
+    }()
+  }, {
+    key: "start",
+    value: function start(core, _ref3) {
+      var data = _ref3.data;
+      Object(_services__WEBPACK_IMPORTED_MODULE_2__["setFormatService"])(data.fieldFormats);
+    }
+  }]);
+  return TableVisPlugin;
+}();
 
 /***/ }),
 
@@ -3535,13 +3617,23 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "setFormatService", function() { return setFormatService; });
 /* harmony import */ var _opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../opensearch_dashboards_utils/public */ "plugin/opensearchDashboardsUtils/public");
 /* harmony import */ var _opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__);
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
  */
 
 
-const [getFormatService, setFormatService] = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('table data.fieldFormats');
+var _createGetterSetter = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('table data.fieldFormats'),
+  _createGetterSetter2 = _slicedToArray(_createGetterSetter, 2),
+  getFormatService = _createGetterSetter2[0],
+  setFormatService = _createGetterSetter2[1];
+
 
 /***/ }),
 
@@ -3565,34 +3657,36 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const createTableVisFn = () => ({
-  name: 'opensearch_dashboards_table',
-  type: 'render',
-  inputTypes: ['opensearch_dashboards_datatable'],
-  help: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeTable.function.help', {
-    defaultMessage: 'Table visualization'
-  }),
-  args: {
-    visConfig: {
-      types: ['string', 'null'],
-      default: '"{}"',
-      help: ''
-    }
-  },
-  fn(input, args) {
-    const visConfig = args.visConfig && JSON.parse(args.visConfig);
-    const convertedData = Object(_table_vis_response_handler__WEBPACK_IMPORTED_MODULE_1__["tableVisResponseHandler"])(input, visConfig);
-    return {
-      type: 'render',
-      as: 'table_vis',
-      value: {
-        visData: convertedData,
-        visType: 'table',
-        visConfig
+var createTableVisFn = function createTableVisFn() {
+  return {
+    name: 'opensearch_dashboards_table',
+    type: 'render',
+    inputTypes: ['opensearch_dashboards_datatable'],
+    help: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeTable.function.help', {
+      defaultMessage: 'Table visualization'
+    }),
+    args: {
+      visConfig: {
+        types: ['string', 'null'],
+        "default": '"{}"',
+        help: ''
       }
-    };
-  }
-});
+    },
+    fn: function fn(input, args) {
+      var visConfig = args.visConfig && JSON.parse(args.visConfig);
+      var convertedData = Object(_table_vis_response_handler__WEBPACK_IMPORTED_MODULE_1__["tableVisResponseHandler"])(input, visConfig);
+      return {
+        type: 'render',
+        as: 'table_vis',
+        value: {
+          visData: convertedData,
+          visType: 'table',
+          visConfig: visConfig
+        }
+      };
+    }
+  };
+};
 
 /***/ }),
 
@@ -3613,6 +3707,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _visualizations_public__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../visualizations/public */ "plugin/visualizations/public");
 /* harmony import */ var _visualizations_public__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_visualizations_public__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _components_table_vis_app__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./components/table_vis_app */ "./public/components/table_vis_app.tsx");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -3622,30 +3720,45 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const getTableVisRenderer = core => ({
-  name: 'table_vis',
-  displayName: 'table visualization',
-  reuseDomNode: true,
-  render: async (domNode, {
-    visData,
-    visConfig
-  }, handlers) => {
-    var _visData$tableGroups;
-    handlers.onDestroy(() => {
-      Object(react_dom__WEBPACK_IMPORTED_MODULE_1__["unmountComponentAtNode"])(domNode);
-    });
-    const showNoResult = visData.table ? visData.table.rows.length === 0 : ((_visData$tableGroups = visData.tableGroups) === null || _visData$tableGroups === void 0 ? void 0 : _visData$tableGroups.length) === 0;
-    Object(react_dom__WEBPACK_IMPORTED_MODULE_1__["render"])( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_visualizations_public__WEBPACK_IMPORTED_MODULE_2__["VisualizationContainer"], {
-      className: "tableVis",
-      showNoResult: showNoResult
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_components_table_vis_app__WEBPACK_IMPORTED_MODULE_3__["TableVisApp"], {
-      services: core,
-      visData: visData,
-      visConfig: visConfig,
-      handlers: handlers
-    })), domNode);
-  }
-});
+var getTableVisRenderer = function getTableVisRenderer(core) {
+  return {
+    name: 'table_vis',
+    displayName: 'table visualization',
+    reuseDomNode: true,
+    render: function () {
+      var _render2 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(domNode, _ref, handlers) {
+        var _visData$tableGroups;
+        var visData, visConfig, showNoResult;
+        return _regeneratorRuntime().wrap(function _callee$(_context) {
+          while (1) switch (_context.prev = _context.next) {
+            case 0:
+              visData = _ref.visData, visConfig = _ref.visConfig;
+              handlers.onDestroy(function () {
+                Object(react_dom__WEBPACK_IMPORTED_MODULE_1__["unmountComponentAtNode"])(domNode);
+              });
+              showNoResult = visData.table ? visData.table.rows.length === 0 : ((_visData$tableGroups = visData.tableGroups) === null || _visData$tableGroups === void 0 ? void 0 : _visData$tableGroups.length) === 0;
+              Object(react_dom__WEBPACK_IMPORTED_MODULE_1__["render"])( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_visualizations_public__WEBPACK_IMPORTED_MODULE_2__["VisualizationContainer"], {
+                className: "tableVis",
+                showNoResult: showNoResult
+              }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_components_table_vis_app__WEBPACK_IMPORTED_MODULE_3__["TableVisApp"], {
+                services: core,
+                visData: visData,
+                visConfig: visConfig,
+                handlers: handlers
+              })), domNode);
+            case 4:
+            case "end":
+              return _context.stop();
+          }
+        }, _callee);
+      }));
+      function render(_x, _x2, _x3) {
+        return _render2.apply(this, arguments);
+      }
+      return render;
+    }()
+  };
+};
 
 /***/ }),
 
@@ -3694,23 +3807,23 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function tableVisResponseHandler(input, config) {
-  let table;
-  const tableGroups = [];
-  let direction;
-  const split = config.splitColumn || config.splitRow;
+  var table;
+  var tableGroups = [];
+  var direction;
+  var split = config.splitColumn || config.splitRow;
   if (split) {
     direction = config.splitRow ? 'row' : 'column';
-    const splitColumnIndex = split[0].accessor;
-    const splitColumnFormatter = Object(_services__WEBPACK_IMPORTED_MODULE_0__["getFormatService"])().deserialize(split[0].format);
-    const splitColumn = input.columns[splitColumnIndex];
-    const splitMap = {};
-    let splitIndex = 0;
-    input.rows.forEach((row, rowIndex) => {
-      const splitValue = row[splitColumn.id];
+    var splitColumnIndex = split[0].accessor;
+    var splitColumnFormatter = Object(_services__WEBPACK_IMPORTED_MODULE_0__["getFormatService"])().deserialize(split[0].format);
+    var splitColumn = input.columns[splitColumnIndex];
+    var splitMap = {};
+    var splitIndex = 0;
+    input.rows.forEach(function (row, rowIndex) {
+      var splitValue = row[splitColumn.id];
       if (!splitMap.hasOwnProperty(splitValue)) {
         splitMap[splitValue] = splitIndex++;
-        const tableGroup = {
-          title: `${splitColumnFormatter.convert(splitValue)}: ${splitColumn.name}`,
+        var tableGroup = {
+          title: "".concat(splitColumnFormatter.convert(splitValue), ": ").concat(splitColumn.name),
           table: {
             formattedColumns: [],
             rows: [],
@@ -3719,12 +3832,12 @@ function tableVisResponseHandler(input, config) {
         };
         tableGroups.push(tableGroup);
       }
-      const tableIndex = splitMap[splitValue];
+      var tableIndex = splitMap[splitValue];
       tableGroups[tableIndex].table.rows.push(row);
     });
 
     // format tables
-    tableGroups.forEach(tableGroup => {
+    tableGroups.forEach(function (tableGroup) {
       tableGroup.table = Object(_utils_convert_to_formatted_data__WEBPACK_IMPORTED_MODULE_1__["convertToFormattedData"])(tableGroup.table, config);
     });
   } else {
@@ -3734,9 +3847,9 @@ function tableVisResponseHandler(input, config) {
     }, config);
   }
   return {
-    table,
-    tableGroups,
-    direction
+    table: table,
+    tableGroups: tableGroups,
+    direction: direction
   };
 }
 
@@ -3800,71 +3913,73 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const getTableVisTypeDefinition = () => ({
-  name: 'table',
-  title: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeTable.tableVisTitle', {
-    defaultMessage: 'Data Table'
-  }),
-  icon: 'visTable',
-  description: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeTable.tableVisDescription', {
-    defaultMessage: 'Display values in a table'
-  }),
-  toExpressionAst: _to_ast__WEBPACK_IMPORTED_MODULE_4__["toExpressionAst"],
-  visConfig: {
-    defaults: {
-      perPage: 10,
-      showPartialRows: false,
-      showMetricsAtAllLevels: false,
-      showTotal: false,
-      totalFunc: 'sum',
-      percentageCol: ''
+var getTableVisTypeDefinition = function getTableVisTypeDefinition() {
+  return {
+    name: 'table',
+    title: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeTable.tableVisTitle', {
+      defaultMessage: 'Data Table'
+    }),
+    icon: 'visTable',
+    description: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeTable.tableVisDescription', {
+      defaultMessage: 'Display values in a table'
+    }),
+    toExpressionAst: _to_ast__WEBPACK_IMPORTED_MODULE_4__["toExpressionAst"],
+    visConfig: {
+      defaults: {
+        perPage: 10,
+        showPartialRows: false,
+        showMetricsAtAllLevels: false,
+        showTotal: false,
+        totalFunc: 'sum',
+        percentageCol: ''
+      }
+    },
+    editorConfig: {
+      optionsTemplate: _components_table_vis_options_lazy__WEBPACK_IMPORTED_MODULE_6__["TableOptions"],
+      schemas: new _vis_default_editor_public__WEBPACK_IMPORTED_MODULE_2__["Schemas"]([{
+        group: _data_public__WEBPACK_IMPORTED_MODULE_1__["AggGroupNames"].Metrics,
+        name: 'metric',
+        title: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeTable.tableVisEditorConfig.schemas.metricTitle', {
+          defaultMessage: 'Metric'
+        }),
+        aggFilter: ['!geo_centroid', '!geo_bounds'],
+        aggSettings: {
+          top_hits: {
+            allowStrings: true
+          }
+        },
+        min: 1,
+        defaults: [{
+          type: 'count',
+          schema: 'metric'
+        }]
+      }, {
+        group: _data_public__WEBPACK_IMPORTED_MODULE_1__["AggGroupNames"].Buckets,
+        name: 'bucket',
+        title: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeTable.tableVisEditorConfig.schemas.bucketTitle', {
+          defaultMessage: 'Split rows'
+        }),
+        aggFilter: ['!filter']
+      }, {
+        group: _data_public__WEBPACK_IMPORTED_MODULE_1__["AggGroupNames"].Buckets,
+        name: 'split',
+        title: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeTable.tableVisEditorConfig.schemas.splitTitle', {
+          defaultMessage: 'Split table'
+        }),
+        min: 0,
+        max: 1,
+        aggFilter: ['!filter']
+      }])
+    },
+    responseHandler: _table_vis_response_handler__WEBPACK_IMPORTED_MODULE_3__["tableVisResponseHandler"],
+    getSupportedTriggers: function getSupportedTriggers() {
+      return [_plugins_visualizations_public__WEBPACK_IMPORTED_MODULE_5__["VIS_EVENT_TO_TRIGGER"].filter];
+    },
+    hierarchicalData: function hierarchicalData(vis) {
+      return Boolean(vis.params.showPartialRows || vis.params.showMetricsAtAllLevels);
     }
-  },
-  editorConfig: {
-    optionsTemplate: _components_table_vis_options_lazy__WEBPACK_IMPORTED_MODULE_6__["TableOptions"],
-    schemas: new _vis_default_editor_public__WEBPACK_IMPORTED_MODULE_2__["Schemas"]([{
-      group: _data_public__WEBPACK_IMPORTED_MODULE_1__["AggGroupNames"].Metrics,
-      name: 'metric',
-      title: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeTable.tableVisEditorConfig.schemas.metricTitle', {
-        defaultMessage: 'Metric'
-      }),
-      aggFilter: ['!geo_centroid', '!geo_bounds'],
-      aggSettings: {
-        top_hits: {
-          allowStrings: true
-        }
-      },
-      min: 1,
-      defaults: [{
-        type: 'count',
-        schema: 'metric'
-      }]
-    }, {
-      group: _data_public__WEBPACK_IMPORTED_MODULE_1__["AggGroupNames"].Buckets,
-      name: 'bucket',
-      title: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeTable.tableVisEditorConfig.schemas.bucketTitle', {
-        defaultMessage: 'Split rows'
-      }),
-      aggFilter: ['!filter']
-    }, {
-      group: _data_public__WEBPACK_IMPORTED_MODULE_1__["AggGroupNames"].Buckets,
-      name: 'split',
-      title: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeTable.tableVisEditorConfig.schemas.splitTitle', {
-        defaultMessage: 'Split table'
-      }),
-      min: 0,
-      max: 1,
-      aggFilter: ['!filter']
-    }])
-  },
-  responseHandler: _table_vis_response_handler__WEBPACK_IMPORTED_MODULE_3__["tableVisResponseHandler"],
-  getSupportedTriggers: () => {
-    return [_plugins_visualizations_public__WEBPACK_IMPORTED_MODULE_5__["VIS_EVENT_TO_TRIGGER"].filter];
-  },
-  hierarchicalData: vis => {
-    return Boolean(vis.params.showPartialRows || vis.params.showMetricsAtAllLevels);
-  }
-});
+  };
+};
 
 /***/ }),
 
@@ -3882,6 +3997,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _visualizations_public__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_visualizations_public__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _expressions_public__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../../expressions/public */ "plugin/expressions/public");
 /* harmony import */ var _expressions_public__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_expressions_public__WEBPACK_IMPORTED_MODULE_1__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -3889,28 +4010,28 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const toExpressionAst = (vis, params) => {
-  const opensearchaggs = Object(_expressions_public__WEBPACK_IMPORTED_MODULE_1__["buildExpressionFunction"])('opensearchaggs', {
+var toExpressionAst = function toExpressionAst(vis, params) {
+  var opensearchaggs = Object(_expressions_public__WEBPACK_IMPORTED_MODULE_1__["buildExpressionFunction"])('opensearchaggs', {
     index: vis.data.indexPattern.id,
     metricsAtAllLevels: vis.isHierarchical(),
     partialRows: vis.params.showPartialRows || false,
     aggConfigs: JSON.stringify(vis.data.aggs.aggs),
     includeFormatHints: false
   });
-  const schemas = Object(_visualizations_public__WEBPACK_IMPORTED_MODULE_0__["getVisSchemas"])(vis, params);
+  var schemas = Object(_visualizations_public__WEBPACK_IMPORTED_MODULE_0__["getVisSchemas"])(vis, params);
   // if customer selects showPartialRows without showMetricsAtAllLevels,
   // we need to remove the duplicated metrics.
   // First, we need to calculate the required number of metrics
   // Then, we return one copy of the required metrics from metric array
-  const metrics = schemas.bucket && vis.params.showPartialRows && !vis.params.showMetricsAtAllLevels ? schemas.metric.slice(-1 * (schemas.metric.length / schemas.bucket.length)) : schemas.metric;
-  const tableData = {
+  var metrics = schemas.bucket && vis.params.showPartialRows && !vis.params.showMetricsAtAllLevels ? schemas.metric.slice(-1 * (schemas.metric.length / schemas.bucket.length)) : schemas.metric;
+  var tableData = {
     title: vis.title,
-    metrics,
+    metrics: metrics,
     buckets: schemas.bucket || [],
     splitRow: schemas.split_row,
     splitColumn: schemas.split_column
   };
-  const tableConfig = {
+  var tableConfig = {
     perPage: vis.params.perPage,
     percentageCol: vis.params.percentageCol,
     showPartialRows: vis.params.showPartialRows,
@@ -3918,14 +4039,11 @@ const toExpressionAst = (vis, params) => {
     showTotal: vis.params.showTotal,
     totalFunc: vis.params.totalFunc
   };
-  const visConfig = {
-    ...tableConfig,
-    ...tableData
-  };
-  const tableVis = Object(_expressions_public__WEBPACK_IMPORTED_MODULE_1__["buildExpressionFunction"])('opensearch_dashboards_table', {
+  var visConfig = _objectSpread(_objectSpread({}, tableConfig), tableData);
+  var tableVis = Object(_expressions_public__WEBPACK_IMPORTED_MODULE_1__["buildExpressionFunction"])('opensearch_dashboards_table', {
     visConfig: JSON.stringify(visConfig)
   });
-  const ast = Object(_expressions_public__WEBPACK_IMPORTED_MODULE_1__["buildExpression"])([opensearchaggs, tableVis]);
+  var ast = Object(_expressions_public__WEBPACK_IMPORTED_MODULE_1__["buildExpression"])([opensearchaggs, tableVis]);
   return ast.toAst();
 };
 
@@ -3971,7 +4089,7 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-let AggTypes = /*#__PURE__*/function (AggTypes) {
+var AggTypes = /*#__PURE__*/function (AggTypes) {
   AggTypes["SUM"] = "sum";
   AggTypes["AVG"] = "avg";
   AggTypes["MIN"] = "min";
@@ -3995,6 +4113,18 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _services__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../services */ "./public/services.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -4028,7 +4158,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function insert(arr, index, col) {
-  const newArray = [...arr];
+  var newArray = _toConsumableArray(arr);
   newArray.splice(index + 1, 0, col);
   return newArray;
 }
@@ -4043,33 +4173,31 @@ function addPercentageCol(columns, title, rows, insertAtIndex) {
   if (columns.length === 0) {
     return {
       cols: columns,
-      rows
+      rows: rows
     };
   }
-  const {
-    id,
-    sumTotal
-  } = columns[insertAtIndex];
-  const newId = `${id}-percents`;
-  const formatter = Object(_services__WEBPACK_IMPORTED_MODULE_1__["getFormatService"])().deserialize({
+  var _columns$insertAtInde = columns[insertAtIndex],
+    id = _columns$insertAtInde.id,
+    sumTotal = _columns$insertAtInde.sumTotal;
+  var newId = "".concat(id, "-percents");
+  var formatter = Object(_services__WEBPACK_IMPORTED_MODULE_1__["getFormatService"])().deserialize({
     id: 'percent'
   });
-  const i18nTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeTable.params.percentageTableColumnName', {
+  var i18nTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeTable.params.percentageTableColumnName', {
     defaultMessage: '{title} percentages',
     values: {
-      title
+      title: title
     }
   });
-  const newCols = insert(columns, insertAtIndex, {
+  var newCols = insert(columns, insertAtIndex, {
     title: i18nTitle,
     id: newId,
-    formatter,
+    formatter: formatter,
     filterable: false
   });
-  const newRows = rows.map(row => ({
-    [newId]: sumTotal === 0 ? 0 : row[id] / sumTotal,
-    ...row
-  }));
+  var newRows = rows.map(function (row) {
+    return _objectSpread(_defineProperty({}, newId, sumTotal === 0 ? 0 : row[id] / sumTotal), row);
+  });
   return {
     cols: newCols,
     rows: newRows
@@ -4095,6 +4223,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_filesaver__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_elastic_filesaver__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _share_public__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../../share/public */ "plugin/share/public");
 /* harmony import */ var _share_public__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_share_public__WEBPACK_IMPORTED_MODULE_2__);
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _createForOfIteratorHelper(o, allowArrayLike) { var it = typeof Symbol !== "undefined" && o[Symbol.iterator] || o["@@iterator"]; if (!it) { if (Array.isArray(o) || (it = _unsupportedIterableToArray(o)) || allowArrayLike && o && typeof o.length === "number") { if (it) o = it; var i = 0; var F = function F() {}; return { s: F, n: function n() { if (i >= o.length) return { done: true }; return { done: false, value: o[i++] }; }, e: function e(_e) { throw _e; }, f: F }; } throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); } var normalCompletion = true, didErr = false, err; return { s: function s() { it = it.call(o); }, n: function n() { var step = it.next(); normalCompletion = step.done; return step; }, e: function e(_e2) { didErr = true; err = _e2; }, f: function f() { try { if (!normalCompletion && it["return"] != null) it["return"](); } finally { if (didErr) throw err; } } }; }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -4129,15 +4264,14 @@ __webpack_require__.r(__webpack_exports__);
 // @ts-ignore
 
 
-const nonAlphaNumRE = /[^a-zA-Z0-9]/;
-const allDoubleQuoteRE = /"/g;
-const toCsv = function (formatted, {
-  rows,
-  columns,
-  uiSettings
-}) {
-  const separator = uiSettings.get(_share_public__WEBPACK_IMPORTED_MODULE_2__["CSV_SEPARATOR_SETTING"]);
-  const quoteValues = uiSettings.get(_share_public__WEBPACK_IMPORTED_MODULE_2__["CSV_QUOTE_VALUES_SETTING"]);
+var nonAlphaNumRE = /[^a-zA-Z0-9]/;
+var allDoubleQuoteRE = /"/g;
+var toCsv = function toCsv(formatted, _ref) {
+  var rows = _ref.rows,
+    columns = _ref.columns,
+    uiSettings = _ref.uiSettings;
+  var separator = uiSettings.get(_share_public__WEBPACK_IMPORTED_MODULE_2__["CSV_SEPARATOR_SETTING"]);
+  var quoteValues = uiSettings.get(_share_public__WEBPACK_IMPORTED_MODULE_2__["CSV_QUOTE_VALUES_SETTING"]);
   function escape(val) {
     if (!formatted && Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isObject"])(val)) val = val.valueOf();
     val = String(val);
@@ -4146,27 +4280,49 @@ const toCsv = function (formatted, {
     }
     return val;
   }
-  let csvRows = [];
-  for (const row of rows) {
-    const rowArray = [];
-    for (const col of columns) {
-      const value = row[col.id];
-      const formattedValue = formatted && col.formatter ? escape(col.formatter.convert(value)) : escape(value);
-      rowArray.push(formattedValue);
+  var csvRows = [];
+  var _iterator = _createForOfIteratorHelper(rows),
+    _step;
+  try {
+    for (_iterator.s(); !(_step = _iterator.n()).done;) {
+      var row = _step.value;
+      var rowArray = [];
+      var _iterator2 = _createForOfIteratorHelper(columns),
+        _step2;
+      try {
+        for (_iterator2.s(); !(_step2 = _iterator2.n()).done;) {
+          var col = _step2.value;
+          var value = row[col.id];
+          var formattedValue = formatted && col.formatter ? escape(col.formatter.convert(value)) : escape(value);
+          rowArray.push(formattedValue);
+        }
+      } catch (err) {
+        _iterator2.e(err);
+      } finally {
+        _iterator2.f();
+      }
+      csvRows = [].concat(_toConsumableArray(csvRows), [rowArray]);
     }
-    csvRows = [...csvRows, rowArray];
-  }
 
-  // add the columns to the rows
-  csvRows.unshift(columns.map(col => escape(col.title)));
-  return csvRows.map(row => row.join(separator) + '\r\n').join('');
+    // add the columns to the rows
+  } catch (err) {
+    _iterator.e(err);
+  } finally {
+    _iterator.f();
+  }
+  csvRows.unshift(columns.map(function (col) {
+    return escape(col.title);
+  }));
+  return csvRows.map(function (row) {
+    return row.join(separator) + '\r\n';
+  }).join('');
 };
-const exportAsCsv = function (formatted, csvData) {
-  const csv = new Blob([toCsv(formatted, csvData)], {
+var exportAsCsv = function exportAsCsv(formatted, csvData) {
+  var csv = new Blob([toCsv(formatted, csvData)], {
     type: 'text/csv;charset=utf-8'
   });
-  const type = formatted ? 'formatted' : 'raw';
-  if (csvData.filename) Object(_elastic_filesaver__WEBPACK_IMPORTED_MODULE_1__["saveAs"])(csv, `${csvData.filename}-${type}.csv`);else Object(_elastic_filesaver__WEBPACK_IMPORTED_MODULE_1__["saveAs"])(csv, `unsaved-${type}.csv`);
+  var type = formatted ? 'formatted' : 'raw';
+  if (csvData.filename) Object(_elastic_filesaver__WEBPACK_IMPORTED_MODULE_1__["saveAs"])(csv, "".concat(csvData.filename, "-").concat(type, ".csv"));else Object(_elastic_filesaver__WEBPACK_IMPORTED_MODULE_1__["saveAs"])(csv, "unsaved-".concat(type, ".csv"));
 };
 
 /***/ }),
@@ -4220,29 +4376,31 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const convertToFormattedData = (table, visConfig) => {
-  const {
-    buckets,
-    metrics
-  } = visConfig;
-  let formattedRows = table.rows;
-  let formattedColumns = table.columns.map(function (col, i) {
+var convertToFormattedData = function convertToFormattedData(table, visConfig) {
+  var buckets = visConfig.buckets,
+    metrics = visConfig.metrics;
+  var formattedRows = table.rows;
+  var formattedColumns = table.columns.map(function (col, i) {
     var _dimension$format, _dimension$format2;
-    const isBucket = buckets.find(bucket => bucket.accessor === i);
-    const dimension = isBucket || metrics.find(metric => metric.accessor === i);
+    var isBucket = buckets.find(function (bucket) {
+      return bucket.accessor === i;
+    });
+    var dimension = isBucket || metrics.find(function (metric) {
+      return metric.accessor === i;
+    });
     if (!dimension) return undefined;
-    const formatter = Object(_services__WEBPACK_IMPORTED_MODULE_2__["getFormatService"])().deserialize(dimension.format);
-    const formattedColumn = {
+    var formatter = Object(_services__WEBPACK_IMPORTED_MODULE_2__["getFormatService"])().deserialize(dimension.format);
+    var formattedColumn = {
       id: col.id,
       title: col.name,
-      formatter,
+      formatter: formatter,
       filterable: !!isBucket
     };
-    const isDate = (dimension === null || dimension === void 0 || (_dimension$format = dimension.format) === null || _dimension$format === void 0 ? void 0 : _dimension$format.id) === 'date' || (dimension === null || dimension === void 0 || (_dimension$format2 = dimension.format) === null || _dimension$format2 === void 0 || (_dimension$format2 = _dimension$format2.params) === null || _dimension$format2 === void 0 ? void 0 : _dimension$format2.id) === 'date';
-    const allowsNumericalAggregations = formatter === null || formatter === void 0 ? void 0 : formatter.allowsNumericalAggregations;
+    var isDate = (dimension === null || dimension === void 0 || (_dimension$format = dimension.format) === null || _dimension$format === void 0 ? void 0 : _dimension$format.id) === 'date' || (dimension === null || dimension === void 0 || (_dimension$format2 = dimension.format) === null || _dimension$format2 === void 0 || (_dimension$format2 = _dimension$format2.params) === null || _dimension$format2 === void 0 ? void 0 : _dimension$format2.id) === 'date';
+    var allowsNumericalAggregations = formatter === null || formatter === void 0 ? void 0 : formatter.allowsNumericalAggregations;
     if (allowsNumericalAggregations || isDate || visConfig.totalFunc === _types__WEBPACK_IMPORTED_MODULE_1__["AggTypes"].COUNT) {
       // only calculate the sumTotal for numerical columns
-      const sum = isBucket ? 0 : table.rows.reduce((prev, curr) => {
+      var sum = isBucket ? 0 : table.rows.reduce(function (prev, curr) {
         // some metrics return undefined for some of the values
         // derivative is an example of this as it returns undefined in the first row
         if (curr[col.id] === undefined) return prev;
@@ -4261,7 +4419,7 @@ const convertToFormattedData = (table, visConfig) => {
         case _types__WEBPACK_IMPORTED_MODULE_1__["AggTypes"].AVG:
           {
             if (!isDate) {
-              const total = sum / table.rows.length;
+              var total = sum / table.rows.length;
               formattedColumn.formattedTotal = formatter === null || formatter === void 0 ? void 0 : formatter.convert(total);
               formattedColumn.total = total;
             }
@@ -4269,23 +4427,23 @@ const convertToFormattedData = (table, visConfig) => {
           }
         case _types__WEBPACK_IMPORTED_MODULE_1__["AggTypes"].MIN:
           {
-            const total = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["chain"])(table.rows).map(col.id).min().value();
-            formattedColumn.formattedTotal = formatter === null || formatter === void 0 ? void 0 : formatter.convert(total);
-            formattedColumn.total = total;
+            var _total = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["chain"])(table.rows).map(col.id).min().value();
+            formattedColumn.formattedTotal = formatter === null || formatter === void 0 ? void 0 : formatter.convert(_total);
+            formattedColumn.total = _total;
             break;
           }
         case _types__WEBPACK_IMPORTED_MODULE_1__["AggTypes"].MAX:
           {
-            const total = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["chain"])(table.rows).map(col.id).max().value();
-            formattedColumn.formattedTotal = formatter === null || formatter === void 0 ? void 0 : formatter.convert(total);
-            formattedColumn.total = total;
+            var _total2 = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["chain"])(table.rows).map(col.id).max().value();
+            formattedColumn.formattedTotal = formatter === null || formatter === void 0 ? void 0 : formatter.convert(_total2);
+            formattedColumn.total = _total2;
             break;
           }
         case 'count':
           {
-            const total = table.rows.length;
-            formattedColumn.formattedTotal = total;
-            formattedColumn.total = total;
+            var _total3 = table.rows.length;
+            formattedColumn.formattedTotal = _total3;
+            formattedColumn.total = _total3;
             break;
           }
         default:
@@ -4293,27 +4451,30 @@ const convertToFormattedData = (table, visConfig) => {
       }
     }
     return formattedColumn;
-  }).filter(column => !!column);
+  }).filter(function (column) {
+    return !!column;
+  });
   if (visConfig.percentageCol) {
-    const insertAtIndex = formattedColumns.findIndex(col => col.title === visConfig.percentageCol);
+    var insertAtIndex = formattedColumns.findIndex(function (col) {
+      return col.title === visConfig.percentageCol;
+    });
 
     // column to show percentage was removed
     if (insertAtIndex < 0) return {
       rows: table.rows,
       columns: table.columns,
-      formattedColumns
+      formattedColumns: formattedColumns
     };
-    const {
-      cols,
-      rows
-    } = Object(_add_percentage_col__WEBPACK_IMPORTED_MODULE_3__["addPercentageCol"])(formattedColumns, visConfig.percentageCol, table.rows, insertAtIndex);
+    var _addPercentageCol = Object(_add_percentage_col__WEBPACK_IMPORTED_MODULE_3__["addPercentageCol"])(formattedColumns, visConfig.percentageCol, table.rows, insertAtIndex),
+      cols = _addPercentageCol.cols,
+      rows = _addPercentageCol.rows;
     formattedRows = rows;
     formattedColumns = cols;
   }
   return {
     rows: formattedRows,
     columns: table.columns,
-    formattedColumns
+    formattedColumns: formattedColumns
   };
 };
 
@@ -4329,21 +4490,29 @@ const convertToFormattedData = (table, visConfig) => {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "getTableUIState", function() { return getTableUIState; });
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
  */
 
 function getTableUIState(uiState) {
-  const sort = uiState.get('vis.sortColumn') || {};
-  const colWidth = uiState.get('vis.columnsWidth') || [];
-  const setSort = newSort => {
+  var sort = uiState.get('vis.sortColumn') || {};
+  var colWidth = uiState.get('vis.columnsWidth') || [];
+  var setSort = function setSort(newSort) {
     uiState.set('vis.sortColumn', newSort);
     uiState.emit('reload');
   };
-  const setWidth = columnWidth => {
-    const nextState = [...colWidth];
-    const curColIndex = colWidth.findIndex(col => col.colIndex === columnWidth.colIndex);
+  var setWidth = function setWidth(columnWidth) {
+    var nextState = _toConsumableArray(colWidth);
+    var curColIndex = colWidth.findIndex(function (col) {
+      return col.colIndex === columnWidth.colIndex;
+    });
     if (curColIndex < 0) {
       nextState.push(columnWidth);
     } else {
@@ -4353,10 +4522,10 @@ function getTableUIState(uiState) {
     uiState.emit('reload');
   };
   return {
-    sort,
-    setSort,
-    colWidth,
-    setWidth
+    sort: sort,
+    setSort: setSort,
+    colWidth: colWidth,
+    setWidth: setWidth
   };
 }
 
@@ -4413,39 +4582,63 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "usePagination", function() { return usePagination; });
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "react");
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
  */
 
 
-const usePagination = (visParams, nRow) => {
-  const [pagination, setPagination] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])({
-    pageIndex: 0,
-    pageSize: Math.min(visParams.perPage || 0, nRow)
-  });
-  const onChangeItemsPerPage = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(pageSize => setPagination(p => ({
-    ...p,
-    pageSize,
-    pageIndex: 0
-  })), [setPagination]);
-  const onChangePage = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(pageIndex => setPagination(p => ({
-    ...p,
-    pageIndex
-  })), [setPagination]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
-    const perPage = Math.min(visParams.perPage || 0, nRow);
-    const maxiPageIndex = Math.ceil(nRow / perPage) - 1;
-    setPagination(p => ({
-      pageIndex: p.pageIndex > maxiPageIndex ? maxiPageIndex : p.pageIndex,
-      pageSize: perPage
-    }));
+var usePagination = function usePagination(visParams, nRow) {
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])({
+      pageIndex: 0,
+      pageSize: Math.min(visParams.perPage || 0, nRow)
+    }),
+    _useState2 = _slicedToArray(_useState, 2),
+    pagination = _useState2[0],
+    setPagination = _useState2[1];
+  var onChangeItemsPerPage = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (pageSize) {
+    return setPagination(function (p) {
+      return _objectSpread(_objectSpread({}, p), {}, {
+        pageSize: pageSize,
+        pageIndex: 0
+      });
+    });
+  }, [setPagination]);
+  var onChangePage = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (pageIndex) {
+    return setPagination(function (p) {
+      return _objectSpread(_objectSpread({}, p), {}, {
+        pageIndex: pageIndex
+      });
+    });
+  }, [setPagination]);
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
+    var perPage = Math.min(visParams.perPage || 0, nRow);
+    var maxiPageIndex = Math.ceil(nRow / perPage) - 1;
+    setPagination(function (p) {
+      return {
+        pageIndex: p.pageIndex > maxiPageIndex ? maxiPageIndex : p.pageIndex,
+        pageSize: perPage
+      };
+    });
   }, [nRow, visParams.perPage]);
-  return Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => pagination.pageSize ? {
-    ...pagination,
-    onChangeItemsPerPage,
-    onChangePage
-  } : undefined, [pagination, onChangeItemsPerPage, onChangePage]);
+  return Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    return pagination.pageSize ? _objectSpread(_objectSpread({}, pagination), {}, {
+      onChangeItemsPerPage: onChangeItemsPerPage,
+      onChangePage: onChangePage
+    }) : undefined;
+  }, [pagination, onChangeItemsPerPage, onChangePage]);
 };
 
 /***/ }),

@@ -202,9 +202,9 @@
 /******/ ({
 
 /***/ "../../../node_modules/node-libs-browser/node_modules/punycode/punycode.js":
-/*!*****************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/node-libs-browser/node_modules/punycode/punycode.js ***!
-  \*****************************************************************************************************************************/
+/*!***********************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/node-libs-browser/node_modules/punycode/punycode.js ***!
+  \***********************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -733,9 +733,9 @@
 /***/ }),
 
 /***/ "../../../node_modules/node-libs-browser/node_modules/url/url.js":
-/*!*******************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/node-libs-browser/node_modules/url/url.js ***!
-  \*******************************************************************************************************************/
+/*!*************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/node-libs-browser/node_modules/url/url.js ***!
+  \*************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1477,9 +1477,9 @@ Url.prototype.parseHost = function() {
 /***/ }),
 
 /***/ "../../../node_modules/node-libs-browser/node_modules/url/util.js":
-/*!********************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/node-libs-browser/node_modules/url/util.js ***!
-  \********************************************************************************************************************/
+/*!**************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/node-libs-browser/node_modules/url/util.js ***!
+  \**************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1505,9 +1505,9 @@ module.exports = {
 /***/ }),
 
 /***/ "../../../node_modules/querystring-es3/decode.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/querystring-es3/decode.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/querystring-es3/decode.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1601,9 +1601,9 @@ var isArray = Array.isArray || function (xs) {
 /***/ }),
 
 /***/ "../../../node_modules/querystring-es3/encode.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/querystring-es3/encode.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/querystring-es3/encode.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1698,9 +1698,9 @@ var objectKeys = Object.keys || function (obj) {
 /***/ }),
 
 /***/ "../../../node_modules/querystring-es3/index.js":
-/*!**************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/querystring-es3/index.js ***!
-  \**************************************************************************************************/
+/*!********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/querystring-es3/index.js ***!
+  \********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1714,9 +1714,9 @@ exports.encode = exports.stringify = __webpack_require__(/*! ./encode */ "../../
 /***/ }),
 
 /***/ "../../../node_modules/val-loader/dist/cjs.js?key=dataSourceManagement!../../../packages/osd-ui-shared-deps/public_path_module_creator.js":
-/*!****************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/val-loader/dist/cjs.js?key=dataSourceManagement!/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
-  \****************************************************************************************************************************************************************************************************************************************/
+/*!****************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/val-loader/dist/cjs.js?key=dataSourceManagement!/home/openserach-123/Documents/wazuh-dashboard/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
+  \****************************************************************************************************************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1789,9 +1789,9 @@ module.exports = function(module) {
 /***/ }),
 
 /***/ "../../../packages/osd-optimizer/target/worker/entry_point_creator.js":
-/*!************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
-  \************************************************************************************************************************/
+/*!******************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
+  \******************************************************************************************************************/
 /*! no exports provided */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -1805,9 +1805,9 @@ __osdBundles__.define('plugin/dataSourceManagement/public/components/utils', __w
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/assert_never.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/assert_never.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/assert_never.js ***!
+  \**************************************************************************************************/
 /*! exports provided: assertNever */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -1857,15 +1857,24 @@ function assertNever(x) {
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/deep_freeze.js":
-/*!*******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/deep_freeze.js ***!
-  \*******************************************************************************************************/
+/*!*************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/deep_freeze.js ***!
+  \*************************************************************************************************/
 /*! exports provided: deepFreeze */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "deepFreeze", function() { return deepFreeze; });
+function _typeof(o) {
+  "@babel/helpers - typeof";
+
+  return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) {
+    return typeof o;
+  } : function (o) {
+    return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o;
+  }, _typeof(o);
+}
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -1907,8 +1916,9 @@ __webpack_require__.r(__webpack_exports__);
 function deepFreeze(object) {
   // for any properties that reference an object, makes sure that object is
   // recursively frozen as well
-  for (const value of Object.values(object)) {
-    if (value !== null && typeof value === 'object') {
+  for (var _i = 0, _Object$values = Object.values(object); _i < _Object$values.length; _i++) {
+    var value = _Object$values[_i];
+    if (value !== null && _typeof(value) === 'object') {
       deepFreeze(value);
     }
   }
@@ -1918,15 +1928,79 @@ function deepFreeze(object) {
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/get.js":
-/*!***********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/get.js ***!
-  \***********************************************************************************************/
+/*!*****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/get.js ***!
+  \*****************************************************************************************/
 /*! exports provided: get */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "get", function() { return get; });
+function _createForOfIteratorHelper(o, allowArrayLike) {
+  var it = typeof Symbol !== "undefined" && o[Symbol.iterator] || o["@@iterator"];
+  if (!it) {
+    if (Array.isArray(o) || (it = _unsupportedIterableToArray(o)) || allowArrayLike && o && typeof o.length === "number") {
+      if (it) o = it;
+      var i = 0;
+      var F = function F() {};
+      return {
+        s: F,
+        n: function n() {
+          if (i >= o.length) return {
+            done: true
+          };
+          return {
+            done: false,
+            value: o[i++]
+          };
+        },
+        e: function e(_e) {
+          throw _e;
+        },
+        f: F
+      };
+    }
+    throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.");
+  }
+  var normalCompletion = true,
+    didErr = false,
+    err;
+  return {
+    s: function s() {
+      it = it.call(o);
+    },
+    n: function n() {
+      var step = it.next();
+      normalCompletion = step.done;
+      return step;
+    },
+    e: function e(_e2) {
+      didErr = true;
+      err = _e2;
+    },
+    f: function f() {
+      try {
+        if (!normalCompletion && it["return"] != null) it["return"]();
+      } finally {
+        if (didErr) throw err;
+      }
+    }
+  };
+}
+function _unsupportedIterableToArray(o, minLen) {
+  if (!o) return;
+  if (typeof o === "string") return _arrayLikeToArray(o, minLen);
+  var n = Object.prototype.toString.call(o).slice(8, -1);
+  if (n === "Object" && o.constructor) n = o.constructor.name;
+  if (n === "Map" || n === "Set") return Array.from(o);
+  if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen);
+}
+function _arrayLikeToArray(arr, len) {
+  if (len == null || len > arr.length) len = arr.length;
+  for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i];
+  return arr2;
+}
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -1971,8 +2045,17 @@ function get(obj, path) {
     }
     return obj[path];
   }
-  for (const key of path) {
-    obj = obj[key];
+  var _iterator = _createForOfIteratorHelper(path),
+    _step;
+  try {
+    for (_iterator.s(); !(_step = _iterator.n()).done;) {
+      var key = _step.value;
+      obj = obj[key];
+    }
+  } catch (err) {
+    _iterator.e(err);
+  } finally {
+    _iterator.f();
   }
   return obj;
 }
@@ -1980,15 +2063,73 @@ function get(obj, path) {
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/get_flattened_object.js":
-/*!****************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/get_flattened_object.js ***!
-  \****************************************************************************************************************/
+/*!**********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/get_flattened_object.js ***!
+  \**********************************************************************************************************/
 /*! exports provided: getFlattenedObject */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "getFlattenedObject", function() { return getFlattenedObject; });
+function _slicedToArray(arr, i) {
+  return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest();
+}
+function _nonIterableRest() {
+  throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.");
+}
+function _unsupportedIterableToArray(o, minLen) {
+  if (!o) return;
+  if (typeof o === "string") return _arrayLikeToArray(o, minLen);
+  var n = Object.prototype.toString.call(o).slice(8, -1);
+  if (n === "Object" && o.constructor) n = o.constructor.name;
+  if (n === "Map" || n === "Set") return Array.from(o);
+  if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen);
+}
+function _arrayLikeToArray(arr, len) {
+  if (len == null || len > arr.length) len = arr.length;
+  for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i];
+  return arr2;
+}
+function _iterableToArrayLimit(r, l) {
+  var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"];
+  if (null != t) {
+    var e,
+      n,
+      i,
+      u,
+      a = [],
+      f = !0,
+      o = !1;
+    try {
+      if (i = (t = t.call(r)).next, 0 === l) {
+        if (Object(t) !== t) return;
+        f = !1;
+      } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0);
+    } catch (r) {
+      o = !0, n = r;
+    } finally {
+      try {
+        if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return;
+      } finally {
+        if (o) throw n;
+      }
+    }
+    return a;
+  }
+}
+function _arrayWithHoles(arr) {
+  if (Array.isArray(arr)) return arr;
+}
+function _typeof(o) {
+  "@babel/helpers - typeof";
+
+  return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) {
+    return typeof o;
+  } : function (o) {
+    return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o;
+  }, _typeof(o);
+}
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -2020,7 +2161,7 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 function shouldReadKeys(value) {
-  return typeof value === 'object' && value !== null && !Array.isArray(value);
+  return _typeof(value) === 'object' && value !== null && !Array.isArray(value);
 }
 
 /**
@@ -2038,10 +2179,13 @@ function getFlattenedObject(rootValue) {
   if (!shouldReadKeys(rootValue)) {
     throw new TypeError("Root value is not flatten-able, received ".concat(rootValue));
   }
-  const result = {};
+  var result = {};
   (function flatten(prefix, object) {
-    for (const [key, value] of Object.entries(object)) {
-      const path = prefix ? "".concat(prefix, ".").concat(key) : key;
+    for (var _i = 0, _Object$entries = Object.entries(object); _i < _Object$entries.length; _i++) {
+      var _Object$entries$_i = _slicedToArray(_Object$entries[_i], 2),
+        _key = _Object$entries$_i[0],
+        value = _Object$entries$_i[1];
+      var path = prefix ? "".concat(prefix, ".").concat(_key) : _key;
       if (shouldReadKeys(value)) {
         flatten(path, value);
       } else {
@@ -2055,9 +2199,9 @@ function getFlattenedObject(rootValue) {
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/index.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/index.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/index.js ***!
+  \*******************************************************************************************/
 /*! exports provided: assertNever, deepFreeze, get, mapToObject, merge, pick, withTimeout, isRelativeUrl, modifyUrl, getUrlOrigin, unset, getFlattenedObject, validateObject, firstValueFrom, lastValueFrom, parse, stringify */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -2157,9 +2301,9 @@ __webpack_require__.r(__webpack_exports__);
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/json.js":
-/*!************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/json.js ***!
-  \************************************************************************************************/
+/*!******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/json.js ***!
+  \******************************************************************************************/
 /*! exports provided: stringify, parse */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -2200,11 +2344,11 @@ __webpack_require__.r(__webpack_exports__);
  * Note: A better solution would use AST but considering its performance penalty, RegExp is the next
  * best thing.
  */
-const maxIntAsString = String(Number.MAX_SAFE_INTEGER);
-const maxIntLength = maxIntAsString.length;
+var maxIntAsString = String(Number.MAX_SAFE_INTEGER);
+var maxIntLength = maxIntAsString.length;
 // Sub-patterns for each digit
-const longNumeralMatcherTokens = ["\\d{".concat(maxIntAsString.length + 1, ",}")];
-for (let i = 0; i < maxIntLength; i++) {
+var longNumeralMatcherTokens = ["\\d{".concat(maxIntAsString.length + 1, ",}")];
+for (var i = 0; i < maxIntLength; i++) {
   if (maxIntAsString[i] !== '9') {
     longNumeralMatcherTokens.push(maxIntAsString.substring(0, i) + "[".concat(parseInt(maxIntAsString[i], 10) + 1, "-9]") + "\\d{".concat(maxIntLength - i - 1, "}"));
   }
@@ -2219,27 +2363,27 @@ for (let i = 0; i < maxIntLength; i++) {
  * Note: This RegExp can result in false-positive hits on the likes of `{"key": "[ <numeral> ]"}` and
  * those are cleaned out during parsing.
  */
-const longNumeralMatcher = new RegExp("((?:\\[|,|(?<!\\\\)\"\\s*:)\\s*)(-?(?:".concat(longNumeralMatcherTokens.join('|'), "))(\\s*)(?=,|}|]|$)"), 'g');
+var longNumeralMatcher = new RegExp("((?:\\[|,|(?<!\\\\)\"\\s*:)\\s*)(-?(?:".concat(longNumeralMatcherTokens.join('|'), "))(\\s*)(?=,|}|]|$)"), 'g');
 
 /* The characters with a highly unlikely chance of occurrence in strings, alone or in combination.
  * These will be combined in various orders and lengths, to find a specific "marker" that is not
  * present in the JSON string.
  */
-const markerChars = ['෴', '߷', '֍'];
+var markerChars = ['෴', '߷', '֍'];
 
 /* Generates an array of all combinations of `markerChars` with the requested length. */
-const getMarkerChoices = length => {
+var getMarkerChoices = function getMarkerChoices(length) {
   // coverage:ignore-line
   if (!length || length < 0) return [];
-  const choices = [];
-  const arr = markerChars;
-  const arrLength = arr.length;
-  const temp = Array(length);
+  var choices = [];
+  var arr = markerChars;
+  var arrLength = arr.length;
+  var temp = Array(length);
   (function fill(pos, start) {
     if (pos === length) return choices.push(temp.join(''));
-    for (let i = start; i < arrLength; i++) {
-      temp[pos] = arr[i];
-      fill(pos + 1, i);
+    for (var _i = start; _i < arrLength; _i++) {
+      temp[pos] = arr[_i];
+      fill(pos + 1, _i);
     }
   })(0, 0);
   return choices;
@@ -2248,12 +2392,12 @@ const getMarkerChoices = length => {
 /* Experiments with different combinations of various lengths, until one is found to not be in
  * the input string.
  */
-const getMarker = text => {
-  let marker;
-  let length = 0;
+var getMarker = function getMarker(text) {
+  var marker;
+  var length = 0;
   do {
     length++;
-    getMarkerChoices(length).some(markerChoice => {
+    getMarkerChoices(length).some(function (markerChoice) {
       if (text.indexOf(markerChoice) === -1) {
         marker = markerChoice;
         return true;
@@ -2261,31 +2405,38 @@ const getMarker = text => {
     });
   } while (!marker);
   return {
-    marker,
-    length
+    marker: marker,
+    length: length
   };
 };
-const parseStringWithLongNumerals = (text, reviver) => {
-  const {
-    marker,
-    length
-  } = getMarker(text);
-  let hadException;
-  let obj;
-  let markedJSON = text.replace(longNumeralMatcher, "$1\"".concat(marker, "$2\"$3"));
-  const markedValueMatcher = new RegExp("^".concat(marker, "-?\\d+$"));
+var parseStringWithLongNumerals = function parseStringWithLongNumerals(text, reviver) {
+  var _getMarker = getMarker(text),
+    marker = _getMarker.marker,
+    length = _getMarker.length;
+  var hadException;
+  var obj;
+  var markedJSON = text.replace(longNumeralMatcher, "$1\"".concat(marker, "$2\"$3"));
+  var markedValueMatcher = new RegExp("^".concat(marker, "-?\\d+$"));
 
   /* Convert marked values to BigInt values.
    * The `startsWith` is purely for performance, to avoid running `test` if not needed.
    */
-  const convertMarkedValues = val => typeof val === 'string' && val.startsWith(marker) && markedValueMatcher.test(val) ? BigInt(val.substring(length)) : val;
+  var convertMarkedValues = function convertMarkedValues(val) {
+    return typeof val === 'string' && val.startsWith(marker) && markedValueMatcher.test(val) ? BigInt(val.substring(length)) : val;
+  };
 
   /* For better performance, instead of testing for existence of `reviver` on each value, two almost
    * identical functions are used.
    */
-  const parseMarkedText = reviver ? markedText => JSON.parse(markedText, function (key, val) {
-    return reviver.call(this, key, convertMarkedValues(val));
-  }) : markedText => JSON.parse(markedText, (key, val) => convertMarkedValues(val));
+  var parseMarkedText = reviver ? function (markedText) {
+    return JSON.parse(markedText, function (key, val) {
+      return reviver.call(this, key, convertMarkedValues(val));
+    });
+  } : function (markedText) {
+    return JSON.parse(markedText, function (key, val) {
+      return convertMarkedValues(val);
+    });
+  };
 
   /* RegExp cannot replace AST and the process of marking adds quotes. So, any false-positive hit
    * will make the JSON string unparseable.
@@ -2310,16 +2461,14 @@ const parseStringWithLongNumerals = (text, reviver) => {
          *          we will try it anyway; the regex is specific enough to not produce
          *          false-positives.
          */
-        let {
-          lineNumber,
-          columnNumber
-        } = e;
+        var lineNumber = e.lineNumber,
+          columnNumber = e.columnNumber;
         if (typeof (e === null || e === void 0 ? void 0 : e.message) === 'string') {
           /* Check for 1-i and 1-ii
            * Finding "..."෴1111"..." inside a string value, the extra quotes throw a syntax error
            * and the position points to " that is assumed to be the begining of a value.
            */
-          let match = e.message.match(/^(?:Un)?expected .*at position (\d+)(\D|$)/i);
+          var match = e.message.match(/^(?:Un)?expected .*at position (\d+)(\D|$)/i);
           if (match) {
             lineNumber = 1;
             // Add 1 to reach the marker
@@ -2351,7 +2500,7 @@ const parseStringWithLongNumerals = (text, reviver) => {
          * Then, we need to go to e.columnNumber - 2 to look for `"<mark>\d+"`; we need to `-1` to
          * account for the quote but an additional `-1` is needed because columnNumber starts from 1.
          */
-        const re = new RegExp("^((?:.*\\n){".concat(lineNumber - 1, "}[^\\n]{").concat(columnNumber - 2, "})\"").concat(marker, "(-?\\d+)\""));
+        var re = new RegExp("^((?:.*\\n){".concat(lineNumber - 1, "}[^\\n]{").concat(columnNumber - 2, "})\"").concat(marker, "(-?\\d+)\""));
         if (!re.test(markedJSON)) {
           /* The exception is not caused by adding the marker.
            * Note: This will never happen because the outer parse would have already thrown.
@@ -2370,16 +2519,15 @@ const parseStringWithLongNumerals = (text, reviver) => {
   }
   return obj;
 };
-const stringifyObjectWithBigInts = (obj, candidate, replacer, space) => {
-  const {
-    marker
-  } = getMarker(candidate);
+var stringifyObjectWithBigInts = function stringifyObjectWithBigInts(obj, candidate, replacer, space) {
+  var _getMarker2 = getMarker(candidate),
+    marker = _getMarker2.marker;
 
   /* The matcher that looks for "<marker><numerals>"
    * Because we have made sure that `marker` was never present in the original object, we can
    * carelessly assume every "<marker><numerals>" is due to our marking.
    */
-  const markedBigIntMatcher = new RegExp("\"".concat(marker, "(-?\\d+)\""), 'g');
+  var markedBigIntMatcher = new RegExp("\"".concat(marker, "(-?\\d+)\""), 'g');
 
   /* Convert BigInt values to a string and mark them.
    * Can't be bothered with Number values outside the safe range because they are already corrupted.
@@ -2387,31 +2535,33 @@ const stringifyObjectWithBigInts = (obj, candidate, replacer, space) => {
    * For better performance, instead of testing for existence of `replacer` on each value, two almost
    * identical functions are used.
    */
-  const addMarkerToBigInts = replacer ? function (key, val) {
+  var addMarkerToBigInts = replacer ? function (key, val) {
     // replacer is called before marking because marking changes the type
-    const newVal = replacer.call(this, key, val);
+    var newVal = replacer.call(this, key, val);
     return typeof newVal === 'bigint' ? "".concat(marker).concat(newVal.toString()) : newVal;
-  } : (key, val) => typeof val === 'bigint' ? "".concat(marker).concat(val.toString()) : val;
+  } : function (key, val) {
+    return typeof val === 'bigint' ? "".concat(marker).concat(val.toString()) : val;
+  };
   return JSON.stringify(obj, addMarkerToBigInts, space)
   // Replace marked substrings with just the numerals
   .replace(markedBigIntMatcher, '$1');
 };
-const stringify = (obj, replacer, space) => {
-  let text;
-  let numeralsAreNumbers = true;
+var stringify = function stringify(obj, replacer, space) {
+  var text;
+  var numeralsAreNumbers = true;
   /* For better performance, instead of testing for existence of `replacer` on each value, two almost
    * identical functions are used.
    *
    * Note: Converting BigInt values to numbers, `Number()` is much faster that `parseInt()`. Since we
    * check the `type`, it is safe to just use `Number()`.
    */
-  const checkForBigInts = replacer ? function (key, val) {
+  var checkForBigInts = replacer ? function (key, val) {
     if (typeof val === 'bigint') {
       numeralsAreNumbers = false;
       return replacer.call(this, key, Number(val));
     }
     return replacer.call(this, key, val);
-  } : (key, val) => {
+  } : function (key, val) {
     if (typeof val === 'bigint') {
       numeralsAreNumbers = false;
       return Number(val);
@@ -2433,10 +2583,10 @@ const stringify = (obj, replacer, space) => {
   }
   return text;
 };
-const parse = (text, reviver) => {
-  let obj;
-  let numeralsAreNumbers = true;
-  const inspectValueForLargeNumerals = val => {
+var parse = function parse(text, reviver) {
+  var obj;
+  var numeralsAreNumbers = true;
+  var inspectValueForLargeNumerals = function inspectValueForLargeNumerals(val) {
     if (numeralsAreNumbers && typeof val === 'number' && isFinite(val) && (val < Number.MAX_SAFE_INTEGER || val > Number.MAX_SAFE_INTEGER)) {
       numeralsAreNumbers = false;
     }
@@ -2448,9 +2598,11 @@ const parse = (text, reviver) => {
   /* For better performance, instead of testing for existence of `reviver` on each value, two almost
    * identical functions are used.
    */
-  const checkForLargeNumerals = reviver ? function (key, val) {
+  var checkForLargeNumerals = reviver ? function (key, val) {
     return inspectValueForLargeNumerals(reviver.call(this, key, val));
-  } : (key, val) => inspectValueForLargeNumerals(val);
+  } : function (key, val) {
+    return inspectValueForLargeNumerals(val);
+  };
 
   /* While this is a check for possibly having BigInt values, if none were found, the results is
    * sufficient to fulfill the purpose of the function. However, if BigInt values were found, we will
@@ -2470,15 +2622,115 @@ const parse = (text, reviver) => {
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/map_to_object.js":
-/*!*********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/map_to_object.js ***!
-  \*********************************************************************************************************/
+/*!***************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/map_to_object.js ***!
+  \***************************************************************************************************/
 /*! exports provided: mapToObject */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "mapToObject", function() { return mapToObject; });
+function _slicedToArray(arr, i) {
+  return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest();
+}
+function _nonIterableRest() {
+  throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.");
+}
+function _iterableToArrayLimit(r, l) {
+  var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"];
+  if (null != t) {
+    var e,
+      n,
+      i,
+      u,
+      a = [],
+      f = !0,
+      o = !1;
+    try {
+      if (i = (t = t.call(r)).next, 0 === l) {
+        if (Object(t) !== t) return;
+        f = !1;
+      } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0);
+    } catch (r) {
+      o = !0, n = r;
+    } finally {
+      try {
+        if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return;
+      } finally {
+        if (o) throw n;
+      }
+    }
+    return a;
+  }
+}
+function _arrayWithHoles(arr) {
+  if (Array.isArray(arr)) return arr;
+}
+function _createForOfIteratorHelper(o, allowArrayLike) {
+  var it = typeof Symbol !== "undefined" && o[Symbol.iterator] || o["@@iterator"];
+  if (!it) {
+    if (Array.isArray(o) || (it = _unsupportedIterableToArray(o)) || allowArrayLike && o && typeof o.length === "number") {
+      if (it) o = it;
+      var i = 0;
+      var F = function F() {};
+      return {
+        s: F,
+        n: function n() {
+          if (i >= o.length) return {
+            done: true
+          };
+          return {
+            done: false,
+            value: o[i++]
+          };
+        },
+        e: function e(_e) {
+          throw _e;
+        },
+        f: F
+      };
+    }
+    throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.");
+  }
+  var normalCompletion = true,
+    didErr = false,
+    err;
+  return {
+    s: function s() {
+      it = it.call(o);
+    },
+    n: function n() {
+      var step = it.next();
+      normalCompletion = step.done;
+      return step;
+    },
+    e: function e(_e2) {
+      didErr = true;
+      err = _e2;
+    },
+    f: function f() {
+      try {
+        if (!normalCompletion && it["return"] != null) it["return"]();
+      } finally {
+        if (didErr) throw err;
+      }
+    }
+  };
+}
+function _unsupportedIterableToArray(o, minLen) {
+  if (!o) return;
+  if (typeof o === "string") return _arrayLikeToArray(o, minLen);
+  var n = Object.prototype.toString.call(o).slice(8, -1);
+  if (n === "Object" && o.constructor) n = o.constructor.name;
+  if (n === "Map" || n === "Set") return Array.from(o);
+  if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen);
+}
+function _arrayLikeToArray(arr, len) {
+  if (len == null || len > arr.length) len = arr.length;
+  for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i];
+  return arr2;
+}
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -2510,9 +2762,20 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 function mapToObject(map) {
-  const result = Object.create(null);
-  for (const [key, value] of map) {
-    result[key] = value;
+  var result = Object.create(null);
+  var _iterator = _createForOfIteratorHelper(map),
+    _step;
+  try {
+    for (_iterator.s(); !(_step = _iterator.n()).done;) {
+      var _step$value = _slicedToArray(_step.value, 2),
+        key = _step$value[0],
+        value = _step$value[1];
+      result[key] = value;
+    }
+  } catch (err) {
+    _iterator.e(err);
+  } finally {
+    _iterator.f();
   }
   return result;
 }
@@ -2520,9 +2783,9 @@ function mapToObject(map) {
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/merge.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/merge.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/merge.js ***!
+  \*******************************************************************************************/
 /*! exports provided: merge */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -2531,6 +2794,31 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "merge", function() { return merge; });
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! lodash */ "lodash");
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(lodash__WEBPACK_IMPORTED_MODULE_0__);
+function _toConsumableArray(arr) {
+  return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread();
+}
+function _nonIterableSpread() {
+  throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.");
+}
+function _unsupportedIterableToArray(o, minLen) {
+  if (!o) return;
+  if (typeof o === "string") return _arrayLikeToArray(o, minLen);
+  var n = Object.prototype.toString.call(o).slice(8, -1);
+  if (n === "Object" && o.constructor) n = o.constructor.name;
+  if (n === "Map" || n === "Set") return Array.from(o);
+  if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen);
+}
+function _iterableToArray(iter) {
+  if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter);
+}
+function _arrayWithoutHoles(arr) {
+  if (Array.isArray(arr)) return _arrayLikeToArray(arr);
+}
+function _arrayLikeToArray(arr, len) {
+  if (len == null || len > arr.length) len = arr.length;
+  for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i];
+  return arr2;
+}
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -2574,32 +2862,38 @@ function merge(baseObj) {
   for (var _len = arguments.length, sources = new Array(_len > 1 ? _len - 1 : 0), _key = 1; _key < _len; _key++) {
     sources[_key - 1] = arguments[_key];
   }
-  const firstSource = sources[0];
+  var firstSource = sources[0];
   if (firstSource === undefined) {
     return baseObj;
   }
-  return sources.slice(1).reduce((merged, nextSource) => mergeObjects(merged, nextSource), mergeObjects(baseObj, firstSource));
+  return sources.slice(1).reduce(function (merged, nextSource) {
+    return mergeObjects(merged, nextSource);
+  }, mergeObjects(baseObj, firstSource));
 }
-const isMergable = obj => Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isPlainObject"])(obj);
-const mergeObjects = (baseObj, overrideObj) => [...new Set([...Object.keys(baseObj), ...Object.keys(overrideObj)])].reduce((merged, key) => {
-  const baseVal = baseObj[key];
-  const overrideVal = overrideObj[key];
-  if (isMergable(baseVal) && isMergable(overrideVal)) {
-    merged[key] = mergeObjects(baseVal, overrideVal);
-  } else if (overrideVal !== undefined) {
-    merged[key] = overrideVal;
-  } else if (baseVal !== undefined) {
-    merged[key] = baseVal;
-  }
-  return merged;
-}, {});
+var isMergable = function isMergable(obj) {
+  return Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isPlainObject"])(obj);
+};
+var mergeObjects = function mergeObjects(baseObj, overrideObj) {
+  return _toConsumableArray(new Set([].concat(_toConsumableArray(Object.keys(baseObj)), _toConsumableArray(Object.keys(overrideObj))))).reduce(function (merged, key) {
+    var baseVal = baseObj[key];
+    var overrideVal = overrideObj[key];
+    if (isMergable(baseVal) && isMergable(overrideVal)) {
+      merged[key] = mergeObjects(baseVal, overrideVal);
+    } else if (overrideVal !== undefined) {
+      merged[key] = overrideVal;
+    } else if (baseVal !== undefined) {
+      merged[key] = baseVal;
+    }
+    return merged;
+  }, {});
+};
 
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/pick.js":
-/*!************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/pick.js ***!
-  \************************************************************************************************/
+/*!******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/pick.js ***!
+  \******************************************************************************************/
 /*! exports provided: pick */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -2637,7 +2931,7 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 function pick(obj, keys) {
-  return keys.reduce((acc, key) => {
+  return keys.reduce(function (acc, key) {
     if (obj.hasOwnProperty(key)) {
       acc[key] = obj[key];
     }
@@ -2648,9 +2942,9 @@ function pick(obj, keys) {
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/promise.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/promise.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/promise.js ***!
+  \*********************************************************************************************/
 /*! exports provided: withTimeout */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -2688,20 +2982,22 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 function withTimeout(_ref) {
-  let {
-    promise,
-    timeout,
-    errorMessage
-  } = _ref;
-  return Promise.race([promise, new Promise((resolve, reject) => setTimeout(() => reject(new Error(errorMessage)), timeout))]);
+  var promise = _ref.promise,
+    timeout = _ref.timeout,
+    errorMessage = _ref.errorMessage;
+  return Promise.race([promise, new Promise(function (resolve, reject) {
+    return setTimeout(function () {
+      return reject(new Error(errorMessage));
+    }, timeout);
+  })]);
 }
 
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/rxjs_7.js":
-/*!**************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/rxjs_7.js ***!
-  \**************************************************************************************************/
+/*!********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/rxjs_7.js ***!
+  \********************************************************************************************/
 /*! exports provided: firstValueFrom, lastValueFrom */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -2753,9 +3049,9 @@ function lastValueFrom(source) {
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/unset.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/unset.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/unset.js ***!
+  \*******************************************************************************************/
 /*! exports provided: unset */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -2806,7 +3102,11 @@ __webpack_require__.r(__webpack_exports__);
  * ```
  */
 function unset(obj, atPath) {
-  const paths = atPath.split('.').map(s => s.trim()).filter(v => v !== '');
+  var paths = atPath.split('.').map(function (s) {
+    return s.trim();
+  }).filter(function (v) {
+    return v !== '';
+  });
   if (paths.length === 0) {
     return;
   }
@@ -2814,8 +3114,8 @@ function unset(obj, atPath) {
     delete obj[paths[0]];
     return;
   }
-  const property = paths.pop();
-  const parent = Object(_get__WEBPACK_IMPORTED_MODULE_0__["get"])(obj, paths);
+  var property = paths.pop();
+  var parent = Object(_get__WEBPACK_IMPORTED_MODULE_0__["get"])(obj, paths);
   if (parent !== undefined) {
     delete parent[property];
   }
@@ -2824,9 +3124,9 @@ function unset(obj, atPath) {
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/url.js":
-/*!***********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/url.js ***!
-  \***********************************************************************************************/
+/*!*****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/url.js ***!
+  \*****************************************************************************************/
 /*! exports provided: modifyUrl, isRelativeUrl, getUrlOrigin */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -2908,12 +3208,12 @@ __webpack_require__.r(__webpack_exports__);
  *  @public
  */
 function modifyUrl(url, urlModifier) {
-  const parsed = Object(url__WEBPACK_IMPORTED_MODULE_0__["parse"])(url, true);
+  var parsed = Object(url__WEBPACK_IMPORTED_MODULE_0__["parse"])(url, true);
 
   // Copy over the most specific version of each property. By default, the parsed url includes several
   // conflicting properties (like path and pathname + search, or search and query) and keeping track
   // of which property is actually used when they are formatted is harder than necessary.
-  const meaningfulParts = {
+  var meaningfulParts = {
     auth: parsed.auth,
     hash: parsed.hash,
     hostname: parsed.hostname,
@@ -2925,7 +3225,7 @@ function modifyUrl(url, urlModifier) {
   };
 
   // The urlModifier modifies the meaningfulParts object, or returns a new one.
-  const modifiedParts = urlModifier(meaningfulParts) || meaningfulParts;
+  var modifiedParts = urlModifier(meaningfulParts) || meaningfulParts;
 
   // Format the modified/replaced meaningfulParts back into a url.
   return Object(url__WEBPACK_IMPORTED_MODULE_0__["format"])({
@@ -2949,12 +3249,10 @@ function modifyUrl(url, urlModifier) {
 function isRelativeUrl(candidatePath) {
   // validate that `candidatePath` is not attempting a redirect to somewhere
   // outside of this OpenSearch Dashboards install
-  const all = Object(url__WEBPACK_IMPORTED_MODULE_0__["parse"])(candidatePath, false /* parseQueryString */, true /* slashesDenoteHost */);
-  const {
-    protocol,
-    hostname,
-    port
-  } = all;
+  var all = Object(url__WEBPACK_IMPORTED_MODULE_0__["parse"])(candidatePath, false /* parseQueryString */, true /* slashesDenoteHost */);
+  var protocol = all.protocol,
+    hostname = all.hostname,
+    port = all.port;
   // We should explicitly compare `protocol`, `port` and `hostname` to null to make sure these are not
   // detected in the URL at all. For example `hostname` can be empty string for Node URL parser, but
   // browser (because of various bwc reasons) processes URL differently (e.g. `///abc.com` - for browser
@@ -2970,7 +3268,7 @@ function isRelativeUrl(candidatePath) {
  * Returns the origin (protocol + host + port) from given `url` if `url` is a valid absolute url, or null otherwise
  */
 function getUrlOrigin(url) {
-  const obj = Object(url__WEBPACK_IMPORTED_MODULE_0__["parse"])(url);
+  var obj = Object(url__WEBPACK_IMPORTED_MODULE_0__["parse"])(url);
   if (!obj.protocol && !obj.hostname) {
     return null;
   }
@@ -2980,15 +3278,73 @@ function getUrlOrigin(url) {
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/validate_object.js":
-/*!***********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/validate_object.js ***!
-  \***********************************************************************************************************/
+/*!*****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/validate_object.js ***!
+  \*****************************************************************************************************/
 /*! exports provided: validateObject */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "validateObject", function() { return validateObject; });
+function _slicedToArray(arr, i) {
+  return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest();
+}
+function _nonIterableRest() {
+  throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.");
+}
+function _unsupportedIterableToArray(o, minLen) {
+  if (!o) return;
+  if (typeof o === "string") return _arrayLikeToArray(o, minLen);
+  var n = Object.prototype.toString.call(o).slice(8, -1);
+  if (n === "Object" && o.constructor) n = o.constructor.name;
+  if (n === "Map" || n === "Set") return Array.from(o);
+  if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen);
+}
+function _arrayLikeToArray(arr, len) {
+  if (len == null || len > arr.length) len = arr.length;
+  for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i];
+  return arr2;
+}
+function _iterableToArrayLimit(r, l) {
+  var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"];
+  if (null != t) {
+    var e,
+      n,
+      i,
+      u,
+      a = [],
+      f = !0,
+      o = !1;
+    try {
+      if (i = (t = t.call(r)).next, 0 === l) {
+        if (Object(t) !== t) return;
+        f = !1;
+      } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0);
+    } catch (r) {
+      o = !0, n = r;
+    } finally {
+      try {
+        if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return;
+      } finally {
+        if (o) throw n;
+      }
+    }
+    return a;
+  }
+}
+function _arrayWithHoles(arr) {
+  if (Array.isArray(arr)) return arr;
+}
+function _typeof(o) {
+  "@babel/helpers - typeof";
+
+  return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) {
+    return typeof o;
+  } : function (o) {
+    return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o;
+  }, _typeof(o);
+}
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -2997,24 +3353,27 @@ __webpack_require__.r(__webpack_exports__);
 // we have to do Object.prototype.hasOwnProperty because when you create an object using
 // Object.create(null), and I assume other methods, you get an object without a prototype,
 // so you can't use current.hasOwnProperty
-const hasOwnProperty = (obj, property) => Object.prototype.hasOwnProperty.call(obj, property);
-const isObject = obj => typeof obj === 'object' && obj !== null;
+var hasOwnProperty = function hasOwnProperty(obj, property) {
+  return Object.prototype.hasOwnProperty.call(obj, property);
+};
+var isObject = function isObject(obj) {
+  return _typeof(obj) === 'object' && obj !== null;
+};
 
 // we're using a stack instead of recursion so we aren't limited by the call stack
 function validateObject(obj) {
   if (!isObject(obj)) {
     return;
   }
-  const stack = [{
+  var stack = [{
     value: obj,
     previousKey: null
   }];
-  const seen = new WeakSet([obj]);
+  var seen = new WeakSet([obj]);
   while (stack.length > 0) {
-    const {
-      value,
-      previousKey
-    } = stack.pop();
+    var _ref = stack.pop(),
+      value = _ref.value,
+      previousKey = _ref.previousKey;
     if (!isObject(value)) {
       continue;
     }
@@ -3026,9 +3385,11 @@ function validateObject(obj) {
     }
 
     // iterating backwards through an array is reportedly more performant
-    const entries = Object.entries(value);
-    for (let i = entries.length - 1; i >= 0; --i) {
-      const [key, childValue] = entries[i];
+    var entries = Object.entries(value);
+    for (var i = entries.length - 1; i >= 0; --i) {
+      var _entries$i = _slicedToArray(entries[i], 2),
+        key = _entries$i[0],
+        childValue = _entries$i[1];
       if (isObject(childValue)) {
         if (seen.has(childValue)) {
           throw new Error('circular reference detected');
@@ -3061,8 +3422,8 @@ __webpack_require__.r(__webpack_exports__);
  * SPDX-License-Identifier: Apache-2.0
  */
 
-const PLUGIN_ID = 'dataSourceManagement';
-const PLUGIN_NAME = 'Data sources';
+var PLUGIN_ID = 'dataSourceManagement';
+var PLUGIN_NAME = 'Data sources';
 
 /***/ }),
 
@@ -3077,36 +3438,56 @@ const PLUGIN_NAME = 'Data sources';
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "AuthenticationMethodRegistery", function() { return AuthenticationMethodRegistery; });
 /* harmony import */ var _osd_std__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @osd/std */ "../../../packages/osd-std/target/web/index.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
  */
 
 
-class AuthenticationMethodRegistery {
-  constructor() {
+var AuthenticationMethodRegistery = /*#__PURE__*/function () {
+  function AuthenticationMethodRegistery() {
+    _classCallCheck(this, AuthenticationMethodRegistery);
     _defineProperty(this, "authMethods", new Map());
   }
-  /**
-   * Register a authMethods with function to return credentials inside the registry.
-   * Authentication Method can only be registered once. subsequent calls with the same method name will throw an error.
-   */
-  registerAuthenticationMethod(method) {
-    if (this.authMethods.has(method.name)) {
-      throw new Error(`Authentication method '${method.name}' is already registered`);
+  _createClass(AuthenticationMethodRegistery, [{
+    key: "registerAuthenticationMethod",
+    value:
+    /**
+     * Register a authMethods with function to return credentials inside the registry.
+     * Authentication Method can only be registered once. subsequent calls with the same method name will throw an error.
+     */
+    function registerAuthenticationMethod(method) {
+      if (this.authMethods.has(method.name)) {
+        throw new Error("Authentication method '".concat(method.name, "' is already registered"));
+      }
+      this.authMethods.set(method.name, Object(_osd_std__WEBPACK_IMPORTED_MODULE_0__["deepFreeze"])(method));
     }
-    this.authMethods.set(method.name, Object(_osd_std__WEBPACK_IMPORTED_MODULE_0__["deepFreeze"])(method));
-  }
-  getAllAuthenticationMethods() {
-    return [...this.authMethods.values()];
-  }
-  getAuthenticationMethod(name) {
-    return this.authMethods.get(name);
-  }
-}
+  }, {
+    key: "getAllAuthenticationMethods",
+    value: function getAllAuthenticationMethods() {
+      return _toConsumableArray(this.authMethods.values());
+    }
+  }, {
+    key: "getAuthenticationMethod",
+    value: function getAuthenticationMethod(name) {
+      return this.authMethods.get(name);
+    }
+  }]);
+  return AuthenticationMethodRegistery;
+}();
 
 /***/ }),
 
@@ -3152,9 +3533,18 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! react */ "react");
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../utils */ "./public/components/utils.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -3164,56 +3554,69 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-class DataSourceColumn {
-  constructor(savedObjectPromise, httpPromise) {
-    this.savedObjectPromise = savedObjectPromise;
-    this.httpPromise = httpPromise;
-    _defineProperty(this, "id", 'data_source');
-    _defineProperty(this, "data", void 0);
-    _defineProperty(this, "euiColumn", {
-      field: 'referenceId',
-      name: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('dataSource.management.dataSourceColumn', {
-        defaultMessage: 'Data Source Connection'
-      }),
-      render: (referenceId, index) => {
-        var _this$data;
-        if (!referenceId) {
-          return null;
-        }
-        const dataSource = (_this$data = this.data) === null || _this$data === void 0 ? void 0 : _this$data.get(referenceId);
-        if (!dataSource) {
-          // Index pattern has the referenceId but data source not found.
-          return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiBadge"], {
-            color: "danger"
-          }, "Deleted");
-        }
-        const {
-          title,
-          relativeUrl
-        } = dataSource;
-        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiLink"], {
-          href: relativeUrl
-        }, title);
+var DataSourceColumn = /*#__PURE__*/_createClass(function DataSourceColumn(savedObjectPromise, httpPromise) {
+  var _this = this;
+  _classCallCheck(this, DataSourceColumn);
+  this.savedObjectPromise = savedObjectPromise;
+  this.httpPromise = httpPromise;
+  _defineProperty(this, "id", 'data_source');
+  _defineProperty(this, "data", void 0);
+  _defineProperty(this, "euiColumn", {
+    field: 'referenceId',
+    name: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('dataSource.management.dataSourceColumn', {
+      defaultMessage: 'Data Source Connection'
+    }),
+    render: function render(referenceId, index) {
+      var _this$data;
+      if (!referenceId) {
+        return null;
       }
-    });
-    _defineProperty(this, "loadData", async () => {
-      const savedObject = await this.savedObjectPromise;
-      const {
-        basePath
-      } = await this.httpPromise;
-      return Object(_utils__WEBPACK_IMPORTED_MODULE_3__["getDataSources"])(savedObject.client).then(dataSources => {
-        var _dataSources$map;
-        this.data = dataSources === null || dataSources === void 0 || (_dataSources$map = dataSources.map(dataSource => {
-          return {
-            ...dataSource,
-            relativeUrl: basePath.prepend(`/app/management/opensearch-dashboards/dataSources/${encodeURIComponent(dataSource.id)}`)
-          };
-        })) === null || _dataSources$map === void 0 ? void 0 : _dataSources$map.reduce((map, dataSource) => map.set(dataSource.id, dataSource), new Map());
-        return this.data;
-      });
-    });
-  }
-}
+      var dataSource = (_this$data = _this.data) === null || _this$data === void 0 ? void 0 : _this$data.get(referenceId);
+      if (!dataSource) {
+        // Index pattern has the referenceId but data source not found.
+        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiBadge"], {
+          color: "danger"
+        }, "Deleted");
+      }
+      var title = dataSource.title,
+        relativeUrl = dataSource.relativeUrl;
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiLink"], {
+        href: relativeUrl
+      }, title);
+    }
+  });
+  _defineProperty(this, "loadData", /*#__PURE__*/_asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee() {
+    var savedObject, _yield$_this$httpProm, basePath;
+    return _regeneratorRuntime().wrap(function _callee$(_context) {
+      while (1) switch (_context.prev = _context.next) {
+        case 0:
+          _context.next = 2;
+          return _this.savedObjectPromise;
+        case 2:
+          savedObject = _context.sent;
+          _context.next = 5;
+          return _this.httpPromise;
+        case 5:
+          _yield$_this$httpProm = _context.sent;
+          basePath = _yield$_this$httpProm.basePath;
+          return _context.abrupt("return", Object(_utils__WEBPACK_IMPORTED_MODULE_3__["getDataSources"])(savedObject.client).then(function (dataSources) {
+            var _dataSources$map;
+            _this.data = dataSources === null || dataSources === void 0 || (_dataSources$map = dataSources.map(function (dataSource) {
+              return _objectSpread(_objectSpread({}, dataSource), {}, {
+                relativeUrl: basePath.prepend("/app/management/opensearch-dashboards/dataSources/".concat(encodeURIComponent(dataSource.id)))
+              });
+            })) === null || _dataSources$map === void 0 ? void 0 : _dataSources$map.reduce(function (map, dataSource) {
+              return map.set(dataSource.id, dataSource);
+            }, new Map());
+            return _this.data;
+          }));
+        case 8:
+        case "end":
+          return _context.stop();
+      }
+    }, _callee);
+  })));
+});
 
 /***/ }),
 
@@ -3238,7 +3641,9 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function createDataSourceSelector() {
-  return props => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_data_source_selector__WEBPACK_IMPORTED_MODULE_1__["DataSourceSelector"], props);
+  return function (props) {
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_data_source_selector__WEBPACK_IMPORTED_MODULE_1__["DataSourceSelector"], props);
+  };
 }
 
 /***/ }),
@@ -3261,9 +3666,25 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../utils */ "./public/components/utils.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -3273,86 +3694,120 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-const LocalCluster = {
+var LocalCluster = {
   label: _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('dataSource.localCluster', {
     defaultMessage: 'Local cluster'
   }),
   id: ''
 };
-class DataSourceSelector extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Component {
-  constructor(props) {
-    super(props);
-    _defineProperty(this, "_isMounted", false);
-    this.state = {
-      dataSourceOptions: this.props.defaultOption ? this.props.defaultOption : this.props.hideLocalCluster ? [] : [LocalCluster],
-      selectedOption: this.props.defaultOption ? this.props.defaultOption : this.props.hideLocalCluster ? [] : [LocalCluster]
+var DataSourceSelector = /*#__PURE__*/function (_React$Component) {
+  _inherits(DataSourceSelector, _React$Component);
+  var _super = _createSuper(DataSourceSelector);
+  function DataSourceSelector(props) {
+    var _this;
+    _classCallCheck(this, DataSourceSelector);
+    _this = _super.call(this, props);
+    _defineProperty(_assertThisInitialized(_this), "_isMounted", false);
+    _this.state = {
+      dataSourceOptions: _this.props.defaultOption ? _this.props.defaultOption : _this.props.hideLocalCluster ? [] : [LocalCluster],
+      selectedOption: _this.props.defaultOption ? _this.props.defaultOption : _this.props.hideLocalCluster ? [] : [LocalCluster]
     };
+    return _this;
   }
-  componentWillUnmount() {
-    this._isMounted = false;
-  }
-  async componentDidMount() {
-    this._isMounted = true;
-    Object(_utils__WEBPACK_IMPORTED_MODULE_3__["getDataSourcesWithFields"])(this.props.savedObjectsClient, ['id', 'title', 'auth.type']).then(fetchedDataSources => {
-      if (fetchedDataSources !== null && fetchedDataSources !== void 0 && fetchedDataSources.length) {
-        let filteredDataSources = fetchedDataSources;
-        if (this.props.dataSourceFilter) {
-          filteredDataSources = fetchedDataSources.filter(ds => this.props.dataSourceFilter(ds));
-        }
-        const dataSourceOptions = filteredDataSources.map(dataSource => {
-          var _dataSource$attribute;
-          return {
-            id: dataSource.id,
-            label: ((_dataSource$attribute = dataSource.attributes) === null || _dataSource$attribute === void 0 ? void 0 : _dataSource$attribute.title) || ''
-          };
-        });
-        if (!this.props.hideLocalCluster) {
-          dataSourceOptions.unshift(LocalCluster);
-        }
-        if (!this._isMounted) return;
-        this.setState({
-          ...this.state,
-          dataSourceOptions
-        });
-      }
-    }).catch(() => {
-      this.props.notifications.addWarning(_osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('dataSource.fetchDataSourceError', {
-        defaultMessage: 'Unable to fetch existing data sources'
+  _createClass(DataSourceSelector, [{
+    key: "componentWillUnmount",
+    value: function componentWillUnmount() {
+      this._isMounted = false;
+    }
+  }, {
+    key: "componentDidMount",
+    value: function () {
+      var _componentDidMount = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee() {
+        var _this2 = this;
+        return _regeneratorRuntime().wrap(function _callee$(_context) {
+          while (1) switch (_context.prev = _context.next) {
+            case 0:
+              this._isMounted = true;
+              Object(_utils__WEBPACK_IMPORTED_MODULE_3__["getDataSourcesWithFields"])(this.props.savedObjectsClient, ['id', 'title', 'auth.type']).then(function (fetchedDataSources) {
+                if (fetchedDataSources !== null && fetchedDataSources !== void 0 && fetchedDataSources.length) {
+                  var filteredDataSources = fetchedDataSources;
+                  if (_this2.props.dataSourceFilter) {
+                    filteredDataSources = fetchedDataSources.filter(function (ds) {
+                      return _this2.props.dataSourceFilter(ds);
+                    });
+                  }
+                  var dataSourceOptions = filteredDataSources.map(function (dataSource) {
+                    var _dataSource$attribute;
+                    return {
+                      id: dataSource.id,
+                      label: ((_dataSource$attribute = dataSource.attributes) === null || _dataSource$attribute === void 0 ? void 0 : _dataSource$attribute.title) || ''
+                    };
+                  });
+                  if (!_this2.props.hideLocalCluster) {
+                    dataSourceOptions.unshift(LocalCluster);
+                  }
+                  if (!_this2._isMounted) return;
+                  _this2.setState(_objectSpread(_objectSpread({}, _this2.state), {}, {
+                    dataSourceOptions: dataSourceOptions
+                  }));
+                }
+              })["catch"](function () {
+                _this2.props.notifications.addWarning(_osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('dataSource.fetchDataSourceError', {
+                  defaultMessage: 'Unable to fetch existing data sources'
+                }));
+              });
+            case 2:
+            case "end":
+              return _context.stop();
+          }
+        }, _callee, this);
       }));
-    });
-  }
-  onChange(e) {
-    if (!this._isMounted) return;
-    this.setState({
-      selectedOption: e
-    });
-    this.props.onSelectedDataSource(e);
-  }
-  render() {
-    const placeholderText = this.props.placeholderText === undefined ? 'Select a data source' : this.props.placeholderText;
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiComboBox"], {
-      "aria-label": placeholderText ? _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('dataSourceSelectorComboBoxAriaLabel', {
-        defaultMessage: placeholderText
-      }) : 'dataSourceSelectorCombobox',
-      placeholder: placeholderText ? _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('dataSourceSelectorComboBoxPlaceholder', {
-        defaultMessage: placeholderText
-      }) : '',
-      singleSelection: {
-        asPlainText: true
-      },
-      options: this.state.dataSourceOptions,
-      selectedOptions: this.state.selectedOption,
-      onChange: e => this.onChange(e),
-      prepend: this.props.removePrepend ? undefined : _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('dataSourceSelectorComboBoxPrepend', {
-        defaultMessage: 'Data source'
-      }),
-      compressed: this.props.compressed || false,
-      isDisabled: this.props.disabled,
-      fullWidth: this.props.fullWidth || false,
-      "data-test-subj": 'dataSourceSelectorComboBox'
-    });
-  }
-}
+      function componentDidMount() {
+        return _componentDidMount.apply(this, arguments);
+      }
+      return componentDidMount;
+    }()
+  }, {
+    key: "onChange",
+    value: function onChange(e) {
+      if (!this._isMounted) return;
+      this.setState({
+        selectedOption: e
+      });
+      this.props.onSelectedDataSource(e);
+    }
+  }, {
+    key: "render",
+    value: function render() {
+      var _this3 = this;
+      var placeholderText = this.props.placeholderText === undefined ? 'Select a data source' : this.props.placeholderText;
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiComboBox"], {
+        "aria-label": placeholderText ? _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('dataSourceSelectorComboBoxAriaLabel', {
+          defaultMessage: placeholderText
+        }) : 'dataSourceSelectorCombobox',
+        placeholder: placeholderText ? _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('dataSourceSelectorComboBoxPlaceholder', {
+          defaultMessage: placeholderText
+        }) : '',
+        singleSelection: {
+          asPlainText: true
+        },
+        options: this.state.dataSourceOptions,
+        selectedOptions: this.state.selectedOption,
+        onChange: function onChange(e) {
+          return _this3.onChange(e);
+        },
+        prepend: this.props.removePrepend ? undefined : _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('dataSourceSelectorComboBoxPrepend', {
+          defaultMessage: 'Data source'
+        }),
+        compressed: this.props.compressed || false,
+        isDisabled: this.props.disabled,
+        fullWidth: this.props.fullWidth || false,
+        "data-test-subj": 'dataSourceSelectorComboBox'
+      });
+    }
+  }]);
+  return DataSourceSelector;
+}(react__WEBPACK_IMPORTED_MODULE_0___default.a.Component);
 
 /***/ }),
 
@@ -3399,128 +3854,273 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "getDefaultAuthMethod", function() { return getDefaultAuthMethod; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "extractRegisteredAuthTypeCredentials", function() { return extractRegisteredAuthTypeCredentials; });
 /* harmony import */ var _types__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../types */ "./public/types.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
  */
 
 
-async function getDataSources(savedObjectsClient) {
-  return savedObjectsClient.find({
-    type: 'data-source',
-    fields: ['id', 'description', 'title'],
-    perPage: 10000
-  }).then(response => {
-    var _response$savedObject, _response$savedObject2;
-    return (response === null || response === void 0 || (_response$savedObject = response.savedObjects) === null || _response$savedObject === void 0 || (_response$savedObject2 = _response$savedObject.map) === null || _response$savedObject2 === void 0 ? void 0 : _response$savedObject2.call(_response$savedObject, source => {
-      const id = source.id;
-      const title = source.get('title');
-      const description = source.get('description');
-      return {
-        id,
-        title,
-        description,
-        sort: `${title}`
-      };
-    })) || [];
-  });
+function getDataSources(_x) {
+  return _getDataSources.apply(this, arguments);
 }
-async function getDataSourcesWithFields(savedObjectsClient, fields) {
-  const response = await savedObjectsClient.find({
-    type: 'data-source',
-    fields,
-    perPage: 10000
-  });
-  return response === null || response === void 0 ? void 0 : response.savedObjects;
-}
-async function getDataSourceById(id, savedObjectsClient) {
-  return savedObjectsClient.get('data-source', id).then(response => {
-    const attributes = (response === null || response === void 0 ? void 0 : response.attributes) || {};
-    return {
-      id: response.id,
-      title: attributes.title,
-      endpoint: attributes.endpoint,
-      description: attributes.description || '',
-      auth: attributes.auth
-    };
-  });
-}
-async function createSingleDataSource(savedObjectsClient, attributes) {
-  return savedObjectsClient.create('data-source', attributes);
-}
-async function updateDataSourceById(savedObjectsClient, id, attributes) {
-  return savedObjectsClient.update('data-source', id, attributes);
-}
-async function deleteDataSourceById(id, savedObjectsClient) {
-  return savedObjectsClient.delete('data-source', id);
-}
-async function deleteMultipleDataSources(savedObjectsClient, selectedDataSources) {
-  await Promise.all(selectedDataSources.map(async selectedDataSource => {
-    await deleteDataSourceById(selectedDataSource.id, savedObjectsClient);
+function _getDataSources() {
+  _getDataSources = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(savedObjectsClient) {
+    return _regeneratorRuntime().wrap(function _callee$(_context) {
+      while (1) switch (_context.prev = _context.next) {
+        case 0:
+          return _context.abrupt("return", savedObjectsClient.find({
+            type: 'data-source',
+            fields: ['id', 'description', 'title'],
+            perPage: 10000
+          }).then(function (response) {
+            var _response$savedObject, _response$savedObject2;
+            return (response === null || response === void 0 || (_response$savedObject = response.savedObjects) === null || _response$savedObject === void 0 || (_response$savedObject2 = _response$savedObject.map) === null || _response$savedObject2 === void 0 ? void 0 : _response$savedObject2.call(_response$savedObject, function (source) {
+              var id = source.id;
+              var title = source.get('title');
+              var description = source.get('description');
+              return {
+                id: id,
+                title: title,
+                description: description,
+                sort: "".concat(title)
+              };
+            })) || [];
+          }));
+        case 1:
+        case "end":
+          return _context.stop();
+      }
+    }, _callee);
   }));
+  return _getDataSources.apply(this, arguments);
 }
-async function testConnection(http, {
-  endpoint,
-  auth: {
-    type,
-    credentials
-  }
-}, dataSourceID) {
-  const query = {
-    id: dataSourceID,
-    dataSourceAttr: {
-      endpoint,
-      auth: {
-        type,
-        credentials
+function getDataSourcesWithFields(_x2, _x3) {
+  return _getDataSourcesWithFields.apply(this, arguments);
+}
+function _getDataSourcesWithFields() {
+  _getDataSourcesWithFields = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2(savedObjectsClient, fields) {
+    var response;
+    return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+      while (1) switch (_context2.prev = _context2.next) {
+        case 0:
+          _context2.next = 2;
+          return savedObjectsClient.find({
+            type: 'data-source',
+            fields: fields,
+            perPage: 10000
+          });
+        case 2:
+          response = _context2.sent;
+          return _context2.abrupt("return", response === null || response === void 0 ? void 0 : response.savedObjects);
+        case 4:
+        case "end":
+          return _context2.stop();
       }
-    }
-  };
-  await http.post(`/internal/data-source-management/validate`, {
-    body: JSON.stringify(query)
-  });
+    }, _callee2);
+  }));
+  return _getDataSourcesWithFields.apply(this, arguments);
 }
-async function fetchDataSourceVersion(http, {
-  endpoint,
-  auth: {
-    type,
-    credentials
-  }
-}, dataSourceID) {
-  const query = {
-    id: dataSourceID,
-    dataSourceAttr: {
-      endpoint,
-      auth: {
-        type,
-        credentials
+function getDataSourceById(_x4, _x5) {
+  return _getDataSourceById.apply(this, arguments);
+}
+function _getDataSourceById() {
+  _getDataSourceById = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee3(id, savedObjectsClient) {
+    return _regeneratorRuntime().wrap(function _callee3$(_context3) {
+      while (1) switch (_context3.prev = _context3.next) {
+        case 0:
+          return _context3.abrupt("return", savedObjectsClient.get('data-source', id).then(function (response) {
+            var attributes = (response === null || response === void 0 ? void 0 : response.attributes) || {};
+            return {
+              id: response.id,
+              title: attributes.title,
+              endpoint: attributes.endpoint,
+              description: attributes.description || '',
+              auth: attributes.auth
+            };
+          }));
+        case 1:
+        case "end":
+          return _context3.stop();
       }
-    }
-  };
-  return await http.post(`/internal/data-source-management/fetchDataSourceVersion`, {
-    body: JSON.stringify(query)
-  });
+    }, _callee3);
+  }));
+  return _getDataSourceById.apply(this, arguments);
 }
-const isValidUrl = endpoint => {
+function createSingleDataSource(_x6, _x7) {
+  return _createSingleDataSource.apply(this, arguments);
+}
+function _createSingleDataSource() {
+  _createSingleDataSource = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee4(savedObjectsClient, attributes) {
+    return _regeneratorRuntime().wrap(function _callee4$(_context4) {
+      while (1) switch (_context4.prev = _context4.next) {
+        case 0:
+          return _context4.abrupt("return", savedObjectsClient.create('data-source', attributes));
+        case 1:
+        case "end":
+          return _context4.stop();
+      }
+    }, _callee4);
+  }));
+  return _createSingleDataSource.apply(this, arguments);
+}
+function updateDataSourceById(_x8, _x9, _x10) {
+  return _updateDataSourceById.apply(this, arguments);
+}
+function _updateDataSourceById() {
+  _updateDataSourceById = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee5(savedObjectsClient, id, attributes) {
+    return _regeneratorRuntime().wrap(function _callee5$(_context5) {
+      while (1) switch (_context5.prev = _context5.next) {
+        case 0:
+          return _context5.abrupt("return", savedObjectsClient.update('data-source', id, attributes));
+        case 1:
+        case "end":
+          return _context5.stop();
+      }
+    }, _callee5);
+  }));
+  return _updateDataSourceById.apply(this, arguments);
+}
+function deleteDataSourceById(_x11, _x12) {
+  return _deleteDataSourceById.apply(this, arguments);
+}
+function _deleteDataSourceById() {
+  _deleteDataSourceById = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee6(id, savedObjectsClient) {
+    return _regeneratorRuntime().wrap(function _callee6$(_context6) {
+      while (1) switch (_context6.prev = _context6.next) {
+        case 0:
+          return _context6.abrupt("return", savedObjectsClient["delete"]('data-source', id));
+        case 1:
+        case "end":
+          return _context6.stop();
+      }
+    }, _callee6);
+  }));
+  return _deleteDataSourceById.apply(this, arguments);
+}
+function deleteMultipleDataSources(_x13, _x14) {
+  return _deleteMultipleDataSources.apply(this, arguments);
+}
+function _deleteMultipleDataSources() {
+  _deleteMultipleDataSources = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee8(savedObjectsClient, selectedDataSources) {
+    return _regeneratorRuntime().wrap(function _callee8$(_context8) {
+      while (1) switch (_context8.prev = _context8.next) {
+        case 0:
+          _context8.next = 2;
+          return Promise.all(selectedDataSources.map( /*#__PURE__*/function () {
+            var _ref3 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee7(selectedDataSource) {
+              return _regeneratorRuntime().wrap(function _callee7$(_context7) {
+                while (1) switch (_context7.prev = _context7.next) {
+                  case 0:
+                    _context7.next = 2;
+                    return deleteDataSourceById(selectedDataSource.id, savedObjectsClient);
+                  case 2:
+                  case "end":
+                    return _context7.stop();
+                }
+              }, _callee7);
+            }));
+            return function (_x21) {
+              return _ref3.apply(this, arguments);
+            };
+          }()));
+        case 2:
+        case "end":
+          return _context8.stop();
+      }
+    }, _callee8);
+  }));
+  return _deleteMultipleDataSources.apply(this, arguments);
+}
+function testConnection(_x15, _x16, _x17) {
+  return _testConnection.apply(this, arguments);
+}
+function _testConnection() {
+  _testConnection = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee9(http, _ref, dataSourceID) {
+    var endpoint, _ref$auth, type, credentials, query;
+    return _regeneratorRuntime().wrap(function _callee9$(_context9) {
+      while (1) switch (_context9.prev = _context9.next) {
+        case 0:
+          endpoint = _ref.endpoint, _ref$auth = _ref.auth, type = _ref$auth.type, credentials = _ref$auth.credentials;
+          query = {
+            id: dataSourceID,
+            dataSourceAttr: {
+              endpoint: endpoint,
+              auth: {
+                type: type,
+                credentials: credentials
+              }
+            }
+          };
+          _context9.next = 4;
+          return http.post("/internal/data-source-management/validate", {
+            body: JSON.stringify(query)
+          });
+        case 4:
+        case "end":
+          return _context9.stop();
+      }
+    }, _callee9);
+  }));
+  return _testConnection.apply(this, arguments);
+}
+function fetchDataSourceVersion(_x18, _x19, _x20) {
+  return _fetchDataSourceVersion.apply(this, arguments);
+}
+function _fetchDataSourceVersion() {
+  _fetchDataSourceVersion = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee10(http, _ref2, dataSourceID) {
+    var endpoint, _ref2$auth, type, credentials, query;
+    return _regeneratorRuntime().wrap(function _callee10$(_context10) {
+      while (1) switch (_context10.prev = _context10.next) {
+        case 0:
+          endpoint = _ref2.endpoint, _ref2$auth = _ref2.auth, type = _ref2$auth.type, credentials = _ref2$auth.credentials;
+          query = {
+            id: dataSourceID,
+            dataSourceAttr: {
+              endpoint: endpoint,
+              auth: {
+                type: type,
+                credentials: credentials
+              }
+            }
+          };
+          _context10.next = 4;
+          return http.post("/internal/data-source-management/fetchDataSourceVersion", {
+            body: JSON.stringify(query)
+          });
+        case 4:
+          return _context10.abrupt("return", _context10.sent);
+        case 5:
+        case "end":
+          return _context10.stop();
+      }
+    }, _callee10);
+  }));
+  return _fetchDataSourceVersion.apply(this, arguments);
+}
+var isValidUrl = function isValidUrl(endpoint) {
   try {
-    const url = new URL(endpoint);
+    var url = new URL(endpoint);
     return Boolean(url) && (url.protocol === 'http:' || url.protocol === 'https:');
   } catch (e) {
     return false;
   }
 };
-const getDefaultAuthMethod = authenticationMethodRegistery => {
+var getDefaultAuthMethod = function getDefaultAuthMethod(authenticationMethodRegistery) {
   var _authenticationMethod;
-  const registeredAuthMethods = authenticationMethodRegistery.getAllAuthenticationMethods();
-  const defaultAuthMethod = registeredAuthMethods.length > 0 ? authenticationMethodRegistery.getAuthenticationMethod(registeredAuthMethods[0].name) : _types__WEBPACK_IMPORTED_MODULE_0__["noAuthCredentialAuthMethod"];
-  const initialSelectedAuthMethod = (_authenticationMethod = authenticationMethodRegistery.getAuthenticationMethod(_types__WEBPACK_IMPORTED_MODULE_0__["defaultAuthType"])) !== null && _authenticationMethod !== void 0 ? _authenticationMethod : defaultAuthMethod;
+  var registeredAuthMethods = authenticationMethodRegistery.getAllAuthenticationMethods();
+  var defaultAuthMethod = registeredAuthMethods.length > 0 ? authenticationMethodRegistery.getAuthenticationMethod(registeredAuthMethods[0].name) : _types__WEBPACK_IMPORTED_MODULE_0__["noAuthCredentialAuthMethod"];
+  var initialSelectedAuthMethod = (_authenticationMethod = authenticationMethodRegistery.getAuthenticationMethod(_types__WEBPACK_IMPORTED_MODULE_0__["defaultAuthType"])) !== null && _authenticationMethod !== void 0 ? _authenticationMethod : defaultAuthMethod;
   return initialSelectedAuthMethod;
 };
-const extractRegisteredAuthTypeCredentials = (currentCredentialState, authType, authenticationMethodRegistery) => {
+var extractRegisteredAuthTypeCredentials = function extractRegisteredAuthTypeCredentials(currentCredentialState, authType, authenticationMethodRegistery) {
   var _authenticationMethod2, _authenticationMethod3;
-  const registeredCredentials = {};
-  const registeredCredentialField = (_authenticationMethod2 = (_authenticationMethod3 = authenticationMethodRegistery.getAuthenticationMethod(authType)) === null || _authenticationMethod3 === void 0 ? void 0 : _authenticationMethod3.credentialFormField) !== null && _authenticationMethod2 !== void 0 ? _authenticationMethod2 : {};
-  Object.keys(registeredCredentialField).forEach(credentialFiled => {
+  var registeredCredentials = {};
+  var registeredCredentialField = (_authenticationMethod2 = (_authenticationMethod3 = authenticationMethodRegistery.getAuthenticationMethod(authType)) === null || _authenticationMethod3 === void 0 ? void 0 : _authenticationMethod3.credentialFormField) !== null && _authenticationMethod2 !== void 0 ? _authenticationMethod2 : {};
+  Object.keys(registeredCredentialField).forEach(function (credentialFiled) {
     var _currentCredentialSta;
     registeredCredentials[credentialFiled] = (_currentCredentialSta = currentCredentialState[credentialFiled]) !== null && _currentCredentialSta !== void 0 ? _currentCredentialSta : registeredCredentialField[credentialFiled];
   });
@@ -3583,9 +4183,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _components_data_source_column_data_source_column__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./components/data_source_column/data_source_column */ "./public/components/data_source_column/data_source_column.tsx");
 /* harmony import */ var _auth_registry__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./auth_registry */ "./public/auth_registry/index.ts");
 /* harmony import */ var _types__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./types */ "./public/types.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -3596,64 +4209,101 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-const DSM_APP_ID = 'dataSources';
-class DataSourceManagementPlugin {
-  constructor() {
+var DSM_APP_ID = 'dataSources';
+var DataSourceManagementPlugin = /*#__PURE__*/function () {
+  function DataSourceManagementPlugin() {
+    _classCallCheck(this, DataSourceManagementPlugin);
     _defineProperty(this, "started", false);
     _defineProperty(this, "authMethodsRegistry", new _auth_registry__WEBPACK_IMPORTED_MODULE_3__["AuthenticationMethodRegistery"]());
   }
-  setup(core, {
-    management,
-    indexPatternManagement,
-    dataSource
-  }) {
-    const opensearchDashboardsSection = management.sections.section.opensearchDashboards;
-    if (!opensearchDashboardsSection) {
-      throw new Error('`opensearchDashboards` management section not found.');
-    }
-    const savedObjectPromise = core.getStartServices().then(([coreStart]) => coreStart.savedObjects);
-    const httpPromise = core.getStartServices().then(([coreStart]) => coreStart.http);
-    const column = new _components_data_source_column_data_source_column__WEBPACK_IMPORTED_MODULE_2__["DataSourceColumn"](savedObjectPromise, httpPromise);
-    indexPatternManagement.columns.register(column);
-    opensearchDashboardsSection.registerApp({
-      id: DSM_APP_ID,
-      title: _common__WEBPACK_IMPORTED_MODULE_0__["PLUGIN_NAME"],
-      order: 1,
-      mount: async params => {
-        const {
-          mountManagementSection
-        } = await Promise.all(/*! import() */[__webpack_require__.e(0), __webpack_require__.e(1)]).then(__webpack_require__.bind(null, /*! ./management_app */ "./public/management_app/index.ts"));
-        return mountManagementSection(core.getStartServices, params, this.authMethodsRegistry);
+  _createClass(DataSourceManagementPlugin, [{
+    key: "setup",
+    value: function setup(core, _ref) {
+      var _this = this;
+      var management = _ref.management,
+        indexPatternManagement = _ref.indexPatternManagement,
+        dataSource = _ref.dataSource;
+      var opensearchDashboardsSection = management.sections.section.opensearchDashboards;
+      if (!opensearchDashboardsSection) {
+        throw new Error('`opensearchDashboards` management section not found.');
       }
-    });
-    const registerAuthenticationMethod = authMethod => {
-      if (this.started) {
-        throw new Error('cannot call `registerAuthenticationMethod` after data source management startup.');
+      var savedObjectPromise = core.getStartServices().then(function (_ref2) {
+        var _ref3 = _slicedToArray(_ref2, 1),
+          coreStart = _ref3[0];
+        return coreStart.savedObjects;
+      });
+      var httpPromise = core.getStartServices().then(function (_ref4) {
+        var _ref5 = _slicedToArray(_ref4, 1),
+          coreStart = _ref5[0];
+        return coreStart.http;
+      });
+      var column = new _components_data_source_column_data_source_column__WEBPACK_IMPORTED_MODULE_2__["DataSourceColumn"](savedObjectPromise, httpPromise);
+      indexPatternManagement.columns.register(column);
+      opensearchDashboardsSection.registerApp({
+        id: DSM_APP_ID,
+        title: _common__WEBPACK_IMPORTED_MODULE_0__["PLUGIN_NAME"],
+        order: 1,
+        mount: function () {
+          var _mount = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(params) {
+            var _yield$import, mountManagementSection;
+            return _regeneratorRuntime().wrap(function _callee$(_context) {
+              while (1) switch (_context.prev = _context.next) {
+                case 0:
+                  _context.next = 2;
+                  return Promise.all(/*! import() */[__webpack_require__.e(0), __webpack_require__.e(1)]).then(__webpack_require__.bind(null, /*! ./management_app */ "./public/management_app/index.ts"));
+                case 2:
+                  _yield$import = _context.sent;
+                  mountManagementSection = _yield$import.mountManagementSection;
+                  return _context.abrupt("return", mountManagementSection(core.getStartServices, params, _this.authMethodsRegistry));
+                case 5:
+                case "end":
+                  return _context.stop();
+              }
+            }, _callee);
+          }));
+          function mount(_x) {
+            return _mount.apply(this, arguments);
+          }
+          return mount;
+        }()
+      });
+      var registerAuthenticationMethod = function registerAuthenticationMethod(authMethod) {
+        if (_this.started) {
+          throw new Error('cannot call `registerAuthenticationMethod` after data source management startup.');
+        }
+        _this.authMethodsRegistry.registerAuthenticationMethod(authMethod);
+      };
+      if (dataSource.noAuthenticationTypeEnabled) {
+        registerAuthenticationMethod(_types__WEBPACK_IMPORTED_MODULE_4__["noAuthCredentialAuthMethod"]);
       }
-      this.authMethodsRegistry.registerAuthenticationMethod(authMethod);
-    };
-    if (dataSource.noAuthenticationTypeEnabled) {
-      registerAuthenticationMethod(_types__WEBPACK_IMPORTED_MODULE_4__["noAuthCredentialAuthMethod"]);
+      if (dataSource.usernamePasswordAuthEnabled) {
+        registerAuthenticationMethod(_types__WEBPACK_IMPORTED_MODULE_4__["usernamePasswordAuthMethod"]);
+      }
+      if (dataSource.awsSigV4AuthEnabled) {
+        registerAuthenticationMethod(_types__WEBPACK_IMPORTED_MODULE_4__["sigV4AuthMethod"]);
+      }
+      return {
+        registerAuthenticationMethod: registerAuthenticationMethod,
+        getDataSourceSelector: Object(_components_data_source_selector_create_data_source_selector__WEBPACK_IMPORTED_MODULE_1__["createDataSourceSelector"])()
+      };
     }
-    if (dataSource.usernamePasswordAuthEnabled) {
-      registerAuthenticationMethod(_types__WEBPACK_IMPORTED_MODULE_4__["usernamePasswordAuthMethod"]);
+  }, {
+    key: "start",
+    value: function start(core) {
+      var _this2 = this;
+      this.started = true;
+      return {
+        getAuthenticationMethodRegistery: function getAuthenticationMethodRegistery() {
+          return _this2.authMethodsRegistry;
+        }
+      };
     }
-    if (dataSource.awsSigV4AuthEnabled) {
-      registerAuthenticationMethod(_types__WEBPACK_IMPORTED_MODULE_4__["sigV4AuthMethod"]);
-    }
-    return {
-      registerAuthenticationMethod,
-      getDataSourceSelector: Object(_components_data_source_selector_create_data_source_selector__WEBPACK_IMPORTED_MODULE_1__["createDataSourceSelector"])()
-    };
-  }
-  start(core) {
-    this.started = true;
-    return {
-      getAuthenticationMethodRegistery: () => this.authMethodsRegistry
-    };
-  }
-  stop() {}
-}
+  }, {
+    key: "stop",
+    value: function stop() {}
+  }]);
+  return DataSourceManagementPlugin;
+}();
 
 /***/ }),
 
@@ -3694,47 +4344,47 @@ __webpack_require__.r(__webpack_exports__);
 // eslint-disable-next-line @typescript-eslint/no-empty-interface
 
 /* Datasource types */
-let AuthType = /*#__PURE__*/function (AuthType) {
+var AuthType = /*#__PURE__*/function (AuthType) {
   AuthType["NoAuth"] = "no_auth";
   AuthType["UsernamePasswordType"] = "username_password";
   AuthType["SigV4"] = "sigv4";
   return AuthType;
 }({});
-const defaultAuthType = AuthType.UsernamePasswordType;
-const noAuthCredentialOption = {
+var defaultAuthType = AuthType.UsernamePasswordType;
+var noAuthCredentialOption = {
   value: AuthType.NoAuth,
   inputDisplay: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('dataSourceManagement.credentialSourceOptions.NoAuthentication', {
     defaultMessage: 'No authentication'
   })
 };
-const noAuthCredentialField = {};
-const noAuthCredentialAuthMethod = {
+var noAuthCredentialField = {};
+var noAuthCredentialAuthMethod = {
   name: AuthType.NoAuth,
   credentialSourceOption: noAuthCredentialOption,
   credentialFormField: noAuthCredentialField
 };
-const usernamePasswordCredentialOption = {
+var usernamePasswordCredentialOption = {
   value: AuthType.UsernamePasswordType,
   inputDisplay: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('dataSourceManagement.credentialSourceOptions.UsernamePassword', {
     defaultMessage: 'Username & Password'
   })
 };
-const usernamePasswordCredentialField = {
+var usernamePasswordCredentialField = {
   username: '',
   password: ''
 };
-const usernamePasswordAuthMethod = {
+var usernamePasswordAuthMethod = {
   name: AuthType.UsernamePasswordType,
   credentialSourceOption: usernamePasswordCredentialOption,
   credentialFormField: usernamePasswordCredentialField
 };
-const sigV4CredentialOption = {
+var sigV4CredentialOption = {
   value: AuthType.SigV4,
   inputDisplay: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('dataSourceManagement.credentialSourceOptions.AwsSigV4', {
     defaultMessage: 'AWS SigV4'
   })
 };
-const sigV4ServiceOptions = [{
+var sigV4ServiceOptions = [{
   value: _data_source_common_data_sources__WEBPACK_IMPORTED_MODULE_1__["SigV4ServiceName"].OpenSearch,
   inputDisplay: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('dataSourceManagement.SigV4ServiceOptions.OpenSearch', {
     defaultMessage: 'Amazon OpenSearch Service'
@@ -3745,18 +4395,18 @@ const sigV4ServiceOptions = [{
     defaultMessage: 'Amazon OpenSearch Serverless'
   })
 }];
-const sigV4CredentialField = {
+var sigV4CredentialField = {
   region: '',
   accessKey: '',
   secretKey: '',
   service: _data_source_common_data_sources__WEBPACK_IMPORTED_MODULE_1__["SigV4ServiceName"].OpenSearch
 };
-const sigV4AuthMethod = {
+var sigV4AuthMethod = {
   name: AuthType.SigV4,
   credentialSourceOption: sigV4CredentialOption,
   credentialFormField: sigV4CredentialField
 };
-const credentialSourceOptions = [noAuthCredentialOption, usernamePasswordCredentialOption, sigV4CredentialOption];
+var credentialSourceOptions = [noAuthCredentialOption, usernamePasswordCredentialOption, sigV4CredentialOption];
 
 /***/ }),
 

@@ -25,6 +25,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _charts_public__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../../../charts/public */ "plugin/charts/public");
 /* harmony import */ var _charts_public__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(_charts_public__WEBPACK_IMPORTED_MODULE_6__);
 /* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./utils */ "./public/components/utils.ts");
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -63,34 +69,37 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const {
-  tabifyGetColumns
-} = _data_public__WEBPACK_IMPORTED_MODULE_5__["search"];
-function TableOptions({
-  aggs,
-  stateParams,
-  setValidity,
-  setValue
-}) {
-  const percentageColumns = Object(react__WEBPACK_IMPORTED_MODULE_1__["useMemo"])(() => [{
-    value: '',
-    text: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visTypeTable.params.defaultPercentageCol', {
-      defaultMessage: 'Don’t show'
-    })
-  }, ...tabifyGetColumns(aggs.getResponseAggs(), true).filter(col => Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(col.aggConfig.toSerializedFieldFormat(), 'id') === 'number').map(({
-    name
-  }) => ({
-    value: name,
-    text: name
-  }))], [aggs]);
-  const isPerPageValid = stateParams.perPage === '' || stateParams.perPage > 0;
-  Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(() => {
+var tabifyGetColumns = _data_public__WEBPACK_IMPORTED_MODULE_5__["search"].tabifyGetColumns;
+function TableOptions(_ref) {
+  var aggs = _ref.aggs,
+    stateParams = _ref.stateParams,
+    setValidity = _ref.setValidity,
+    setValue = _ref.setValue;
+  var percentageColumns = Object(react__WEBPACK_IMPORTED_MODULE_1__["useMemo"])(function () {
+    return [{
+      value: '',
+      text: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visTypeTable.params.defaultPercentageCol', {
+        defaultMessage: 'Don’t show'
+      })
+    }].concat(_toConsumableArray(tabifyGetColumns(aggs.getResponseAggs(), true).filter(function (col) {
+      return Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(col.aggConfig.toSerializedFieldFormat(), 'id') === 'number';
+    }).map(function (_ref2) {
+      var name = _ref2.name;
+      return {
+        value: name,
+        text: name
+      };
+    })));
+  }, [aggs]);
+  var isPerPageValid = stateParams.perPage === '' || stateParams.perPage > 0;
+  Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(function () {
     setValidity(isPerPageValid);
   }, [isPerPageValid, setValidity]);
-  Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(() => {
-    if (!percentageColumns.find(({
-      value
-    }) => value === stateParams.percentageCol) && percentageColumns[0] && percentageColumns[0].value !== stateParams.percentageCol) {
+  Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(function () {
+    if (!percentageColumns.find(function (_ref3) {
+      var value = _ref3.value;
+      return value === stateParams.percentageCol;
+    }) && percentageColumns[0] && percentageColumns[0].value !== stateParams.percentageCol) {
       setValue('percentageCol', percentageColumns[0].value);
     }
   }, [percentageColumns, stateParams.percentageCol, setValidity, setValue]);
@@ -208,7 +217,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const totalAggregations = [{
+var totalAggregations = [{
   value: _types__WEBPACK_IMPORTED_MODULE_1__["AggTypes"].SUM,
   text: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeTable.totalAggregations.sumText', {
     defaultMessage: 'Sum'

@@ -1,13 +1,15 @@
 {
   "bundleRefExportIds": [],
   "optimizerCacheKey": {
-    "lastCommit": "462dd3dd48da7552b588cf3da3d648a22cbe7b6e",
-    "bootstrap": "# this is only human readable for debugging, please don't try to parse this\n@opensearch/datemath:dad394a8e2eae7c07e3ce0b60640996d0124a6b2\n@osd/babel-preset:d3445641c1cbe14ff512d769f6feeb6813f24f7a\n@osd/config-schema:b05958c06351dd77590efe5a447cf67fdcfb919e\n@osd/cross-platform:5b6fcfc47634026c68eb27b0f1057de9164cbdff\n@osd/dev-utils:abd1c531a68a0d35ded50f0089903a9ce3123c86\n@osd/expect:6cba2164a2c06247ac6e0b642afd65a26e62f89a\n@osd/i18n:3c672ae7b409fa4d1ea2b17f3692c8aae4169294\n@osd/monaco:51628f77c750f1b6b5e271146f33a932d0765139\n@osd/optimizer:8ac85f1a3d88704943d9efe96803d99ee3783654\n@osd/std:04baa2d80ac232acddee4433d75ea5b5450c8121\n@osd/ui-shared-deps:7d2fff7d0b61bf415a881e7502c0ce122d84f8ac\n@osd/utility-types:96a4a3f954427e38d2338ea09e845fe1c734c75f\n@osd/utils:c9a5292b3e1f9e214061e380f93cd824f5e7bd1e",
+    "lastCommit": "475e9baeadb3d618cb4e296766a6ec847c9f7bbf",
+    "bootstrap": "# this is only human readable for debugging, please don't try to parse this\n@opensearch/datemath:d0d0ce5a6ec424acc78e929f54b8338859ccc8fd\n@osd/babel-preset:8623e7c3e891de6e647c89a9058dec956a1added\n@osd/config-schema:c3552afa6fef5e3d5f2c306163047d81572c8724\n@osd/cross-platform:c3552afa6fef5e3d5f2c306163047d81572c8724\n@osd/dev-utils:f9e79a49ce006b377e84c0bbe85e80414b365bf7\n@osd/expect:d0d0ce5a6ec424acc78e929f54b8338859ccc8fd\n@osd/i18n:83ea577412f6431317c4f77c4c8df61e8a59fb8e\n@osd/monaco:6921bca63eb29ceff167a62c2b5ec5a9645eae60\n@osd/optimizer:8ecdcaec981efa10f636644eb1e279caa8ae7333\n@osd/std:44e86bef86ac118ac55d22839794f547b3359f7d\n@osd/ui-shared-deps:c8e5f90a42ee9546d7d652e527896dbe28623f62\n@osd/utility-types:a40fadaedd2e4e74637b7fe02a6f9973aecb9e93\n@osd/utils:6a78f33b6df4b96ff507a7dc77241e138fd56b11",
     "deletedPaths": [],
-    "modifiedTimes": {},
+    "modifiedTimes": {
+      "/home/openserach-123/Documents/wazuh-dashboard/packages/osd-optimizer/target/.bootstrap-cache": 1774852466514.5183
+    },
     "workerConfig": {
       "dist": false,
-      "repoRoot": "/home/openserach-123/Documents/OpenSearch-Dashboards",
+      "repoRoot": "/home/openserach-123/Documents/wazuh-dashboard",
       "optimizerCacheKey": "♻",
       "themeTags": [
         "v7dark",
@@ -26,32 +28,32 @@
         "public",
         "common/data_sources"
       ],
-      "contextDir": "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/data_source",
-      "sourceRoot": "/home/openserach-123/Documents/OpenSearch-Dashboards",
-      "outputDir": "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/data_source/target/public",
-      "manifestPath": "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/data_source/opensearch_dashboards.json"
+      "contextDir": "/home/openserach-123/Documents/wazuh-dashboard/src/plugins/data_source",
+      "sourceRoot": "/home/openserach-123/Documents/wazuh-dashboard",
+      "outputDir": "/home/openserach-123/Documents/wazuh-dashboard/src/plugins/data_source/target/public",
+      "manifestPath": "/home/openserach-123/Documents/wazuh-dashboard/src/plugins/data_source/opensearch_dashboards.json"
     },
     "mtimes": {
-      "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-optimizer/target/worker/entry_point_creator.js": 1774434899380.701,
-      "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-ui-shared-deps/public_path_module_creator.js": 1774425060868.265,
-      "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/data_source/common/data_sources/index.ts": 1774424937988.1194,
-      "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/data_source/common/data_sources/types.ts": 1774425061070.2456,
-      "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/data_source/opensearch_dashboards.json": 1774425061070.2456,
-      "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/data_source/public/index.ts": 1774424937988.2285,
-      "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/data_source/public/plugin.ts": 1774424937988.5774,
-      "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/data_source/public/types.ts": 1774424937988.5774
+      "/home/openserach-123/Documents/wazuh-dashboard/packages/osd-optimizer/target/worker/entry_point_creator.js": 1774852466298.5337,
+      "/home/openserach-123/Documents/wazuh-dashboard/packages/osd-ui-shared-deps/public_path_module_creator.js": 1774425060868.265,
+      "/home/openserach-123/Documents/wazuh-dashboard/src/plugins/data_source/common/data_sources/index.ts": 1774424937988.1194,
+      "/home/openserach-123/Documents/wazuh-dashboard/src/plugins/data_source/common/data_sources/types.ts": 1774425061070.2456,
+      "/home/openserach-123/Documents/wazuh-dashboard/src/plugins/data_source/opensearch_dashboards.json": 1774425061070.2456,
+      "/home/openserach-123/Documents/wazuh-dashboard/src/plugins/data_source/public/index.ts": 1774424937988.2285,
+      "/home/openserach-123/Documents/wazuh-dashboard/src/plugins/data_source/public/plugin.ts": 1774424937988.5774,
+      "/home/openserach-123/Documents/wazuh-dashboard/src/plugins/data_source/public/types.ts": 1774424937988.5774
     }
   },
   "moduleCount": 7,
   "workUnits": 8,
   "files": [
-    "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-optimizer/target/worker/entry_point_creator.js",
-    "/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-ui-shared-deps/public_path_module_creator.js",
-    "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/data_source/common/data_sources/index.ts",
-    "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/data_source/common/data_sources/types.ts",
-    "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/data_source/opensearch_dashboards.json",
-    "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/data_source/public/index.ts",
-    "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/data_source/public/plugin.ts",
-    "/home/openserach-123/Documents/OpenSearch-Dashboards/src/plugins/data_source/public/types.ts"
+    "/home/openserach-123/Documents/wazuh-dashboard/packages/osd-optimizer/target/worker/entry_point_creator.js",
+    "/home/openserach-123/Documents/wazuh-dashboard/packages/osd-ui-shared-deps/public_path_module_creator.js",
+    "/home/openserach-123/Documents/wazuh-dashboard/src/plugins/data_source/common/data_sources/index.ts",
+    "/home/openserach-123/Documents/wazuh-dashboard/src/plugins/data_source/common/data_sources/types.ts",
+    "/home/openserach-123/Documents/wazuh-dashboard/src/plugins/data_source/opensearch_dashboards.json",
+    "/home/openserach-123/Documents/wazuh-dashboard/src/plugins/data_source/public/index.ts",
+    "/home/openserach-123/Documents/wazuh-dashboard/src/plugins/data_source/public/plugin.ts",
+    "/home/openserach-123/Documents/wazuh-dashboard/src/plugins/data_source/public/types.ts"
   ]
 }

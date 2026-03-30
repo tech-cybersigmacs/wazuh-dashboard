@@ -1,9 +1,9 @@
 (window["managementOverview_bundle_jsonpfunction"] = window["managementOverview_bundle_jsonpfunction"] || []).push([[0],{
 
 /***/ "../../../node_modules/react-use/lib/useIsomorphicLayoutEffect.js":
-/*!********************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useIsomorphicLayoutEffect.js ***!
-  \********************************************************************************************************************/
+/*!**************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useIsomorphicLayoutEffect.js ***!
+  \**************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -18,9 +18,9 @@ exports.default = useIsomorphicLayoutEffect;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useObservable.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useObservable.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useObservable.js ***!
+  \**************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -81,14 +81,12 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 function ManagementOverviewWrapper(props) {
-  const {
-    application,
-    overviewApps
-  } = props;
-  const applications = react_use_lib_useObservable__WEBPACK_IMPORTED_MODULE_4___default()(application.applications$);
-  const availableApps = Object(react__WEBPACK_IMPORTED_MODULE_2__["useMemo"])(() => {
-    return overviewApps === null || overviewApps === void 0 ? void 0 : overviewApps.filter(overviewApp => {
-      const app = applications === null || applications === void 0 ? void 0 : applications.get(overviewApp.id);
+  var application = props.application,
+    overviewApps = props.overviewApps;
+  var applications = react_use_lib_useObservable__WEBPACK_IMPORTED_MODULE_4___default()(application.applications$);
+  var availableApps = Object(react__WEBPACK_IMPORTED_MODULE_2__["useMemo"])(function () {
+    return overviewApps === null || overviewApps === void 0 ? void 0 : overviewApps.filter(function (overviewApp) {
+      var app = applications === null || applications === void 0 ? void 0 : applications.get(overviewApp.id);
       return app && app.navLinkStatus !== _core_public__WEBPACK_IMPORTED_MODULE_5__["AppNavLinkStatus"].hidden;
     });
   }, [applications, overviewApps]);
@@ -103,23 +101,24 @@ function ManagementOverviewWrapper(props) {
     defaultMessage: "Overview"
   }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiSpacer"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexGrid"], {
     columns: 3
-  }, availableApps === null || availableApps === void 0 ? void 0 : availableApps.map(app => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
-    key: app.id
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_components_overview_card__WEBPACK_IMPORTED_MODULE_6__["OverviewCard"], _extends({}, app, {
-    onClick: () => {
-      application.navigateToApp(app.id);
-    }
-  })))))));
+  }, availableApps === null || availableApps === void 0 ? void 0 : availableApps.map(function (app) {
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
+      key: app.id
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_components_overview_card__WEBPACK_IMPORTED_MODULE_6__["OverviewCard"], _extends({}, app, {
+      onClick: function onClick() {
+        application.navigateToApp(app.id);
+      }
+    })));
+  }))));
 }
-function renderApp({
-  application,
-  chrome
-}, overviewApps, element) {
+function renderApp(_ref, overviewApps, element) {
+  var application = _ref.application,
+    chrome = _ref.chrome;
   react_dom__WEBPACK_IMPORTED_MODULE_0___default.a.render( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["I18nProvider"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(ManagementOverviewWrapper, {
     application: application,
     overviewApps: overviewApps
   })), element);
-  return () => {
+  return function () {
     chrome.docTitle.reset();
     react_dom__WEBPACK_IMPORTED_MODULE_0___default.a.unmountComponentAtNode(element);
   };
@@ -172,19 +171,17 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function OverviewCard(props) {
-  const {
-    id,
-    title,
-    description,
-    onClick
-  } = props;
+  var id = props.id,
+    title = props.title,
+    description = props.description,
+    onClick = props.onClick;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_0__["EuiCard"], {
     layout: "horizontal",
     titleSize: "xs",
     title: title,
     description: description,
     onClick: onClick,
-    "data-test-subj": `link-${id.toLowerCase()}`,
+    "data-test-subj": "link-".concat(id.toLowerCase()),
     titleElement: "h3"
   });
 }

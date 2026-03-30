@@ -1,9 +1,9 @@
 (window["data_bundle_jsonpfunction"] = window["data_bundle_jsonpfunction"] || []).push([[10],{
 
 /***/ "../../../node_modules/classnames/index.js":
-/*!*********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/classnames/index.js ***!
-  \*********************************************************************************************/
+/*!***************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/classnames/index.js ***!
+  \***************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 

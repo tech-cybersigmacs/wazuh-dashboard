@@ -202,9 +202,9 @@
 /******/ ({
 
 /***/ "../../../node_modules/@elastic/datemath/target/index.js":
-/*!***********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/@elastic/datemath/target/index.js ***!
-  \***********************************************************************************************************/
+/*!*****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/@elastic/datemath/target/index.js ***!
+  \*****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -429,9 +429,9 @@ module.exports = exports.default;
 /***/ }),
 
 /***/ "../../../node_modules/@xobotyi/scrollbar-width/dist/index.js":
-/*!****************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/@xobotyi/scrollbar-width/dist/index.js ***!
-  \****************************************************************************************************************/
+/*!**********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/@xobotyi/scrollbar-width/dist/index.js ***!
+  \**********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -442,9 +442,9 @@ Object.defineProperty(exports,"__esModule",{value:!0});var e=function(t){if("und
 /***/ }),
 
 /***/ "../../../node_modules/brace/mode/json.js":
-/*!********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/brace/mode/json.js ***!
-  \********************************************************************************************/
+/*!**************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/brace/mode/json.js ***!
+  \**************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -772,9 +772,9 @@ exports.Mode = Mode;
 /***/ }),
 
 /***/ "../../../node_modules/brace/theme/github.js":
-/*!***********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/brace/theme/github.js ***!
-  \***********************************************************************************************/
+/*!*****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/brace/theme/github.js ***!
+  \*****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -886,9 +886,9 @@ background: url(\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAACCAYAAACZ
 /***/ }),
 
 /***/ "../../../node_modules/brace/worker/json.js":
-/*!**********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/brace/worker/json.js ***!
-  \**********************************************************************************************/
+/*!****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/brace/worker/json.js ***!
+  \****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -898,9 +898,9 @@ module.exports.src = "\"no use strict\";!function(window){function resolveModule
 /***/ }),
 
 /***/ "../../../node_modules/copy-to-clipboard/index.js":
-/*!****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/copy-to-clipboard/index.js ***!
-  \****************************************************************************************************/
+/*!**********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/copy-to-clipboard/index.js ***!
+  \**********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1023,9 +1023,9 @@ module.exports = copy;
 /***/ }),
 
 /***/ "../../../node_modules/fast-deep-equal/react.js":
-/*!**************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/fast-deep-equal/react.js ***!
-  \**************************************************************************************************/
+/*!********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/fast-deep-equal/react.js ***!
+  \********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1088,9 +1088,9 @@ module.exports = function equal(a, b) {
 /***/ }),
 
 /***/ "../../../node_modules/fast-shallow-equal/index.js":
-/*!*****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/fast-shallow-equal/index.js ***!
-  \*****************************************************************************************************/
+/*!***********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/fast-shallow-equal/index.js ***!
+  \***********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -1116,9 +1116,9 @@ exports.equal = function equal (a, b) {
 /***/ }),
 
 /***/ "../../../node_modules/js-cookie/src/js.cookie.js":
-/*!****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/js-cookie/src/js.cookie.js ***!
-  \****************************************************************************************************/
+/*!**********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/js-cookie/src/js.cookie.js ***!
+  \**********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1294,9 +1294,9 @@ var __WEBPACK_AMD_DEFINE_FACTORY__, __WEBPACK_AMD_DEFINE_RESULT__;/*!
 /***/ }),
 
 /***/ "../../../node_modules/nano-css/addon/__dev__/warnOnMissingDependencies.js":
-/*!*****************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/nano-css/addon/__dev__/warnOnMissingDependencies.js ***!
-  \*****************************************************************************************************************************/
+/*!***********************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/nano-css/addon/__dev__/warnOnMissingDependencies.js ***!
+  \***********************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1331,9 +1331,9 @@ module.exports = function warnOnMissingDependencies (addon, renderer, deps) {
 /***/ }),
 
 /***/ "../../../node_modules/nano-css/addon/cssom.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/nano-css/addon/cssom.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/nano-css/addon/cssom.js ***!
+  \*******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1379,9 +1379,9 @@ exports.addon = function (renderer) {
 /***/ }),
 
 /***/ "../../../node_modules/nano-css/addon/vcssom.js":
-/*!**************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/nano-css/addon/vcssom.js ***!
-  \**************************************************************************************************/
+/*!********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/nano-css/addon/vcssom.js ***!
+  \********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1488,9 +1488,9 @@ exports.addon = function (renderer) {
 /***/ }),
 
 /***/ "../../../node_modules/nano-css/addon/vcssom/cssToTree.js":
-/*!************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/nano-css/addon/vcssom/cssToTree.js ***!
-  \************************************************************************************************************/
+/*!******************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/nano-css/addon/vcssom/cssToTree.js ***!
+  \******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -1541,9 +1541,9 @@ exports.cssToTree = cssToTree;
 /***/ }),
 
 /***/ "../../../node_modules/nano-css/addon/vcssom/removeRule.js":
-/*!*************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/nano-css/addon/vcssom/removeRule.js ***!
-  \*************************************************************************************************************/
+/*!*******************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/nano-css/addon/vcssom/removeRule.js ***!
+  \*******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -1567,9 +1567,9 @@ exports.removeRule = removeRule;
 /***/ }),
 
 /***/ "../../../node_modules/nano-css/index.js":
-/*!*******************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/nano-css/index.js ***!
-  \*******************************************************************************************/
+/*!*************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/nano-css/index.js ***!
+  \*************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1709,9 +1709,9 @@ exports.create = function (config) {
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/createBreakpoint.js":
-/*!***********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/createBreakpoint.js ***!
-  \***********************************************************************************************************/
+/*!*****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/createBreakpoint.js ***!
+  \*****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1755,9 +1755,9 @@ exports.default = createBreakpoint;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/createGlobalState.js":
-/*!************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/createGlobalState.js ***!
-  \************************************************************************************************************/
+/*!******************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/createGlobalState.js ***!
+  \******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1797,9 +1797,9 @@ exports.default = createGlobalState;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/createMemo.js":
-/*!*****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/createMemo.js ***!
-  \*****************************************************************************************************/
+/*!***********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/createMemo.js ***!
+  \***********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1821,9 +1821,9 @@ exports.default = createMemo;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/createReducer.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/createReducer.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/createReducer.js ***!
+  \**************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1886,9 +1886,9 @@ exports.default = createReducer;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/createReducerContext.js":
-/*!***************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/createReducerContext.js ***!
-  \***************************************************************************************************************/
+/*!*********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/createReducerContext.js ***!
+  \*********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1919,9 +1919,9 @@ exports.default = createReducerContext;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/createStateContext.js":
-/*!*************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/createStateContext.js ***!
-  \*************************************************************************************************************/
+/*!*******************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/createStateContext.js ***!
+  \*******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1952,9 +1952,9 @@ exports.default = createStateContext;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/index.js":
-/*!************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/index.js ***!
-  \************************************************************************************************/
+/*!******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/index.js ***!
+  \******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2187,9 +2187,9 @@ exports.createGlobalState = createGlobalState_1.createGlobalState;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useAsync.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useAsync.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useAsync.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2215,9 +2215,9 @@ exports.default = useAsync;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useAsyncFn.js":
-/*!*****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useAsyncFn.js ***!
-  \*****************************************************************************************************/
+/*!***********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useAsyncFn.js ***!
+  \***********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2257,9 +2257,9 @@ exports.default = useAsyncFn;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useAsyncRetry.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useAsyncRetry.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useAsyncRetry.js ***!
+  \**************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2292,9 +2292,9 @@ exports.default = useAsyncRetry;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useAudio.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useAudio.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useAudio.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2310,9 +2310,9 @@ exports.default = useAudio;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useBattery.js":
-/*!*****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useBattery.js ***!
-  \*****************************************************************************************************/
+/*!***********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useBattery.js ***!
+  \***********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2377,9 +2377,9 @@ exports.default = isBatteryApiSupported ? useBattery : useBatteryMock;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useBeforeUnload.js":
-/*!**********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useBeforeUnload.js ***!
-  \**********************************************************************************************************/
+/*!****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useBeforeUnload.js ***!
+  \****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2414,9 +2414,9 @@ exports.default = useBeforeUnload;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useBoolean.js":
-/*!*****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useBoolean.js ***!
-  \*****************************************************************************************************/
+/*!***********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useBoolean.js ***!
+  \***********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2431,9 +2431,9 @@ exports.default = useToggle_1.default;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useClickAway.js":
-/*!*******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useClickAway.js ***!
-  \*******************************************************************************************************/
+/*!*************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useClickAway.js ***!
+  \*************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2472,9 +2472,9 @@ exports.default = useClickAway;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useCookie.js":
-/*!****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useCookie.js ***!
-  \****************************************************************************************************/
+/*!**********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useCookie.js ***!
+  \**********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2502,9 +2502,9 @@ exports.default = useCookie;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useCopyToClipboard.js":
-/*!*************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useCopyToClipboard.js ***!
-  \*************************************************************************************************************/
+/*!*******************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useCopyToClipboard.js ***!
+  \*******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2560,9 +2560,9 @@ exports.default = useCopyToClipboard;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useCounter.js":
-/*!*****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useCounter.js ***!
-  \*****************************************************************************************************/
+/*!***********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useCounter.js ***!
+  \***********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2647,9 +2647,9 @@ exports.default = useCounter;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useCss.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useCss.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useCss.js ***!
+  \*******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2684,9 +2684,9 @@ exports.default = useCss;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useCustomCompareEffect.js":
-/*!*****************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useCustomCompareEffect.js ***!
-  \*****************************************************************************************************************/
+/*!***********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useCustomCompareEffect.js ***!
+  \***********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2719,9 +2719,9 @@ exports.default = useCustomCompareEffect;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useDebounce.js":
-/*!******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useDebounce.js ***!
-  \******************************************************************************************************/
+/*!************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useDebounce.js ***!
+  \************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2744,9 +2744,9 @@ exports.default = useDebounce;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useDeepCompareEffect.js":
-/*!***************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useDeepCompareEffect.js ***!
-  \***************************************************************************************************************/
+/*!*********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useDeepCompareEffect.js ***!
+  \*********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2774,9 +2774,9 @@ exports.default = useDeepCompareEffect;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useDefault.js":
-/*!*****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useDefault.js ***!
-  \*****************************************************************************************************/
+/*!***********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useDefault.js ***!
+  \***********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2797,9 +2797,9 @@ exports.default = useDefault;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useDrop.js":
-/*!**************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useDrop.js ***!
-  \**************************************************************************************************/
+/*!********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useDrop.js ***!
+  \********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2891,9 +2891,9 @@ exports.default = useDrop;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useDropArea.js":
-/*!******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useDropArea.js ***!
-  \******************************************************************************************************/
+/*!************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useDropArea.js ***!
+  \************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2965,9 +2965,9 @@ exports.default = useDropArea;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useEffectOnce.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useEffectOnce.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useEffectOnce.js ***!
+  \**************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2984,9 +2984,9 @@ exports.default = useEffectOnce;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useEnsuredForwardedRef.js":
-/*!*****************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useEnsuredForwardedRef.js ***!
-  \*****************************************************************************************************************/
+/*!***********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useEnsuredForwardedRef.js ***!
+  \***********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3017,9 +3017,9 @@ exports.ensuredForwardRef = ensuredForwardRef;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useError.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useError.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useError.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3045,9 +3045,9 @@ exports.default = useError;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useEvent.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useEvent.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useEvent.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3095,9 +3095,9 @@ exports.default = useEvent;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useFavicon.js":
-/*!*****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useFavicon.js ***!
-  \*****************************************************************************************************/
+/*!***********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useFavicon.js ***!
+  \***********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3120,9 +3120,9 @@ exports.default = useFavicon;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useFirstMountState.js":
-/*!*************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useFirstMountState.js ***!
-  \*************************************************************************************************************/
+/*!*******************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useFirstMountState.js ***!
+  \*******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3144,9 +3144,9 @@ exports.useFirstMountState = useFirstMountState;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useFullscreen.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useFullscreen.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useFullscreen.js ***!
+  \**************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3225,9 +3225,9 @@ exports.default = useFullscreen;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useGeolocation.js":
-/*!*********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useGeolocation.js ***!
-  \*********************************************************************************************************/
+/*!***************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useGeolocation.js ***!
+  \***************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3285,9 +3285,9 @@ exports.default = useGeolocation;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useGetSet.js":
-/*!****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useGetSet.js ***!
-  \****************************************************************************************************/
+/*!**********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useGetSet.js ***!
+  \**********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3318,9 +3318,9 @@ exports.default = useGetSet;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useGetSetState.js":
-/*!*********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useGetSetState.js ***!
-  \*********************************************************************************************************/
+/*!***************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useGetSetState.js ***!
+  \***************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3361,9 +3361,9 @@ exports.default = useGetSetState;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useHarmonicIntervalFn.js":
-/*!****************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useHarmonicIntervalFn.js ***!
-  \****************************************************************************************************************/
+/*!**********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useHarmonicIntervalFn.js ***!
+  \**********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3392,9 +3392,9 @@ exports.default = useHarmonicIntervalFn;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useHover.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useHover.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useHover.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3430,9 +3430,9 @@ exports.default = useHover;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useHoverDirty.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useHoverDirty.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useHoverDirty.js ***!
+  \**************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3473,9 +3473,9 @@ exports.default = useHoverDirty;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useIdle.js":
-/*!**************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useIdle.js ***!
-  \**************************************************************************************************/
+/*!********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useIdle.js ***!
+  \********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3536,9 +3536,9 @@ exports.default = useIdle;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useIntersection.js":
-/*!**********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useIntersection.js ***!
-  \**********************************************************************************************************/
+/*!****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useIntersection.js ***!
+  \****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3571,9 +3571,9 @@ exports.default = useIntersection;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useInterval.js":
-/*!******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useInterval.js ***!
-  \******************************************************************************************************/
+/*!************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useInterval.js ***!
+  \************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3600,9 +3600,9 @@ exports.default = useInterval;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useIsomorphicLayoutEffect.js":
-/*!********************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useIsomorphicLayoutEffect.js ***!
-  \********************************************************************************************************************/
+/*!**************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useIsomorphicLayoutEffect.js ***!
+  \**************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3617,9 +3617,9 @@ exports.default = useIsomorphicLayoutEffect;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useKey.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useKey.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useKey.js ***!
+  \*******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3662,9 +3662,9 @@ exports.default = useKey;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useKeyPress.js":
-/*!******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useKeyPress.js ***!
-  \******************************************************************************************************/
+/*!************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useKeyPress.js ***!
+  \************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3686,9 +3686,9 @@ exports.default = useKeyPress;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useKeyPressEvent.js":
-/*!***********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useKeyPressEvent.js ***!
-  \***********************************************************************************************************/
+/*!*****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useKeyPressEvent.js ***!
+  \*****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3716,9 +3716,9 @@ exports.default = useKeyPressEvent;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useLifecycles.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useLifecycles.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useLifecycles.js ***!
+  \**************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3745,9 +3745,9 @@ exports.default = useLifecycles;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useList.js":
-/*!**************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useList.js ***!
-  \**************************************************************************************************/
+/*!********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useList.js ***!
+  \********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3835,9 +3835,9 @@ exports.default = useList;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useLocalStorage.js":
-/*!**********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useLocalStorage.js ***!
-  \**********************************************************************************************************/
+/*!****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useLocalStorage.js ***!
+  \****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3889,9 +3889,9 @@ exports.default = useLocalStorage;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useLocation.js":
-/*!******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useLocation.js ***!
-  \******************************************************************************************************/
+/*!************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useLocation.js ***!
+  \************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3961,9 +3961,9 @@ exports.default = util_1.isClient && hasEventConstructor ? useLocationBrowser : 
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useLockBodyScroll.js":
-/*!************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useLockBodyScroll.js ***!
-  \************************************************************************************************************/
+/*!******************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useLockBodyScroll.js ***!
+  \******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4062,9 +4062,9 @@ exports.default = !doc
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useLogger.js":
-/*!****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useLogger.js ***!
-  \****************************************************************************************************/
+/*!**********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useLogger.js ***!
+  \**********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4093,9 +4093,9 @@ exports.default = useLogger;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useLongPress.js":
-/*!*******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useLongPress.js ***!
-  \*******************************************************************************************************/
+/*!*************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useLongPress.js ***!
+  \*************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4147,9 +4147,9 @@ exports.default = useLongPress;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useMap.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useMap.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useMap.js ***!
+  \*******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4189,9 +4189,9 @@ exports.default = useMap;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useMeasure.js":
-/*!*****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useMeasure.js ***!
-  \*****************************************************************************************************/
+/*!***********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useMeasure.js ***!
+  \***********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4234,9 +4234,9 @@ exports.default = useMeasure;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useMedia.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useMedia.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useMedia.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4272,9 +4272,9 @@ exports.default = useMedia;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useMediaDevices.js":
-/*!**********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useMediaDevices.js ***!
-  \**********************************************************************************************************/
+/*!****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useMediaDevices.js ***!
+  \****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4319,9 +4319,9 @@ exports.default = typeof navigator === 'object' && !!navigator.mediaDevices ? us
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useMediatedState.js":
-/*!***********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useMediatedState.js ***!
-  \***********************************************************************************************************/
+/*!*****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useMediatedState.js ***!
+  \*****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4349,9 +4349,9 @@ exports.useMediatedState = useMediatedState;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useMethods.js":
-/*!*****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useMethods.js ***!
-  \*****************************************************************************************************/
+/*!***********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useMethods.js ***!
+  \***********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4386,9 +4386,9 @@ exports.default = useMethods;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useMotion.js":
-/*!****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useMotion.js ***!
-  \****************************************************************************************************/
+/*!**********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useMotion.js ***!
+  \**********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4453,9 +4453,9 @@ exports.default = useMotion;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useMount.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useMount.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useMount.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4475,9 +4475,9 @@ exports.default = useMount;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useMountedState.js":
-/*!**********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useMountedState.js ***!
-  \**********************************************************************************************************/
+/*!****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useMountedState.js ***!
+  \****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4502,9 +4502,9 @@ exports.default = useMountedState;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useMouse.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useMouse.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useMouse.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4564,9 +4564,9 @@ exports.default = useMouse;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useMouseHovered.js":
-/*!**********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useMouseHovered.js ***!
-  \**********************************************************************************************************/
+/*!****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useMouseHovered.js ***!
+  \****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4595,9 +4595,9 @@ exports.default = useMouseHovered;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useMultiStateValidator.js":
-/*!*****************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useMultiStateValidator.js ***!
-  \*****************************************************************************************************************/
+/*!***********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useMultiStateValidator.js ***!
+  \***********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4635,9 +4635,9 @@ exports.useMultiStateValidator = useMultiStateValidator;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useNetwork.js":
-/*!*****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useNetwork.js ***!
-  \*****************************************************************************************************/
+/*!***********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useNetwork.js ***!
+  \***********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4716,9 +4716,9 @@ exports.default = useNetwork;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useNumber.js":
-/*!****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useNumber.js ***!
-  \****************************************************************************************************/
+/*!**********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useNumber.js ***!
+  \**********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4733,9 +4733,9 @@ exports.default = useCounter_1.default;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useObservable.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useObservable.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useObservable.js ***!
+  \**************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4759,9 +4759,9 @@ exports.default = useObservable;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useOrientation.js":
-/*!*********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useOrientation.js ***!
-  \*********************************************************************************************************/
+/*!***************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useOrientation.js ***!
+  \***************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4813,9 +4813,9 @@ exports.default = useOrientation;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/usePageLeave.js":
-/*!*******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/usePageLeave.js ***!
-  \*******************************************************************************************************/
+/*!*************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/usePageLeave.js ***!
+  \*************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4849,9 +4849,9 @@ exports.default = usePageLeave;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/usePermission.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/usePermission.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/usePermission.js ***!
+  \**************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4896,9 +4896,9 @@ exports.default = usePermission;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/usePrevious.js":
-/*!******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/usePrevious.js ***!
-  \******************************************************************************************************/
+/*!************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/usePrevious.js ***!
+  \************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4919,9 +4919,9 @@ exports.default = usePrevious;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/usePreviousDistinct.js":
-/*!**************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/usePreviousDistinct.js ***!
-  \**************************************************************************************************************/
+/*!********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/usePreviousDistinct.js ***!
+  \********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4948,9 +4948,9 @@ exports.default = usePreviousDistinct;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/usePromise.js":
-/*!*****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/usePromise.js ***!
-  \*****************************************************************************************************/
+/*!***********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/usePromise.js ***!
+  \***********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4981,9 +4981,9 @@ exports.default = usePromise;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useQueue.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useQueue.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useQueue.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5025,9 +5025,9 @@ exports.default = useQueue;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useRaf.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useRaf.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useRaf.js ***!
+  \*******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5074,9 +5074,9 @@ exports.default = useRaf;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useRafLoop.js":
-/*!*****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useRafLoop.js ***!
-  \*****************************************************************************************************/
+/*!***********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useRafLoop.js ***!
+  \***********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5115,9 +5115,9 @@ exports.default = useRafLoop;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useRafState.js":
-/*!******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useRafState.js ***!
-  \******************************************************************************************************/
+/*!************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useRafState.js ***!
+  \************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5147,9 +5147,9 @@ exports.default = useRafState;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useRendersCount.js":
-/*!**********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useRendersCount.js ***!
-  \**********************************************************************************************************/
+/*!****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useRendersCount.js ***!
+  \****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5166,9 +5166,9 @@ exports.useRendersCount = useRendersCount;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useScroll.js":
-/*!****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useScroll.js ***!
-  \****************************************************************************************************/
+/*!**********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useScroll.js ***!
+  \**********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5218,9 +5218,9 @@ exports.default = useScroll;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useScrollbarWidth.js":
-/*!************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useScrollbarWidth.js ***!
-  \************************************************************************************************************/
+/*!******************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useScrollbarWidth.js ***!
+  \******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5250,9 +5250,9 @@ exports.useScrollbarWidth = useScrollbarWidth;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useScrolling.js":
-/*!*******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useScrolling.js ***!
-  \*******************************************************************************************************/
+/*!*************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useScrolling.js ***!
+  \*************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5291,9 +5291,9 @@ exports.default = useScrolling;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useSearchParam.js":
-/*!*********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useSearchParam.js ***!
-  \*********************************************************************************************************/
+/*!***************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useSearchParam.js ***!
+  \***************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5327,9 +5327,9 @@ exports.default = typeof window === 'object' ? useSearchParam : useSearchParamSe
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useSessionStorage.js":
-/*!************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useSessionStorage.js ***!
-  \************************************************************************************************************/
+/*!******************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useSessionStorage.js ***!
+  \******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5379,9 +5379,9 @@ exports.default = useSessionStorage;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useSet.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useSet.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useSet.js ***!
+  \*******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5415,9 +5415,9 @@ exports.default = useSet;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useSetState.js":
-/*!******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useSetState.js ***!
-  \******************************************************************************************************/
+/*!************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useSetState.js ***!
+  \************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5439,9 +5439,9 @@ exports.default = useSetState;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useShallowCompareEffect.js":
-/*!******************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useShallowCompareEffect.js ***!
-  \******************************************************************************************************************/
+/*!************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useShallowCompareEffect.js ***!
+  \************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5472,9 +5472,9 @@ exports.default = useShallowCompareEffect;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useSize.js":
-/*!**************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useSize.js ***!
-  \**************************************************************************************************/
+/*!********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useSize.js ***!
+  \********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5562,9 +5562,9 @@ exports.default = useSize;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useSlider.js":
-/*!****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useSlider.js ***!
-  \****************************************************************************************************/
+/*!**********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useSlider.js ***!
+  \**********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5683,9 +5683,9 @@ exports.default = useSlider;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useSpeech.js":
-/*!****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useSpeech.js ***!
-  \****************************************************************************************************/
+/*!**********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useSpeech.js ***!
+  \**********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5730,9 +5730,9 @@ exports.default = useSpeech;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useStartTyping.js":
-/*!*********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useStartTyping.js ***!
-  \*********************************************************************************************************/
+/*!***************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useStartTyping.js ***!
+  \***************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5792,9 +5792,9 @@ exports.default = useStartTyping;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useStateList.js":
-/*!*******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useStateList.js ***!
-  \*******************************************************************************************************/
+/*!*************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useStateList.js ***!
+  \*************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5858,9 +5858,9 @@ exports.default = useStateList;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useStateValidator.js":
-/*!************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useStateValidator.js ***!
-  \************************************************************************************************************/
+/*!******************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useStateValidator.js ***!
+  \******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5895,9 +5895,9 @@ exports.default = useStateValidator;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useStateWithHistory.js":
-/*!**************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useStateWithHistory.js ***!
-  \**************************************************************************************************************/
+/*!********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useStateWithHistory.js ***!
+  \********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6000,9 +6000,9 @@ exports.useStateWithHistory = useStateWithHistory;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useThrottle.js":
-/*!******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useThrottle.js ***!
-  \******************************************************************************************************/
+/*!************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useThrottle.js ***!
+  \************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6050,9 +6050,9 @@ exports.default = useThrottle;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useThrottleFn.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useThrottleFn.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useThrottleFn.js ***!
+  \**************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6098,9 +6098,9 @@ exports.default = useThrottleFn;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useTimeout.js":
-/*!*****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useTimeout.js ***!
-  \*****************************************************************************************************/
+/*!***********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useTimeout.js ***!
+  \***********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6121,9 +6121,9 @@ exports.default = useTimeout;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useTimeoutFn.js":
-/*!*******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useTimeoutFn.js ***!
-  \*******************************************************************************************************/
+/*!*************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useTimeoutFn.js ***!
+  \*************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6167,9 +6167,9 @@ exports.default = useTimeoutFn;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useTitle.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useTitle.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useTitle.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6202,9 +6202,9 @@ exports.default = typeof document !== 'undefined' ? useTitle : function (_title)
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useToggle.js":
-/*!****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useToggle.js ***!
-  \****************************************************************************************************/
+/*!**********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useToggle.js ***!
+  \**********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6230,9 +6230,9 @@ exports.default = useToggle;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useTween.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useTween.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useTween.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6266,9 +6266,9 @@ exports.default = useTween;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useUnmount.js":
-/*!*****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useUnmount.js ***!
-  \*****************************************************************************************************/
+/*!***********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useUnmount.js ***!
+  \***********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6290,9 +6290,9 @@ exports.default = useUnmount;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useUnmountPromise.js":
-/*!************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useUnmountPromise.js ***!
-  \************************************************************************************************************/
+/*!******************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useUnmountPromise.js ***!
+  \******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6332,9 +6332,9 @@ exports.default = useUnmountPromise;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useUpdate.js":
-/*!****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useUpdate.js ***!
-  \****************************************************************************************************/
+/*!**********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useUpdate.js ***!
+  \**********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6354,9 +6354,9 @@ exports.default = useUpdate;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useUpdateEffect.js":
-/*!**********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useUpdateEffect.js ***!
-  \**********************************************************************************************************/
+/*!****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useUpdateEffect.js ***!
+  \****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6380,9 +6380,9 @@ exports.default = useUpdateEffect;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useUpsert.js":
-/*!****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useUpsert.js ***!
-  \****************************************************************************************************/
+/*!**********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useUpsert.js ***!
+  \**********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6410,9 +6410,9 @@ exports.default = useUpsert;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useVibrate.js":
-/*!*****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useVibrate.js ***!
-  \*****************************************************************************************************/
+/*!***********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useVibrate.js ***!
+  \***********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6454,9 +6454,9 @@ exports.default = isVibrationApiSupported ? useVibrate : useVibrateMock;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useVideo.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useVideo.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useVideo.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6472,9 +6472,9 @@ exports.default = useVideo;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useWindowScroll.js":
-/*!**********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useWindowScroll.js ***!
-  \**********************************************************************************************************/
+/*!****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useWindowScroll.js ***!
+  \****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6514,9 +6514,9 @@ exports.default = useWindowScroll;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useWindowSize.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useWindowSize.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useWindowSize.js ***!
+  \**************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6557,9 +6557,9 @@ exports.default = useWindowSize;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/util.js":
-/*!***********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/util.js ***!
-  \***********************************************************************************************/
+/*!*****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/util.js ***!
+  \*****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6587,9 +6587,9 @@ exports.isDeepEqual = __webpack_require__(/*! fast-deep-equal/react */ "../../..
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/util/createHTMLMediaHook.js":
-/*!*******************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/util/createHTMLMediaHook.js ***!
-  \*******************************************************************************************************************/
+/*!*************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/util/createHTMLMediaHook.js ***!
+  \*************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6768,9 +6768,9 @@ exports.default = createHTMLMediaHook;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/util/parseTimeRanges.js":
-/*!***************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/util/parseTimeRanges.js ***!
-  \***************************************************************************************************************/
+/*!*********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/util/parseTimeRanges.js ***!
+  \*********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6793,9 +6793,9 @@ exports.default = parseTimeRanges;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/util/resolveHookState.js":
-/*!****************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/util/resolveHookState.js ***!
-  \****************************************************************************************************************/
+/*!**********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/util/resolveHookState.js ***!
+  \**********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6814,9 +6814,9 @@ exports.resolveHookState = resolveHookState;
 /***/ }),
 
 /***/ "../../../node_modules/resize-observer-polyfill/dist/ResizeObserver.js":
-/*!*************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/resize-observer-polyfill/dist/ResizeObserver.js ***!
-  \*************************************************************************************************************************/
+/*!*******************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/resize-observer-polyfill/dist/ResizeObserver.js ***!
+  \*******************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -7761,9 +7761,9 @@ exports.resolveHookState = resolveHookState;
 /***/ }),
 
 /***/ "../../../node_modules/screenfull/dist/screenfull.js":
-/*!*******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/screenfull/dist/screenfull.js ***!
-  \*******************************************************************************************************/
+/*!*************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/screenfull/dist/screenfull.js ***!
+  \*************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -7956,9 +7956,9 @@ exports.resolveHookState = resolveHookState;
 /***/ }),
 
 /***/ "../../../node_modules/set-harmonic-interval/lib/index.js":
-/*!************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/set-harmonic-interval/lib/index.js ***!
-  \************************************************************************************************************/
+/*!******************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/set-harmonic-interval/lib/index.js ***!
+  \******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -8027,9 +8027,9 @@ exports.setHarmonicInterval = setHarmonicInterval;
 /***/ }),
 
 /***/ "../../../node_modules/throttle-debounce/index.umd.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/throttle-debounce/index.umd.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/throttle-debounce/index.umd.js ***!
+  \**************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -8188,9 +8188,9 @@ exports.setHarmonicInterval = setHarmonicInterval;
 /***/ }),
 
 /***/ "../../../node_modules/toggle-selection/index.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/toggle-selection/index.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/toggle-selection/index.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -8238,9 +8238,9 @@ module.exports = function () {
 /***/ }),
 
 /***/ "../../../node_modules/ts-easing/lib/index.js":
-/*!************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/ts-easing/lib/index.js ***!
-  \************************************************************************************************/
+/*!******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/ts-easing/lib/index.js ***!
+  \******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -8319,9 +8319,9 @@ exports.easing = {
 /***/ }),
 
 /***/ "../../../node_modules/val-loader/dist/cjs.js?key=visDefaultEditor!../../../packages/osd-ui-shared-deps/public_path_module_creator.js":
-/*!************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/val-loader/dist/cjs.js?key=visDefaultEditor!/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
-  \************************************************************************************************************************************************************************************************************************************/
+/*!************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/val-loader/dist/cjs.js?key=visDefaultEditor!/home/openserach-123/Documents/wazuh-dashboard/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
+  \************************************************************************************************************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -8361,9 +8361,9 @@ module.exports = g;
 /***/ }),
 
 /***/ "../../../packages/osd-optimizer/target/worker/entry_point_creator.js":
-/*!************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
-  \************************************************************************************************************************/
+/*!******************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
+  \******************************************************************************************************************/
 /*! no exports provided */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -8415,24 +8415,26 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const filters = [
+var filters = [
 /**
  * Check index pattern aggregation restrictions
  * and limit available fields for a given aggType based on that.
  */
-(field, aggConfig) => {
-  const indexPattern = aggConfig.getIndexPattern();
-  const aggRestrictions = indexPattern.getAggregationRestrictions();
+function (field, aggConfig) {
+  var indexPattern = aggConfig.getIndexPattern();
+  var aggRestrictions = indexPattern.getAggregationRestrictions();
   if (!aggRestrictions) {
     return true;
   }
-  const aggName = aggConfig.type && aggConfig.type.name;
-  const aggFields = aggRestrictions[aggName];
+  var aggName = aggConfig.type && aggConfig.type.name;
+  var aggFields = aggRestrictions[aggName];
   return !!aggFields && !!aggFields[field.name];
 }];
 function filterAggTypeFields(fields, aggConfig) {
-  const allowedAggTypeFields = fields.filter(field => {
-    const isAggTypeFieldAllowed = filters.every(filter => filter(field, aggConfig));
+  var allowedAggTypeFields = fields.filter(function (field) {
+    var isAggTypeFieldAllowed = filters.every(function (filter) {
+      return filter(field, aggConfig);
+    });
     return isAggTypeFieldAllowed;
   });
   return allowedAggTypeFields;
@@ -8483,35 +8485,35 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const {
-  propFilter
-} = _data_public__WEBPACK_IMPORTED_MODULE_0__["search"].aggs;
-const filterByName = propFilter('name');
-const filters = [
+var propFilter = _data_public__WEBPACK_IMPORTED_MODULE_0__["search"].aggs.propFilter;
+var filterByName = propFilter('name');
+var filters = [
 /**
  * This filter checks the defined aggFilter in the schemas of that visualization
  * and limits available aggregations based on that.
  */
-(aggType, indexPattern, aggConfig, aggFilter) => {
-  const doesSchemaAllowAggType = filterByName([aggType], aggFilter).length !== 0;
+function (aggType, indexPattern, aggConfig, aggFilter) {
+  var doesSchemaAllowAggType = filterByName([aggType], aggFilter).length !== 0;
   return doesSchemaAllowAggType;
 },
 /**
  * Check index pattern aggregation restrictions and limit available aggTypes.
  */
-(aggType, indexPattern, aggConfig, aggFilter) => {
-  const aggRestrictions = indexPattern.getAggregationRestrictions();
+function (aggType, indexPattern, aggConfig, aggFilter) {
+  var aggRestrictions = indexPattern.getAggregationRestrictions();
   if (!aggRestrictions) {
     return true;
   }
-  const aggName = aggType.name;
+  var aggName = aggType.name;
   // Only return agg types which are specified in the agg restrictions,
   // except for `count` which should always be returned.
   return aggName === 'count' || !!aggRestrictions && Object.keys(aggRestrictions).includes(aggName) || false;
 }];
 function filterAggTypes(aggTypes, indexPattern, aggConfig, aggFilter) {
-  const allowedAggTypes = aggTypes.filter(aggType => {
-    const isAggTypeAllowed = filters.every(filter => filter(aggType, indexPattern, aggConfig, aggFilter));
+  var allowedAggTypes = aggTypes.filter(function (aggType) {
+    var isAggTypeAllowed = filters.every(function (filter) {
+      return filter(aggType, indexPattern, aggConfig, aggFilter);
+    });
     return isAggTypeAllowed;
   });
   return allowedAggTypes;
@@ -8582,7 +8584,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "react");
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _agg_params_state__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./agg_params_state */ "./public/components/agg_params_state.ts");
+var _excluded = ["agg", "aggParam", "paramEditor", "setAggParamValue", "onChangeParamsState"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -8616,15 +8621,13 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 function DefaultEditorAggParam(props) {
-  const {
-    agg,
-    aggParam,
-    paramEditor: ParamEditor,
-    setAggParamValue,
-    onChangeParamsState,
-    ...rest
-  } = props;
-  const setValidity = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(valid => {
+  var agg = props.agg,
+    aggParam = props.aggParam,
+    ParamEditor = props.paramEditor,
+    setAggParamValue = props.setAggParamValue,
+    onChangeParamsState = props.onChangeParamsState,
+    rest = _objectWithoutProperties(props, _excluded);
+  var setValidity = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (valid) {
     onChangeParamsState({
       type: _agg_params_state__WEBPACK_IMPORTED_MODULE_1__["AGG_PARAMS_ACTION_KEYS"].VALID,
       paramName: aggParam.name,
@@ -8633,19 +8636,20 @@ function DefaultEditorAggParam(props) {
   }, [onChangeParamsState, aggParam.name]);
 
   // setTouched can be called from sub-agg which passes a parameter
-  const setTouched = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])((isTouched = true) => {
+  var setTouched = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    var isTouched = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : true;
     onChangeParamsState({
       type: _agg_params_state__WEBPACK_IMPORTED_MODULE_1__["AGG_PARAMS_ACTION_KEYS"].TOUCHED,
       paramName: aggParam.name,
       payload: isTouched
     });
   }, [onChangeParamsState, aggParam.name]);
-  const setValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(value => {
+  var setValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (value) {
     if (props.value !== value) {
       setAggParamValue(agg.id, aggParam.name, value);
     }
   }, [setAggParamValue, agg.id, aggParam.name, props.value]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     if (aggParam.shouldShow && !aggParam.shouldShow(agg)) {
       setValidity(true);
     }
@@ -8694,6 +8698,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ../../../opensearch_dashboards_react/public */ "plugin/opensearchDashboardsReact/public");
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_11___default = /*#__PURE__*/__webpack_require__.n(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_11__);
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -8736,62 +8750,86 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const FIXED_VALUE_PROP = 'fixedValue';
-const DEFAULT_PROP = 'default';
-function DefaultEditorAggParams({
-  agg,
-  aggError,
-  aggIndex = 0,
-  aggIsTooLow = false,
-  className,
-  disabledParams,
-  groupName,
-  formIsTouched,
-  indexPattern,
-  metricAggs,
-  state,
-  setAggParamValue,
-  onAggTypeChange,
-  setTouched,
-  setValidity,
-  schemas,
-  allowedAggs = [],
-  hideCustomLabel = false
-}) {
+var FIXED_VALUE_PROP = 'fixedValue';
+var DEFAULT_PROP = 'default';
+function DefaultEditorAggParams(_ref) {
   var _agg$type, _agg$params;
-  const schema = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => Object(_schemas__WEBPACK_IMPORTED_MODULE_10__["getSchemaByName"])(schemas, agg.schema), [agg.schema, schemas]);
-  const aggFilter = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => [...allowedAggs, ...(schema.aggFilter || [])], [allowedAggs, schema.aggFilter]);
-  const {
-    services
-  } = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_11__["useOpenSearchDashboards"])();
-  const aggTypes = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => services.data.search.aggs.types.getAll(), [services.data.search.aggs.types]);
-  const groupedAggTypeOptions = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => Object(_agg_params_helper__WEBPACK_IMPORTED_MODULE_7__["getAggTypeOptions"])(aggTypes, agg, indexPattern, groupName, aggFilter), [aggTypes, agg, indexPattern, groupName, aggFilter]);
-  const error = aggIsTooLow ? _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.aggParams.errors.aggWrongRunOrderErrorMessage', {
+  var agg = _ref.agg,
+    aggError = _ref.aggError,
+    _ref$aggIndex = _ref.aggIndex,
+    aggIndex = _ref$aggIndex === void 0 ? 0 : _ref$aggIndex,
+    _ref$aggIsTooLow = _ref.aggIsTooLow,
+    aggIsTooLow = _ref$aggIsTooLow === void 0 ? false : _ref$aggIsTooLow,
+    className = _ref.className,
+    disabledParams = _ref.disabledParams,
+    groupName = _ref.groupName,
+    formIsTouched = _ref.formIsTouched,
+    indexPattern = _ref.indexPattern,
+    metricAggs = _ref.metricAggs,
+    state = _ref.state,
+    setAggParamValue = _ref.setAggParamValue,
+    onAggTypeChange = _ref.onAggTypeChange,
+    setTouched = _ref.setTouched,
+    setValidity = _ref.setValidity,
+    schemas = _ref.schemas,
+    _ref$allowedAggs = _ref.allowedAggs,
+    allowedAggs = _ref$allowedAggs === void 0 ? [] : _ref$allowedAggs,
+    _ref$hideCustomLabel = _ref.hideCustomLabel,
+    hideCustomLabel = _ref$hideCustomLabel === void 0 ? false : _ref$hideCustomLabel;
+  var schema = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    return Object(_schemas__WEBPACK_IMPORTED_MODULE_10__["getSchemaByName"])(schemas, agg.schema);
+  }, [agg.schema, schemas]);
+  var aggFilter = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    return [].concat(_toConsumableArray(allowedAggs), _toConsumableArray(schema.aggFilter || []));
+  }, [allowedAggs, schema.aggFilter]);
+  var _useOpenSearchDashboa = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_11__["useOpenSearchDashboards"])(),
+    services = _useOpenSearchDashboa.services;
+  var aggTypes = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    return services.data.search.aggs.types.getAll();
+  }, [services.data.search.aggs.types]);
+  var groupedAggTypeOptions = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    return Object(_agg_params_helper__WEBPACK_IMPORTED_MODULE_7__["getAggTypeOptions"])(aggTypes, agg, indexPattern, groupName, aggFilter);
+  }, [aggTypes, agg, indexPattern, groupName, aggFilter]);
+  var error = aggIsTooLow ? _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.aggParams.errors.aggWrongRunOrderErrorMessage', {
     defaultMessage: '"{schema}" aggs must run before all other buckets!',
     values: {
       schema: schema.title
     }
   }) : '';
-  const aggTypeName = (_agg$type = agg.type) === null || _agg$type === void 0 ? void 0 : _agg$type.name;
-  const fieldName = (_agg$params = agg.params) === null || _agg$params === void 0 || (_agg$params = _agg$params.field) === null || _agg$params === void 0 ? void 0 : _agg$params.name;
-  const editorConfig = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => Object(_utils__WEBPACK_IMPORTED_MODULE_9__["getEditorConfig"])(indexPattern, aggTypeName, fieldName), [indexPattern, aggTypeName, fieldName]);
-  const params = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => Object(_agg_params_helper__WEBPACK_IMPORTED_MODULE_7__["getAggParamsToRender"])({
-    agg,
-    editorConfig,
-    metricAggs,
-    state,
-    schemas,
-    hideCustomLabel
-  }), [agg, editorConfig, metricAggs, state, schemas, hideCustomLabel]);
-  const allParams = [...params.basic, ...params.advanced];
-  const [paramsState, onChangeParamsState] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useReducer"])(_agg_params_state__WEBPACK_IMPORTED_MODULE_8__["aggParamsReducer"], allParams, _agg_params_state__WEBPACK_IMPORTED_MODULE_8__["initAggParamsState"]);
-  const [aggType, onChangeAggType] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useReducer"])(_agg_params_state__WEBPACK_IMPORTED_MODULE_8__["aggTypeReducer"], {
-    touched: false,
-    valid: true
+  var aggTypeName = (_agg$type = agg.type) === null || _agg$type === void 0 ? void 0 : _agg$type.name;
+  var fieldName = (_agg$params = agg.params) === null || _agg$params === void 0 || (_agg$params = _agg$params.field) === null || _agg$params === void 0 ? void 0 : _agg$params.name;
+  var editorConfig = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    return Object(_utils__WEBPACK_IMPORTED_MODULE_9__["getEditorConfig"])(indexPattern, aggTypeName, fieldName);
+  }, [indexPattern, aggTypeName, fieldName]);
+  var params = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    return Object(_agg_params_helper__WEBPACK_IMPORTED_MODULE_7__["getAggParamsToRender"])({
+      agg: agg,
+      editorConfig: editorConfig,
+      metricAggs: metricAggs,
+      state: state,
+      schemas: schemas,
+      hideCustomLabel: hideCustomLabel
+    });
+  }, [agg, editorConfig, metricAggs, state, schemas, hideCustomLabel]);
+  var allParams = [].concat(_toConsumableArray(params.basic), _toConsumableArray(params.advanced));
+  var _useReducer = Object(react__WEBPACK_IMPORTED_MODULE_0__["useReducer"])(_agg_params_state__WEBPACK_IMPORTED_MODULE_8__["aggParamsReducer"], allParams, _agg_params_state__WEBPACK_IMPORTED_MODULE_8__["initAggParamsState"]),
+    _useReducer2 = _slicedToArray(_useReducer, 2),
+    paramsState = _useReducer2[0],
+    onChangeParamsState = _useReducer2[1];
+  var _useReducer3 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useReducer"])(_agg_params_state__WEBPACK_IMPORTED_MODULE_8__["aggTypeReducer"], {
+      touched: false,
+      valid: true
+    }),
+    _useReducer4 = _slicedToArray(_useReducer3, 2),
+    aggType = _useReducer4[0],
+    onChangeAggType = _useReducer4[1];
+  var isFormValid = !error && aggType.valid && Object.entries(paramsState).every(function (_ref2) {
+    var _ref3 = _slicedToArray(_ref2, 2),
+      paramState = _ref3[1];
+    return paramState.valid;
   });
-  const isFormValid = !error && aggType.valid && Object.entries(paramsState).every(([, paramState]) => paramState.valid);
-  const isAllInvalidParamsTouched = !!error || Object(_agg_params_helper__WEBPACK_IMPORTED_MODULE_7__["isInvalidParamsTouched"])(agg.type, aggType, paramsState);
-  const onAggSelect = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(value => {
+  var isAllInvalidParamsTouched = !!error || Object(_agg_params_helper__WEBPACK_IMPORTED_MODULE_7__["isInvalidParamsTouched"])(agg.type, aggType, paramsState);
+  var onAggSelect = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (value) {
     if (agg.type !== value) {
       onAggTypeChange(agg.id, value);
       // reset touched and valid of params
@@ -8802,18 +8840,25 @@ function DefaultEditorAggParams({
   }, [onAggTypeChange, agg]);
 
   // reset validity before component destroyed
-  react_use_lib_useUnmount__WEBPACK_IMPORTED_MODULE_3___default()(() => setValidity(true));
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
-    Object.entries(editorConfig).forEach(([param, paramConfig]) => {
-      const paramOptions = agg.type.params.find(paramOption => paramOption.name === param);
-      const hasFixedValue = paramConfig.hasOwnProperty(FIXED_VALUE_PROP);
-      const hasDefault = paramConfig.hasOwnProperty(DEFAULT_PROP);
+  react_use_lib_useUnmount__WEBPACK_IMPORTED_MODULE_3___default()(function () {
+    return setValidity(true);
+  });
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
+    Object.entries(editorConfig).forEach(function (_ref4) {
+      var _ref5 = _slicedToArray(_ref4, 2),
+        param = _ref5[0],
+        paramConfig = _ref5[1];
+      var paramOptions = agg.type.params.find(function (paramOption) {
+        return paramOption.name === param;
+      });
+      var hasFixedValue = paramConfig.hasOwnProperty(FIXED_VALUE_PROP);
+      var hasDefault = paramConfig.hasOwnProperty(DEFAULT_PROP);
       // If the parameter has a fixed value in the config, set this value.
       // Also for all supported configs we should freeze the editor for this param.
       if (hasFixedValue || hasDefault) {
-        let newValue;
-        let property = FIXED_VALUE_PROP;
-        let typedParamConfig = paramConfig;
+        var newValue;
+        var property = FIXED_VALUE_PROP;
+        var typedParamConfig = paramConfig;
         if (hasDefault) {
           property = DEFAULT_PROP;
           typedParamConfig = paramConfig;
@@ -8832,13 +8877,13 @@ function DefaultEditorAggParams({
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [editorConfig]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     setTouched(false);
   }, [agg.type, setTouched]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     setValidity(isFormValid);
   }, [isFormValid, agg.type, setValidity]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     // when all invalid controls were touched or they are untouched
     setTouched(isAllInvalidParamsTouched);
   }, [isAllInvalidParamsTouched, setTouched]);
@@ -8857,13 +8902,13 @@ function DefaultEditorAggParams({
     showValidation: formIsTouched || aggType.touched,
     setValue: onAggSelect,
     onChangeAggType: onChangeAggType
-  }), params.basic.map(param => {
-    const model = paramsState[param.aggParam.name] || {
+  }), params.basic.map(function (param) {
+    var model = paramsState[param.aggParam.name] || {
       touched: false,
       valid: true
     };
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_agg_param__WEBPACK_IMPORTED_MODULE_6__["DefaultEditorAggParam"], _extends({
-      key: `${param.aggParam.name}${agg.type ? agg.type.name : ''}`,
+      key: "".concat(param.aggParam.name).concat(agg.type ? agg.type.name : ''),
       disabled: disabledParams && disabledParams.includes(param.aggParam.name),
       formIsTouched: formIsTouched,
       showValidation: formIsTouched || model.touched,
@@ -8874,19 +8919,19 @@ function DefaultEditorAggParams({
     size: "m"
   }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiAccordion"], {
     id: "advancedAccordion",
-    "data-test-subj": `advancedParams-${agg.id}`,
+    "data-test-subj": "advancedParams-".concat(agg.id),
     buttonContent: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.advancedToggle.advancedLinkLabel', {
       defaultMessage: 'Advanced'
     })
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
     size: "s"
-  }), params.advanced.map(param => {
-    const model = paramsState[param.aggParam.name] || {
+  }), params.advanced.map(function (param) {
+    var model = paramsState[param.aggParam.name] || {
       touched: false,
       valid: true
     };
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_agg_param__WEBPACK_IMPORTED_MODULE_6__["DefaultEditorAggParam"], _extends({
-      key: `${param.aggParam.name}${agg.type ? agg.type.name : ''}`,
+      key: "".concat(param.aggParam.name).concat(agg.type ? agg.type.name : ''),
       disabled: disabledParams && disabledParams.includes(param.aggParam.name),
       formIsTouched: formIsTouched,
       showValidation: formIsTouched || model.touched,
@@ -8953,38 +8998,41 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function getAggParamsToRender({
-  agg,
-  editorConfig,
-  metricAggs,
-  state,
-  schemas,
-  hideCustomLabel
-}) {
-  const params = {
+function getAggParamsToRender(_ref) {
+  var agg = _ref.agg,
+    editorConfig = _ref.editorConfig,
+    metricAggs = _ref.metricAggs,
+    state = _ref.state,
+    schemas = _ref.schemas,
+    hideCustomLabel = _ref.hideCustomLabel;
+  var params = {
     basic: [],
     advanced: []
   };
-  const paramsToRender = agg.type && agg.type.params
+  var paramsToRender = agg.type && agg.type.params
   // Filter out, i.e. don't render, any parameter that is hidden via the editor config.
-  .filter(param => !Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(editorConfig, [param.name, 'hidden'], false)) || [];
-  const schema = Object(_schemas__WEBPACK_IMPORTED_MODULE_4__["getSchemaByName"])(schemas, agg.schema);
+  .filter(function (param) {
+    return !Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(editorConfig, [param.name, 'hidden'], false);
+  }) || [];
+  var schema = Object(_schemas__WEBPACK_IMPORTED_MODULE_4__["getSchemaByName"])(schemas, agg.schema);
   // build collection of agg params components
-  paramsToRender.forEach((param, index) => {
-    let indexedFields = [];
-    let fields;
+  paramsToRender.forEach(function (param, index) {
+    var indexedFields = [];
+    var fields;
     if (hideCustomLabel && param.name === 'customLabel') {
       return;
     }
     // if field param exists, compute allowed fields
     if (param.type === 'field') {
-      let availableFields = param.getAvailableFields(agg);
+      var availableFields = param.getAvailableFields(agg);
       // should be refactored in the future to provide a more general way
       // for visualization to override some agg config settings
       if (agg.type.name === 'top_hits' && param.name === 'field') {
-        const allowStrings = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(schema, `aggSettings[${agg.type.name}].allowStrings`, false);
+        var allowStrings = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(schema, "aggSettings[".concat(agg.type.name, "].allowStrings"), false);
         if (!allowStrings) {
-          availableFields = availableFields.filter(field => field.type === 'number');
+          availableFields = availableFields.filter(function (field) {
+            return field.type === 'number';
+          });
         }
       }
       fields = Object(_agg_filters__WEBPACK_IMPORTED_MODULE_1__["filterAggTypeFields"])(availableFields, agg);
@@ -8994,14 +9042,14 @@ function getAggParamsToRender({
         return;
       }
     }
-    const type = param.advanced ? 'advanced' : 'basic';
-    let paramEditor;
+    var type = param.advanced ? 'advanced' : 'basic';
+    var paramEditor;
     if (agg.type.subtype && _agg_params_map__WEBPACK_IMPORTED_MODULE_3__["aggParamsMap"][agg.type.subtype]) {
       paramEditor = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(_agg_params_map__WEBPACK_IMPORTED_MODULE_3__["aggParamsMap"], [agg.type.subtype, param.name]);
     } else {
-      const aggType = agg.type.type;
-      const aggName = agg.type.name;
-      const aggParams = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(_agg_params_map__WEBPACK_IMPORTED_MODULE_3__["aggParamsMap"], [aggType, aggName], {});
+      var aggType = agg.type.type;
+      var aggName = agg.type.name;
+      var aggParams = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(_agg_params_map__WEBPACK_IMPORTED_MODULE_3__["aggParamsMap"], [aggType, aggName], {});
       paramEditor = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(aggParams, param.name);
     }
     if (!paramEditor) {
@@ -9011,23 +9059,23 @@ function getAggParamsToRender({
     // show params with an editor component
     if (paramEditor) {
       params[type].push({
-        agg,
+        agg: agg,
         aggParam: param,
-        editorConfig,
-        indexedFields,
-        paramEditor,
-        metricAggs,
-        state,
+        editorConfig: editorConfig,
+        indexedFields: indexedFields,
+        paramEditor: paramEditor,
+        metricAggs: metricAggs,
+        state: state,
         value: agg.params[param.name],
-        schemas,
-        hideCustomLabel
+        schemas: schemas,
+        hideCustomLabel: hideCustomLabel
       });
     }
   });
   return params;
 }
 function getAggTypeOptions(aggTypes, agg, indexPattern, groupName, allowedAggs) {
-  const aggTypeOptions = Object(_agg_filters__WEBPACK_IMPORTED_MODULE_1__["filterAggTypes"])(aggTypes[groupName], indexPattern, agg, allowedAggs);
+  var aggTypeOptions = Object(_agg_filters__WEBPACK_IMPORTED_MODULE_1__["filterAggTypes"])(aggTypes[groupName], indexPattern, agg, allowedAggs);
   return Object(_utils__WEBPACK_IMPORTED_MODULE_2__["groupAndSortBy"])(aggTypeOptions, 'subtype', 'title');
 }
 
@@ -9044,14 +9092,18 @@ function isInvalidParamsTouched(aggType, aggTypeState, aggParams) {
   if (!aggType) {
     return aggTypeState.touched;
   }
-  const invalidParams = Object.values(aggParams).filter(param => !param.valid);
+  var invalidParams = Object.values(aggParams).filter(function (param) {
+    return !param.valid;
+  });
   if (Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isEmpty"])(invalidParams)) {
     return false;
   }
-  return invalidParams.every(param => param.touched);
+  return invalidParams.every(function (param) {
+    return param.touched;
+  });
 }
 function buildAggDescription(agg) {
-  let description = '';
+  var description = '';
   if (agg.type && agg.type.makeLabel) {
     try {
       description = agg.type.makeLabel(agg);
@@ -9080,6 +9132,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _data_public__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../../../data/public */ "plugin/data/public");
 /* harmony import */ var _data_public__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_data_public__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _controls_utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./controls/utils */ "./public/components/controls/utils/index.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -9113,88 +9169,69 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const {
-  siblingPipelineType,
-  parentPipelineType
-} = _data_public__WEBPACK_IMPORTED_MODULE_1__["search"].aggs;
-const buckets = {
-  [_data_public__WEBPACK_IMPORTED_MODULE_1__["BUCKET_TYPES"].DATE_HISTOGRAM]: {
-    scaleMetricValues: _controls__WEBPACK_IMPORTED_MODULE_0__["ScaleMetricsParamEditor"],
-    interval: _controls__WEBPACK_IMPORTED_MODULE_0__["TimeIntervalParamEditor"],
-    drop_partials: _controls__WEBPACK_IMPORTED_MODULE_0__["DropPartialsParamEditor"]
-  },
-  [_data_public__WEBPACK_IMPORTED_MODULE_1__["BUCKET_TYPES"].DATE_RANGE]: {
-    ranges: _controls__WEBPACK_IMPORTED_MODULE_0__["DateRangesParamEditor"]
-  },
-  [_data_public__WEBPACK_IMPORTED_MODULE_1__["BUCKET_TYPES"].FILTERS]: {
-    filters: _controls__WEBPACK_IMPORTED_MODULE_0__["FiltersParamEditor"]
-  },
-  [_data_public__WEBPACK_IMPORTED_MODULE_1__["BUCKET_TYPES"].GEOHASH_GRID]: {
-    autoPrecision: _controls__WEBPACK_IMPORTED_MODULE_0__["AutoPrecisionParamEditor"],
-    precision: _controls__WEBPACK_IMPORTED_MODULE_0__["PrecisionParamEditor"],
-    useGeocentroid: _controls__WEBPACK_IMPORTED_MODULE_0__["UseGeocentroidParamEditor"],
-    isFilteredByCollar: _controls__WEBPACK_IMPORTED_MODULE_0__["IsFilteredByCollarParamEditor"]
-  },
-  [_data_public__WEBPACK_IMPORTED_MODULE_1__["BUCKET_TYPES"].HISTOGRAM]: {
-    interval: _controls__WEBPACK_IMPORTED_MODULE_0__["NumberIntervalParamEditor"],
-    maxBars: _controls__WEBPACK_IMPORTED_MODULE_0__["MaxBarsParamEditor"],
-    min_doc_count: _controls__WEBPACK_IMPORTED_MODULE_0__["MinDocCountParamEditor"],
-    has_extended_bounds: _controls__WEBPACK_IMPORTED_MODULE_0__["HasExtendedBoundsParamEditor"],
-    extended_bounds: _controls__WEBPACK_IMPORTED_MODULE_0__["ExtendedBoundsParamEditor"]
-  },
-  [_data_public__WEBPACK_IMPORTED_MODULE_1__["BUCKET_TYPES"].IP_RANGE]: {
-    ipRangeType: _controls__WEBPACK_IMPORTED_MODULE_0__["IpRangeTypeParamEditor"],
-    ranges: _controls__WEBPACK_IMPORTED_MODULE_0__["IpRangesParamEditor"]
-  },
-  [_data_public__WEBPACK_IMPORTED_MODULE_1__["BUCKET_TYPES"].RANGE]: {
-    ranges: _controls__WEBPACK_IMPORTED_MODULE_0__["RangesControl"]
-  },
-  [_data_public__WEBPACK_IMPORTED_MODULE_1__["BUCKET_TYPES"].SIGNIFICANT_TERMS]: {
-    size: _controls__WEBPACK_IMPORTED_MODULE_0__["SizeParamEditor"]
-  },
-  [_data_public__WEBPACK_IMPORTED_MODULE_1__["BUCKET_TYPES"].TERMS]: {
-    include: _controls__WEBPACK_IMPORTED_MODULE_0__["IncludeExcludeParamEditor"],
-    exclude: _controls__WEBPACK_IMPORTED_MODULE_0__["IncludeExcludeParamEditor"],
-    orderBy: _controls__WEBPACK_IMPORTED_MODULE_0__["OrderByParamEditor"],
-    orderAgg: _controls__WEBPACK_IMPORTED_MODULE_0__["OrderAggParamEditor"],
-    order: Object(_controls_utils__WEBPACK_IMPORTED_MODULE_2__["wrapWithInlineComp"])(_controls__WEBPACK_IMPORTED_MODULE_0__["OrderParamEditor"]),
-    size: Object(_controls_utils__WEBPACK_IMPORTED_MODULE_2__["wrapWithInlineComp"])(_controls__WEBPACK_IMPORTED_MODULE_0__["SizeParamEditor"]),
-    otherBucket: _controls__WEBPACK_IMPORTED_MODULE_0__["OtherBucketParamEditor"],
-    missingBucket: _controls__WEBPACK_IMPORTED_MODULE_0__["MissingBucketParamEditor"]
-  }
-};
-const metrics = {
-  [_data_public__WEBPACK_IMPORTED_MODULE_1__["METRIC_TYPES"].TOP_HITS]: {
-    field: _controls__WEBPACK_IMPORTED_MODULE_0__["TopFieldParamEditor"],
-    aggregate: Object(_controls_utils__WEBPACK_IMPORTED_MODULE_2__["wrapWithInlineComp"])(_controls__WEBPACK_IMPORTED_MODULE_0__["TopAggregateParamEditor"]),
-    size: Object(_controls_utils__WEBPACK_IMPORTED_MODULE_2__["wrapWithInlineComp"])(_controls__WEBPACK_IMPORTED_MODULE_0__["TopSizeParamEditor"]),
-    sortField: _controls__WEBPACK_IMPORTED_MODULE_0__["TopSortFieldParamEditor"],
-    sortOrder: _controls__WEBPACK_IMPORTED_MODULE_0__["OrderParamEditor"]
-  },
-  [_data_public__WEBPACK_IMPORTED_MODULE_1__["METRIC_TYPES"].PERCENTILES]: {
-    percents: _controls__WEBPACK_IMPORTED_MODULE_0__["PercentilesEditor"]
-  },
-  [_data_public__WEBPACK_IMPORTED_MODULE_1__["METRIC_TYPES"].PERCENTILE_RANKS]: {
-    values: _controls__WEBPACK_IMPORTED_MODULE_0__["PercentileRanksEditor"]
-  }
-};
-const aggParamsMap = {
+var _search$aggs = _data_public__WEBPACK_IMPORTED_MODULE_1__["search"].aggs,
+  siblingPipelineType = _search$aggs.siblingPipelineType,
+  parentPipelineType = _search$aggs.parentPipelineType;
+var buckets = _defineProperty(_defineProperty(_defineProperty(_defineProperty(_defineProperty(_defineProperty(_defineProperty(_defineProperty(_defineProperty({}, _data_public__WEBPACK_IMPORTED_MODULE_1__["BUCKET_TYPES"].DATE_HISTOGRAM, {
+  scaleMetricValues: _controls__WEBPACK_IMPORTED_MODULE_0__["ScaleMetricsParamEditor"],
+  interval: _controls__WEBPACK_IMPORTED_MODULE_0__["TimeIntervalParamEditor"],
+  drop_partials: _controls__WEBPACK_IMPORTED_MODULE_0__["DropPartialsParamEditor"]
+}), _data_public__WEBPACK_IMPORTED_MODULE_1__["BUCKET_TYPES"].DATE_RANGE, {
+  ranges: _controls__WEBPACK_IMPORTED_MODULE_0__["DateRangesParamEditor"]
+}), _data_public__WEBPACK_IMPORTED_MODULE_1__["BUCKET_TYPES"].FILTERS, {
+  filters: _controls__WEBPACK_IMPORTED_MODULE_0__["FiltersParamEditor"]
+}), _data_public__WEBPACK_IMPORTED_MODULE_1__["BUCKET_TYPES"].GEOHASH_GRID, {
+  autoPrecision: _controls__WEBPACK_IMPORTED_MODULE_0__["AutoPrecisionParamEditor"],
+  precision: _controls__WEBPACK_IMPORTED_MODULE_0__["PrecisionParamEditor"],
+  useGeocentroid: _controls__WEBPACK_IMPORTED_MODULE_0__["UseGeocentroidParamEditor"],
+  isFilteredByCollar: _controls__WEBPACK_IMPORTED_MODULE_0__["IsFilteredByCollarParamEditor"]
+}), _data_public__WEBPACK_IMPORTED_MODULE_1__["BUCKET_TYPES"].HISTOGRAM, {
+  interval: _controls__WEBPACK_IMPORTED_MODULE_0__["NumberIntervalParamEditor"],
+  maxBars: _controls__WEBPACK_IMPORTED_MODULE_0__["MaxBarsParamEditor"],
+  min_doc_count: _controls__WEBPACK_IMPORTED_MODULE_0__["MinDocCountParamEditor"],
+  has_extended_bounds: _controls__WEBPACK_IMPORTED_MODULE_0__["HasExtendedBoundsParamEditor"],
+  extended_bounds: _controls__WEBPACK_IMPORTED_MODULE_0__["ExtendedBoundsParamEditor"]
+}), _data_public__WEBPACK_IMPORTED_MODULE_1__["BUCKET_TYPES"].IP_RANGE, {
+  ipRangeType: _controls__WEBPACK_IMPORTED_MODULE_0__["IpRangeTypeParamEditor"],
+  ranges: _controls__WEBPACK_IMPORTED_MODULE_0__["IpRangesParamEditor"]
+}), _data_public__WEBPACK_IMPORTED_MODULE_1__["BUCKET_TYPES"].RANGE, {
+  ranges: _controls__WEBPACK_IMPORTED_MODULE_0__["RangesControl"]
+}), _data_public__WEBPACK_IMPORTED_MODULE_1__["BUCKET_TYPES"].SIGNIFICANT_TERMS, {
+  size: _controls__WEBPACK_IMPORTED_MODULE_0__["SizeParamEditor"]
+}), _data_public__WEBPACK_IMPORTED_MODULE_1__["BUCKET_TYPES"].TERMS, {
+  include: _controls__WEBPACK_IMPORTED_MODULE_0__["IncludeExcludeParamEditor"],
+  exclude: _controls__WEBPACK_IMPORTED_MODULE_0__["IncludeExcludeParamEditor"],
+  orderBy: _controls__WEBPACK_IMPORTED_MODULE_0__["OrderByParamEditor"],
+  orderAgg: _controls__WEBPACK_IMPORTED_MODULE_0__["OrderAggParamEditor"],
+  order: Object(_controls_utils__WEBPACK_IMPORTED_MODULE_2__["wrapWithInlineComp"])(_controls__WEBPACK_IMPORTED_MODULE_0__["OrderParamEditor"]),
+  size: Object(_controls_utils__WEBPACK_IMPORTED_MODULE_2__["wrapWithInlineComp"])(_controls__WEBPACK_IMPORTED_MODULE_0__["SizeParamEditor"]),
+  otherBucket: _controls__WEBPACK_IMPORTED_MODULE_0__["OtherBucketParamEditor"],
+  missingBucket: _controls__WEBPACK_IMPORTED_MODULE_0__["MissingBucketParamEditor"]
+});
+var metrics = _defineProperty(_defineProperty(_defineProperty({}, _data_public__WEBPACK_IMPORTED_MODULE_1__["METRIC_TYPES"].TOP_HITS, {
+  field: _controls__WEBPACK_IMPORTED_MODULE_0__["TopFieldParamEditor"],
+  aggregate: Object(_controls_utils__WEBPACK_IMPORTED_MODULE_2__["wrapWithInlineComp"])(_controls__WEBPACK_IMPORTED_MODULE_0__["TopAggregateParamEditor"]),
+  size: Object(_controls_utils__WEBPACK_IMPORTED_MODULE_2__["wrapWithInlineComp"])(_controls__WEBPACK_IMPORTED_MODULE_0__["TopSizeParamEditor"]),
+  sortField: _controls__WEBPACK_IMPORTED_MODULE_0__["TopSortFieldParamEditor"],
+  sortOrder: _controls__WEBPACK_IMPORTED_MODULE_0__["OrderParamEditor"]
+}), _data_public__WEBPACK_IMPORTED_MODULE_1__["METRIC_TYPES"].PERCENTILES, {
+  percents: _controls__WEBPACK_IMPORTED_MODULE_0__["PercentilesEditor"]
+}), _data_public__WEBPACK_IMPORTED_MODULE_1__["METRIC_TYPES"].PERCENTILE_RANKS, {
+  values: _controls__WEBPACK_IMPORTED_MODULE_0__["PercentileRanksEditor"]
+});
+var aggParamsMap = _defineProperty(_defineProperty(_defineProperty(_defineProperty({
   common: {
     string: _controls__WEBPACK_IMPORTED_MODULE_0__["StringParamEditor"],
     json: _controls__WEBPACK_IMPORTED_MODULE_0__["RawJsonParamEditor"],
     field: _controls__WEBPACK_IMPORTED_MODULE_0__["FieldParamEditor"]
-  },
-  [siblingPipelineType]: {
-    customBucket: _controls__WEBPACK_IMPORTED_MODULE_0__["SubMetricParamEditor"],
-    customMetric: _controls__WEBPACK_IMPORTED_MODULE_0__["SubMetricParamEditor"]
-  },
-  [parentPipelineType]: {
-    metricAgg: _controls__WEBPACK_IMPORTED_MODULE_0__["MetricAggParamEditor"],
-    customMetric: _controls__WEBPACK_IMPORTED_MODULE_0__["SubAggParamEditor"]
-  },
-  [_data_public__WEBPACK_IMPORTED_MODULE_1__["AggGroupNames"].Buckets]: buckets,
-  [_data_public__WEBPACK_IMPORTED_MODULE_1__["AggGroupNames"].Metrics]: metrics
-};
+  }
+}, siblingPipelineType, {
+  customBucket: _controls__WEBPACK_IMPORTED_MODULE_0__["SubMetricParamEditor"],
+  customMetric: _controls__WEBPACK_IMPORTED_MODULE_0__["SubMetricParamEditor"]
+}), parentPipelineType, {
+  metricAgg: _controls__WEBPACK_IMPORTED_MODULE_0__["MetricAggParamEditor"],
+  customMetric: _controls__WEBPACK_IMPORTED_MODULE_0__["SubAggParamEditor"]
+}), _data_public__WEBPACK_IMPORTED_MODULE_1__["AggGroupNames"].Buckets, buckets), _data_public__WEBPACK_IMPORTED_MODULE_1__["AggGroupNames"].Metrics, metrics);
 
 /***/ }),
 
@@ -9212,6 +9249,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "aggTypeReducer", function() { return aggTypeReducer; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "aggParamsReducer", function() { return aggParamsReducer; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "initAggParamsState", function() { return initAggParamsState; });
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -9242,7 +9285,7 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-let AGG_TYPE_ACTION_KEYS = /*#__PURE__*/function (AGG_TYPE_ACTION_KEYS) {
+var AGG_TYPE_ACTION_KEYS = /*#__PURE__*/function (AGG_TYPE_ACTION_KEYS) {
   AGG_TYPE_ACTION_KEYS["TOUCHED"] = "aggTypeTouched";
   AGG_TYPE_ACTION_KEYS["VALID"] = "aggTypeValid";
   return AGG_TYPE_ACTION_KEYS;
@@ -9250,51 +9293,41 @@ let AGG_TYPE_ACTION_KEYS = /*#__PURE__*/function (AGG_TYPE_ACTION_KEYS) {
 function aggTypeReducer(state, action) {
   switch (action.type) {
     case AGG_TYPE_ACTION_KEYS.TOUCHED:
-      return {
-        ...state,
+      return _objectSpread(_objectSpread({}, state), {}, {
         touched: action.payload
-      };
+      });
     case AGG_TYPE_ACTION_KEYS.VALID:
-      return {
-        ...state,
+      return _objectSpread(_objectSpread({}, state), {}, {
         valid: action.payload
-      };
+      });
     default:
       throw new Error();
   }
 }
-let AGG_PARAMS_ACTION_KEYS = /*#__PURE__*/function (AGG_PARAMS_ACTION_KEYS) {
+var AGG_PARAMS_ACTION_KEYS = /*#__PURE__*/function (AGG_PARAMS_ACTION_KEYS) {
   AGG_PARAMS_ACTION_KEYS["TOUCHED"] = "aggParamsTouched";
   AGG_PARAMS_ACTION_KEYS["VALID"] = "aggParamsValid";
   AGG_PARAMS_ACTION_KEYS["RESET"] = "aggParamsReset";
   return AGG_PARAMS_ACTION_KEYS;
 }({});
-function aggParamsReducer(state, {
-  type,
-  paramName = '',
-  payload
-}) {
-  const targetParam = state[paramName] || {
+function aggParamsReducer(state, _ref) {
+  var type = _ref.type,
+    _ref$paramName = _ref.paramName,
+    paramName = _ref$paramName === void 0 ? '' : _ref$paramName,
+    payload = _ref.payload;
+  var targetParam = state[paramName] || {
     valid: true,
     touched: false
   };
   switch (type) {
     case AGG_PARAMS_ACTION_KEYS.TOUCHED:
-      return {
-        ...state,
-        [paramName]: {
-          ...targetParam,
-          touched: payload
-        }
-      };
+      return _objectSpread(_objectSpread({}, state), {}, _defineProperty({}, paramName, _objectSpread(_objectSpread({}, targetParam), {}, {
+        touched: payload
+      })));
     case AGG_PARAMS_ACTION_KEYS.VALID:
-      return {
-        ...state,
-        [paramName]: {
-          ...targetParam,
-          valid: payload
-        }
-      };
+      return _objectSpread(_objectSpread({}, state), {}, _defineProperty({}, paramName, _objectSpread(_objectSpread({}, targetParam), {}, {
+        valid: payload
+      })));
     case AGG_PARAMS_ACTION_KEYS.RESET:
       return {};
     default:
@@ -9302,7 +9335,7 @@ function aggParamsReducer(state, {
   }
 }
 function initAggParamsState(params) {
-  const state = params.reduce((stateObj, param) => {
+  var state = params.reduce(function (stateObj, param) {
     stateObj[param.aggParam.name] = {
       valid: true,
       touched: false
@@ -9338,6 +9371,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../../../opensearch_dashboards_react/public */ "plugin/opensearchDashboardsReact/public");
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_5__);
 /* harmony import */ var _agg_params_state__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./agg_params_state */ "./public/components/agg_params_state.ts");
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -9375,37 +9414,38 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function DefaultEditorAggSelect({
-  aggError,
-  id,
-  indexPattern,
-  value,
-  setValue,
-  aggTypeOptions,
-  showValidation,
-  isSubAggregation,
-  onChangeAggType
-}) {
-  const [isDirty, setIsDirty] = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])(false);
-  const {
-    services
-  } = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_5__["useOpenSearchDashboards"])();
-  const selectedOptions = value ? [{
+function DefaultEditorAggSelect(_ref) {
+  var aggError = _ref.aggError,
+    id = _ref.id,
+    indexPattern = _ref.indexPattern,
+    value = _ref.value,
+    setValue = _ref.setValue,
+    aggTypeOptions = _ref.aggTypeOptions,
+    showValidation = _ref.showValidation,
+    isSubAggregation = _ref.isSubAggregation,
+    onChangeAggType = _ref.onChangeAggType;
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])(false),
+    _useState2 = _slicedToArray(_useState, 2),
+    isDirty = _useState2[0],
+    setIsDirty = _useState2[1];
+  var _useOpenSearchDashboa = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_5__["useOpenSearchDashboards"])(),
+    services = _useOpenSearchDashboa.services;
+  var selectedOptions = value ? [{
     label: value.title,
     target: value
   }] : [];
-  const label = isSubAggregation ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
+  var label = isSubAggregation ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
     id: "visDefaultEditor.aggSelect.subAggregationLabel",
     defaultMessage: "Sub aggregation"
   }) : /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
     id: "visDefaultEditor.aggSelect.aggregationLabel",
     defaultMessage: "Aggregation"
   });
-  let aggHelpLink;
+  var aggHelpLink;
   if (Object(lodash__WEBPACK_IMPORTED_MODULE_0__["has"])(value, 'name')) {
     aggHelpLink = services.docLinks.links.opensearch.aggregations.base;
   }
-  const helpLink = value && aggHelpLink && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiText"], {
+  var helpLink = value && aggHelpLink && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiText"], {
     size: "xs"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiLink"], {
     href: aggHelpLink,
@@ -9417,7 +9457,7 @@ function DefaultEditorAggSelect({
       aggTitle: value ? value.title : ''
     }
   })));
-  const errors = aggError ? [aggError] : [];
+  var errors = aggError ? [aggError] : [];
   if (!aggTypeOptions.length) {
     errors.push(_osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.aggSelect.noCompatibleAggsDescription', {
       defaultMessage: 'The index pattern {indexPatternTitle} does not have any aggregatable fields.',
@@ -9426,26 +9466,32 @@ function DefaultEditorAggSelect({
       }
     }));
   }
-  const isValid = !!value && !errors.length && !isDirty;
-  const onChange = Object(react__WEBPACK_IMPORTED_MODULE_1__["useCallback"])(options => {
-    const selectedOption = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(options, '0.target');
+  var isValid = !!value && !errors.length && !isDirty;
+  var onChange = Object(react__WEBPACK_IMPORTED_MODULE_1__["useCallback"])(function (options) {
+    var selectedOption = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(options, '0.target');
     if (selectedOption) {
       setValue(selectedOption);
     }
   }, [setValue]);
-  const onSearchChange = Object(react__WEBPACK_IMPORTED_MODULE_1__["useCallback"])(searchValue => setIsDirty(Boolean(searchValue)), []);
-  const setTouched = Object(react__WEBPACK_IMPORTED_MODULE_1__["useCallback"])(() => onChangeAggType({
-    type: _agg_params_state__WEBPACK_IMPORTED_MODULE_6__["AGG_TYPE_ACTION_KEYS"].TOUCHED,
-    payload: true
-  }), [onChangeAggType]);
-  const setValidity = Object(react__WEBPACK_IMPORTED_MODULE_1__["useCallback"])(valid => onChangeAggType({
-    type: _agg_params_state__WEBPACK_IMPORTED_MODULE_6__["AGG_TYPE_ACTION_KEYS"].VALID,
-    payload: valid
-  }), [onChangeAggType]);
-  Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(() => {
+  var onSearchChange = Object(react__WEBPACK_IMPORTED_MODULE_1__["useCallback"])(function (searchValue) {
+    return setIsDirty(Boolean(searchValue));
+  }, []);
+  var setTouched = Object(react__WEBPACK_IMPORTED_MODULE_1__["useCallback"])(function () {
+    return onChangeAggType({
+      type: _agg_params_state__WEBPACK_IMPORTED_MODULE_6__["AGG_TYPE_ACTION_KEYS"].TOUCHED,
+      payload: true
+    });
+  }, [onChangeAggType]);
+  var setValidity = Object(react__WEBPACK_IMPORTED_MODULE_1__["useCallback"])(function (valid) {
+    return onChangeAggType({
+      type: _agg_params_state__WEBPACK_IMPORTED_MODULE_6__["AGG_TYPE_ACTION_KEYS"].VALID,
+      payload: valid
+    });
+  }, [onChangeAggType]);
+  Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(function () {
     setValidity(isValid);
   }, [isValid, setValidity]);
-  Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(function () {
     if (errors.length) {
       setTouched();
     }
@@ -9461,7 +9507,7 @@ function DefaultEditorAggSelect({
     placeholder: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.aggSelect.selectAggPlaceholder', {
       defaultMessage: 'Select an aggregation'
     }),
-    id: `visDefaultEditorAggSelect${id}`,
+    id: "visDefaultEditorAggSelect".concat(id),
     isDisabled: !aggTypeOptions.length,
     options: aggTypeOptions,
     selectedOptions: selectedOptions,
@@ -9532,11 +9578,11 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function AutoPrecisionParamEditor({
-  value = false,
-  setValue
-}) {
-  const label = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.changePrecisionLabel', {
+function AutoPrecisionParamEditor(_ref) {
+  var _ref$value = _ref.value,
+    value = _ref$value === void 0 ? false : _ref$value,
+    setValue = _ref.setValue;
+  var label = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.changePrecisionLabel', {
     defaultMessage: 'Change precision on map zoom'
   });
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
@@ -9545,7 +9591,9 @@ function AutoPrecisionParamEditor({
     compressed: true,
     label: label,
     checked: value,
-    onChange: ev => setValue(ev.target.checked)
+    onChange: function onChange(ev) {
+      return setValue(ev.target.checked);
+    }
   }));
 }
 
@@ -9571,7 +9619,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _data_public__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../../../../../data/public */ "plugin/data/public");
 /* harmony import */ var _data_public__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_data_public__WEBPACK_IMPORTED_MODULE_3__);
 /* harmony import */ var _input_list__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./input_list */ "./public/components/controls/components/input_list.tsx");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+var _excluded = ["showValidation", "onBlur"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -9607,8 +9664,8 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const EMPTY_STRING = '';
-const defaultConfig = {
+var EMPTY_STRING = '';
+var defaultConfig = {
   defaultValue: {
     from: {
       value: '0.0.0.0',
@@ -9622,30 +9679,34 @@ const defaultConfig = {
     }
   },
   validateClass: _data_public__WEBPACK_IMPORTED_MODULE_3__["search"].aggs.Ipv4Address,
-  getModelValue: (item = {}) => ({
-    from: {
-      value: item.from || EMPTY_STRING,
-      model: item.from || EMPTY_STRING,
-      isInvalid: false
-    },
-    to: {
-      value: item.to || EMPTY_STRING,
-      model: item.to || EMPTY_STRING,
-      isInvalid: false
-    }
-  }),
-  getRemoveBtnAriaLabel: item => _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.ipRanges.removeRangeAriaLabel', {
-    defaultMessage: 'Remove the range of {from} to {to}',
-    values: {
-      from: item.from.value || '*',
-      to: item.to.value || '*'
-    }
-  }),
-  onChangeFn: ({
-    from,
-    to
-  }) => {
-    const result = {};
+  getModelValue: function getModelValue() {
+    var item = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
+    return {
+      from: {
+        value: item.from || EMPTY_STRING,
+        model: item.from || EMPTY_STRING,
+        isInvalid: false
+      },
+      to: {
+        value: item.to || EMPTY_STRING,
+        model: item.to || EMPTY_STRING,
+        isInvalid: false
+      }
+    };
+  },
+  getRemoveBtnAriaLabel: function getRemoveBtnAriaLabel(item) {
+    return _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.ipRanges.removeRangeAriaLabel', {
+      defaultMessage: 'Remove the range of {from} to {to}',
+      values: {
+        from: item.from.value || '*',
+        to: item.to.value || '*'
+      }
+    });
+  },
+  onChangeFn: function onChangeFn(_ref) {
+    var from = _ref.from,
+      to = _ref.to;
+    var result = {};
     if (from.model) {
       result.from = from.model;
     }
@@ -9654,57 +9715,58 @@ const defaultConfig = {
     }
     return result;
   },
-  hasInvalidValuesFn: ({
-    from,
-    to
-  }) => from.isInvalid || to.isInvalid,
+  hasInvalidValuesFn: function hasInvalidValuesFn(_ref2) {
+    var from = _ref2.from,
+      to = _ref2.to;
+    return from.isInvalid || to.isInvalid;
+  },
   modelNames: ['from', 'to']
 };
-function FromToList({
-  showValidation,
-  onBlur,
-  ...rest
-}) {
-  const renderInputRow = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])((item, index, onChangeValue) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldText"], {
-    "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.ipRanges.ipRangeFromAriaLabel', {
-      defaultMessage: 'IP range from: {value}',
-      values: {
-        value: item.from.value || '*'
-      }
-    }),
-    compressed: true,
-    isInvalid: showValidation ? item.from.isInvalid : false,
-    placeholder: "*",
-    onChange: ev => {
-      onChangeValue(index, ev.target.value, 'from');
-    },
-    value: item.from.value,
-    onBlur: onBlur
-  })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], {
-    grow: false
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiIcon"], {
-    type: "sortRight",
-    color: "subdued"
-  })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldText"], {
-    "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.ipRanges.ipRangeToAriaLabel', {
-      defaultMessage: 'IP range to: {value}',
-      values: {
-        value: item.to.value || '*'
-      }
-    }),
-    compressed: true,
-    isInvalid: showValidation ? item.to.isInvalid : false,
-    placeholder: "*",
-    onChange: ev => {
-      onChangeValue(index, ev.target.value, 'to');
-    },
-    value: item.to.value,
-    onBlur: onBlur
-  }))), [onBlur, showValidation]);
-  const fromToListConfig = {
-    ...defaultConfig,
-    renderInputRow
-  };
+function FromToList(_ref3) {
+  var showValidation = _ref3.showValidation,
+    onBlur = _ref3.onBlur,
+    rest = _objectWithoutProperties(_ref3, _excluded);
+  var renderInputRow = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (item, index, onChangeValue) {
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldText"], {
+      "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.ipRanges.ipRangeFromAriaLabel', {
+        defaultMessage: 'IP range from: {value}',
+        values: {
+          value: item.from.value || '*'
+        }
+      }),
+      compressed: true,
+      isInvalid: showValidation ? item.from.isInvalid : false,
+      placeholder: "*",
+      onChange: function onChange(ev) {
+        onChangeValue(index, ev.target.value, 'from');
+      },
+      value: item.from.value,
+      onBlur: onBlur
+    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], {
+      grow: false
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiIcon"], {
+      type: "sortRight",
+      color: "subdued"
+    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldText"], {
+      "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.ipRanges.ipRangeToAriaLabel', {
+        defaultMessage: 'IP range to: {value}',
+        values: {
+          value: item.to.value || '*'
+        }
+      }),
+      compressed: true,
+      isInvalid: showValidation ? item.to.isInvalid : false,
+      placeholder: "*",
+      onChange: function onChange(ev) {
+        onChangeValue(index, ev.target.value, 'to');
+      },
+      value: item.to.value,
+      onBlur: onBlur
+    })));
+  }, [onBlur, showValidation]);
+  var fromToListConfig = _objectSpread(_objectSpread({}, defaultConfig), {}, {
+    renderInputRow: renderInputRow
+  });
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_input_list__WEBPACK_IMPORTED_MODULE_4__["InputList"], _extends({
     config: fromToListConfig
   }, rest));
@@ -9731,6 +9793,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @osd/i18n/react */ "@osd/i18n/react");
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -9769,9 +9847,9 @@ __webpack_require__.r(__webpack_exports__);
 // InputModel can have the following implementations:
 // for Mask List - { id: 'someId', mask: { model: '', value: '', isInvalid: false }}
 // for FromTo List - { id: 'someId', from: { model: '', value: '', isInvalid: false }, to: { model: '', value: '', isInvalid: false }}
-const generateId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["htmlIdGenerator"])();
-const validateValue = (inputValue, InputObject) => {
-  const result = {
+var generateId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["htmlIdGenerator"])();
+var validateValue = function validateValue(inputValue, InputObject) {
+  var result = {
     model: inputValue || '',
     isInvalid: false
   };
@@ -9788,92 +9866,102 @@ const validateValue = (inputValue, InputObject) => {
     return result;
   }
 };
-function InputList({
-  config,
-  list,
-  onChange,
-  setValidity
-}) {
-  const {
-    defaultValue,
-    getModelValue,
-    modelNames,
-    onChangeFn,
-    validateClass
-  } = config;
-  const [models, setModels] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(() => list.map(item => ({
-    id: generateId(),
-    ...getModelValue(item)
-  })));
-  const hasInvalidValues = models.some(config.hasInvalidValuesFn);
-  const updateValues = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(modelList => {
+function InputList(_ref) {
+  var config = _ref.config,
+    list = _ref.list,
+    onChange = _ref.onChange,
+    setValidity = _ref.setValidity;
+  var defaultValue = config.defaultValue,
+    getModelValue = config.getModelValue,
+    modelNames = config.modelNames,
+    onChangeFn = config.onChangeFn,
+    validateClass = config.validateClass;
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(function () {
+      return list.map(function (item) {
+        return _objectSpread({
+          id: generateId()
+        }, getModelValue(item));
+      });
+    }),
+    _useState2 = _slicedToArray(_useState, 2),
+    models = _useState2[0],
+    setModels = _useState2[1];
+  var hasInvalidValues = models.some(config.hasInvalidValuesFn);
+  var updateValues = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (modelList) {
     setModels(modelList);
     onChange(modelList.map(onChangeFn));
   }, [onChangeFn, onChange]);
-  const onChangeValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])((index, value, modelName) => {
-    const {
-      model,
-      isInvalid
-    } = validateValue(value, validateClass);
-    updateValues(models.map((range, arrayIndex) => arrayIndex === index ? {
-      ...range,
-      [modelName]: {
-        value,
-        model,
-        isInvalid
-      }
-    } : range));
+  var onChangeValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (index, value, modelName) {
+    var _validateValue = validateValue(value, validateClass),
+      model = _validateValue.model,
+      isInvalid = _validateValue.isInvalid;
+    updateValues(models.map(function (range, arrayIndex) {
+      return arrayIndex === index ? _objectSpread(_objectSpread({}, range), {}, _defineProperty({}, modelName, {
+        value: value,
+        model: model,
+        isInvalid: isInvalid
+      })) : range;
+    }));
   }, [models, updateValues, validateClass]);
-  const onDelete = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(id => updateValues(models.filter(model => model.id !== id)), [models, updateValues]);
-  const onAdd = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => updateValues([...models, {
-    id: generateId(),
-    ...getModelValue()
-  }]), [getModelValue, models, updateValues]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  var onDelete = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (id) {
+    return updateValues(models.filter(function (model) {
+      return model.id !== id;
+    }));
+  }, [models, updateValues]);
+  var onAdd = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    return updateValues([].concat(_toConsumableArray(models), [_objectSpread({
+      id: generateId()
+    }, getModelValue())]));
+  }, [getModelValue, models, updateValues]);
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     // resposible for setting up an initial value when there is no default value
     if (!list.length) {
-      updateValues([{
-        id: generateId(),
-        ...defaultValue
-      }]);
+      updateValues([_objectSpread({
+        id: generateId()
+      }, defaultValue)]);
     }
   }, [defaultValue, list.length, updateValues]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     setValidity(!hasInvalidValues);
   }, [hasInvalidValues, setValidity]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     // responsible for discarding changes
-    if (list.length !== models.length || list.some((item, index) => {
+    if (list.length !== models.length || list.some(function (item, index) {
       // make model to be the same shape as stored value
-      const model = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["mapValues"])(Object(lodash__WEBPACK_IMPORTED_MODULE_1__["pick"])(models[index], modelNames), 'model');
+      var model = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["mapValues"])(Object(lodash__WEBPACK_IMPORTED_MODULE_1__["pick"])(models[index], modelNames), 'model');
 
       // we need to skip empty values since they are not stored in saved object
       return !Object(lodash__WEBPACK_IMPORTED_MODULE_1__["isEqual"])(item, Object(lodash__WEBPACK_IMPORTED_MODULE_1__["omitBy"])(model, lodash__WEBPACK_IMPORTED_MODULE_1__["isEmpty"]));
     })) {
-      setModels(list.map(item => ({
-        id: generateId(),
-        ...getModelValue(item)
-      })));
+      setModels(list.map(function (item) {
+        return _objectSpread({
+          id: generateId()
+        }, getModelValue(item));
+      }));
     }
   }, [getModelValue, list, modelNames, models]);
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, models.map((item, index) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], {
-    key: item.id
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexGroup"], {
-    gutterSize: "xs",
-    alignItems: "center",
-    responsive: false
-  }, config.renderInputRow(item, index, onChangeValue), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], {
-    grow: false
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiButtonIcon"], {
-    "aria-label": config.getRemoveBtnAriaLabel(item),
-    title: config.getRemoveBtnAriaLabel(item),
-    disabled: models.length === 1,
-    color: "danger",
-    iconType: "trash",
-    onClick: () => onDelete(item.id)
-  }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiSpacer"], {
-    size: "xs"
-  }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiSpacer"], {
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, models.map(function (item, index) {
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], {
+      key: item.id
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexGroup"], {
+      gutterSize: "xs",
+      alignItems: "center",
+      responsive: false
+    }, config.renderInputRow(item, index, onChangeValue), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], {
+      grow: false
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiButtonIcon"], {
+      "aria-label": config.getRemoveBtnAriaLabel(item),
+      title: config.getRemoveBtnAriaLabel(item),
+      disabled: models.length === 1,
+      color: "danger",
+      iconType: "trash",
+      onClick: function onClick() {
+        return onDelete(item.id);
+      }
+    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiSpacer"], {
+      size: "xs"
+    }));
+  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiSpacer"], {
     size: "s"
   }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiButtonEmpty"], {
     iconType: "plusInCircleFilled",
@@ -9907,7 +9995,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _input_list__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./input_list */ "./public/components/controls/components/input_list.tsx");
 /* harmony import */ var _data_public__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../../../../data/public */ "plugin/data/public");
 /* harmony import */ var _data_public__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_data_public__WEBPACK_IMPORTED_MODULE_4__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+var _excluded = ["showValidation", "onBlur"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -9943,8 +10040,8 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const EMPTY_STRING = '';
-const defaultConfig = {
+var EMPTY_STRING = '';
+var defaultConfig = {
   defaultValue: {
     mask: {
       model: '0.0.0.0/1',
@@ -9953,24 +10050,28 @@ const defaultConfig = {
     }
   },
   validateClass: _data_public__WEBPACK_IMPORTED_MODULE_4__["search"].aggs.CidrMask,
-  getModelValue: (item = {}) => ({
-    mask: {
-      model: item.mask || EMPTY_STRING,
-      value: item.mask || EMPTY_STRING,
-      isInvalid: false
-    }
-  }),
-  getRemoveBtnAriaLabel: item => item.mask.value ? _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.ipRanges.removeCidrMaskButtonAriaLabel', {
-    defaultMessage: 'Remove the CIDR mask value of {mask}',
-    values: {
-      mask: item.mask.value
-    }
-  }) : _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.ipRanges.removeEmptyCidrMaskButtonAriaLabel', {
-    defaultMessage: 'Remove the CIDR mask default value'
-  }),
-  onChangeFn: ({
-    mask
-  }) => {
+  getModelValue: function getModelValue() {
+    var item = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
+    return {
+      mask: {
+        model: item.mask || EMPTY_STRING,
+        value: item.mask || EMPTY_STRING,
+        isInvalid: false
+      }
+    };
+  },
+  getRemoveBtnAriaLabel: function getRemoveBtnAriaLabel(item) {
+    return item.mask.value ? _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.ipRanges.removeCidrMaskButtonAriaLabel', {
+      defaultMessage: 'Remove the CIDR mask value of {mask}',
+      values: {
+        mask: item.mask.value
+      }
+    }) : _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.ipRanges.removeEmptyCidrMaskButtonAriaLabel', {
+      defaultMessage: 'Remove the CIDR mask default value'
+    });
+  },
+  onChangeFn: function onChangeFn(_ref) {
+    var mask = _ref.mask;
     if (mask.model) {
       return {
         mask: mask.model
@@ -9978,39 +10079,39 @@ const defaultConfig = {
     }
     return {};
   },
-  hasInvalidValuesFn: ({
-    mask
-  }) => mask.isInvalid,
+  hasInvalidValuesFn: function hasInvalidValuesFn(_ref2) {
+    var mask = _ref2.mask;
+    return mask.isInvalid;
+  },
   modelNames: 'mask'
 };
-function MaskList({
-  showValidation,
-  onBlur,
-  ...rest
-}) {
-  const renderInputRow = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(({
-    mask
-  }, index, onChangeValue) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldText"], {
-    "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.ipRanges.cidrMaskAriaLabel', {
-      defaultMessage: 'CIDR mask: {mask}',
-      values: {
-        mask: mask.value || '*'
-      }
-    }),
-    compressed: true,
-    fullWidth: true,
-    isInvalid: showValidation ? mask.isInvalid : false,
-    placeholder: "*",
-    onChange: ev => {
-      onChangeValue(index, ev.target.value, 'mask');
-    },
-    value: mask.value,
-    onBlur: onBlur
-  })), [onBlur, showValidation]);
-  const maskListConfig = {
-    ...defaultConfig,
-    renderInputRow
-  };
+function MaskList(_ref3) {
+  var showValidation = _ref3.showValidation,
+    onBlur = _ref3.onBlur,
+    rest = _objectWithoutProperties(_ref3, _excluded);
+  var renderInputRow = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (_ref4, index, onChangeValue) {
+    var mask = _ref4.mask;
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldText"], {
+      "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.ipRanges.cidrMaskAriaLabel', {
+        defaultMessage: 'CIDR mask: {mask}',
+        values: {
+          mask: mask.value || '*'
+        }
+      }),
+      compressed: true,
+      fullWidth: true,
+      isInvalid: showValidation ? mask.isInvalid : false,
+      placeholder: "*",
+      onChange: function onChange(ev) {
+        onChangeValue(index, ev.target.value, 'mask');
+      },
+      value: mask.value,
+      onBlur: onBlur
+    }));
+  }, [onBlur, showValidation]);
+  var maskListConfig = _objectSpread(_objectSpread({}, defaultConfig), {}, {
+    renderInputRow: renderInputRow
+  });
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_input_list__WEBPACK_IMPORTED_MODULE_3__["InputList"], _extends({
     config: maskListConfig
   }, rest));
@@ -10084,6 +10185,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _number_row__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./number_row */ "./public/components/controls/components/number_list/number_row.tsx");
 /* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./utils */ "./public/components/controls/components/number_list/utils.ts");
 /* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../../utils */ "./public/components/controls/utils/index.ts");
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -10120,49 +10231,57 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function NumberList({
-  labelledbyId,
-  numberArray,
-  range,
-  showValidation,
-  unitName,
-  validateAscendingOrder = false,
-  disallowDuplicates = false,
-  onChange,
-  setTouched,
-  setValidity
-}) {
-  const numberRange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => Object(_utils__WEBPACK_IMPORTED_MODULE_4__["getRange"])(range), [range]);
-  const [models, setModels] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(Object(_utils__WEBPACK_IMPORTED_MODULE_4__["getInitModelList"])(numberArray));
+function NumberList(_ref) {
+  var labelledbyId = _ref.labelledbyId,
+    numberArray = _ref.numberArray,
+    range = _ref.range,
+    showValidation = _ref.showValidation,
+    unitName = _ref.unitName,
+    _ref$validateAscendin = _ref.validateAscendingOrder,
+    validateAscendingOrder = _ref$validateAscendin === void 0 ? false : _ref$validateAscendin,
+    _ref$disallowDuplicat = _ref.disallowDuplicates,
+    disallowDuplicates = _ref$disallowDuplicat === void 0 ? false : _ref$disallowDuplicat,
+    onChange = _ref.onChange,
+    setTouched = _ref.setTouched,
+    setValidity = _ref.setValidity;
+  var numberRange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    return Object(_utils__WEBPACK_IMPORTED_MODULE_4__["getRange"])(range);
+  }, [range]);
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(Object(_utils__WEBPACK_IMPORTED_MODULE_4__["getInitModelList"])(numberArray)),
+    _useState2 = _slicedToArray(_useState, 2),
+    models = _useState2[0],
+    setModels = _useState2[1];
 
   // set up validity for each model
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
-    setModels(state => Object(_utils__WEBPACK_IMPORTED_MODULE_4__["getValidatedModels"])(numberArray, state, numberRange, validateAscendingOrder, disallowDuplicates));
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
+    setModels(function (state) {
+      return Object(_utils__WEBPACK_IMPORTED_MODULE_4__["getValidatedModels"])(numberArray, state, numberRange, validateAscendingOrder, disallowDuplicates);
+    });
   }, [numberArray, numberRange, validateAscendingOrder, disallowDuplicates]);
 
   // responsible for setting up an initial value ([0]) when there is no default value
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     if (!numberArray.length) {
       onChange([models[0].value]);
     }
   }, [models, numberArray.length, onChange]);
-  const isValid = !Object(_utils__WEBPACK_IMPORTED_MODULE_4__["hasInvalidValues"])(models);
+  var isValid = !Object(_utils__WEBPACK_IMPORTED_MODULE_4__["hasInvalidValues"])(models);
   Object(_utils__WEBPACK_IMPORTED_MODULE_5__["useValidation"])(setValidity, isValid);
-  const onUpdate = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(modelList => {
+  var onUpdate = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (modelList) {
     setModels(modelList);
-    onChange(modelList.map(({
-      value
-    }) => value === _utils__WEBPACK_IMPORTED_MODULE_4__["EMPTY_STRING"] ? undefined : value));
+    onChange(modelList.map(function (_ref2) {
+      var value = _ref2.value;
+      return value === _utils__WEBPACK_IMPORTED_MODULE_4__["EMPTY_STRING"] ? undefined : value;
+    }));
   }, [onChange]);
-  const onChangeValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(({
-    id,
-    value
-  }) => {
-    const parsedValue = Object(_utils__WEBPACK_IMPORTED_MODULE_4__["parse"])(value);
-    onUpdate(models.map(model => {
+  var onChangeValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (_ref3) {
+    var id = _ref3.id,
+      value = _ref3.value;
+    var parsedValue = Object(_utils__WEBPACK_IMPORTED_MODULE_4__["parse"])(value);
+    onUpdate(models.map(function (model) {
       if (model.id === id) {
         return {
-          id,
+          id: id,
           value: parsedValue,
           isInvalid: false
         };
@@ -10172,29 +10291,33 @@ function NumberList({
   }, [models, onUpdate]);
 
   // Add an item to the end of the list
-  const onAdd = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => {
-    const newArray = [...models, Object(_utils__WEBPACK_IMPORTED_MODULE_4__["getNextModel"])(models, numberRange)];
+  var onAdd = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    var newArray = [].concat(_toConsumableArray(models), [Object(_utils__WEBPACK_IMPORTED_MODULE_4__["getNextModel"])(models, numberRange)]);
     onUpdate(newArray);
   }, [models, numberRange, onUpdate]);
-  const onDelete = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(id => {
-    const newArray = models.filter(model => model.id !== id);
+  var onDelete = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (id) {
+    var newArray = models.filter(function (model) {
+      return model.id !== id;
+    });
     onUpdate(newArray);
   }, [models, onUpdate]);
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, models.map((model, arrayIndex) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], {
-    key: model.id
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_number_row__WEBPACK_IMPORTED_MODULE_3__["NumberRow"], {
-    isInvalid: showValidation ? model.isInvalid : false,
-    disableDelete: models.length === 1,
-    model: model,
-    labelledbyId: labelledbyId,
-    range: numberRange,
-    onDelete: onDelete,
-    onChange: onChangeValue,
-    onBlur: setTouched,
-    autoFocus: models.length !== 1 && arrayIndex === models.length - 1
-  }), showValidation && model.isInvalid && model.error && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormErrorText"], null, model.error), models.length - 1 !== arrayIndex && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
-    size: "s"
-  }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, models.map(function (model, arrayIndex) {
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], {
+      key: model.id
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_number_row__WEBPACK_IMPORTED_MODULE_3__["NumberRow"], {
+      isInvalid: showValidation ? model.isInvalid : false,
+      disableDelete: models.length === 1,
+      model: model,
+      labelledbyId: labelledbyId,
+      range: numberRange,
+      onDelete: onDelete,
+      onChange: onChangeValue,
+      onBlur: setTouched,
+      autoFocus: models.length !== 1 && arrayIndex === models.length - 1
+    }), showValidation && model.isInvalid && model.error && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormErrorText"], null, model.error), models.length - 1 !== arrayIndex && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
+      size: "s"
+    }));
+  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
     size: "s"
   }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButtonEmpty"], {
     iconType: "plusInCircleFilled",
@@ -10204,7 +10327,7 @@ function NumberList({
     id: "visDefaultEditor.controls.numberList.addUnitButtonLabel",
     defaultMessage: "Add {unitName}",
     values: {
-      unitName
+      unitName: unitName
     }
   }))));
 }
@@ -10261,28 +10384,31 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function NumberRow({
-  autoFocus,
-  disableDelete,
-  model,
-  isInvalid,
-  labelledbyId,
-  range,
-  onBlur,
-  onDelete,
-  onChange
-}) {
-  const deleteBtnAriaLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.numberList.removeUnitButtonAriaLabel', {
+function NumberRow(_ref) {
+  var autoFocus = _ref.autoFocus,
+    disableDelete = _ref.disableDelete,
+    model = _ref.model,
+    isInvalid = _ref.isInvalid,
+    labelledbyId = _ref.labelledbyId,
+    range = _ref.range,
+    onBlur = _ref.onBlur,
+    onDelete = _ref.onDelete,
+    onChange = _ref.onChange;
+  var deleteBtnAriaLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.numberList.removeUnitButtonAriaLabel', {
     defaultMessage: 'Remove the rank value of {value}',
     values: {
       value: model.value
     }
   });
-  const onValueChanged = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(event => onChange({
-    value: event.target.value,
-    id: model.id
-  }), [onChange, model.id]);
-  const onDeleteFn = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => onDelete(model.id), [onDelete, model.id]);
+  var onValueChanged = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (event) {
+    return onChange({
+      value: event.target.value,
+      id: model.id
+    });
+  }, [onChange, model.id]);
+  var onDeleteFn = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    return onDelete(model.id);
+  }, [onDelete, model.id]);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexGroup"], {
     responsive: false,
     alignItems: "center",
@@ -10327,6 +10453,12 @@ function NumberRow({
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "NumberListRange", function() { return NumberListRange; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "parseRange", function() { return parseRange; });
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -10370,7 +10502,7 @@ __webpack_require__.r(__webpack_exports__);
  *
  * @type {String}
  */
-const _RE_NUMBER = '(\\-?(?:\\d+(?:\\.\\d+)?|Infinity))';
+var _RE_NUMBER = '(\\-?(?:\\d+(?:\\.\\d+)?|Infinity))';
 
 /**
  * Regexp for the interval notation
@@ -10382,30 +10514,38 @@ const _RE_NUMBER = '(\\-?(?:\\d+(?:\\.\\d+)?|Infinity))';
  *
  * @type {RegExp}
  */
-const RANGE_RE = new RegExp('^\\s*([\\[|\\(])\\s*' + _RE_NUMBER + '\\s*,\\s*' + _RE_NUMBER + '\\s*([\\]|\\)])\\s*$');
-class NumberListRange {
-  constructor(minInclusive, min, max, maxInclusive) {
+var RANGE_RE = new RegExp('^\\s*([\\[|\\(])\\s*' + _RE_NUMBER + '\\s*,\\s*' + _RE_NUMBER + '\\s*([\\]|\\)])\\s*$');
+var NumberListRange = /*#__PURE__*/function () {
+  function NumberListRange(minInclusive, min, max, maxInclusive) {
+    _classCallCheck(this, NumberListRange);
     this.minInclusive = minInclusive;
     this.min = min;
     this.max = max;
     this.maxInclusive = maxInclusive;
   }
-  within(n) {
-    if (this.min === n && !this.minInclusive || this.min > n) return false;
-    if (this.max === n && !this.maxInclusive || this.max < n) return false;
-    return true;
-  }
-}
+  _createClass(NumberListRange, [{
+    key: "within",
+    value: function within(n) {
+      if (this.min === n && !this.minInclusive || this.min > n) return false;
+      if (this.max === n && !this.maxInclusive || this.max < n) return false;
+      return true;
+    }
+  }]);
+  return NumberListRange;
+}();
 function parseRange(input) {
-  const match = String(input).match(RANGE_RE);
+  var match = String(input).match(RANGE_RE);
   if (!match) {
     throw new TypeError('expected input to be in interval notation e.g., (100, 200]');
   }
-  const args = [match[1] === '[', parseFloat(match[2]), parseFloat(match[3]), match[4] === ']'];
+  var args = [match[1] === '[', parseFloat(match[2]), parseFloat(match[3]), match[4] === ']'];
   if (args[1] > args[2]) {
     args.reverse();
   }
-  const [minInclusive, min, max, maxInclusive] = args;
+  var minInclusive = args[0],
+    min = args[1],
+    max = args[2],
+    maxInclusive = args[3];
   return new NumberListRange(minInclusive, min, max, maxInclusive);
 }
 
@@ -10435,6 +10575,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _range__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./range */ "./public/components/controls/components/number_list/range.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -10469,16 +10615,16 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const EMPTY_STRING = '';
-const defaultRange = Object(_range__WEBPACK_IMPORTED_MODULE_3__["parseRange"])('[0,Infinity)');
-const generateId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["htmlIdGenerator"])();
-const defaultModel = {
+var EMPTY_STRING = '';
+var defaultRange = Object(_range__WEBPACK_IMPORTED_MODULE_3__["parseRange"])('[0,Infinity)');
+var generateId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["htmlIdGenerator"])();
+var defaultModel = {
   value: 0,
   id: generateId(),
   isInvalid: false
 };
 function parse(value) {
-  const parsedValue = parseFloat(value);
+  var parsedValue = parseFloat(value);
   return isNaN(parsedValue) ? EMPTY_STRING : parsedValue;
 }
 function getRange(range) {
@@ -10489,7 +10635,7 @@ function getRange(range) {
   }
 }
 function validateValue(value, numberRange) {
-  const result = {
+  var result = {
     isInvalid: false
   };
   if (value === EMPTY_STRING) {
@@ -10508,10 +10654,10 @@ function validateValue(value, numberRange) {
   return result;
 }
 function validateValueAscending(inputValue, index, list) {
-  const result = {
+  var result = {
     isInvalidOrder: false
   };
-  const previousModel = list[index - 1];
+  var previousModel = list[index - 1];
   if (previousModel !== undefined && inputValue !== undefined && inputValue <= previousModel) {
     result.isInvalidOrder = true;
     result.error = _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visDefaultEditor.controls.numberList.invalidAscOrderErrorMessage', {
@@ -10521,7 +10667,7 @@ function validateValueAscending(inputValue, index, list) {
   return result;
 }
 function validateValueUnique(inputValue, index, list) {
-  const result = {
+  var result = {
     isDuplicate: false
   };
   if (inputValue !== EMPTY_STRING && list.indexOf(inputValue) !== index) {
@@ -10533,8 +10679,8 @@ function validateValueUnique(inputValue, index, list) {
   return result;
 }
 function getNextModel(list, range) {
-  const lastValue = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["last"])(list).value;
-  let next = Number(lastValue) ? Number(lastValue) + 1 : 1;
+  var lastValue = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["last"])(list).value;
+  var next = Number(lastValue) ? Number(lastValue) + 1 : 1;
   if (next >= range.max) {
     next = range.max - 1;
   }
@@ -10545,43 +10691,47 @@ function getNextModel(list, range) {
   };
 }
 function getInitModelList(list) {
-  return list.length ? list.map(num => ({
-    value: num === undefined ? EMPTY_STRING : num,
-    id: generateId(),
-    isInvalid: false
-  })) : [defaultModel];
+  return list.length ? list.map(function (num) {
+    return {
+      value: num === undefined ? EMPTY_STRING : num,
+      id: generateId(),
+      isInvalid: false
+    };
+  }) : [defaultModel];
 }
-function getValidatedModels(numberList, modelList, numberRange, validateAscendingOrder = false, disallowDuplicates = false) {
+function getValidatedModels(numberList, modelList, numberRange) {
+  var validateAscendingOrder = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : false;
+  var disallowDuplicates = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : false;
   if (!numberList.length) {
     return [defaultModel];
   }
-  return numberList.map((number, index) => {
-    const model = modelList[index] || {
+  return numberList.map(function (number, index) {
+    var model = modelList[index] || {
       id: generateId()
     };
-    const newValue = number === undefined ? EMPTY_STRING : number;
-    const valueResult = numberRange ? validateValue(newValue, numberRange) : {
+    var newValue = number === undefined ? EMPTY_STRING : number;
+    var valueResult = numberRange ? validateValue(newValue, numberRange) : {
       isInvalid: false
     };
-    const ascendingResult = validateAscendingOrder ? validateValueAscending(newValue, index, numberList) : {
+    var ascendingResult = validateAscendingOrder ? validateValueAscending(newValue, index, numberList) : {
       isInvalidOrder: false
     };
-    const duplicationResult = disallowDuplicates ? validateValueUnique(newValue, index, numberList) : {
+    var duplicationResult = disallowDuplicates ? validateValueUnique(newValue, index, numberList) : {
       isDuplicate: false
     };
-    const allErrors = [valueResult.error, ascendingResult.error, duplicationResult.error].filter(Boolean).join(' ');
-    return {
-      ...model,
+    var allErrors = [valueResult.error, ascendingResult.error, duplicationResult.error].filter(Boolean).join(' ');
+    return _objectSpread(_objectSpread({}, model), {}, {
       value: newValue,
       isInvalid: valueResult.isInvalid || ascendingResult.isInvalidOrder || duplicationResult.isDuplicate,
       error: allErrors === EMPTY_STRING ? undefined : allErrors
-    };
+    });
   });
 }
 function hasInvalidValues(modelList) {
-  return !!modelList.find(({
-    isInvalid
-  }) => isInvalid);
+  return !!modelList.find(function (_ref) {
+    var isInvalid = _ref.isInvalid;
+    return isInvalid;
+  });
 }
 
 
@@ -10607,6 +10757,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__);
 /* harmony import */ var _number_list_utils__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./number_list/utils */ "./public/components/controls/components/number_list/utils.ts");
 /* harmony import */ var _number_list_number_row__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./number_list/number_row */ "./public/components/controls/components/number_list/number_row.tsx");
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -10643,71 +10803,88 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const generateId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["htmlIdGenerator"])();
-function SimpleNumberList({
-  agg,
-  aggParam,
-  value,
-  setValue,
-  setTouched
-}) {
-  const [numbers, setNumbers] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(Object(_number_list_utils__WEBPACK_IMPORTED_MODULE_4__["getInitModelList"])(value && Object(lodash__WEBPACK_IMPORTED_MODULE_1__["isArray"])(value) ? value : [_number_list_utils__WEBPACK_IMPORTED_MODULE_4__["EMPTY_STRING"]]));
-  const numberRange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => Object(_number_list_utils__WEBPACK_IMPORTED_MODULE_4__["getRange"])('[-Infinity,Infinity]'), []);
+var generateId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["htmlIdGenerator"])();
+function SimpleNumberList(_ref) {
+  var agg = _ref.agg,
+    aggParam = _ref.aggParam,
+    value = _ref.value,
+    setValue = _ref.setValue,
+    setTouched = _ref.setTouched;
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(Object(_number_list_utils__WEBPACK_IMPORTED_MODULE_4__["getInitModelList"])(value && Object(lodash__WEBPACK_IMPORTED_MODULE_1__["isArray"])(value) ? value : [_number_list_utils__WEBPACK_IMPORTED_MODULE_4__["EMPTY_STRING"]])),
+    _useState2 = _slicedToArray(_useState, 2),
+    numbers = _useState2[0],
+    setNumbers = _useState2[1];
+  var numberRange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    return Object(_number_list_utils__WEBPACK_IMPORTED_MODULE_4__["getRange"])('[-Infinity,Infinity]');
+  }, []);
 
   // This useEffect is needed to discard changes, it sets numbers a mapped value if they are different
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
-    if (Object(lodash__WEBPACK_IMPORTED_MODULE_1__["isArray"])(value) && (value.length !== numbers.length || !value.every((numberValue, index) => numberValue === numbers[index].value))) {
-      setNumbers(value.map(numberValue => ({
-        id: generateId(),
-        value: numberValue,
-        isInvalid: false
-      })));
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
+    if (Object(lodash__WEBPACK_IMPORTED_MODULE_1__["isArray"])(value) && (value.length !== numbers.length || !value.every(function (numberValue, index) {
+      return numberValue === numbers[index].value;
+    }))) {
+      setNumbers(value.map(function (numberValue) {
+        return {
+          id: generateId(),
+          value: numberValue,
+          isInvalid: false
+        };
+      }));
     }
   }, [numbers, value]);
-  const onUpdate = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(numberList => {
+  var onUpdate = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (numberList) {
     setNumbers(numberList);
-    setValue(numberList.map(({
-      value: numberValue
-    }) => numberValue));
+    setValue(numberList.map(function (_ref2) {
+      var numberValue = _ref2.value;
+      return numberValue;
+    }));
   }, [setValue]);
-  const onChangeValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(numberField => {
-    onUpdate(numbers.map(number => number.id === numberField.id ? {
-      id: numberField.id,
-      value: Object(_number_list_utils__WEBPACK_IMPORTED_MODULE_4__["parse"])(numberField.value),
-      isInvalid: false
-    } : number));
+  var onChangeValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (numberField) {
+    onUpdate(numbers.map(function (number) {
+      return number.id === numberField.id ? {
+        id: numberField.id,
+        value: Object(_number_list_utils__WEBPACK_IMPORTED_MODULE_4__["parse"])(numberField.value),
+        isInvalid: false
+      } : number;
+    }));
   }, [numbers, onUpdate]);
 
   // Add an item to the end of the list
-  const onAdd = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => {
-    const newArray = [...numbers, {
+  var onAdd = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    var newArray = [].concat(_toConsumableArray(numbers), [{
       id: generateId(),
       value: _number_list_utils__WEBPACK_IMPORTED_MODULE_4__["EMPTY_STRING"],
       isInvalid: false
-    }];
+    }]);
     onUpdate(newArray);
   }, [numbers, onUpdate]);
-  const onDelete = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(id => onUpdate(numbers.filter(number => number.id !== id)), [numbers, onUpdate]);
+  var onDelete = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (id) {
+    return onUpdate(numbers.filter(function (number) {
+      return number.id !== id;
+    }));
+  }, [numbers, onUpdate]);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFormRow"], {
-    id: `${aggParam.name}-${agg.id}}`,
+    id: "".concat(aggParam.name, "-").concat(agg.id, "}"),
     label: aggParam.displayName || aggParam.name,
     fullWidth: true,
     display: 'rowCompressed'
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, numbers.map((number, arrayIndex) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], {
-    key: number.id
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_number_list_number_row__WEBPACK_IMPORTED_MODULE_5__["NumberRow"], {
-    isInvalid: number.isInvalid,
-    disableDelete: numbers.length === 1,
-    model: number,
-    labelledbyId: `${aggParam.name}-${agg.id}-legend`,
-    range: numberRange,
-    onDelete: onDelete,
-    onChange: onChangeValue,
-    onBlur: setTouched,
-    autoFocus: numbers.length !== 1 && arrayIndex === numbers.length - 1
-  }), numbers.length - 1 !== arrayIndex && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiSpacer"], {
-    size: "s"
-  }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiSpacer"], {
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, numbers.map(function (number, arrayIndex) {
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], {
+      key: number.id
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_number_list_number_row__WEBPACK_IMPORTED_MODULE_5__["NumberRow"], {
+      isInvalid: number.isInvalid,
+      disableDelete: numbers.length === 1,
+      model: number,
+      labelledbyId: "".concat(aggParam.name, "-").concat(agg.id, "-legend"),
+      range: numberRange,
+      onDelete: onDelete,
+      onChange: onChangeValue,
+      onBlur: setTouched,
+      autoFocus: numbers.length !== 1 && arrayIndex === numbers.length - 1
+    }), numbers.length - 1 !== arrayIndex && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiSpacer"], {
+      size: "s"
+    }));
+  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiSpacer"], {
     size: "s"
   }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiButtonEmpty"], {
     iconType: "plusInCircleFilled",
@@ -10748,6 +10925,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react_use__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(react_use__WEBPACK_IMPORTED_MODULE_6__);
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../../../../opensearch_dashboards_react/public */ "plugin/opensearchDashboardsReact/public");
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_7__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -10786,63 +10979,82 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const FROM_PLACEHOLDER = '\u2212\u221E';
-const TO_PLACEHOLDER = '+\u221E';
-const generateId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["htmlIdGenerator"])();
-const validateDateMath = (value = '') => {
+var FROM_PLACEHOLDER = "\u2212\u221E";
+var TO_PLACEHOLDER = "+\u221E";
+var generateId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["htmlIdGenerator"])();
+var validateDateMath = function validateDateMath() {
+  var value = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : '';
   if (!value) {
     return true;
   }
-  const moment = _elastic_datemath__WEBPACK_IMPORTED_MODULE_2___default.a.parse(value);
+  var moment = _elastic_datemath__WEBPACK_IMPORTED_MODULE_2___default.a.parse(value);
   return moment && moment.isValid();
 };
-function DateRangesParamEditor({
-  value = [],
-  setValue,
-  setValidity
-}) {
-  const {
-    services
-  } = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_7__["useOpenSearchDashboards"])();
-  const [ranges, setRanges] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(() => value.map(range => ({
-    ...range,
-    id: generateId()
-  })));
-  const hasInvalidRange = value.some(({
-    from,
-    to
-  }) => !from && !to || !validateDateMath(from) || !validateDateMath(to));
-  const updateRanges = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(rangeValues => {
+function DateRangesParamEditor(_ref) {
+  var _ref$value = _ref.value,
+    value = _ref$value === void 0 ? [] : _ref$value,
+    setValue = _ref.setValue,
+    setValidity = _ref.setValidity;
+  var _useOpenSearchDashboa = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_7__["useOpenSearchDashboards"])(),
+    services = _useOpenSearchDashboa.services;
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(function () {
+      return value.map(function (range) {
+        return _objectSpread(_objectSpread({}, range), {}, {
+          id: generateId()
+        });
+      });
+    }),
+    _useState2 = _slicedToArray(_useState, 2),
+    ranges = _useState2[0],
+    setRanges = _useState2[1];
+  var hasInvalidRange = value.some(function (_ref2) {
+    var from = _ref2.from,
+      to = _ref2.to;
+    return !from && !to || !validateDateMath(from) || !validateDateMath(to);
+  });
+  var updateRanges = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (rangeValues) {
     // do not set internal id parameter into saved object
-    setValue(rangeValues.map(range => Object(lodash__WEBPACK_IMPORTED_MODULE_5__["omit"])(range, 'id')));
+    setValue(rangeValues.map(function (range) {
+      return Object(lodash__WEBPACK_IMPORTED_MODULE_5__["omit"])(range, 'id');
+    }));
     setRanges(rangeValues);
   }, [setValue]);
-  const onAddRange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => updateRanges([...ranges, {
-    id: generateId()
-  }]), [ranges, updateRanges]);
-  Object(react_use__WEBPACK_IMPORTED_MODULE_6__["useMount"])(() => {
+  var onAddRange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    return updateRanges([].concat(_toConsumableArray(ranges), [{
+      id: generateId()
+    }]));
+  }, [ranges, updateRanges]);
+  Object(react_use__WEBPACK_IMPORTED_MODULE_6__["useMount"])(function () {
     // set up an initial range when there is no default range
     if (!value.length) {
       onAddRange();
     }
   });
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     // responsible for discarding changes
-    if (value.length !== ranges.length || value.some((range, index) => !Object(lodash__WEBPACK_IMPORTED_MODULE_5__["isEqual"])(range, Object(lodash__WEBPACK_IMPORTED_MODULE_5__["omit"])(ranges[index], 'id')))) {
-      setRanges(value.map(range => ({
-        ...range,
-        id: generateId()
-      })));
+    if (value.length !== ranges.length || value.some(function (range, index) {
+      return !Object(lodash__WEBPACK_IMPORTED_MODULE_5__["isEqual"])(range, Object(lodash__WEBPACK_IMPORTED_MODULE_5__["omit"])(ranges[index], 'id'));
+    })) {
+      setRanges(value.map(function (range) {
+        return _objectSpread(_objectSpread({}, range), {}, {
+          id: generateId()
+        });
+      }));
     }
   }, [ranges, value]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     setValidity(!hasInvalidRange);
   }, [hasInvalidRange, setValidity]);
-  const onRemoveRange = id => updateRanges(ranges.filter(range => range.id !== id));
-  const onChangeRange = (id, key, newValue) => updateRanges(ranges.map(range => range.id === id ? {
-    ...range,
-    [key]: newValue === '' ? undefined : newValue
-  } : range));
+  var onRemoveRange = function onRemoveRange(id) {
+    return updateRanges(ranges.filter(function (range) {
+      return range.id !== id;
+    }));
+  };
+  var onChangeRange = function onChangeRange(id, key, newValue) {
+    return updateRanges(ranges.map(function (range) {
+      return range.id === id ? _objectSpread(_objectSpread({}, range), {}, _defineProperty({}, key, newValue === '' ? undefined : newValue)) : range;
+    }));
+  };
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
     display: 'rowCompressed',
     fullWidth: true
@@ -10856,19 +11068,18 @@ function DateRangesParamEditor({
     defaultMessage: "Acceptable date formats"
   }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
     size: "s"
-  }), ranges.map(({
-    from,
-    to,
-    id
-  }, index) => {
-    const deleteBtnTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_4__["i18n"].translate('visDefaultEditor.controls.dateRanges.removeRangeButtonAriaLabel', {
+  }), ranges.map(function (_ref3, index) {
+    var from = _ref3.from,
+      to = _ref3.to,
+      id = _ref3.id;
+    var deleteBtnTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_4__["i18n"].translate('visDefaultEditor.controls.dateRanges.removeRangeButtonAriaLabel', {
       defaultMessage: 'Remove the range of {from} to {to}',
       values: {
         from: from || FROM_PLACEHOLDER,
         to: to || TO_PLACEHOLDER
       }
     });
-    const areBothEmpty = !from && !to;
+    var areBothEmpty = !from && !to;
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], {
       key: id
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexGroup"], {
@@ -10885,8 +11096,10 @@ function DateRangesParamEditor({
       isInvalid: areBothEmpty || !validateDateMath(from),
       placeholder: FROM_PLACEHOLDER,
       value: from || '',
-      onChange: ev => onChangeRange(id, 'from', ev.target.value),
-      "data-test-subj": `visEditorDateRange${index}__from`
+      onChange: function onChange(ev) {
+        return onChangeRange(id, 'from', ev.target.value);
+      },
+      "data-test-subj": "visEditorDateRange".concat(index, "__from")
     })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], {
       grow: false
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiIcon"], {
@@ -10897,13 +11110,15 @@ function DateRangesParamEditor({
         defaultMessage: 'To',
         description: 'End of a date range, e.g. From 2018-02-26 *To* 2018-02-28'
       }),
-      "data-test-subj": `visEditorDateRange${index}__to`,
+      "data-test-subj": "visEditorDateRange".concat(index, "__to"),
       compressed: true,
       fullWidth: true,
       isInvalid: areBothEmpty || !validateDateMath(to),
       placeholder: TO_PLACEHOLDER,
       value: to || '',
-      onChange: ev => onChangeRange(id, 'to', ev.target.value)
+      onChange: function onChange(ev) {
+        return onChangeRange(id, 'to', ev.target.value);
+      }
     })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], {
       grow: false
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButtonIcon"], {
@@ -10912,7 +11127,9 @@ function DateRangesParamEditor({
       disabled: value.length === 1,
       color: "danger",
       iconType: "trash",
-      onClick: () => onRemoveRange(id)
+      onClick: function onClick() {
+        return onRemoveRange(id);
+      }
     }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
       size: "xs"
     }));
@@ -11018,6 +11235,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! lodash */ "lodash");
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(lodash__WEBPACK_IMPORTED_MODULE_3__);
 /* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./utils */ "./public/components/controls/utils/index.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -11053,41 +11276,37 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function areBoundsValid({
-  min,
-  max
-}) {
+function areBoundsValid(_ref) {
+  var min = _ref.min,
+    max = _ref.max;
   if (min === '' || max === '') {
     return false;
   }
   return max >= min;
 }
-function ExtendedBoundsParamEditor({
-  value = {},
-  setValue,
-  setValidity,
-  showValidation,
-  setTouched
-}) {
-  const minLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.extendedBounds.minLabel', {
+function ExtendedBoundsParamEditor(_ref2) {
+  var _ref2$value = _ref2.value,
+    value = _ref2$value === void 0 ? {} : _ref2$value,
+    setValue = _ref2.setValue,
+    setValidity = _ref2.setValidity,
+    showValidation = _ref2.showValidation,
+    setTouched = _ref2.setTouched;
+  var minLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.extendedBounds.minLabel', {
     defaultMessage: 'Min'
   });
-  const maxLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.extendedBounds.maxLabel', {
+  var maxLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.extendedBounds.maxLabel', {
     defaultMessage: 'Max'
   });
-  const isValid = areBoundsValid(value);
-  let error;
+  var isValid = areBoundsValid(value);
+  var error;
   if (!isValid) {
     error = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.extendedBounds.errorMessage', {
       defaultMessage: 'Min should be less than or equal to Max.'
     });
   }
   Object(_utils__WEBPACK_IMPORTED_MODULE_4__["useValidation"])(setValidity, isValid);
-  const handleChange = (ev, name) => {
-    setValue({
-      ...value,
-      [name]: ev.target.value === '' ? '' : parseFloat(ev.target.value)
-    });
+  var handleChange = function handleChange(ev, name) {
+    setValue(_objectSpread(_objectSpread({}, value), {}, _defineProperty({}, name, ev.target.value === '' ? '' : parseFloat(ev.target.value))));
   };
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
     fullWidth: true,
@@ -11098,7 +11317,9 @@ function ExtendedBoundsParamEditor({
     responsive: false
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldNumber"], {
     value: Object(lodash__WEBPACK_IMPORTED_MODULE_3__["isUndefined"])(value.min) ? '' : value.min,
-    onChange: ev => handleChange(ev, 'min'),
+    onChange: function onChange(ev) {
+      return handleChange(ev, 'min');
+    },
     onBlur: setTouched,
     fullWidth: true,
     isInvalid: showValidation ? !isValid : false,
@@ -11107,7 +11328,9 @@ function ExtendedBoundsParamEditor({
     compressed: true
   })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldNumber"], {
     value: Object(lodash__WEBPACK_IMPORTED_MODULE_3__["isUndefined"])(value.max) ? '' : value.max,
-    onChange: ev => handleChange(ev, 'max'),
+    onChange: function onChange(ev) {
+      return handleChange(ev, 'max');
+    },
     onBlur: setTouched,
     fullWidth: true,
     isInvalid: showValidation ? !isValid : false,
@@ -11141,6 +11364,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_4__);
 /* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./utils */ "./public/components/controls/utils/index.ts");
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -11177,28 +11406,31 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const label = _osd_i18n__WEBPACK_IMPORTED_MODULE_4__["i18n"].translate('visDefaultEditor.controls.field.fieldLabel', {
+var label = _osd_i18n__WEBPACK_IMPORTED_MODULE_4__["i18n"].translate('visDefaultEditor.controls.field.fieldLabel', {
   defaultMessage: 'Field'
 });
-function FieldParamEditor({
-  agg,
-  aggParam,
-  customError,
-  customLabel,
-  indexedFields = [],
-  showValidation,
-  value,
-  setTouched,
-  setValidity,
-  setValue
-}) {
-  const [isDirty, setIsDirty] = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])(false);
-  const selectedOptions = value ? [{
+function FieldParamEditor(_ref) {
+  var agg = _ref.agg,
+    aggParam = _ref.aggParam,
+    customError = _ref.customError,
+    customLabel = _ref.customLabel,
+    _ref$indexedFields = _ref.indexedFields,
+    indexedFields = _ref$indexedFields === void 0 ? [] : _ref$indexedFields,
+    showValidation = _ref.showValidation,
+    value = _ref.value,
+    setTouched = _ref.setTouched,
+    setValidity = _ref.setValidity,
+    setValue = _ref.setValue;
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])(false),
+    _useState2 = _slicedToArray(_useState, 2),
+    isDirty = _useState2[0],
+    setIsDirty = _useState2[1];
+  var selectedOptions = value ? [{
     label: value.displayName || value.name,
     target: value
   }] : [];
-  const onChange = options => {
-    const selectedOption = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(options, '0.target');
+  var onChange = function onChange(options) {
+    var selectedOption = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(options, '0.target');
     if (!(aggParam.required && !selectedOption)) {
       setValue(selectedOption);
     }
@@ -11206,7 +11438,7 @@ function FieldParamEditor({
       aggParam.onChange(agg);
     }
   };
-  const errors = customError ? [customError] : [];
+  var errors = customError ? [customError] : [];
   if (!indexedFields.length) {
     errors.push(_osd_i18n__WEBPACK_IMPORTED_MODULE_4__["i18n"].translate('visDefaultEditor.controls.field.noCompatibleFieldsDescription', {
       defaultMessage: 'The index pattern {indexPatternTitle} does not contain any of the following compatible field types: {fieldTypes}',
@@ -11216,23 +11448,25 @@ function FieldParamEditor({
       }
     }));
   }
-  const isValid = !!value && !errors.length && !isDirty;
+  var isValid = !!value && !errors.length && !isDirty;
   // we show an error message right away if there is no compatible fields
-  const showErrorMessage = (showValidation || !indexedFields.length) && !isValid;
+  var showErrorMessage = (showValidation || !indexedFields.length) && !isValid;
   Object(_utils__WEBPACK_IMPORTED_MODULE_5__["useValidation"])(setValidity, isValid);
-  Object(react_use__WEBPACK_IMPORTED_MODULE_2__["useMount"])(() => {
+  Object(react_use__WEBPACK_IMPORTED_MODULE_2__["useMount"])(function () {
     // set field if only one available
     if (indexedFields.length !== 1) {
       return;
     }
-    const indexedField = indexedFields[0];
+    var indexedField = indexedFields[0];
     if (!('options' in indexedField)) {
       setValue(indexedField.target);
     } else if (indexedField.options.length === 1) {
       setValue(indexedField.options[0].target);
     }
   });
-  const onSearchChange = Object(react__WEBPACK_IMPORTED_MODULE_1__["useCallback"])(searchValue => setIsDirty(Boolean(searchValue)), []);
+  var onSearchChange = Object(react__WEBPACK_IMPORTED_MODULE_1__["useCallback"])(function (searchValue) {
+    return setIsDirty(Boolean(searchValue));
+  }, []);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFormRow"], {
     label: customLabel || label,
     isInvalid: showErrorMessage,
@@ -11261,7 +11495,9 @@ function FieldParamEditor({
   }));
 }
 function getFieldTypesString(agg) {
-  const param = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(agg, 'type.params', []).find(p => p.name === 'field') || {};
+  var param = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(agg, 'type.params', []).find(function (p) {
+    return p.name === 'field';
+  }) || {};
   return Object(_utils__WEBPACK_IMPORTED_MODULE_5__["formatListAsProse"])(Object(_utils__WEBPACK_IMPORTED_MODULE_5__["parseCommaSeparatedList"])(param.filterFieldTypes), {
     inclusive: false
   });
@@ -11290,6 +11526,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _data_public__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_data_public__WEBPACK_IMPORTED_MODULE_3__);
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../../../opensearch_dashboards_react/public */ "plugin/opensearchDashboardsReact/public");
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__);
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -11325,42 +11567,45 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function FilterRow({
-  id,
-  arrayIndex,
-  customLabel,
-  value,
-  autoFocus,
-  disableRemove,
-  dataTestSubj,
-  agg,
-  onChangeValue,
-  onRemoveFilter
-}) {
-  const {
-    services
-  } = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__["useOpenSearchDashboards"])();
-  const [showCustomLabel, setShowCustomLabel] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false);
-  const filterLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.filters.filterLabel', {
+function FilterRow(_ref) {
+  var id = _ref.id,
+    arrayIndex = _ref.arrayIndex,
+    customLabel = _ref.customLabel,
+    value = _ref.value,
+    autoFocus = _ref.autoFocus,
+    disableRemove = _ref.disableRemove,
+    dataTestSubj = _ref.dataTestSubj,
+    agg = _ref.agg,
+    onChangeValue = _ref.onChangeValue,
+    onRemoveFilter = _ref.onRemoveFilter;
+  var _useOpenSearchDashboa = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__["useOpenSearchDashboards"])(),
+    services = _useOpenSearchDashboa.services;
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false),
+    _useState2 = _slicedToArray(_useState, 2),
+    showCustomLabel = _useState2[0],
+    setShowCustomLabel = _useState2[1];
+  var filterLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.filters.filterLabel', {
     defaultMessage: 'Filter {index}',
     values: {
       index: arrayIndex + 1
     }
   });
-  const onBlur = () => {
+  var onBlur = function onBlur() {
     if (value.query.length > 0) {
       // Store filter to the query log so that it is available in autocomplete.
       services.data.query.addToQueryLog(services.appName, value);
     }
   };
-  const FilterControl = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButtonIcon"], {
+  var FilterControl = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButtonIcon"], {
     iconType: "tag",
     "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.filters.toggleFilterButtonAriaLabel', {
       defaultMessage: 'Toggle filter label'
     }),
     "aria-expanded": showCustomLabel,
-    "aria-controls": `visEditorFilterLabel${arrayIndex}`,
-    onClick: () => setShowCustomLabel(!showCustomLabel)
+    "aria-controls": "visEditorFilterLabel".concat(arrayIndex),
+    onClick: function onClick() {
+      return setShowCustomLabel(!showCustomLabel);
+    }
   }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButtonIcon"], {
     iconType: "trash",
     color: "danger",
@@ -11368,16 +11613,20 @@ function FilterRow({
     "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.filters.removeFilterButtonAriaLabel', {
       defaultMessage: 'Remove this filter'
     }),
-    onClick: () => onRemoveFilter(id)
+    onClick: function onClick() {
+      return onRemoveFilter(id);
+    }
   }));
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiForm"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
-    label: `${filterLabel}${customLabel ? ` - ${customLabel}` : ''}`,
+    label: "".concat(filterLabel).concat(customLabel ? " - ".concat(customLabel) : ''),
     labelAppend: FilterControl,
     fullWidth: true
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_data_public__WEBPACK_IMPORTED_MODULE_3__["QueryStringInput"], {
     query: value,
     indexPatterns: [agg.getIndexPattern()],
-    onChange: query => onChangeValue(id, query, customLabel),
+    onChange: function onChange(query) {
+      return onChangeValue(id, query, customLabel);
+    },
     onBlur: onBlur,
     disableAutoFocus: !autoFocus,
     dataTestSubj: dataTestSubj,
@@ -11385,7 +11634,7 @@ function FilterRow({
     languageSwitcherPopoverAnchorPosition: "leftDown",
     size: "s"
   })), showCustomLabel ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
-    id: `visEditorFilterLabel${arrayIndex}`,
+    id: "visEditorFilterLabel".concat(arrayIndex),
     label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.filters.definiteFilterLabel', {
       defaultMessage: 'Filter {index} label',
       description: "'Filter {index}' represents the name of the filter as a noun, similar to 'label for filter 1'.",
@@ -11400,7 +11649,9 @@ function FilterRow({
     placeholder: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.filters.labelPlaceholder', {
       defaultMessage: 'Label'
     }),
-    onChange: ev => onChangeValue(id, value, ev.target.value),
+    onChange: function onChange(ev) {
+      return onChangeValue(id, value, ev.target.value);
+    },
     fullWidth: true,
     compressed: true
   })) : null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
@@ -11434,6 +11685,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../../../../opensearch_dashboards_react/public */ "plugin/opensearchDashboardsReact/public");
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_5__);
 /* harmony import */ var _filter__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./filter */ "./public/components/controls/filter.tsx");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -11471,70 +11738,91 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const generateId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["htmlIdGenerator"])();
-function FiltersParamEditor({
-  agg,
-  value = [],
-  setValue
-}) {
-  const [filters, setFilters] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(() => value.map(filter => ({
-    ...filter,
-    id: generateId()
-  })));
-  Object(react_use__WEBPACK_IMPORTED_MODULE_4__["useMount"])(() => {
+var generateId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["htmlIdGenerator"])();
+function FiltersParamEditor(_ref) {
+  var agg = _ref.agg,
+    _ref$value = _ref.value,
+    value = _ref$value === void 0 ? [] : _ref$value,
+    setValue = _ref.setValue;
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(function () {
+      return value.map(function (filter) {
+        return _objectSpread(_objectSpread({}, filter), {}, {
+          id: generateId()
+        });
+      });
+    }),
+    _useState2 = _slicedToArray(_useState, 2),
+    filters = _useState2[0],
+    setFilters = _useState2[1];
+  Object(react_use__WEBPACK_IMPORTED_MODULE_4__["useMount"])(function () {
     // set parsed values into model after initialization
-    setValue(filters.map(filter => Object(lodash__WEBPACK_IMPORTED_MODULE_1__["omit"])({
-      ...filter,
-      input: filter.input
-    }, 'id')));
+    setValue(filters.map(function (filter) {
+      return Object(lodash__WEBPACK_IMPORTED_MODULE_1__["omit"])(_objectSpread(_objectSpread({}, filter), {}, {
+        input: filter.input
+      }), 'id');
+    }));
   });
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     // responsible for discarding changes
-    if (value.length !== filters.length || value.some((filter, index) => !Object(lodash__WEBPACK_IMPORTED_MODULE_1__["isEqual"])(filter, Object(lodash__WEBPACK_IMPORTED_MODULE_1__["omit"])(filters[index], 'id')))) {
-      setFilters(value.map(filter => ({
-        ...filter,
-        id: generateId()
-      })));
+    if (value.length !== filters.length || value.some(function (filter, index) {
+      return !Object(lodash__WEBPACK_IMPORTED_MODULE_1__["isEqual"])(filter, Object(lodash__WEBPACK_IMPORTED_MODULE_1__["omit"])(filters[index], 'id'));
+    })) {
+      setFilters(value.map(function (filter) {
+        return _objectSpread(_objectSpread({}, filter), {}, {
+          id: generateId()
+        });
+      }));
     }
   }, [filters, value]);
-  const updateFilters = updatedFilters => {
+  var updateFilters = function updateFilters(updatedFilters) {
     // do not set internal id parameter into saved object
-    setValue(updatedFilters.map(filter => Object(lodash__WEBPACK_IMPORTED_MODULE_1__["omit"])(filter, 'id')));
+    setValue(updatedFilters.map(function (filter) {
+      return Object(lodash__WEBPACK_IMPORTED_MODULE_1__["omit"])(filter, 'id');
+    }));
     setFilters(updatedFilters);
   };
-  const {
-    services
-  } = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_5__["useOpenSearchDashboards"])();
-  const onAddFilter = () => updateFilters([...filters, {
-    input: services.data.query.queryString.getDefaultQuery(),
-    label: '',
-    id: generateId()
-  }]);
-  const onRemoveFilter = id => updateFilters(filters.filter(filter => filter.id !== id));
-  const onChangeValue = (id, query, label) => updateFilters(filters.map(filter => filter.id === id ? {
-    ...filter,
-    input: query,
-    label
-  } : filter));
+  var _useOpenSearchDashboa = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_5__["useOpenSearchDashboards"])(),
+    services = _useOpenSearchDashboa.services;
+  var onAddFilter = function onAddFilter() {
+    return updateFilters([].concat(_toConsumableArray(filters), [{
+      input: services.data.query.queryString.getDefaultQuery(),
+      label: '',
+      id: generateId()
+    }]));
+  };
+  var onRemoveFilter = function onRemoveFilter(id) {
+    return updateFilters(filters.filter(function (filter) {
+      return filter.id !== id;
+    }));
+  };
+  var onChangeValue = function onChangeValue(id, query, label) {
+    return updateFilters(filters.map(function (filter) {
+      return filter.id === id ? _objectSpread(_objectSpread({}, filter), {}, {
+        input: query,
+        label: label
+      }) : filter;
+    }));
+  };
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiSpacer"], {
     size: "m"
-  }), filters.map(({
-    input,
-    label,
-    id
-  }, arrayIndex) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_filter__WEBPACK_IMPORTED_MODULE_6__["FilterRow"], {
-    key: id,
-    id: id,
-    arrayIndex: arrayIndex,
-    customLabel: label,
-    value: input,
-    autoFocus: arrayIndex === filters.length - 1,
-    disableRemove: arrayIndex === 0 && filters.length === 1,
-    dataTestSubj: `visEditorFilterInput_${agg.id}_${arrayIndex}`,
-    agg: agg,
-    onChangeValue: onChangeValue,
-    onRemoveFilter: onRemoveFilter
-  })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiButton"], {
+  }), filters.map(function (_ref2, arrayIndex) {
+    var input = _ref2.input,
+      label = _ref2.label,
+      id = _ref2.id;
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_filter__WEBPACK_IMPORTED_MODULE_6__["FilterRow"], {
+      key: id,
+      id: id,
+      arrayIndex: arrayIndex,
+      customLabel: label,
+      value: input,
+      autoFocus: arrayIndex === filters.length - 1,
+      disableRemove: arrayIndex === 0 && filters.length === 1,
+      dataTestSubj: "visEditorFilterInput_".concat(agg.id, "_").concat(arrayIndex),
+      agg: agg,
+      onChangeValue: onChangeValue,
+      onRemoveFilter: onRemoveFilter
+    });
+  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiButton"], {
     iconType: "plusInCircle",
     fill: true,
     fullWidth: true,
@@ -11604,17 +11892,13 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const {
-  isType
-} = _data_public__WEBPACK_IMPORTED_MODULE_2__["search"].aggs;
+var isType = _data_public__WEBPACK_IMPORTED_MODULE_2__["search"].aggs.isType;
 function HasExtendedBoundsParamEditor(props) {
-  const {
-    agg,
-    setValue,
-    value
-  } = props;
-  const minDocCount = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(agg.params.min_doc_count);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  var agg = props.agg,
+    setValue = props.setValue,
+    value = props.value;
+  var minDocCount = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(agg.params.min_doc_count);
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     if (minDocCount.current !== agg.params.min_doc_count) {
       // The "Extend bounds" param is only enabled when "Show empty buckets" is turned on.
       // So if "Show empty buckets" is changed, "Extend bounds" should reflect changes
@@ -11687,24 +11971,26 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const {
-  isNumberType
-} = _data_public__WEBPACK_IMPORTED_MODULE_2__["search"].aggs;
+var isNumberType = _data_public__WEBPACK_IMPORTED_MODULE_2__["search"].aggs.isNumberType;
 function IncludeExcludeParamEditor(props) {
-  const {
-    agg,
-    value,
-    setValue
-  } = props;
-  const isAggOfNumberType = isNumberType(agg);
+  var agg = props.agg,
+    value = props.value,
+    setValue = props.setValue;
+  var isAggOfNumberType = isNumberType(agg);
 
   // This useEffect converts value from string type to number and back when the field type is changed
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     if (isAggOfNumberType && !Array.isArray(value) && value !== undefined) {
-      const numberArray = value.split('|').map(item => parseFloat(item)).filter(number => Number.isFinite(number));
+      var numberArray = value.split('|').map(function (item) {
+        return parseFloat(item);
+      }).filter(function (number) {
+        return Number.isFinite(number);
+      });
       setValue(numberArray.length ? numberArray : ['']);
     } else if (!isAggOfNumberType && Array.isArray(value) && value !== undefined) {
-      setValue(value.filter(item => item !== '').join('|'));
+      setValue(value.filter(function (item) {
+        return item !== '';
+      }).join('|'));
     }
   }, [isAggOfNumberType, setValue, value]);
   return isAggOfNumberType ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_components_simple_number_list__WEBPACK_IMPORTED_MODULE_3__["SimpleNumberList"], _extends({}, props, {
@@ -11957,23 +12243,22 @@ var IpRangeTypes = /*#__PURE__*/function (IpRangeTypes) {
   IpRangeTypes["FROM_TO"] = "fromTo";
   return IpRangeTypes;
 }(IpRangeTypes || {});
-function IpRangeTypeParamEditor({
-  agg,
-  value,
-  setValue
-}) {
-  const options = [{
-    id: `visEditorIpRangeFromToLabel${agg.id}`,
+function IpRangeTypeParamEditor(_ref) {
+  var agg = _ref.agg,
+    value = _ref.value,
+    setValue = _ref.setValue;
+  var options = [{
+    id: "visEditorIpRangeFromToLabel".concat(agg.id),
     label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.ipRanges.fromToButtonLabel', {
       defaultMessage: 'From/to'
     })
   }, {
-    id: `visEditorIpRangeCidrLabel${agg.id}`,
+    id: "visEditorIpRangeCidrLabel".concat(agg.id),
     label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.ipRanges.cidrMasksButtonLabel', {
       defaultMessage: 'CIDR masks'
     })
   }];
-  const onClick = optionId => {
+  var onClick = function onClick(optionId) {
     setValue(optionId === options[0].id ? IpRangeTypes.FROM_TO : IpRangeTypes.MASK);
   };
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
@@ -12011,6 +12296,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _components_from_to_list__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./components/from_to_list */ "./public/components/controls/components/from_to_list.tsx");
 /* harmony import */ var _components_mask_list__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./components/mask_list */ "./public/components/controls/components/mask_list.tsx");
 /* harmony import */ var _ip_range_type__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./ip_range_type */ "./public/components/controls/ip_range_type.tsx");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -12046,28 +12337,26 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function IpRangesParamEditor({
-  agg,
-  value = {
-    fromTo: [],
-    mask: []
-  },
-  setTouched,
-  setValue,
-  setValidity,
-  showValidation
-}) {
-  const handleMaskListChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(items => setValue({
-    ...value,
-    [_ip_range_type__WEBPACK_IMPORTED_MODULE_4__["IpRangeTypes"].MASK]: items
-  }), [setValue, value]);
-  const handleFromToListChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(items => setValue({
-    ...value,
-    [_ip_range_type__WEBPACK_IMPORTED_MODULE_4__["IpRangeTypes"].FROM_TO]: items
-  }), [setValue, value]);
+function IpRangesParamEditor(_ref) {
+  var agg = _ref.agg,
+    _ref$value = _ref.value,
+    value = _ref$value === void 0 ? {
+      fromTo: [],
+      mask: []
+    } : _ref$value,
+    setTouched = _ref.setTouched,
+    setValue = _ref.setValue,
+    setValidity = _ref.setValidity,
+    showValidation = _ref.showValidation;
+  var handleMaskListChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (items) {
+    return setValue(_objectSpread(_objectSpread({}, value), {}, _defineProperty({}, _ip_range_type__WEBPACK_IMPORTED_MODULE_4__["IpRangeTypes"].MASK, items)));
+  }, [setValue, value]);
+  var handleFromToListChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (items) {
+    return setValue(_objectSpread(_objectSpread({}, value), {}, _defineProperty({}, _ip_range_type__WEBPACK_IMPORTED_MODULE_4__["IpRangeTypes"].FROM_TO, items)));
+  }, [setValue, value]);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
     fullWidth: true,
-    id: `visEditorIpRange${agg.id}`,
+    id: "visEditorIpRange".concat(agg.id),
     display: 'rowCompressed'
   }, agg.params.ipRangeType === _ip_range_type__WEBPACK_IMPORTED_MODULE_4__["IpRangeTypes"].MASK ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_components_mask_list__WEBPACK_IMPORTED_MODULE_3__["MaskList"], {
     list: value.mask,
@@ -12209,10 +12498,10 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const autoPlaceholder = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.maxBars.autoPlaceholder', {
+var autoPlaceholder = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.maxBars.autoPlaceholder', {
   defaultMessage: 'Auto'
 });
-const label = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
+var label = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
   id: "visDefaultEditor.controls.maxBars.maxBarsLabel",
   defaultMessage: "Max bars"
 }), ' ', /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiIconTip"], {
@@ -12226,25 +12515,25 @@ const label = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createEl
   }),
   type: "questionInCircle"
 }));
-function MaxBarsParamEditor({
-  disabled,
-  iconTip,
-  value,
-  setValue,
-  showValidation,
-  setValidity,
-  setTouched
-}) {
+function MaxBarsParamEditor(_ref) {
   var _services$uiSettings;
-  const {
-    services
-  } = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__["useOpenSearchDashboards"])();
-  const uiSettingMaxBars = (_services$uiSettings = services.uiSettings) === null || _services$uiSettings === void 0 ? void 0 : _services$uiSettings.get(_data_public__WEBPACK_IMPORTED_MODULE_5__["UI_SETTINGS"].HISTOGRAM_MAX_BARS);
-  const isValid = disabled || value === undefined || value === '' || Number(value) > 0 || value < uiSettingMaxBars;
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  var disabled = _ref.disabled,
+    iconTip = _ref.iconTip,
+    value = _ref.value,
+    setValue = _ref.setValue,
+    showValidation = _ref.showValidation,
+    setValidity = _ref.setValidity,
+    setTouched = _ref.setTouched;
+  var _useOpenSearchDashboa = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__["useOpenSearchDashboards"])(),
+    services = _useOpenSearchDashboa.services;
+  var uiSettingMaxBars = (_services$uiSettings = services.uiSettings) === null || _services$uiSettings === void 0 ? void 0 : _services$uiSettings.get(_data_public__WEBPACK_IMPORTED_MODULE_5__["UI_SETTINGS"].HISTOGRAM_MAX_BARS);
+  var isValid = disabled || value === undefined || value === '' || Number(value) > 0 || value < uiSettingMaxBars;
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     setValidity(isValid);
   }, [isValid, setValidity]);
-  const onChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(ev => setValue(ev.target.value === '' ? '' : parseFloat(ev.target.value)), [setValue]);
+  var onChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (ev) {
+    return setValue(ev.target.value === '' ? '' : parseFloat(ev.target.value));
+  }, [setValue]);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
     label: label,
     fullWidth: true,
@@ -12321,31 +12610,37 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const aggFilter = ['!top_hits', '!percentiles', '!percentile_ranks', '!median', '!std_dev'];
-const EMPTY_VALUE = 'EMPTY_VALUE';
-const DEFAULT_OPTIONS = [{
+var aggFilter = ['!top_hits', '!percentiles', '!percentile_ranks', '!median', '!std_dev'];
+var EMPTY_VALUE = 'EMPTY_VALUE';
+var DEFAULT_OPTIONS = [{
   text: '',
   value: EMPTY_VALUE,
   hidden: true
 }];
-function MetricAggParamEditor({
-  agg,
-  value,
-  showValidation,
-  setValue,
-  setValidity,
-  setTouched,
-  metricAggs = []
-}) {
-  const label = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.metricLabel', {
+function MetricAggParamEditor(_ref) {
+  var agg = _ref.agg,
+    value = _ref.value,
+    showValidation = _ref.showValidation,
+    setValue = _ref.setValue,
+    setValidity = _ref.setValidity,
+    setTouched = _ref.setTouched,
+    _ref$metricAggs = _ref.metricAggs,
+    metricAggs = _ref$metricAggs === void 0 ? [] : _ref$metricAggs;
+  var label = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.metricLabel', {
     defaultMessage: 'Metric'
   });
-  const isValid = !!value;
+  var isValid = !!value;
   Object(_utils__WEBPACK_IMPORTED_MODULE_3__["useValidation"])(setValidity, isValid);
   Object(_utils__WEBPACK_IMPORTED_MODULE_3__["useFallbackMetric"])(setValue, aggFilter, metricAggs, value);
-  const filteredMetrics = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => metricAggs.filter(respAgg => respAgg.type.name !== agg.type.name), [metricAggs, agg.type.name]);
-  const options = Object(_utils__WEBPACK_IMPORTED_MODULE_3__["useAvailableOptions"])(aggFilter, filteredMetrics, DEFAULT_OPTIONS);
-  const onChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(ev => setValue(ev.target.value), [setValue]);
+  var filteredMetrics = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    return metricAggs.filter(function (respAgg) {
+      return respAgg.type.name !== agg.type.name;
+    });
+  }, [metricAggs, agg.type.name]);
+  var options = Object(_utils__WEBPACK_IMPORTED_MODULE_3__["useAvailableOptions"])(aggFilter, filteredMetrics, DEFAULT_OPTIONS);
+  var onChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (ev) {
+    return setValue(ev.target.value);
+  }, [setValue]);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
     label: label,
     fullWidth: true,
@@ -12359,7 +12654,7 @@ function MetricAggParamEditor({
     onChange: onChange,
     isInvalid: showValidation && !isValid,
     onBlur: setTouched,
-    "data-test-subj": `visEditorSubAggMetric${agg.id}`
+    "data-test-subj": "visEditorSubAggMetric".concat(agg.id)
   }));
 }
 
@@ -12482,11 +12777,9 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 function MissingBucketParamEditor(props) {
-  const fieldTypeIsNotString = !_data_public__WEBPACK_IMPORTED_MODULE_3__["search"].aggs.isStringType(props.agg);
-  const {
-    setValue
-  } = props;
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  var fieldTypeIsNotString = !_data_public__WEBPACK_IMPORTED_MODULE_3__["search"].aggs.isStringType(props.agg);
+  var setValue = props.setValue;
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     if (fieldTypeIsNotString) {
       setValue(false);
     }
@@ -12564,7 +12857,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const label = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
+var label = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
   id: "visDefaultEditor.controls.numberInterval.minimumIntervalLabel",
   defaultMessage: "Minimum interval"
 }), ' ', /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiIconTip"], {
@@ -12578,38 +12871,40 @@ const label = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createEl
   }),
   type: "questionInCircle"
 }));
-const autoInterval = 'auto';
-const isAutoInterval = value => value === autoInterval;
-const selectIntervalPlaceholder = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.numberInterval.selectIntervalPlaceholder', {
+var autoInterval = 'auto';
+var isAutoInterval = function isAutoInterval(value) {
+  return value === autoInterval;
+};
+var selectIntervalPlaceholder = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.numberInterval.selectIntervalPlaceholder', {
   defaultMessage: 'Enter an interval'
 });
-const autoIntervalIsUsedPlaceholder = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.numberInterval.autoInteralIsUsed', {
+var autoIntervalIsUsedPlaceholder = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.numberInterval.autoInteralIsUsed', {
   defaultMessage: 'Auto interval is used'
 });
-const useAutoIntervalLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.useAutoInterval', {
+var useAutoIntervalLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.useAutoInterval', {
   defaultMessage: 'Use auto interval'
 });
-function NumberIntervalParamEditor({
-  agg,
-  editorConfig,
-  showValidation,
-  value,
-  setTouched,
-  setValidity,
-  setValue
-}) {
-  const isAutoChecked = isAutoInterval(value);
-  const base = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(editorConfig, 'interval.base');
-  const min = base || 0;
-  const isValid = value !== '' && value !== undefined && (isAutoInterval(value) || Number(value) >= min);
-  Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(() => {
+function NumberIntervalParamEditor(_ref) {
+  var agg = _ref.agg,
+    editorConfig = _ref.editorConfig,
+    showValidation = _ref.showValidation,
+    value = _ref.value,
+    setTouched = _ref.setTouched,
+    setValidity = _ref.setValidity,
+    setValue = _ref.setValue;
+  var isAutoChecked = isAutoInterval(value);
+  var base = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(editorConfig, 'interval.base');
+  var min = base || 0;
+  var isValid = value !== '' && value !== undefined && (isAutoInterval(value) || Number(value) >= min);
+  Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(function () {
     setValidity(isValid);
   }, [isValid, setValidity]);
-  const onChange = Object(react__WEBPACK_IMPORTED_MODULE_1__["useCallback"])(({
-    target
-  }) => setValue(isNaN(target.valueAsNumber) ? '' : target.valueAsNumber), [setValue]);
-  const onAutoSwitchChange = Object(react__WEBPACK_IMPORTED_MODULE_1__["useCallback"])(e => {
-    const isAutoSwitchChecked = e.target.checked;
+  var onChange = Object(react__WEBPACK_IMPORTED_MODULE_1__["useCallback"])(function (_ref2) {
+    var target = _ref2.target;
+    return setValue(isNaN(target.valueAsNumber) ? '' : target.valueAsNumber);
+  }, [setValue]);
+  var onAutoSwitchChange = Object(react__WEBPACK_IMPORTED_MODULE_1__["useCallback"])(function (e) {
+    var isAutoSwitchChecked = e.target.checked;
     setValue(isAutoSwitchChecked ? autoInterval : '');
   }, [setValue]);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFormRow"], {
@@ -12627,12 +12922,12 @@ function NumberIntervalParamEditor({
     onChange: onAutoSwitchChange,
     checked: isAutoChecked,
     compressed: true,
-    "data-test-subj": `visEditorIntervalSwitch${agg.id}`
+    "data-test-subj": "visEditorIntervalSwitch".concat(agg.id)
   })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFieldNumber"], {
     value: !isAutoChecked ? value : '',
     min: min,
     step: base || 'any',
-    "data-test-subj": `visEditorInterval${agg.id}`,
+    "data-test-subj": "visEditorInterval".concat(agg.id),
     isInvalid: showValidation && !isValid,
     onChange: onChange,
     onBlur: setTouched,
@@ -12695,19 +12990,18 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function OrderParamEditor({
-  aggParam,
-  value,
-  showValidation,
-  setValue,
-  setValidity,
-  setTouched
-}) {
-  const label = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.orderLabel', {
+function OrderParamEditor(_ref) {
+  var aggParam = _ref.aggParam,
+    value = _ref.value,
+    showValidation = _ref.showValidation,
+    setValue = _ref.setValue,
+    setValidity = _ref.setValidity,
+    setTouched = _ref.setTouched;
+  var label = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.orderLabel', {
     defaultMessage: 'Order'
   });
-  const isValid = !!value;
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  var isValid = !!value;
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     setValidity(isValid);
   }, [isValid, setValidity]);
 
@@ -12720,7 +13014,11 @@ function OrderParamEditor({
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSelect"], {
     options: aggParam.options,
     value: value && value.value,
-    onChange: ev => setValue(aggParam.options.find(opt => opt.value === ev.target.value)),
+    onChange: function onChange(ev) {
+      return setValue(aggParam.options.find(function (opt) {
+        return opt.value === ev.target.value;
+      }));
+    },
     fullWidth: true,
     compressed: true,
     isInvalid: showValidation ? !isValid : false,
@@ -12784,20 +13082,19 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function OrderAggParamEditor({
-  agg,
-  aggParam,
-  formIsTouched,
-  value,
-  metricAggs,
-  state,
-  setValue,
-  setValidity,
-  setTouched,
-  schemas
-}) {
-  const orderBy = agg.params.orderBy;
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+function OrderAggParamEditor(_ref) {
+  var agg = _ref.agg,
+    aggParam = _ref.aggParam,
+    formIsTouched = _ref.formIsTouched,
+    value = _ref.value,
+    metricAggs = _ref.metricAggs,
+    state = _ref.state,
+    setValue = _ref.setValue,
+    setValidity = _ref.setValidity,
+    setTouched = _ref.setTouched,
+    schemas = _ref.schemas;
+  var orderBy = agg.params.orderBy;
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     if (orderBy === 'custom' && !value) {
       setValue(aggParam.makeAgg(agg));
     }
@@ -12805,10 +13102,9 @@ function OrderAggParamEditor({
       setValue(undefined);
     }
   }, [agg, aggParam, orderBy, setValue, value]);
-  const {
-    onAggTypeChange,
-    setAggParamValue
-  } = Object(_utils__WEBPACK_IMPORTED_MODULE_3__["useSubAggParamsHandlers"])(agg, aggParam, value, setValue);
+  var _useSubAggParamsHandl = Object(_utils__WEBPACK_IMPORTED_MODULE_3__["useSubAggParamsHandlers"])(agg, aggParam, value, setValue),
+    onAggTypeChange = _useSubAggParamsHandl.onAggTypeChange,
+    setAggParamValue = _useSubAggParamsHandl.setAggParamValue;
   if (!agg.params.orderAgg) {
     return null;
   }
@@ -12892,35 +13188,32 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const {
-  termsAggFilter
-} = _data_public__WEBPACK_IMPORTED_MODULE_5__["search"].aggs;
-const DEFAULT_VALUE = '_key';
-const DEFAULT_OPTIONS = [{
+var termsAggFilter = _data_public__WEBPACK_IMPORTED_MODULE_5__["search"].aggs.termsAggFilter;
+var DEFAULT_VALUE = '_key';
+var DEFAULT_OPTIONS = [{
   text: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.orderAgg.alphabeticalLabel', {
     defaultMessage: 'Alphabetical'
   }),
   value: DEFAULT_VALUE
 }];
-const isCompatibleAgg = Object(_utils__WEBPACK_IMPORTED_MODULE_4__["isCompatibleAggregation"])(termsAggFilter);
-function OrderByParamEditor({
-  agg,
-  value,
-  showValidation,
-  setValue,
-  setValidity,
-  setTouched,
-  metricAggs
-}) {
-  const label = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.orderAgg.orderByLabel', {
+var isCompatibleAgg = Object(_utils__WEBPACK_IMPORTED_MODULE_4__["isCompatibleAggregation"])(termsAggFilter);
+function OrderByParamEditor(_ref) {
+  var agg = _ref.agg,
+    value = _ref.value,
+    showValidation = _ref.showValidation,
+    setValue = _ref.setValue,
+    setValidity = _ref.setValidity,
+    setTouched = _ref.setTouched,
+    metricAggs = _ref.metricAggs;
+  var label = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.orderAgg.orderByLabel', {
     defaultMessage: 'Order by'
   });
-  const isValid = !!value;
+  var isValid = !!value;
   Object(_utils__WEBPACK_IMPORTED_MODULE_4__["useValidation"])(setValidity, isValid);
-  Object(react_use__WEBPACK_IMPORTED_MODULE_3__["useMount"])(() => {
+  Object(react_use__WEBPACK_IMPORTED_MODULE_3__["useMount"])(function () {
     // setup the initial value of orderBy
     if (!value) {
-      let respAgg = {
+      var respAgg = {
         id: DEFAULT_VALUE
       };
       if (metricAggs) {
@@ -12930,7 +13223,7 @@ function OrderByParamEditor({
     }
   });
   Object(_utils__WEBPACK_IMPORTED_MODULE_4__["useFallbackMetric"])(setValue, termsAggFilter, metricAggs, value, DEFAULT_VALUE);
-  const options = Object(_utils__WEBPACK_IMPORTED_MODULE_4__["useAvailableOptions"])(termsAggFilter, metricAggs, DEFAULT_OPTIONS);
+  var options = Object(_utils__WEBPACK_IMPORTED_MODULE_4__["useAvailableOptions"])(termsAggFilter, metricAggs, DEFAULT_OPTIONS);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
     label: label,
     fullWidth: true,
@@ -12939,12 +13232,14 @@ function OrderByParamEditor({
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSelect"], {
     options: options,
     value: value,
-    onChange: ev => setValue(ev.target.value),
+    onChange: function onChange(ev) {
+      return setValue(ev.target.value);
+    },
     fullWidth: true,
     compressed: true,
     isInvalid: showValidation && !isValid,
     onBlur: setTouched,
-    "data-test-subj": `visEditorOrderBy${agg.id}`
+    "data-test-subj": "visEditorOrderBy".concat(agg.id)
   }));
 }
 
@@ -13032,6 +13327,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _components_number_list__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./components/number_list */ "./public/components/controls/components/number_list/index.ts");
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -13066,19 +13367,22 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function PercentileRanksEditor({
-  agg,
-  showValidation,
-  value = [],
-  setTouched,
-  setValidity,
-  setValue
-}) {
-  const label = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.percentileRanks.valuesLabel', {
+function PercentileRanksEditor(_ref) {
+  var agg = _ref.agg,
+    showValidation = _ref.showValidation,
+    _ref$value = _ref.value,
+    value = _ref$value === void 0 ? [] : _ref$value,
+    setTouched = _ref.setTouched,
+    setValidity = _ref.setValidity,
+    setValue = _ref.setValue;
+  var label = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.percentileRanks.valuesLabel', {
     defaultMessage: 'Values'
   });
-  const [isValid, setIsValid] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(true);
-  const setModelValidity = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(isListValid => {
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(true),
+    _useState2 = _slicedToArray(_useState, 2),
+    isValid = _useState2[0],
+    setIsValid = _useState2[1];
+  var setModelValidity = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (isListValid) {
     setIsValid(isListValid);
     setValidity(isListValid);
   }, [setValidity]);
@@ -13086,12 +13390,12 @@ function PercentileRanksEditor({
     label: label,
     labelType: "legend",
     fullWidth: true,
-    id: `visEditorPercentileRanksLabel${agg.id}`,
+    id: "visEditorPercentileRanksLabel".concat(agg.id),
     isInvalid: showValidation ? !isValid : false,
     display: 'rowCompressed',
     "data-test-subj": "visEditorPercentileRanks"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_components_number_list__WEBPACK_IMPORTED_MODULE_3__["NumberList"], {
-    labelledbyId: `visEditorPercentileRanksLabel${agg.id}-legend`,
+    labelledbyId: "visEditorPercentileRanksLabel".concat(agg.id, "-legend"),
     numberArray: value,
     range: "[-Infinity,Infinity]",
     unitName: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.percentileRanks.valueUnitNameText', {
@@ -13125,6 +13429,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _components_number_list__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./components/number_list */ "./public/components/controls/components/number_list/index.ts");
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -13159,19 +13469,22 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function PercentilesEditor({
-  agg,
-  showValidation,
-  value = [],
-  setTouched,
-  setValidity,
-  setValue
-}) {
-  const label = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.percentiles.percentsLabel', {
+function PercentilesEditor(_ref) {
+  var agg = _ref.agg,
+    showValidation = _ref.showValidation,
+    _ref$value = _ref.value,
+    value = _ref$value === void 0 ? [] : _ref$value,
+    setTouched = _ref.setTouched,
+    setValidity = _ref.setValidity,
+    setValue = _ref.setValue;
+  var label = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.percentiles.percentsLabel', {
     defaultMessage: 'Percents'
   });
-  const [isValid, setIsValid] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(true);
-  const setModelValidity = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(isListValid => {
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(true),
+    _useState2 = _slicedToArray(_useState, 2),
+    isValid = _useState2[0],
+    setIsValid = _useState2[1];
+  var setModelValidity = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (isListValid) {
     setIsValid(isListValid);
     setValidity(isListValid);
   }, [setValidity]);
@@ -13179,11 +13492,11 @@ function PercentilesEditor({
     label: label,
     labelType: "legend",
     fullWidth: true,
-    id: `visEditorPercentileLabel${agg.id}`,
+    id: "visEditorPercentileLabel".concat(agg.id),
     isInvalid: showValidation ? !isValid : false,
     display: 'rowCompressed'
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_components_number_list__WEBPACK_IMPORTED_MODULE_3__["NumberList"], {
-    labelledbyId: `visEditorPercentileLabel${agg.id}-legend`,
+    labelledbyId: "visEditorPercentileLabel".concat(agg.id, "-legend"),
     numberArray: value,
     range: "[0,100]",
     disallowDuplicates: true,
@@ -13252,15 +13565,13 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function PrecisionParamEditor({
-  agg,
-  value,
-  setValue
-}) {
-  const {
-    services
-  } = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_3__["useOpenSearchDashboards"])();
-  const label = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.precisionLabel', {
+function PrecisionParamEditor(_ref) {
+  var agg = _ref.agg,
+    value = _ref.value,
+    setValue = _ref.setValue;
+  var _useOpenSearchDashboa = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_3__["useOpenSearchDashboards"])(),
+    services = _useOpenSearchDashboa.services;
+  var label = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.precisionLabel', {
     defaultMessage: 'Precision'
   });
   if (agg.params.autoPrecision) {
@@ -13273,8 +13584,10 @@ function PrecisionParamEditor({
     min: 1,
     max: services.uiSettings.get('visualization:tileMap:maxPrecision'),
     value: value || '',
-    onChange: ev => setValue(Number(ev.currentTarget.value)),
-    "data-test-subj": `visEditorMapPrecision${agg.id}`,
+    onChange: function onChange(ev) {
+      return setValue(Number(ev.currentTarget.value));
+    },
+    "data-test-subj": "visEditorMapPrecision".concat(agg.id),
     showValue: true,
     compressed: true
   }));
@@ -13328,10 +13641,12 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const RangesControl = props => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_ranges__WEBPACK_IMPORTED_MODULE_1__["RangesParamEditor"], {
-  value: props.value,
-  setValue: props.setValue
-});
+var RangesControl = function RangesControl(props) {
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_ranges__WEBPACK_IMPORTED_MODULE_1__["RangesParamEditor"], {
+    value: props.value,
+    setValue: props.setValue
+  });
+};
 
 /***/ }),
 
@@ -13355,6 +13670,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_3__);
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! lodash */ "lodash");
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(lodash__WEBPACK_IMPORTED_MODULE_4__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -13390,72 +13721,94 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const FROM_PLACEHOLDER = '\u2212\u221E';
-const TO_PLACEHOLDER = '+\u221E';
-const generateId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["htmlIdGenerator"])();
-const isEmpty = value => value === undefined || value === null;
-function RangesParamEditor({
-  'data-test-subj': dataTestSubj = 'range',
-  addRangeValues,
-  error,
-  value = [],
-  hidePlaceholders,
-  setValue,
-  setTouched,
-  setValidity,
-  validateRange
-}) {
-  const [ranges, setRanges] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(() => value.map(range => ({
-    ...range,
-    id: generateId()
-  })));
-  const updateRanges = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(rangeValues => {
+var FROM_PLACEHOLDER = "\u2212\u221E";
+var TO_PLACEHOLDER = "+\u221E";
+var generateId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["htmlIdGenerator"])();
+var isEmpty = function isEmpty(value) {
+  return value === undefined || value === null;
+};
+function RangesParamEditor(_ref) {
+  var _ref$dataTestSubj = _ref['data-test-subj'],
+    dataTestSubj = _ref$dataTestSubj === void 0 ? 'range' : _ref$dataTestSubj,
+    addRangeValues = _ref.addRangeValues,
+    error = _ref.error,
+    _ref$value = _ref.value,
+    value = _ref$value === void 0 ? [] : _ref$value,
+    hidePlaceholders = _ref.hidePlaceholders,
+    setValue = _ref.setValue,
+    setTouched = _ref.setTouched,
+    setValidity = _ref.setValidity,
+    validateRange = _ref.validateRange;
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(function () {
+      return value.map(function (range) {
+        return _objectSpread(_objectSpread({}, range), {}, {
+          id: generateId()
+        });
+      });
+    }),
+    _useState2 = _slicedToArray(_useState, 2),
+    ranges = _useState2[0],
+    setRanges = _useState2[1];
+  var updateRanges = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (rangeValues) {
     // do not set internal id parameter into saved object
-    setValue(rangeValues.map(range => Object(lodash__WEBPACK_IMPORTED_MODULE_4__["omit"])(range, 'id')));
+    setValue(rangeValues.map(function (range) {
+      return Object(lodash__WEBPACK_IMPORTED_MODULE_4__["omit"])(range, 'id');
+    }));
     setRanges(rangeValues);
     if (setTouched) {
       setTouched(true);
     }
   }, [setTouched, setValue]);
-  const onAddRange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => addRangeValues ? updateRanges([...ranges, {
-    ...addRangeValues(),
-    id: generateId()
-  }]) : updateRanges([...ranges, {
-    id: generateId()
-  }]), [addRangeValues, ranges, updateRanges]);
-  const onRemoveRange = id => updateRanges(ranges.filter(range => range.id !== id));
-  const onChangeRange = (id, key, newValue) => updateRanges(ranges.map(range => range.id === id ? {
-    ...range,
-    [key]: newValue === '' ? undefined : parseFloat(newValue)
-  } : range));
+  var onAddRange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    return addRangeValues ? updateRanges([].concat(_toConsumableArray(ranges), [_objectSpread(_objectSpread({}, addRangeValues()), {}, {
+      id: generateId()
+    })])) : updateRanges([].concat(_toConsumableArray(ranges), [{
+      id: generateId()
+    }]));
+  }, [addRangeValues, ranges, updateRanges]);
+  var onRemoveRange = function onRemoveRange(id) {
+    return updateRanges(ranges.filter(function (range) {
+      return range.id !== id;
+    }));
+  };
+  var onChangeRange = function onChangeRange(id, key, newValue) {
+    return updateRanges(ranges.map(function (range) {
+      return range.id === id ? _objectSpread(_objectSpread({}, range), {}, _defineProperty({}, key, newValue === '' ? undefined : parseFloat(newValue))) : range;
+    }));
+  };
 
   // set up an initial range when there is no default range
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     if (!value.length) {
       onAddRange();
     }
   }, [onAddRange, value.length]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     // responsible for discarding changes
-    if (value.length !== ranges.length || value.some((range, index) => !Object(lodash__WEBPACK_IMPORTED_MODULE_4__["isEqual"])(range, Object(lodash__WEBPACK_IMPORTED_MODULE_4__["omit"])(ranges[index], 'id')))) {
-      setRanges(value.map(range => ({
-        ...range,
-        id: generateId()
-      })));
+    if (value.length !== ranges.length || value.some(function (range, index) {
+      return !Object(lodash__WEBPACK_IMPORTED_MODULE_4__["isEqual"])(range, Object(lodash__WEBPACK_IMPORTED_MODULE_4__["omit"])(ranges[index], 'id'));
+    })) {
+      setRanges(value.map(function (range) {
+        return _objectSpread(_objectSpread({}, range), {}, {
+          id: generateId()
+        });
+      }));
     }
   }, [ranges, value]);
-  const hasInvalidRange = validateRange && ranges.some(({
-    from,
-    to,
-    id
-  }, index) => {
-    const [isFromValid, isToValid] = validateRange({
-      from,
-      to
-    }, index);
+  var hasInvalidRange = validateRange && ranges.some(function (_ref2, index) {
+    var from = _ref2.from,
+      to = _ref2.to,
+      id = _ref2.id;
+    var _validateRange = validateRange({
+        from: from,
+        to: to
+      }, index),
+      _validateRange2 = _slicedToArray(_validateRange, 2),
+      isFromValid = _validateRange2[0],
+      isToValid = _validateRange2[1];
     return !isFromValid || !isToValid;
   });
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     if (setValidity) {
       setValidity(!hasInvalidRange);
     }
@@ -13463,36 +13816,38 @@ function RangesParamEditor({
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
     display: 'rowCompressed',
     fullWidth: true
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, ranges.map(({
-    from,
-    to,
-    id
-  }, index) => {
-    const deleteBtnTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.ranges.removeRangeButtonAriaLabel', {
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, ranges.map(function (_ref3, index) {
+    var from = _ref3.from,
+      to = _ref3.to,
+      id = _ref3.id;
+    var deleteBtnTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.ranges.removeRangeButtonAriaLabel', {
       defaultMessage: 'Remove the range of {from} to {to}',
       values: {
         from: isEmpty(from) ? FROM_PLACEHOLDER : from,
         to: isEmpty(to) ? TO_PLACEHOLDER : to
       }
     });
-    let isFromValid = true;
-    let isToValid = true;
+    var isFromValid = true;
+    var isToValid = true;
     if (validateRange) {
-      [isFromValid, isToValid] = validateRange({
-        from,
-        to
+      var _validateRange3 = validateRange({
+        from: from,
+        to: to
       }, index);
+      var _validateRange4 = _slicedToArray(_validateRange3, 2);
+      isFromValid = _validateRange4[0];
+      isToValid = _validateRange4[1];
     }
-    const gtePrependLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.ranges.greaterThanOrEqualPrepend', {
-      defaultMessage: '\u2265'
+    var gtePrependLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.ranges.greaterThanOrEqualPrepend', {
+      defaultMessage: "\u2265"
     });
-    const gteTooltipContent = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.ranges.greaterThanOrEqualTooltip', {
+    var gteTooltipContent = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.ranges.greaterThanOrEqualTooltip', {
       defaultMessage: 'Greater than or equal to'
     });
-    const ltPrependLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.ranges.lessThanPrepend', {
-      defaultMessage: '\u003c'
+    var ltPrependLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.ranges.lessThanPrepend', {
+      defaultMessage: "<"
     });
-    const ltTooltipContent = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.ranges.lessThanTooltip', {
+    var ltTooltipContent = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.ranges.lessThanTooltip', {
       defaultMessage: 'Less than'
     });
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], {
@@ -13505,10 +13860,12 @@ function RangesParamEditor({
       "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.ranges.fromLabel', {
         defaultMessage: 'From'
       }),
-      "data-test-subj": `${dataTestSubj}${index}__from`,
+      "data-test-subj": "".concat(dataTestSubj).concat(index, "__from"),
       value: isEmpty(from) ? '' : from,
       placeholder: hidePlaceholders ? undefined : FROM_PLACEHOLDER,
-      onChange: ev => onChangeRange(id, 'from', ev.target.value),
+      onChange: function onChange(ev) {
+        return onChangeRange(id, 'from', ev.target.value);
+      },
       fullWidth: true,
       compressed: true,
       isInvalid: !isFromValid,
@@ -13526,10 +13883,12 @@ function RangesParamEditor({
       "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.ranges.toLabel', {
         defaultMessage: 'To'
       }),
-      "data-test-subj": `${dataTestSubj}${index}__to`,
+      "data-test-subj": "".concat(dataTestSubj).concat(index, "__to"),
       value: isEmpty(to) ? '' : to,
       placeholder: hidePlaceholders ? undefined : TO_PLACEHOLDER,
-      onChange: ev => onChangeRange(id, 'to', ev.target.value),
+      onChange: function onChange(ev) {
+        return onChangeRange(id, 'to', ev.target.value);
+      },
       fullWidth: true,
       compressed: true,
       isInvalid: !isToValid,
@@ -13546,14 +13905,16 @@ function RangesParamEditor({
       disabled: value.length === 1,
       color: "danger",
       iconType: "trash",
-      onClick: () => onRemoveRange(id)
+      onClick: function onClick() {
+        return onRemoveRange(id);
+      }
     }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
       size: "xs"
     }));
   }), hasInvalidRange && error && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormErrorText"], null, error), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
     size: "s"
   }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButtonEmpty"], {
-    "data-test-subj": `${dataTestSubj}__addRangeButton`,
+    "data-test-subj": "".concat(dataTestSubj, "__addRangeButton"),
     iconType: "plusInCircleFilled",
     onClick: onAddRange,
     size: "xs"
@@ -13586,6 +13947,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_3__);
 /* harmony import */ var brace_theme_github__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! brace/theme/github */ "../../../node_modules/brace/theme/github.js");
 /* harmony import */ var brace_theme_github__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(brace_theme_github__WEBPACK_IMPORTED_MODULE_4__);
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -13621,30 +13988,42 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function RawJsonParamEditor({
-  showValidation,
-  value = '',
-  setValidity,
-  setValue,
-  setTouched
-}) {
-  const [isFieldValid, setFieldValidity] = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])(true);
-  const [editorReady, setEditorReady] = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])(false);
-  const editorTooltipText = Object(react__WEBPACK_IMPORTED_MODULE_1__["useMemo"])(() => _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.jsonInputTooltip', {
-    defaultMessage: "Any JSON formatted properties you add here will be merged with the opensearch aggregation definition for this section. For example 'shard_size' on a terms aggregation."
-  }), []);
-  const jsonEditorLabelText = Object(react__WEBPACK_IMPORTED_MODULE_1__["useMemo"])(() => _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.jsonInputLabel', {
-    defaultMessage: 'JSON input'
-  }), []);
-  const label = Object(react__WEBPACK_IMPORTED_MODULE_1__["useMemo"])(() => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1___default.a.Fragment, null, jsonEditorLabelText, ' ', /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiIconTip"], {
-    position: "right",
-    content: editorTooltipText,
-    type: "questionInCircle"
-  })), [jsonEditorLabelText, editorTooltipText]);
-  const onEditorValidate = Object(react__WEBPACK_IMPORTED_MODULE_1__["useCallback"])(annotations => {
+function RawJsonParamEditor(_ref) {
+  var showValidation = _ref.showValidation,
+    _ref$value = _ref.value,
+    value = _ref$value === void 0 ? '' : _ref$value,
+    setValidity = _ref.setValidity,
+    setValue = _ref.setValue,
+    setTouched = _ref.setTouched;
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])(true),
+    _useState2 = _slicedToArray(_useState, 2),
+    isFieldValid = _useState2[0],
+    setFieldValidity = _useState2[1];
+  var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])(false),
+    _useState4 = _slicedToArray(_useState3, 2),
+    editorReady = _useState4[0],
+    setEditorReady = _useState4[1];
+  var editorTooltipText = Object(react__WEBPACK_IMPORTED_MODULE_1__["useMemo"])(function () {
+    return _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.jsonInputTooltip', {
+      defaultMessage: "Any JSON formatted properties you add here will be merged with the opensearch aggregation definition for this section. For example 'shard_size' on a terms aggregation."
+    });
+  }, []);
+  var jsonEditorLabelText = Object(react__WEBPACK_IMPORTED_MODULE_1__["useMemo"])(function () {
+    return _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.jsonInputLabel', {
+      defaultMessage: 'JSON input'
+    });
+  }, []);
+  var label = Object(react__WEBPACK_IMPORTED_MODULE_1__["useMemo"])(function () {
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1___default.a.Fragment, null, jsonEditorLabelText, ' ', /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiIconTip"], {
+      position: "right",
+      content: editorTooltipText,
+      type: "questionInCircle"
+    }));
+  }, [jsonEditorLabelText, editorTooltipText]);
+  var onEditorValidate = Object(react__WEBPACK_IMPORTED_MODULE_1__["useCallback"])(function (annotations) {
     // The first onValidate returned from EuiCodeEditor is a false negative
     if (editorReady) {
-      const validity = annotations.length === 0;
+      var validity = annotations.length === 0;
       setFieldValidity(validity);
       setValidity(validity);
     } else {
@@ -13794,21 +14173,20 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function SizeParamEditor({
-  disabled,
-  iconTip,
-  value,
-  setValue,
-  showValidation,
-  setValidity,
-  setTouched
-}) {
-  const label = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
+function SizeParamEditor(_ref) {
+  var disabled = _ref.disabled,
+    iconTip = _ref.iconTip,
+    value = _ref.value,
+    setValue = _ref.setValue,
+    showValidation = _ref.showValidation,
+    setValidity = _ref.setValidity,
+    setTouched = _ref.setTouched;
+  var label = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
     id: "visDefaultEditor.controls.sizeLabel",
     defaultMessage: "Size"
   }), iconTip);
-  const isValid = disabled || Number(value) > 0;
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  var isValid = disabled || Number(value) > 0;
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     setValidity(isValid);
   }, [isValid, setValidity]);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFormRow"], {
@@ -13818,7 +14196,9 @@ function SizeParamEditor({
     display: 'rowCompressed'
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFieldNumber"], {
     value: Object(lodash__WEBPACK_IMPORTED_MODULE_1__["isUndefined"])(value) ? '' : value,
-    onChange: ev => setValue(ev.target.value === '' ? '' : parseFloat(ev.target.value)),
+    onChange: function onChange(ev) {
+      return setValue(ev.target.value === '' ? '' : parseFloat(ev.target.value));
+    },
     fullWidth: true,
     compressed: true,
     isInvalid: showValidation ? !isValid : false,
@@ -13878,20 +14258,21 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function StringParamEditor({
-  agg,
-  aggParam,
-  showValidation,
-  value,
-  setValidity,
-  setValue,
-  setTouched
-}) {
-  const isValid = aggParam.required ? !!value : true;
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+function StringParamEditor(_ref) {
+  var agg = _ref.agg,
+    aggParam = _ref.aggParam,
+    showValidation = _ref.showValidation,
+    value = _ref.value,
+    setValidity = _ref.setValidity,
+    setValue = _ref.setValue,
+    setTouched = _ref.setTouched;
+  var isValid = aggParam.required ? !!value : true;
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     setValidity(isValid);
   }, [isValid, setValidity]);
-  const onChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(ev => setValue(ev.target.value), [setValue]);
+  var onChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (ev) {
+    return setValue(ev.target.value);
+  }, [setValue]);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
     className: "visEditorAggParam__string",
     label: aggParam.displayName || aggParam.name,
@@ -13900,7 +14281,7 @@ function StringParamEditor({
     isInvalid: showValidation ? !isValid : false
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFieldText"], {
     value: value || '',
-    "data-test-subj": `visEditorStringInput${agg.id}${aggParam.name}`,
+    "data-test-subj": "visEditorStringInput".concat(agg.id).concat(aggParam.name),
     onChange: onChange,
     fullWidth: true,
     compressed: true,
@@ -13965,18 +14346,17 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function SubAggParamEditor({
-  agg,
-  aggParam,
-  formIsTouched,
-  metricAggs,
-  state,
-  setValue,
-  setValidity,
-  setTouched,
-  schemas
-}) {
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+function SubAggParamEditor(_ref) {
+  var agg = _ref.agg,
+    aggParam = _ref.aggParam,
+    formIsTouched = _ref.formIsTouched,
+    metricAggs = _ref.metricAggs,
+    state = _ref.state,
+    setValue = _ref.setValue,
+    setValidity = _ref.setValidity,
+    setTouched = _ref.setTouched,
+    schemas = _ref.schemas;
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     // we aren't creating a custom aggConfig
     if (agg.params.metricAgg !== 'custom') {
       setValue(undefined);
@@ -13984,10 +14364,9 @@ function SubAggParamEditor({
       setValue(aggParam.makeAgg(agg));
     }
   }, [metricAggs, agg, setValue, aggParam]);
-  const {
-    onAggTypeChange,
-    setAggParamValue
-  } = Object(_utils__WEBPACK_IMPORTED_MODULE_3__["useSubAggParamsHandlers"])(agg, aggParam, agg.params.customMetric, setValue);
+  var _useSubAggParamsHandl = Object(_utils__WEBPACK_IMPORTED_MODULE_3__["useSubAggParamsHandlers"])(agg, aggParam, agg.params.customMetric, setValue),
+    onAggTypeChange = _useSubAggParamsHandl.onAggTypeChange,
+    setAggParamValue = _useSubAggParamsHandl.setAggParamValue;
   if (agg.params.metricAgg !== 'custom' || !agg.params.customMetric) {
     return null;
   }
@@ -14073,38 +14452,36 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function SubMetricParamEditor({
-  agg,
-  aggParam,
-  formIsTouched,
-  metricAggs,
-  state,
-  setValue,
-  setValidity,
-  setTouched,
-  schemas
-}) {
-  const metricTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.metrics.metricTitle', {
+function SubMetricParamEditor(_ref) {
+  var agg = _ref.agg,
+    aggParam = _ref.aggParam,
+    formIsTouched = _ref.formIsTouched,
+    metricAggs = _ref.metricAggs,
+    state = _ref.state,
+    setValue = _ref.setValue,
+    setValidity = _ref.setValidity,
+    setTouched = _ref.setTouched,
+    schemas = _ref.schemas;
+  var metricTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.metrics.metricTitle', {
     defaultMessage: 'Metric'
   });
-  const bucketTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.metrics.bucketTitle', {
+  var bucketTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.metrics.bucketTitle', {
     defaultMessage: 'Bucket'
   });
-  const type = aggParam.name;
-  const isCustomMetric = type === 'customMetric';
-  const aggTitle = isCustomMetric ? metricTitle : bucketTitle;
-  const aggGroup = isCustomMetric ? _data_public__WEBPACK_IMPORTED_MODULE_4__["AggGroupNames"].Metrics : _data_public__WEBPACK_IMPORTED_MODULE_4__["AggGroupNames"].Buckets;
-  Object(react_use__WEBPACK_IMPORTED_MODULE_3__["useMount"])(() => {
+  var type = aggParam.name;
+  var isCustomMetric = type === 'customMetric';
+  var aggTitle = isCustomMetric ? metricTitle : bucketTitle;
+  var aggGroup = isCustomMetric ? _data_public__WEBPACK_IMPORTED_MODULE_4__["AggGroupNames"].Metrics : _data_public__WEBPACK_IMPORTED_MODULE_4__["AggGroupNames"].Buckets;
+  Object(react_use__WEBPACK_IMPORTED_MODULE_3__["useMount"])(function () {
     if (agg.params[type]) {
       setValue(agg.params[type]);
     } else {
       setValue(aggParam.makeAgg(agg));
     }
   });
-  const {
-    onAggTypeChange,
-    setAggParamValue
-  } = Object(_utils__WEBPACK_IMPORTED_MODULE_5__["useSubAggParamsHandlers"])(agg, aggParam, agg.params[type], setValue);
+  var _useSubAggParamsHandl = Object(_utils__WEBPACK_IMPORTED_MODULE_5__["useSubAggParamsHandlers"])(agg, aggParam, agg.params[type], setValue),
+    onAggTypeChange = _useSubAggParamsHandl.onAggTypeChange,
+    setAggParamValue = _useSubAggParamsHandl.setAggParamValue;
   if (!agg.params[type]) {
     return null;
   }
@@ -14179,14 +14556,14 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function SwitchParamEditor({
-  value = false,
-  setValue,
-  dataTestSubj,
-  displayToolTip,
-  displayLabel,
-  disabled
-}) {
+function SwitchParamEditor(_ref) {
+  var _ref$value = _ref.value,
+    value = _ref$value === void 0 ? false : _ref$value,
+    setValue = _ref.setValue,
+    dataTestSubj = _ref.dataTestSubj,
+    displayToolTip = _ref.displayToolTip,
+    displayLabel = _ref.displayLabel,
+    disabled = _ref.disabled;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
     fullWidth: true
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiToolTip"], {
@@ -14199,7 +14576,9 @@ function SwitchParamEditor({
     checked: value,
     disabled: disabled,
     "data-test-subj": dataTestSubj,
-    onChange: ev => setValue(ev.target.checked)
+    onChange: function onChange(ev) {
+      return setValue(ev.target.checked);
+    }
   })));
 }
 
@@ -14264,10 +14643,9 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const {
-  parseOpenSearchInterval,
-  InvalidOpenSearchCalendarIntervalError
-} = _data_public__WEBPACK_IMPORTED_MODULE_5__["search"].aggs;
+var _search$aggs = _data_public__WEBPACK_IMPORTED_MODULE_5__["search"].aggs,
+  parseOpenSearchInterval = _search$aggs.parseOpenSearchInterval,
+  InvalidOpenSearchCalendarIntervalError = _search$aggs.InvalidOpenSearchCalendarIntervalError;
 
 // we check if OpenSearch interval is valid to show a user appropriate error message
 // e.g. there is the case when a user inputs '14d' but it's '2w' in expression equivalent and the request will fail
@@ -14295,7 +14673,7 @@ function isValidCalendarInterval(interval) {
     };
   }
 }
-const errorMessage = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.timeInterval.invalidFormatErrorMessage', {
+var errorMessage = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visDefaultEditor.controls.timeInterval.invalidFormatErrorMessage', {
   defaultMessage: 'Invalid interval format.'
 });
 function validateInterval(agg, value, definedOption, timeBase) {
@@ -14315,52 +14693,49 @@ function validateInterval(agg, value, definedOption, timeBase) {
   if (!timeBase) {
     // we check if OpenSearch interval is valid OpenSearch interval to show a user appropriate error message
     // we don't check if there is timeBase
-    const {
-      isValidCalendarValue,
-      error
-    } = isValidCalendarInterval(value);
-    if (!isValidCalendarValue) {
+    var _isValidCalendarInter = isValidCalendarInterval(value),
+      _isValidCalendarValue = _isValidCalendarInter.isValidCalendarValue,
+      _error = _isValidCalendarInter.error;
+    if (!_isValidCalendarValue) {
       return {
         isValid: false,
-        error
+        error: _error
       };
     }
   }
-  const isValid = _data_public__WEBPACK_IMPORTED_MODULE_5__["search"].aggs.isValidInterval(value, timeBase);
+  var isValid = _data_public__WEBPACK_IMPORTED_MODULE_5__["search"].aggs.isValidInterval(value, timeBase);
   if (!isValid) {
     return {
       isValid: false,
       error: errorMessage
     };
   }
-  const interval = (_agg$buckets2 = agg.buckets) === null || _agg$buckets2 === void 0 ? void 0 : _agg$buckets2.getInterval();
-  const {
-    isValidCalendarValue,
-    error
-  } = isValidCalendarInterval(interval.expression);
+  var interval = (_agg$buckets2 = agg.buckets) === null || _agg$buckets2 === void 0 ? void 0 : _agg$buckets2.getInterval();
+  var _isValidCalendarInter2 = isValidCalendarInterval(interval.expression),
+    isValidCalendarValue = _isValidCalendarInter2.isValidCalendarValue,
+    error = _isValidCalendarInter2.error;
   if (!isValidCalendarValue) {
     return {
       isValid: false,
-      error
+      error: error
     };
   }
   return {
-    isValid,
-    interval
+    isValid: isValid,
+    interval: interval
   };
 }
-function TimeIntervalParamEditor({
-  agg,
-  aggParam,
-  editorConfig,
-  value,
-  setValue,
-  showValidation,
-  setTouched,
-  setValidity
-}) {
-  const timeBase = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(editorConfig, 'interval.timeBase');
-  const options = timeBase ? [] : (aggParam.options || []).reduce((filtered, option) => {
+function TimeIntervalParamEditor(_ref) {
+  var agg = _ref.agg,
+    aggParam = _ref.aggParam,
+    editorConfig = _ref.editorConfig,
+    value = _ref.value,
+    setValue = _ref.setValue,
+    showValidation = _ref.showValidation,
+    setTouched = _ref.setTouched,
+    setValidity = _ref.setValidity;
+  var timeBase = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(editorConfig, 'interval.timeBase');
+  var options = timeBase ? [] : (aggParam.options || []).reduce(function (filtered, option) {
     if (option.enabled ? option.enabled(agg) : true) {
       filtered.push({
         label: option.display,
@@ -14369,8 +14744,8 @@ function TimeIntervalParamEditor({
     }
     return filtered;
   }, []);
-  let selectedOptions = [];
-  let definedOption;
+  var selectedOptions = [];
+  var definedOption;
   if (value) {
     definedOption = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["find"])(options, {
       key: value
@@ -14380,12 +14755,11 @@ function TimeIntervalParamEditor({
       key: 'custom'
     }];
   }
-  const {
-    isValid,
-    error,
-    interval
-  } = validateInterval(agg, value, definedOption, timeBase);
-  const scaledHelpText = interval && interval.scaled ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("strong", {
+  var _validateInterval = validateInterval(agg, value, definedOption, timeBase),
+    isValid = _validateInterval.isValid,
+    error = _validateInterval.error,
+    interval = _validateInterval.interval;
+  var scaledHelpText = interval && interval.scaled ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("strong", {
     "data-test-subj": "currentlyScaledText",
     className: "eui-displayBlock"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
@@ -14399,13 +14773,15 @@ function TimeIntervalParamEditor({
     type: "questionInCircle",
     content: interval.scale <= 1 ? tooManyBucketsTooltip : tooLargeBucketsTooltip
   })) : null;
-  const helpText = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1___default.a.Fragment, null, scaledHelpText, Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(editorConfig, 'interval.help') || selectOptionHelpText);
-  const onCustomInterval = customValue => setValue(customValue.trim());
-  const onChange = opts => {
-    const selectedOpt = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(opts, '0');
+  var helpText = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1___default.a.Fragment, null, scaledHelpText, Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(editorConfig, 'interval.help') || selectOptionHelpText);
+  var onCustomInterval = function onCustomInterval(customValue) {
+    return setValue(customValue.trim());
+  };
+  var onChange = function onChange(opts) {
+    var selectedOpt = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(opts, '0');
     setValue(selectedOpt ? selectedOpt.key : '');
   };
-  Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(function () {
     setValidity(isValid);
   }, [isValid, setValidity]);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFormRow"], {
@@ -14436,15 +14812,15 @@ function TimeIntervalParamEditor({
     onBlur: setTouched
   }));
 }
-const tooManyBucketsTooltip = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
+var tooManyBucketsTooltip = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
   id: "visDefaultEditor.controls.timeInterval.createsTooManyBucketsTooltip",
   defaultMessage: "This interval creates too many buckets to show in the selected time range, so it has been scaled up."
 });
-const tooLargeBucketsTooltip = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
+var tooLargeBucketsTooltip = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
   id: "visDefaultEditor.controls.timeInterval.createsTooLargeBucketsTooltip",
   defaultMessage: "This interval creates buckets that are too large to show in the selected time range, so it has been scaled down."
 });
-const selectOptionHelpText = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
+var selectOptionHelpText = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
   id: "visDefaultEditor.controls.timeInterval.selectOptionHelpText",
   defaultMessage: "Select an option or create a custom value. Examples: 30s, 20m, 24h, 2d, 1w, 1M"
 });
@@ -14471,6 +14847,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @osd/i18n/react */ "@osd/i18n/react");
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__);
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -14506,41 +14888,46 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function getCompatibleAggs(agg) {
-  const {
-    options = []
-  } = agg.getAggParams().find(({
-    name
-  }) => name === 'aggregate');
-  return options.filter(option => option.isCompatible(agg));
+  var _ref = agg.getAggParams().find(function (_ref2) {
+      var name = _ref2.name;
+      return name === 'aggregate';
+    }),
+    _ref$options = _ref.options,
+    options = _ref$options === void 0 ? [] : _ref$options;
+  return options.filter(function (option) {
+    return option.isCompatible(agg);
+  });
 }
-function TopAggregateParamEditor({
-  agg,
-  aggParam,
-  value,
-  showValidation,
-  setValue,
-  setValidity,
-  setTouched
-}) {
-  const isFirstRun = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(true);
-  const fieldType = agg.params.field && agg.params.field.type;
-  const emptyValue = {
+function TopAggregateParamEditor(_ref3) {
+  var agg = _ref3.agg,
+    aggParam = _ref3.aggParam,
+    value = _ref3.value,
+    showValidation = _ref3.showValidation,
+    setValue = _ref3.setValue,
+    setValidity = _ref3.setValidity,
+    setTouched = _ref3.setTouched;
+  var isFirstRun = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(true);
+  var fieldType = agg.params.field && agg.params.field.type;
+  var emptyValue = {
     text: '',
     value: 'EMPTY_VALUE',
     disabled: true,
     hidden: true
   };
-  const filteredOptions = getCompatibleAggs(agg).map(({
-    text,
-    value: val
-  }) => ({
-    text,
-    value: val
-  })).sort((a, b) => a.text.toLowerCase().localeCompare(b.text.toLowerCase()));
-  const options = [emptyValue, ...filteredOptions];
-  const disabled = fieldType && !filteredOptions.length;
-  const isValid = disabled || !!value;
-  const label = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
+  var filteredOptions = getCompatibleAggs(agg).map(function (_ref4) {
+    var text = _ref4.text,
+      val = _ref4.value;
+    return {
+      text: text,
+      value: val
+    };
+  }).sort(function (a, b) {
+    return a.text.toLowerCase().localeCompare(b.text.toLowerCase());
+  });
+  var options = [emptyValue].concat(_toConsumableArray(filteredOptions));
+  var disabled = fieldType && !filteredOptions.length;
+  var isValid = disabled || !!value;
+  var label = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
     id: "visDefaultEditor.controls.aggregateWithLabel",
     defaultMessage: "Aggregate with"
   }), ' ', /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiIconTip"], {
@@ -14550,29 +14937,35 @@ function TopAggregateParamEditor({
       defaultMessage: 'Choose a strategy for combining multiple hits or a multi-valued field into a single metric.'
     })
   }));
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     setValidity(isValid);
   }, [isValid, setValidity]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     if (isFirstRun.current) {
       isFirstRun.current = false;
       return;
     }
     if (value) {
-      if (aggParam.options.find(opt => opt.value === value.value)) {
+      if (aggParam.options.find(function (opt) {
+        return opt.value === value.value;
+      })) {
         return;
       }
       setValue();
     }
     if (filteredOptions.length === 1) {
-      setValue(aggParam.options.find(opt => opt.value === filteredOptions[0].value));
+      setValue(aggParam.options.find(function (opt) {
+        return opt.value === filteredOptions[0].value;
+      }));
     }
   }, [aggParam.options, fieldType, filteredOptions, setValue, value]);
-  const handleChange = event => {
+  var handleChange = function handleChange(event) {
     if (event.target.value === emptyValue.value) {
       setValue();
     } else {
-      setValue(aggParam.options.find(opt => opt.value === event.target.value));
+      setValue(aggParam.options.find(function (opt) {
+        return opt.value === event.target.value;
+      }));
     }
   };
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
@@ -14647,8 +15040,8 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 function TopFieldParamEditor(props) {
-  const compatibleAggs = Object(_top_aggregate__WEBPACK_IMPORTED_MODULE_3__["getCompatibleAggs"])(props.agg);
-  let customError;
+  var compatibleAggs = Object(_top_aggregate__WEBPACK_IMPORTED_MODULE_3__["getCompatibleAggs"])(props.agg);
+  var customError;
   if (props.value && !compatibleAggs.length) {
     customError = _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visDefaultEditor.controls.aggregateWith.noAggsErrorTooltip', {
       defaultMessage: 'The chosen field has no compatible aggregations.'
@@ -14717,15 +15110,15 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 function TopSizeParamEditor(props) {
-  const iconTip = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, ' ', /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiIconTip"], {
+  var iconTip = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, ' ', /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiIconTip"], {
     position: "right",
     content: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.sizeTooltip', {
       defaultMessage: "Request top-K hits. Multiple hits will be combined via 'aggregate with'."
     }),
     type: "questionInCircle"
   }));
-  const fieldType = props.agg.params.field && props.agg.params.field.type;
-  const disabled = fieldType && !Object(_top_aggregate__WEBPACK_IMPORTED_MODULE_4__["getCompatibleAggs"])(props.agg).length;
+  var fieldType = props.agg.params.field && props.agg.params.field.type;
+  var disabled = fieldType && !Object(_top_aggregate__WEBPACK_IMPORTED_MODULE_4__["getCompatibleAggs"])(props.agg).length;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_size__WEBPACK_IMPORTED_MODULE_3__["SizeParamEditor"], _extends({}, props, {
     iconTip: iconTip,
     disabled: disabled
@@ -14785,7 +15178,7 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 function TopSortFieldParamEditor(props) {
-  const customLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visDefaultEditor.controls.sortOnLabel', {
+  var customLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visDefaultEditor.controls.sortOnLabel', {
     defaultMessage: 'Sort on'
   });
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_field__WEBPACK_IMPORTED_MODULE_2__["FieldParamEditor"], _extends({}, props, {
@@ -14845,11 +15238,11 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function UseGeocentroidParamEditor({
-  value = false,
-  setValue
-}) {
-  const label = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.placeMarkersOffGridLabel', {
+function UseGeocentroidParamEditor(_ref) {
+  var _ref$value = _ref.value,
+    value = _ref$value === void 0 ? false : _ref$value,
+    setValue = _ref.setValue;
+  var label = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visDefaultEditor.controls.placeMarkersOffGridLabel', {
     defaultMessage: 'Place markers off grid (use geocentroid)'
   });
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
@@ -14858,7 +15251,9 @@ function UseGeocentroidParamEditor({
     compressed: true,
     label: label,
     checked: value,
-    onChange: ev => setValue(ev.target.checked)
+    onChange: function onChange(ev) {
+      return setValue(ev.target.checked);
+    }
   }));
 }
 
@@ -14884,6 +15279,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_1__);
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -14916,8 +15317,8 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const DEFAULT_METRIC = 'custom';
-const CUSTOM_METRIC = {
+var DEFAULT_METRIC = 'custom';
+var CUSTOM_METRIC = {
   text: _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visDefaultEditor.controls.customMetricLabel', {
     defaultMessage: 'Custom metric'
   }),
@@ -14933,11 +15334,13 @@ function useCompatibleAggCallback(aggFilter) {
  * when previously selected metric has been removed
  */
 function useFallbackMetric(setValue, aggFilter, metricAggs, value, fallbackValue) {
-  const isCompatibleAgg = useCompatibleAggCallback(aggFilter);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  var isCompatibleAgg = useCompatibleAggCallback(aggFilter);
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     if (metricAggs && value && value !== DEFAULT_METRIC) {
       // ensure that metric is set to a valid agg
-      const respAgg = metricAggs.filter(isCompatibleAgg).find(aggregation => aggregation.id === value);
+      var respAgg = metricAggs.filter(isCompatibleAgg).find(function (aggregation) {
+        return aggregation.id === value;
+      });
       if (!respAgg && value !== fallbackValue) {
         setValue(fallbackValue);
       }
@@ -14949,18 +15352,24 @@ function useFallbackMetric(setValue, aggFilter, metricAggs, value, fallbackValue
  * this makes an array of available options in appropriate format for EuiSelect,
  * calculates if an option is disabled
  */
-function useAvailableOptions(aggFilter, metricAggs = [], defaultOptions = []) {
-  const isCompatibleAgg = useCompatibleAggCallback(aggFilter);
-  const options = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => [...metricAggs.map(respAgg => ({
-    text: _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visDefaultEditor.controls.definiteMetricLabel', {
-      defaultMessage: 'Metric: {metric}',
-      values: {
-        metric: safeMakeLabel(respAgg)
-      }
-    }),
-    value: respAgg.id,
-    disabled: !isCompatibleAgg(respAgg)
-  })), CUSTOM_METRIC, ...defaultOptions], [metricAggs, defaultOptions, isCompatibleAgg]);
+function useAvailableOptions(aggFilter) {
+  var metricAggs = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : [];
+  var defaultOptions = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : [];
+  var isCompatibleAgg = useCompatibleAggCallback(aggFilter);
+  var options = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    return [].concat(_toConsumableArray(metricAggs.map(function (respAgg) {
+      return {
+        text: _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visDefaultEditor.controls.definiteMetricLabel', {
+          defaultMessage: 'Metric: {metric}',
+          values: {
+            metric: safeMakeLabel(respAgg)
+          }
+        }),
+        value: respAgg.id,
+        disabled: !isCompatibleAgg(respAgg)
+      };
+    })), [CUSTOM_METRIC], _toConsumableArray(defaultOptions));
+  }, [metricAggs, defaultOptions, isCompatibleAgg]);
   return options;
 }
 
@@ -14969,9 +15378,11 @@ function useAvailableOptions(aggFilter, metricAggs = [], defaultOptions = []) {
  * and reset it if a param has been removed
  */
 function useValidation(setValidity, isValid) {
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     setValidity(isValid);
-    return () => setValidity(true);
+    return function () {
+      return setValidity(true);
+    };
   }, [isValid, setValidity]);
 }
 function safeMakeLabel(agg) {
@@ -14984,8 +15395,8 @@ function safeMakeLabel(agg) {
   }
 }
 function isCompatibleAggregation(aggFilter) {
-  return agg => {
-    return !aggFilter.includes(`!${agg.type.name}`);
+  return function (agg) {
+    return !aggFilter.includes("!".concat(agg.type.name));
   };
 }
 
@@ -15105,9 +15516,13 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const wrapWithInlineComp = WrapComponent => props => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
-  className: `visEditorAggParam--half visEditorAggParam--half-${props.aggParam.name}`
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(WrapComponent, props));
+var wrapWithInlineComp = function wrapWithInlineComp(WrapComponent) {
+  return function (props) {
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+      className: "visEditorAggParam--half visEditorAggParam--half-".concat(props.aggParam.name)
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(WrapComponent, props));
+  };
+};
 
 /***/ }),
 
@@ -15155,7 +15570,9 @@ function parseCommaSeparatedList(input) {
   if (Array.isArray(input)) {
     return input;
   }
-  return String(input || '').split(',').map(word => word.trim()).filter(Boolean);
+  return String(input || '').split(',').map(function (word) {
+    return word.trim();
+  }).filter(Boolean);
 }
 
 /***/ }),
@@ -15259,16 +15676,16 @@ __webpack_require__.r(__webpack_exports__);
  *                                               when `true` (default), otherwise uses "or"
  *  @return {String}
  */
-function formatListAsProse(list, options = {}) {
-  const {
-    inclusive = true
-  } = options;
-  const count = list.length;
-  const conjunction = inclusive ? 'and' : 'or';
+function formatListAsProse(list) {
+  var options = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
+  var _options$inclusive = options.inclusive,
+    inclusive = _options$inclusive === void 0 ? true : _options$inclusive;
+  var count = list.length;
+  var conjunction = inclusive ? 'and' : 'or';
   if (count <= 2) {
-    return list.join(` ${conjunction} `);
+    return list.join(" ".concat(conjunction, " "));
   }
-  return list.slice(0, -1).concat(`${conjunction} ${list[count - 1]}`).join(', ');
+  return list.slice(0, -1).concat("".concat(conjunction, " ").concat(list[count - 1])).join(', ');
 }
 
 /***/ }),
@@ -15285,6 +15702,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "useSubAggParamsHandlers", function() { return useSubAggParamsHandlers; });
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "react");
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -15317,28 +15740,23 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function useSubAggParamsHandlers(agg, aggParam, subAgg, setValue) {
-  const setAggParamValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])((aggId, paramName, val) => {
-    const parsedParams = subAgg.toJSON();
-    const params = {
-      ...parsedParams,
-      params: {
-        ...parsedParams.params,
-        [paramName]: val
-      }
-    };
+  var setAggParamValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (aggId, paramName, val) {
+    var parsedParams = subAgg.toJSON();
+    var params = _objectSpread(_objectSpread({}, parsedParams), {}, {
+      params: _objectSpread(_objectSpread({}, parsedParams.params), {}, _defineProperty({}, paramName, val))
+    });
     setValue(aggParam.makeAgg(agg, params));
   }, [agg, aggParam, setValue, subAgg]);
-  const onAggTypeChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])((aggId, aggType) => {
-    const parsedAgg = subAgg.toJSON();
-    const params = {
-      ...parsedAgg,
+  var onAggTypeChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (aggId, aggType) {
+    var parsedAgg = subAgg.toJSON();
+    var params = _objectSpread(_objectSpread({}, parsedAgg), {}, {
       type: aggType
-    };
+    });
     setValue(aggParam.makeAgg(agg, params));
   }, [agg, aggParam, setValue, subAgg]);
   return {
-    onAggTypeChange,
-    setAggParamValue
+    onAggTypeChange: onAggTypeChange,
+    setAggParamValue: setAggParamValue
   };
 }
 
@@ -15409,7 +15827,7 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 function getEditorConfig(indexPattern, aggTypeName, fieldName) {
-  const aggRestrictions = indexPattern.getAggregationRestrictions();
+  var aggRestrictions = indexPattern.getAggregationRestrictions();
   if (!aggRestrictions || !aggTypeName || !fieldName) {
     return {};
   }
@@ -15426,14 +15844,14 @@ function getEditorConfig(indexPattern, aggTypeName, fieldName) {
       }
     };
   }
-  const fieldAgg = aggRestrictions[aggTypeName] && aggRestrictions[aggTypeName][fieldName];
+  var fieldAgg = aggRestrictions[aggTypeName] && aggRestrictions[aggTypeName][fieldName];
   if (!fieldAgg) {
     return {};
   }
 
   // Set interval and base interval for histograms based on agg restrictions
   if (aggTypeName === 'histogram') {
-    const interval = fieldAgg.interval;
+    var interval = fieldAgg.interval;
     return interval ? {
       intervalBase: {
         fixedValue: interval
@@ -15443,7 +15861,7 @@ function getEditorConfig(indexPattern, aggTypeName, fieldName) {
         help: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visDefaultEditor.editorConfig.histogram.interval.helpText', {
           defaultMessage: 'Must be a multiple of configuration interval: {interval}',
           values: {
-            interval
+            interval: interval
           }
         })
       }
@@ -15454,18 +15872,18 @@ function getEditorConfig(indexPattern, aggTypeName, fieldName) {
   if (aggTypeName === 'date_histogram') {
     // Interval is deprecated on date_histogram rollups, but may still be present
     // See https://github.com/elastic/kibana/pull/36310
-    const interval = fieldAgg.calendar_interval || fieldAgg.fixed_interval;
+    var _interval = fieldAgg.calendar_interval || fieldAgg.fixed_interval;
     return {
       useNormalizedOpenSearchInterval: {
         fixedValue: false
       },
       interval: {
-        default: interval,
-        timeBase: interval,
+        "default": _interval,
+        timeBase: _interval,
         help: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visDefaultEditor.editorConfig.dateHistogram.customInterval.helpText', {
           defaultMessage: 'Must be a multiple of configuration interval: {interval}',
           values: {
-            interval
+            interval: _interval
           }
         })
       }
@@ -15538,7 +15956,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(react_dom__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -15572,37 +15996,46 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const DefaultEditor = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["lazy"])(() => Promise.all(/*! import() */[__webpack_require__.e(1), __webpack_require__.e(0)]).then(__webpack_require__.bind(null, /*! ./default_editor */ "./public/default_editor.tsx")));
-class DefaultEditorController {
-  constructor(el, vis, eventEmitter, embeddableHandler) {
+var DefaultEditor = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["lazy"])(function () {
+  return Promise.all(/*! import() */[__webpack_require__.e(1), __webpack_require__.e(0)]).then(__webpack_require__.bind(null, /*! ./default_editor */ "./public/default_editor.tsx"));
+});
+var DefaultEditorController = /*#__PURE__*/function () {
+  function DefaultEditorController(el, vis, eventEmitter, embeddableHandler) {
+    _classCallCheck(this, DefaultEditorController);
     this.el = el;
     this.vis = vis;
     this.eventEmitter = eventEmitter;
     this.embeddableHandler = embeddableHandler;
   }
-  render(props) {
-    Object(react_dom__WEBPACK_IMPORTED_MODULE_1__["render"])( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiErrorBoundary"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Suspense"], {
-      fallback: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
-        style: {
-          display: 'flex',
-          flex: '1 1 auto',
-          justifyContent: 'center',
-          alignItems: 'center'
-        }
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiLoadingChart"], {
-        size: "xl",
-        mono: true
-      }))
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(DefaultEditor, _extends({
-      eventEmitter: this.eventEmitter,
-      embeddableHandler: this.embeddableHandler,
-      vis: this.vis
-    }, props)))), this.el);
-  }
-  destroy() {
-    Object(react_dom__WEBPACK_IMPORTED_MODULE_1__["unmountComponentAtNode"])(this.el);
-  }
-}
+  _createClass(DefaultEditorController, [{
+    key: "render",
+    value: function render(props) {
+      Object(react_dom__WEBPACK_IMPORTED_MODULE_1__["render"])( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiErrorBoundary"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Suspense"], {
+        fallback: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+          style: {
+            display: 'flex',
+            flex: '1 1 auto',
+            justifyContent: 'center',
+            alignItems: 'center'
+          }
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiLoadingChart"], {
+          size: "xl",
+          mono: true
+        }))
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(DefaultEditor, _extends({
+        eventEmitter: this.eventEmitter,
+        embeddableHandler: this.embeddableHandler,
+        vis: this.vis
+      }, props)))), this.el);
+    }
+  }, {
+    key: "destroy",
+    value: function destroy() {
+      Object(react_dom__WEBPACK_IMPORTED_MODULE_1__["unmountComponentAtNode"])(this.el);
+    }
+  }]);
+  return DefaultEditorController;
+}();
 
 
 /***/ }),
@@ -15648,13 +16081,13 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-let DefaultEditorSize = /*#__PURE__*/function (DefaultEditorSize) {
+var DefaultEditorSize = /*#__PURE__*/function (DefaultEditorSize) {
   DefaultEditorSize["SMALL"] = "small";
   DefaultEditorSize["MEDIUM"] = "medium";
   DefaultEditorSize["LARGE"] = "large";
   return DefaultEditorSize;
 }({});
-const getInitialWidth = size => {
+var getInitialWidth = function getInitialWidth(size) {
   switch (size) {
     case DefaultEditorSize.SMALL:
       return 15;
@@ -15708,6 +16141,12 @@ __webpack_require__.r(__webpack_exports__);
 
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Schema", function() { return _schemas__WEBPACK_IMPORTED_MODULE_7__["Schema"]; });
 
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -15749,10 +16188,19 @@ __webpack_require__.r(__webpack_exports__);
 
 /** dummy plugin, we just want visDefaultEditor to have its own bundle */
 function plugin() {
-  return new class VisDefaultEditor {
-    setup() {}
-    start() {}
-  }();
+  return new ( /*#__PURE__*/function () {
+    function VisDefaultEditor() {
+      _classCallCheck(this, VisDefaultEditor);
+    }
+    _createClass(VisDefaultEditor, [{
+      key: "setup",
+      value: function setup() {}
+    }, {
+      key: "start",
+      value: function start() {}
+    }]);
+    return VisDefaultEditor;
+  }())();
 }
 
 /***/ }),
@@ -15772,10 +16220,14 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(lodash__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _data_public__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../../data/public */ "plugin/data/public");
 /* harmony import */ var _data_public__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_data_public__WEBPACK_IMPORTED_MODULE_1__);
-let _AggGroupNames$Bucket, _AggGroupNames$Metric;
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+var _AggGroupNames$Bucket, _AggGroupNames$Metric;
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -15810,39 +16262,41 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 _AggGroupNames$Bucket = _data_public__WEBPACK_IMPORTED_MODULE_1__["AggGroupNames"].Buckets;
 _AggGroupNames$Metric = _data_public__WEBPACK_IMPORTED_MODULE_1__["AggGroupNames"].Metrics;
-class Schemas {
-  constructor(schemas) {
-    _defineProperty(this, "all", []);
-    _defineProperty(this, _AggGroupNames$Bucket, []);
-    _defineProperty(this, _AggGroupNames$Metric, []);
-    lodash__WEBPACK_IMPORTED_MODULE_0___default()(schemas || []).chain().map(schema => {
-      if (!schema.name) throw new Error('all schema must have a unique name');
-      if (schema.name === 'split') {
-        schema.params = [{
-          name: 'row',
-          default: true
-        }];
-      }
-      Object(lodash__WEBPACK_IMPORTED_MODULE_0__["defaults"])(schema, {
-        min: 0,
-        max: Infinity,
-        group: _data_public__WEBPACK_IMPORTED_MODULE_1__["AggGroupNames"].Buckets,
-        title: schema.name,
-        aggFilter: '*',
-        editor: false,
-        params: []
-      });
-      return schema;
-    }).tap(fullSchemas => {
-      this.all = fullSchemas;
-    }).groupBy('group').forOwn((group, groupName) => {
-      // @ts-ignore
-      this[groupName] = group;
-    }).commit();
-  }
-}
-const getSchemaByName = (schemas, schemaName) => {
-  return schemas.find(s => s.name === schemaName) || {};
+var Schemas = /*#__PURE__*/_createClass(function Schemas(schemas) {
+  var _this = this;
+  _classCallCheck(this, Schemas);
+  _defineProperty(this, "all", []);
+  _defineProperty(this, _AggGroupNames$Bucket, []);
+  _defineProperty(this, _AggGroupNames$Metric, []);
+  lodash__WEBPACK_IMPORTED_MODULE_0___default()(schemas || []).chain().map(function (schema) {
+    if (!schema.name) throw new Error('all schema must have a unique name');
+    if (schema.name === 'split') {
+      schema.params = [{
+        name: 'row',
+        "default": true
+      }];
+    }
+    Object(lodash__WEBPACK_IMPORTED_MODULE_0__["defaults"])(schema, {
+      min: 0,
+      max: Infinity,
+      group: _data_public__WEBPACK_IMPORTED_MODULE_1__["AggGroupNames"].Buckets,
+      title: schema.name,
+      aggFilter: '*',
+      editor: false,
+      params: []
+    });
+    return schema;
+  }).tap(function (fullSchemas) {
+    _this.all = fullSchemas;
+  }).groupBy('group').forOwn(function (group, groupName) {
+    // @ts-ignore
+    _this[groupName] = group;
+  }).commit();
+});
+var getSchemaByName = function getSchemaByName(schemas, schemaName) {
+  return schemas.find(function (s) {
+    return s.name === schemaName;
+  }) || {};
 };
 
 /***/ }),
@@ -15897,9 +16351,11 @@ __webpack_require__.r(__webpack_exports__);
  * @returns An array of grouped and sorted alphabetically `objects` that are compatible with EuiComboBox options.
  */
 function groupAndSortBy(objects, groupBy, labelName) {
-  const groupedOptions = objects.reduce((array, obj) => {
-    const group = array.find(element => element.label === obj[groupBy]);
-    const option = {
+  var groupedOptions = objects.reduce(function (array, obj) {
+    var group = array.find(function (element) {
+      return element.label === obj[groupBy];
+    });
+    var option = {
       label: obj[labelName],
       target: obj
     };
@@ -15914,7 +16370,7 @@ function groupAndSortBy(objects, groupBy, labelName) {
     return array;
   }, []);
   groupedOptions.sort(sortByLabel);
-  groupedOptions.forEach(group => {
+  groupedOptions.forEach(function (group) {
     if (Array.isArray(group.options)) {
       group.options.sort(sortByLabel);
     }

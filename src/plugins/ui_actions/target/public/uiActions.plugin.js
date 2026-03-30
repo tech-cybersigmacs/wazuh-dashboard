@@ -87,9 +87,9 @@
 /******/ ({
 
 /***/ "../../../node_modules/node-libs-browser/node_modules/events/events.js":
-/*!*************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/node-libs-browser/node_modules/events/events.js ***!
-  \*************************************************************************************************************************/
+/*!*******************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/node-libs-browser/node_modules/events/events.js ***!
+  \*******************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -596,9 +596,9 @@ function eventTargetAgnosticAddListener(emitter, name, listener, flags) {
 /***/ }),
 
 /***/ "../../../node_modules/val-loader/dist/cjs.js?key=uiActions!../../../packages/osd-ui-shared-deps/public_path_module_creator.js":
-/*!*****************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/val-loader/dist/cjs.js?key=uiActions!/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
-  \*****************************************************************************************************************************************************************************************************************************/
+/*!*****************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/val-loader/dist/cjs.js?key=uiActions!/home/openserach-123/Documents/wazuh-dashboard/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
+  \*****************************************************************************************************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -607,9 +607,9 @@ __webpack_require__.p = window.__osdPublicPath__['uiActions']
 /***/ }),
 
 /***/ "../../../packages/osd-optimizer/target/worker/entry_point_creator.js":
-/*!************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
-  \************************************************************************************************************************/
+/*!******************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
+  \******************************************************************************************************************/
 /*! no exports provided */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -646,9 +646,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ActionInternal", function() { return ActionInternal; });
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../../opensearch_dashboards_react/public */ "plugin/opensearchDashboardsReact/public");
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_0__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -685,8 +692,9 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 /**
  * @internal
  */
-class ActionInternal {
-  constructor(definition) {
+var ActionInternal = /*#__PURE__*/function () {
+  function ActionInternal(definition) {
+    _classCallCheck(this, ActionInternal);
     this.definition = definition;
     _defineProperty(this, "id", this.definition.id);
     _defineProperty(this, "type", this.definition.type || '');
@@ -695,34 +703,113 @@ class ActionInternal {
     _defineProperty(this, "ReactMenuItem", this.MenuItem ? Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_0__["uiToReactComponent"])(this.MenuItem) : undefined);
     _defineProperty(this, "grouping", this.definition.grouping);
   }
-  execute(context) {
-    return this.definition.execute(context);
-  }
-  getIconType(context) {
-    if (!this.definition.getIconType) return undefined;
-    return this.definition.getIconType(context);
-  }
-  getDisplayName(context) {
-    if (!this.definition.getDisplayName) return `Action: ${this.id}`;
-    return this.definition.getDisplayName(context);
-  }
-  getDisplayNameTooltip(context) {
-    if (!this.definition.getDisplayNameTooltip) return '';
-    return this.definition.getDisplayNameTooltip(context);
-  }
-  async isCompatible(context) {
-    if (!this.definition.isCompatible) return true;
-    return await this.definition.isCompatible(context);
-  }
-  async getHref(context) {
-    if (!this.definition.getHref) return undefined;
-    return await this.definition.getHref(context);
-  }
-  async shouldAutoExecute(context) {
-    if (!this.definition.shouldAutoExecute) return false;
-    return this.definition.shouldAutoExecute(context);
-  }
-}
+  _createClass(ActionInternal, [{
+    key: "execute",
+    value: function execute(context) {
+      return this.definition.execute(context);
+    }
+  }, {
+    key: "getIconType",
+    value: function getIconType(context) {
+      if (!this.definition.getIconType) return undefined;
+      return this.definition.getIconType(context);
+    }
+  }, {
+    key: "getDisplayName",
+    value: function getDisplayName(context) {
+      if (!this.definition.getDisplayName) return "Action: ".concat(this.id);
+      return this.definition.getDisplayName(context);
+    }
+  }, {
+    key: "getDisplayNameTooltip",
+    value: function getDisplayNameTooltip(context) {
+      if (!this.definition.getDisplayNameTooltip) return '';
+      return this.definition.getDisplayNameTooltip(context);
+    }
+  }, {
+    key: "isCompatible",
+    value: function () {
+      var _isCompatible = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(context) {
+        return _regeneratorRuntime().wrap(function _callee$(_context) {
+          while (1) switch (_context.prev = _context.next) {
+            case 0:
+              if (this.definition.isCompatible) {
+                _context.next = 2;
+                break;
+              }
+              return _context.abrupt("return", true);
+            case 2:
+              _context.next = 4;
+              return this.definition.isCompatible(context);
+            case 4:
+              return _context.abrupt("return", _context.sent);
+            case 5:
+            case "end":
+              return _context.stop();
+          }
+        }, _callee, this);
+      }));
+      function isCompatible(_x) {
+        return _isCompatible.apply(this, arguments);
+      }
+      return isCompatible;
+    }()
+  }, {
+    key: "getHref",
+    value: function () {
+      var _getHref = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2(context) {
+        return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+          while (1) switch (_context2.prev = _context2.next) {
+            case 0:
+              if (this.definition.getHref) {
+                _context2.next = 2;
+                break;
+              }
+              return _context2.abrupt("return", undefined);
+            case 2:
+              _context2.next = 4;
+              return this.definition.getHref(context);
+            case 4:
+              return _context2.abrupt("return", _context2.sent);
+            case 5:
+            case "end":
+              return _context2.stop();
+          }
+        }, _callee2, this);
+      }));
+      function getHref(_x2) {
+        return _getHref.apply(this, arguments);
+      }
+      return getHref;
+    }()
+  }, {
+    key: "shouldAutoExecute",
+    value: function () {
+      var _shouldAutoExecute = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee3(context) {
+        return _regeneratorRuntime().wrap(function _callee3$(_context3) {
+          while (1) switch (_context3.prev = _context3.next) {
+            case 0:
+              if (this.definition.shouldAutoExecute) {
+                _context3.next = 2;
+                break;
+              }
+              return _context3.abrupt("return", false);
+            case 2:
+              return _context3.abrupt("return", this.definition.shouldAutoExecute(context));
+            case 3:
+            case "end":
+              return _context3.stop();
+          }
+        }, _callee3, this);
+      }));
+      function shouldAutoExecute(_x3) {
+        return _shouldAutoExecute.apply(this, arguments);
+      }
+      return shouldAutoExecute;
+    }()
+  }]);
+  return ActionInternal;
+}();
 
 /***/ }),
 
@@ -736,6 +823,12 @@ class ActionInternal {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "createAction", function() { return createAction; });
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -767,14 +860,19 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 function createAction(action) {
-  return {
-    getIconType: () => undefined,
+  return _objectSpread({
+    getIconType: function getIconType() {
+      return undefined;
+    },
     order: 0,
     id: action.type,
-    isCompatible: () => Promise.resolve(true),
-    getDisplayName: () => '',
-    ...action
-  };
+    isCompatible: function isCompatible() {
+      return Promise.resolve(true);
+    },
+    getDisplayName: function getDisplayName() {
+      return '';
+    }
+  }, action);
 }
 
 /***/ }),
@@ -791,9 +889,23 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "IncompatibleActionError", function() { return IncompatibleActionError; });
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_0__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _wrapNativeSuper(Class) { var _cache = typeof Map === "function" ? new Map() : undefined; _wrapNativeSuper = function _wrapNativeSuper(Class) { if (Class === null || !_isNativeFunction(Class)) return Class; if (typeof Class !== "function") { throw new TypeError("Super expression must either be null or a function"); } if (typeof _cache !== "undefined") { if (_cache.has(Class)) return _cache.get(Class); _cache.set(Class, Wrapper); } function Wrapper() { return _construct(Class, arguments, _getPrototypeOf(this).constructor); } Wrapper.prototype = Object.create(Class.prototype, { constructor: { value: Wrapper, enumerable: false, writable: true, configurable: true } }); return _setPrototypeOf(Wrapper, Class); }; return _wrapNativeSuper(Class); }
+function _construct(Parent, args, Class) { if (_isNativeReflectConstruct()) { _construct = Reflect.construct.bind(); } else { _construct = function _construct(Parent, args, Class) { var a = [null]; a.push.apply(a, args); var Constructor = Function.bind.apply(Parent, a); var instance = new Constructor(); if (Class) _setPrototypeOf(instance, Class.prototype); return instance; }; } return _construct.apply(null, arguments); }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _isNativeFunction(fn) { try { return Function.toString.call(fn).indexOf("[native code]") !== -1; } catch (e) { return typeof fn === "function"; } }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -825,14 +937,20 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
  */
 
 
-class IncompatibleActionError extends Error {
-  constructor() {
-    super(_osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('uiActions.errors.incompatibleAction', {
+var IncompatibleActionError = /*#__PURE__*/function (_Error) {
+  _inherits(IncompatibleActionError, _Error);
+  var _super = _createSuper(IncompatibleActionError);
+  function IncompatibleActionError() {
+    var _this;
+    _classCallCheck(this, IncompatibleActionError);
+    _this = _super.call(this, _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('uiActions.errors.incompatibleAction', {
       defaultMessage: 'Action is incompatible'
     }));
-    _defineProperty(this, "code", 'INCOMPATIBLE_ACTION');
+    _defineProperty(_assertThisInitialized(_this), "code", 'INCOMPATIBLE_ACTION');
+    return _this;
   }
-}
+  return _createClass(IncompatibleActionError);
+}( /*#__PURE__*/_wrapNativeSuper(Error));
 
 /***/ }),
 
@@ -912,6 +1030,26 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../../../opensearch_dashboards_react/public */ "plugin/opensearchDashboardsReact/public");
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_3__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+var _excluded = ["_order", "_title"],
+  _excluded2 = ["_level", "_icon", "_category", "_order"];
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
+function _createForOfIteratorHelper(o, allowArrayLike) { var it = typeof Symbol !== "undefined" && o[Symbol.iterator] || o["@@iterator"]; if (!it) { if (Array.isArray(o) || (it = _unsupportedIterableToArray(o)) || allowArrayLike && o && typeof o.length === "number") { if (it) o = it; var i = 0; var F = function F() {}; return { s: F, n: function n() { if (i >= o.length) return { done: true }; return { done: false, value: o[i++] }; }, e: function e(_e) { throw _e; }, f: F }; } throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); } var normalCompletion = true, didErr = false, err; return { s: function s() { it = it.call(o); }, n: function n() { var step = it.next(); normalCompletion = step.done; return step; }, e: function e(_e2) { didErr = true; err = _e2; }, f: function f() { try { if (!normalCompletion && it["return"] != null) it["return"](); } finally { if (didErr) throw err; } } }; }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -946,269 +1084,351 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const defaultTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('uiActions.actionPanel.title', {
+var defaultTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('uiActions.actionPanel.title', {
   defaultMessage: 'Options'
 });
-const txtMore = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('uiActions.actionPanel.more', {
+var txtMore = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('uiActions.actionPanel.more', {
   defaultMessage: 'More'
 });
-const onClick = (action, context, close) => event => {
-  if (event.currentTarget instanceof HTMLAnchorElement) {
-    // from react-router's <Link/>
-    if (!event.defaultPrevented &&
-    // onClick prevented default
-    event.button === 0 && (
-    // ignore everything but left clicks
-    !event.currentTarget.target || event.currentTarget.target === '_self') &&
-    // let browser handle "target=_blank" etc.
-    !(event.metaKey || event.altKey || event.ctrlKey || event.shiftKey) // ignore clicks with modifier keys
-    ) {
-      event.preventDefault();
-      action.execute(context);
-    }
-  } else action.execute(context);
-  close();
+var onClick = function onClick(action, context, close) {
+  return function (event) {
+    if (event.currentTarget instanceof HTMLAnchorElement) {
+      // from react-router's <Link/>
+      if (!event.defaultPrevented &&
+      // onClick prevented default
+      event.button === 0 && (
+      // ignore everything but left clicks
+      !event.currentTarget.target || event.currentTarget.target === '_self') &&
+      // let browser handle "target=_blank" etc.
+      !(event.metaKey || event.altKey || event.ctrlKey || event.shiftKey) // ignore clicks with modifier keys
+      ) {
+        event.preventDefault();
+        action.execute(context);
+      }
+    } else action.execute(context);
+    close();
+  };
 };
 
 /**
  * This method adds "More" item to panels, which have more than 4 items; and
  * moves all items after the thrird one into that "More" sub-menu.
  */
-const wrapMainPanelItemsIntoSubmenu = (panels, id) => {
-  const panel = panels[id];
+var wrapMainPanelItemsIntoSubmenu = function wrapMainPanelItemsIntoSubmenu(panels, id) {
+  var panel = panels[id];
   if (!panel) return;
-  const maxItemsBeforeWrapping = 4;
+  var maxItemsBeforeWrapping = 4;
   if (!panel.items) return;
   if (panel.items.length <= maxItemsBeforeWrapping) return;
-  const visibleItems = panel.items.slice(0, 3);
-  const itemsInSubmenu = panel.items.slice(3);
-  const morePanelId = panel.id + '__more';
-  const more = {
+  var visibleItems = panel.items.slice(0, 3);
+  var itemsInSubmenu = panel.items.slice(3);
+  var morePanelId = panel.id + '__more';
+  var more = {
     name: txtMore,
     panel: morePanelId,
     icon: 'boxesHorizontal',
-    'data-test-subj': `embeddablePanelMore-${id}`,
+    'data-test-subj': "embeddablePanelMore-".concat(id),
     _order: -1
   };
-  panel.items = [...visibleItems, more];
-  const subPanel = {
+  panel.items = [].concat(_toConsumableArray(visibleItems), [more]);
+  var subPanel = {
     id: morePanelId,
     title: panel.title || defaultTitle,
     items: itemsInSubmenu
   };
   panels[morePanelId] = subPanel;
 };
-const removeItemMetaFields = items => {
-  const euiItems = [];
-  for (const item of items) {
-    const {
-      _order: omit,
-      _title: omit2,
-      ...rest
-    } = item;
-    euiItems.push(rest);
+var removeItemMetaFields = function removeItemMetaFields(items) {
+  var euiItems = [];
+  var _iterator = _createForOfIteratorHelper(items),
+    _step;
+  try {
+    for (_iterator.s(); !(_step = _iterator.n()).done;) {
+      var item = _step.value;
+      var omit = item._order,
+        omit2 = item._title,
+        rest = _objectWithoutProperties(item, _excluded);
+      euiItems.push(rest);
+    }
+  } catch (err) {
+    _iterator.e(err);
+  } finally {
+    _iterator.f();
   }
   return euiItems;
 };
-const removePanelMetaFields = panels => {
-  const euiPanels = [];
-  for (const panel of panels) {
-    const {
-      _level: omit,
-      _icon: omit2,
-      _category: omit3,
-      _order: omit4,
-      ...rest
-    } = panel;
-    euiPanels.push({
-      ...rest,
-      items: removeItemMetaFields(rest.items)
-    });
+var removePanelMetaFields = function removePanelMetaFields(panels) {
+  var euiPanels = [];
+  var _iterator2 = _createForOfIteratorHelper(panels),
+    _step2;
+  try {
+    for (_iterator2.s(); !(_step2 = _iterator2.n()).done;) {
+      var panel = _step2.value;
+      var omit = panel._level,
+        omit2 = panel._icon,
+        omit3 = panel._category,
+        omit4 = panel._order,
+        rest = _objectWithoutProperties(panel, _excluded2);
+      euiPanels.push(_objectSpread(_objectSpread({}, rest), {}, {
+        items: removeItemMetaFields(rest.items)
+      }));
+    }
+  } catch (err) {
+    _iterator2.e(err);
+  } finally {
+    _iterator2.f();
   }
   return euiPanels;
 };
 /**
  * Transforms an array of Actions to the shape EuiContextMenuPanel expects.
  */
-async function buildContextMenuForActions({
-  actions,
-  title = defaultTitle,
-  closeMenu = () => {}
-}) {
-  const panels = {
-    // This is the first panel which links out to all others via items property
-    mainMenu: {
-      id: 'mainMenu',
-      title,
-      items: []
-    }
-  };
-  const promises = actions.map(async item => {
-    const {
-      action
-    } = item;
-    const context = {
-      ...item.context,
-      trigger: item.trigger
-    };
-    const isCompatible = await item.action.isCompatible(context);
-    if (!isCompatible) return;
-
-    // Reference to the last/parent/upper group.
-    // Groups are provided in order of parent to children.
-    let parentGroupId = '';
-    if (action.grouping) {
-      for (let i = 0; i < action.grouping.length; i++) {
-        const group = action.grouping[i];
-        const groupId = group.id;
-
-        // If a panel does not exist for the current group, then create it
-        if (!panels[groupId]) {
-          const name = group.getDisplayName ? group.getDisplayName(context) : group.id;
-
-          // Create panel for group
-          panels[groupId] = {
-            id: groupId,
-            title: name,
-            items: [],
-            _level: i,
-            _icon: group.getIconType ? group.getIconType(context) : 'empty',
-            _category: group.category,
-            _order: group.order
+function buildContextMenuForActions(_x) {
+  return _buildContextMenuForActions.apply(this, arguments);
+}
+function _buildContextMenuForActions() {
+  _buildContextMenuForActions = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2(_ref) {
+    var actions, _ref$title, title, _ref$closeMenu, closeMenu, panels, promises, _i, _Object$values, panel, items, categories, _i2, _Object$values2, _panel, _panels$mainMenu$item, panelList;
+    return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+      while (1) switch (_context2.prev = _context2.next) {
+        case 0:
+          actions = _ref.actions, _ref$title = _ref.title, title = _ref$title === void 0 ? defaultTitle : _ref$title, _ref$closeMenu = _ref.closeMenu, closeMenu = _ref$closeMenu === void 0 ? function () {} : _ref$closeMenu;
+          panels = {
+            // This is the first panel which links out to all others via items property
+            mainMenu: {
+              id: 'mainMenu',
+              title: title,
+              items: []
+            }
           };
+          promises = actions.map( /*#__PURE__*/function () {
+            var _ref2 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(item) {
+              var action, context, isCompatible, parentGroupId, i, group, groupId, name;
+              return _regeneratorRuntime().wrap(function _callee$(_context) {
+                while (1) switch (_context.prev = _context.next) {
+                  case 0:
+                    action = item.action;
+                    context = _objectSpread(_objectSpread({}, item.context), {}, {
+                      trigger: item.trigger
+                    });
+                    _context.next = 4;
+                    return item.action.isCompatible(context);
+                  case 4:
+                    isCompatible = _context.sent;
+                    if (isCompatible) {
+                      _context.next = 7;
+                      break;
+                    }
+                    return _context.abrupt("return");
+                  case 7:
+                    // Reference to the last/parent/upper group.
+                    // Groups are provided in order of parent to children.
+                    parentGroupId = '';
+                    if (action.grouping) {
+                      for (i = 0; i < action.grouping.length; i++) {
+                        group = action.grouping[i];
+                        groupId = group.id; // If a panel does not exist for the current group, then create it
+                        if (!panels[groupId]) {
+                          name = group.getDisplayName ? group.getDisplayName(context) : group.id; // Create panel for group
+                          panels[groupId] = {
+                            id: groupId,
+                            title: name,
+                            items: [],
+                            _level: i,
+                            _icon: group.getIconType ? group.getIconType(context) : 'empty',
+                            _category: group.category,
+                            _order: group.order
+                          };
 
-          // If there are multiple groups and this is not the first group,
-          // then add an item to the parent group relating to this group
-          if (parentGroupId) {
-            panels[parentGroupId].items.push({
-              name,
-              panel: groupId,
-              icon: group.getIconType ? group.getIconType(context) : 'empty',
-              _order: group.order || 0,
-              _title: group.getDisplayName ? group.getDisplayName(context) : ''
+                          // If there are multiple groups and this is not the first group,
+                          // then add an item to the parent group relating to this group
+                          if (parentGroupId) {
+                            panels[parentGroupId].items.push({
+                              name: name,
+                              panel: groupId,
+                              icon: group.getIconType ? group.getIconType(context) : 'empty',
+                              _order: group.order || 0,
+                              _title: group.getDisplayName ? group.getDisplayName(context) : ''
+                            });
+                          }
+                        }
+
+                        // Save the current group, because it will be used as the parent group
+                        // for adding items to it for any additional groups in the array
+                        parentGroupId = groupId;
+                      }
+                    }
+
+                    // Add a context menu item for this action so it shows up on a context menu panel.
+                    // We add this within the parent group or default to the mainMenu panel.
+                    _context.t0 = panels[parentGroupId || 'mainMenu'].items;
+                    _context.t1 = action.MenuItem ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__["createElement"](Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_3__["uiToReactComponent"])(action.MenuItem), {
+                      context: context
+                    }) : action.getDisplayName(context);
+                    _context.t2 = action.getIconType(context);
+                    _context.t3 = "embeddablePanelAction-".concat(action.id);
+                    _context.t4 = onClick(action, context, closeMenu);
+                    if (!action.getHref) {
+                      _context.next = 20;
+                      break;
+                    }
+                    _context.next = 17;
+                    return action.getHref(context);
+                  case 17:
+                    _context.t5 = _context.sent;
+                    _context.next = 21;
+                    break;
+                  case 20:
+                    _context.t5 = undefined;
+                  case 21:
+                    _context.t6 = _context.t5;
+                    _context.t7 = action.order || 0;
+                    _context.t8 = action.getDisplayName(context);
+                    _context.t9 = {
+                      name: _context.t1,
+                      icon: _context.t2,
+                      'data-test-subj': _context.t3,
+                      onClick: _context.t4,
+                      href: _context.t6,
+                      _order: _context.t7,
+                      _title: _context.t8
+                    };
+                    _context.t0.push.call(_context.t0, _context.t9);
+                  case 26:
+                  case "end":
+                    return _context.stop();
+                }
+              }, _callee);
+            }));
+            return function (_x2) {
+              return _ref2.apply(this, arguments);
+            };
+          }());
+          _context2.next = 5;
+          return Promise.all(promises);
+        case 5:
+          // For each panel, sort items by order and title
+          for (_i = 0, _Object$values = Object.values(panels); _i < _Object$values.length; _i++) {
+            panel = _Object$values[_i];
+            items = panel.items.filter(Boolean);
+            panel.items = lodash__WEBPACK_IMPORTED_MODULE_1___default.a.sortBy(items, function (a) {
+              var _a$_order;
+              return -1 * ((_a$_order = a._order) !== null && _a$_order !== void 0 ? _a$_order : 0);
+            }, function (a) {
+              return a._title;
             });
           }
-        }
 
-        // Save the current group, because it will be used as the parent group
-        // for adding items to it for any additional groups in the array
-        parentGroupId = groupId;
+          // On the mainMenu, before adding in items for other groups, the first 4 items are shown.
+          // Any additional items are hidden behind a "more" item
+          wrapMainPanelItemsIntoSubmenu(panels, 'mainMenu');
+
+          // This will be used to store items that eventually are placed into the
+          // mainMenu panel. Specifying a category allows for placing groups into the
+          // mainMenu so they appear without the separator between them.
+          categories = {};
+          _i2 = 0, _Object$values2 = Object.values(panels);
+        case 9:
+          if (!(_i2 < _Object$values2.length)) {
+            _context2.next = 17;
+            break;
+          }
+          _panel = _Object$values2[_i2];
+          if (!(_panel._level !== 0)) {
+            _context2.next = 13;
+            break;
+          }
+          return _context2.abrupt("continue", 14);
+        case 13:
+          // Proceed to create mainMenu item for this panel
+
+          // If a category is specified, store either a link to the panel or the
+          // item within to that category. We will deal with the category after
+          // looping through all panels.
+          if (_panel._category) {
+            // Create array to store category items
+            if (!categories[_panel._category]) {
+              categories[_panel._category] = [];
+            }
+
+            // If multiple items in the panel, store a link to this panel into the category.
+            // Otherwise, just store the single item into the category.
+            if (_panel.items.length > 1) {
+              categories[_panel._category].push({
+                order: _panel._order,
+                items: [{
+                  name: _panel.title || _panel.id,
+                  icon: _panel._icon || 'empty',
+                  panel: _panel.id
+                }]
+              });
+            } else {
+              categories[_panel._category].push({
+                order: _panel._order || 0,
+                items: _panel.items
+              });
+            }
+          } else {
+            // If no category, continue with adding items to the mainMenu
+
+            // Add separator with unique key if needed
+            if (panels.mainMenu.items.length) {
+              panels.mainMenu.items.push({
+                isSeparator: true,
+                key: "".concat(_panel.id, "separator")
+              });
+            }
+
+            // If a panel has more than one child, then allow items to be grouped
+            // and link to it in the mainMenu. Otherwise, link to the single item.
+            // Note: this only happens on the root level panels, not for inner groups.
+            if (_panel.items.length > 1) {
+              panels.mainMenu.items.push({
+                name: _panel.title || _panel.id,
+                icon: _panel._icon || 'empty',
+                panel: _panel.id
+              });
+            } else {
+              (_panels$mainMenu$item = panels.mainMenu.items).push.apply(_panels$mainMenu$item, _toConsumableArray(_panel.items));
+            }
+          }
+        case 14:
+          _i2++;
+          _context2.next = 9;
+          break;
+        case 17:
+          // For each category, add a separator before each one and then add category items.
+          // This is for the mainMenu panel.
+          Object.keys(categories).forEach(function (key) {
+            var _panels$mainMenu$item2;
+            // Get the items sorted by group order, allowing for groups within categories
+            // to be ordered. A category consists of an order and its items.
+            // Higher orders are sorted to the top.
+            var sortedEntries = categories[key].sort(function (a, b) {
+              return b.order - a.order;
+            });
+            var sortedItems = sortedEntries.reduce(function (items, category) {
+              return [].concat(_toConsumableArray(items), _toConsumableArray(category.items));
+            }, []);
+
+            // Add separator with unique key if needed
+            if (panels.mainMenu.items.length) {
+              panels.mainMenu.items.push({
+                isSeparator: true,
+                key: "".concat(key, "separator")
+              });
+            }
+            (_panels$mainMenu$item2 = panels.mainMenu.items).push.apply(_panels$mainMenu$item2, _toConsumableArray(sortedItems));
+          });
+          panelList = Object.values(panels);
+          return _context2.abrupt("return", removePanelMetaFields(panelList));
+        case 20:
+        case "end":
+          return _context2.stop();
       }
-    }
-
-    // Add a context menu item for this action so it shows up on a context menu panel.
-    // We add this within the parent group or default to the mainMenu panel.
-    panels[parentGroupId || 'mainMenu'].items.push({
-      name: action.MenuItem ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__["createElement"](Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_3__["uiToReactComponent"])(action.MenuItem), {
-        context
-      }) : action.getDisplayName(context),
-      icon: action.getIconType(context),
-      'data-test-subj': `embeddablePanelAction-${action.id}`,
-      onClick: onClick(action, context, closeMenu),
-      href: action.getHref ? await action.getHref(context) : undefined,
-      _order: action.order || 0,
-      _title: action.getDisplayName(context)
-    });
-  });
-  await Promise.all(promises);
-
-  // For each panel, sort items by order and title
-  for (const panel of Object.values(panels)) {
-    const items = panel.items.filter(Boolean);
-    panel.items = lodash__WEBPACK_IMPORTED_MODULE_1___default.a.sortBy(items, a => {
-      var _a$_order;
-      return -1 * ((_a$_order = a._order) !== null && _a$_order !== void 0 ? _a$_order : 0);
-    }, a => a._title);
-  }
-
-  // On the mainMenu, before adding in items for other groups, the first 4 items are shown.
-  // Any additional items are hidden behind a "more" item
-  wrapMainPanelItemsIntoSubmenu(panels, 'mainMenu');
-
-  // This will be used to store items that eventually are placed into the
-  // mainMenu panel. Specifying a category allows for placing groups into the
-  // mainMenu so they appear without the separator between them.
-  const categories = {};
-  for (const panel of Object.values(panels)) {
-    // Do nothing if not root-level panel, such as the parent of a group
-    if (panel._level !== 0) {
-      continue;
-    }
-
-    // Proceed to create mainMenu item for this panel
-
-    // If a category is specified, store either a link to the panel or the
-    // item within to that category. We will deal with the category after
-    // looping through all panels.
-    if (panel._category) {
-      // Create array to store category items
-      if (!categories[panel._category]) {
-        categories[panel._category] = [];
-      }
-
-      // If multiple items in the panel, store a link to this panel into the category.
-      // Otherwise, just store the single item into the category.
-      if (panel.items.length > 1) {
-        categories[panel._category].push({
-          order: panel._order,
-          items: [{
-            name: panel.title || panel.id,
-            icon: panel._icon || 'empty',
-            panel: panel.id
-          }]
-        });
-      } else {
-        categories[panel._category].push({
-          order: panel._order || 0,
-          items: panel.items
-        });
-      }
-    } else {
-      // If no category, continue with adding items to the mainMenu
-
-      // Add separator with unique key if needed
-      if (panels.mainMenu.items.length) {
-        panels.mainMenu.items.push({
-          isSeparator: true,
-          key: `${panel.id}separator`
-        });
-      }
-
-      // If a panel has more than one child, then allow items to be grouped
-      // and link to it in the mainMenu. Otherwise, link to the single item.
-      // Note: this only happens on the root level panels, not for inner groups.
-      if (panel.items.length > 1) {
-        panels.mainMenu.items.push({
-          name: panel.title || panel.id,
-          icon: panel._icon || 'empty',
-          panel: panel.id
-        });
-      } else {
-        panels.mainMenu.items.push(...panel.items);
-      }
-    }
-  }
-
-  // For each category, add a separator before each one and then add category items.
-  // This is for the mainMenu panel.
-  Object.keys(categories).forEach(key => {
-    // Get the items sorted by group order, allowing for groups within categories
-    // to be ordered. A category consists of an order and its items.
-    // Higher orders are sorted to the top.
-    const sortedEntries = categories[key].sort((a, b) => b.order - a.order);
-    const sortedItems = sortedEntries.reduce((items, category) => [...items, ...category.items], []);
-
-    // Add separator with unique key if needed
-    if (panels.mainMenu.items.length) {
-      panels.mainMenu.items.push({
-        isSeparator: true,
-        key: `${key}separator`
-      });
-    }
-    panels.mainMenu.items.push(...sortedItems);
-  });
-  const panelList = Object.values(panels);
-  return removePanelMetaFields(panelList);
+    }, _callee2);
+  }));
+  return _buildContextMenuForActions.apply(this, arguments);
 }
 
 /***/ }),
@@ -1283,6 +1503,19 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var events__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(events__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! react-dom */ "react-dom");
 /* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(react_dom__WEBPACK_IMPORTED_MODULE_3__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -1317,18 +1550,18 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-let activeSession = null;
-const CONTAINER_ID = 'contextMenu-container';
+var activeSession = null;
+var CONTAINER_ID = 'contextMenu-container';
 
 /**
  * Tries to find best position for opening context menu using mousemove and click event
  * Returned position is relative to document
  */
 function createInteractionPositionTracker() {
-  let lastMouseX = 0;
-  let lastMouseY = 0;
-  const lastClicks = [];
-  const MAX_LAST_CLICKS = 10;
+  var lastMouseX = 0;
+  var lastMouseY = 0;
+  var lastClicks = [];
+  var MAX_LAST_CLICKS = 10;
 
   /**
    * Track both `mouseup` and `click`
@@ -1358,10 +1591,11 @@ function createInteractionPositionTracker() {
     lastMouseY = event.clientY;
   }
   return {
-    resolveLastPosition: () => {
-      const lastClick = [...lastClicks].reverse().find(({
-        el
-      }) => el && document.body.contains(el));
+    resolveLastPosition: function resolveLastPosition() {
+      var lastClick = [].concat(lastClicks).reverse().find(function (_ref) {
+        var el = _ref.el;
+        return el && document.body.contains(el);
+      });
       if (!lastClick) {
         // fallback to last mouse position
         return {
@@ -1369,14 +1603,13 @@ function createInteractionPositionTracker() {
           y: lastMouseY
         };
       }
-      const {
-        top,
-        left,
-        bottom,
-        right
-      } = lastClick.el.getBoundingClientRect();
-      const mouseX = lastClick.mouseX;
-      const mouseY = lastClick.mouseY;
+      var _getBoundingClientRec = lastClick.el.getBoundingClientRect(),
+        top = _getBoundingClientRec.top,
+        left = _getBoundingClientRec.left,
+        bottom = _getBoundingClientRec.bottom,
+        right = _getBoundingClientRec.right;
+      var mouseX = lastClick.mouseX;
+      var mouseY = lastClick.mouseY;
       if (top <= mouseY && bottom >= mouseY && left <= mouseX && right >= mouseX) {
         // click was inside target element
         return {
@@ -1393,15 +1626,13 @@ function createInteractionPositionTracker() {
     }
   };
 }
-const {
-  resolveLastPosition
-} = createInteractionPositionTracker();
+var _createInteractionPos = createInteractionPositionTracker(),
+  resolveLastPosition = _createInteractionPos.resolveLastPosition;
 function getOrCreateContainerElement() {
-  let container = document.getElementById(CONTAINER_ID);
-  let {
-    x,
-    y
-  } = resolveLastPosition();
+  var container = document.getElementById(CONTAINER_ID);
+  var _resolveLastPosition = resolveLastPosition(),
+    x = _resolveLastPosition.x,
+    y = _resolveLastPosition.y;
   y = y + window.scrollY;
   x = x + window.scrollX;
   if (!container) {
@@ -1432,24 +1663,34 @@ function getOrCreateContainerElement() {
  * away your reference to this instance whenever you receive that event.
  * @extends EventEmitter
  */
-class ContextMenuSession extends events__WEBPACK_IMPORTED_MODULE_2__["EventEmitter"] {
-  /**
-   * Closes the opened flyout as long as it's still the open one.
-   * If this is not the active session anymore, this method won't do anything.
-   * If this session was still active and a flyout was closed, the 'closed'
-   * event will be emitted on this FlyoutSession instance.
-   */
-  close() {
-    if (activeSession === this) {
-      const container = document.getElementById(CONTAINER_ID);
-      if (container) {
-        react_dom__WEBPACK_IMPORTED_MODULE_3___default.a.unmountComponentAtNode(container);
-        this.emit('closed');
+var ContextMenuSession = /*#__PURE__*/function (_EventEmitter) {
+  _inherits(ContextMenuSession, _EventEmitter);
+  var _super = _createSuper(ContextMenuSession);
+  function ContextMenuSession() {
+    _classCallCheck(this, ContextMenuSession);
+    return _super.apply(this, arguments);
+  }
+  _createClass(ContextMenuSession, [{
+    key: "close",
+    value:
+    /**
+     * Closes the opened flyout as long as it's still the open one.
+     * If this is not the active session anymore, this method won't do anything.
+     * If this session was still active and a flyout was closed, the 'closed'
+     * event will be emitted on this FlyoutSession instance.
+     */
+    function close() {
+      if (activeSession === this) {
+        var container = document.getElementById(CONTAINER_ID);
+        if (container) {
+          react_dom__WEBPACK_IMPORTED_MODULE_3___default.a.unmountComponentAtNode(container);
+          this.emit('closed');
+        }
       }
     }
-  }
-}
-
+  }]);
+  return ContextMenuSession;
+}(events__WEBPACK_IMPORTED_MODULE_2__["EventEmitter"]);
 /**
  * Opens a flyout panel with the given component inside. You can use
  * {@link ContextMenuSession#close} on the return value to close the flyout.
@@ -1457,14 +1698,15 @@ class ContextMenuSession extends events__WEBPACK_IMPORTED_MODULE_2__["EventEmitt
  * @param flyoutChildren - Mounts the children inside a fly out panel
  * @return {FlyoutSession} The session instance for the opened flyout panel.
  */
-function openContextMenu(panels, props = {}) {
+function openContextMenu(panels) {
+  var props = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
   // If there is an active inspector session close it before opening a new one.
   if (activeSession) {
     activeSession.close();
   }
-  const container = getOrCreateContainerElement();
-  const session = activeSession = new ContextMenuSession();
-  const onClose = () => {
+  var container = getOrCreateContainerElement();
+  var session = activeSession = new ContextMenuSession();
+  var onClose = function onClose() {
     if (props.onClose) {
       props.onClose();
     }
@@ -1637,9 +1879,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "UiActionsPlugin", function() { return UiActionsPlugin; });
 /* harmony import */ var _service__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./service */ "./public/service/index.ts");
 /* harmony import */ var _triggers__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./triggers */ "./public/triggers/index.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -1672,25 +1918,34 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-class UiActionsPlugin {
-  constructor(initializerContext) {
+var UiActionsPlugin = /*#__PURE__*/function () {
+  function UiActionsPlugin(initializerContext) {
+    _classCallCheck(this, UiActionsPlugin);
     _defineProperty(this, "service", new _service__WEBPACK_IMPORTED_MODULE_0__["UiActionsService"]());
   }
-  setup(core) {
-    this.service.registerTrigger(_triggers__WEBPACK_IMPORTED_MODULE_1__["selectRangeTrigger"]);
-    this.service.registerTrigger(_triggers__WEBPACK_IMPORTED_MODULE_1__["valueClickTrigger"]);
-    this.service.registerTrigger(_triggers__WEBPACK_IMPORTED_MODULE_1__["applyFilterTrigger"]);
-    this.service.registerTrigger(_triggers__WEBPACK_IMPORTED_MODULE_1__["visualizeFieldTrigger"]);
-    this.service.registerTrigger(_triggers__WEBPACK_IMPORTED_MODULE_1__["visualizeGeoFieldTrigger"]);
-    return this.service;
-  }
-  start(core) {
-    return this.service;
-  }
-  stop() {
-    this.service.clear();
-  }
-}
+  _createClass(UiActionsPlugin, [{
+    key: "setup",
+    value: function setup(core) {
+      this.service.registerTrigger(_triggers__WEBPACK_IMPORTED_MODULE_1__["selectRangeTrigger"]);
+      this.service.registerTrigger(_triggers__WEBPACK_IMPORTED_MODULE_1__["valueClickTrigger"]);
+      this.service.registerTrigger(_triggers__WEBPACK_IMPORTED_MODULE_1__["applyFilterTrigger"]);
+      this.service.registerTrigger(_triggers__WEBPACK_IMPORTED_MODULE_1__["visualizeFieldTrigger"]);
+      this.service.registerTrigger(_triggers__WEBPACK_IMPORTED_MODULE_1__["visualizeGeoFieldTrigger"]);
+      return this.service;
+    }
+  }, {
+    key: "start",
+    value: function start(core) {
+      return this.service;
+    }
+  }, {
+    key: "stop",
+    value: function stop() {
+      this.service.clear();
+    }
+  }]);
+  return UiActionsPlugin;
+}();
 
 /***/ }),
 
@@ -1755,9 +2010,18 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../../../opensearch_dashboards_utils/public */ "plugin/opensearchDashboardsUtils/public");
 /* harmony import */ var _opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _context_menu__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../context_menu */ "./public/context_menu/index.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -1791,106 +2055,197 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-class UiActionsExecutionService {
-  constructor() {
+var UiActionsExecutionService = /*#__PURE__*/function () {
+  function UiActionsExecutionService() {
+    _classCallCheck(this, UiActionsExecutionService);
     _defineProperty(this, "batchingQueue", []);
     _defineProperty(this, "pendingTasks", new Set());
   }
-  async execute({
-    action,
-    context,
-    trigger
-  }) {
-    var _await$action$shouldA, _action$shouldAutoExe;
-    const shouldBatch = (_await$action$shouldA = !(await ((_action$shouldAutoExe = action.shouldAutoExecute) === null || _action$shouldAutoExe === void 0 ? void 0 : _action$shouldAutoExe.call(action, {
-      ...context,
-      trigger
-    })))) !== null && _await$action$shouldA !== void 0 ? _await$action$shouldA : false;
-    const task = {
-      action,
-      context,
-      trigger,
-      defer: Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_1__["defer"])()
-    };
-    if (shouldBatch) {
-      this.batchingQueue.push(task);
-    } else {
-      this.pendingTasks.add(task);
-      try {
-        await action.execute({
-          ...context,
-          trigger
-        });
-        this.pendingTasks.delete(task);
-      } catch (e) {
-        this.pendingTasks.delete(task);
-        throw new Error(e);
+  _createClass(UiActionsExecutionService, [{
+    key: "execute",
+    value: function () {
+      var _execute = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(_ref) {
+        var _yield$action$shouldA, _action$shouldAutoExe;
+        var action, context, trigger, shouldBatch, task;
+        return _regeneratorRuntime().wrap(function _callee$(_context) {
+          while (1) switch (_context.prev = _context.next) {
+            case 0:
+              action = _ref.action, context = _ref.context, trigger = _ref.trigger;
+              _context.next = 3;
+              return (_action$shouldAutoExe = action.shouldAutoExecute) === null || _action$shouldAutoExe === void 0 ? void 0 : _action$shouldAutoExe.call(action, _objectSpread(_objectSpread({}, context), {}, {
+                trigger: trigger
+              }));
+            case 3:
+              _context.t1 = _yield$action$shouldA = !_context.sent;
+              _context.t0 = _context.t1 !== null;
+              if (!_context.t0) {
+                _context.next = 7;
+                break;
+              }
+              _context.t0 = _yield$action$shouldA !== void 0;
+            case 7:
+              if (!_context.t0) {
+                _context.next = 11;
+                break;
+              }
+              _context.t2 = _yield$action$shouldA;
+              _context.next = 12;
+              break;
+            case 11:
+              _context.t2 = false;
+            case 12:
+              shouldBatch = _context.t2;
+              task = {
+                action: action,
+                context: context,
+                trigger: trigger,
+                defer: Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_1__["defer"])()
+              };
+              if (!shouldBatch) {
+                _context.next = 18;
+                break;
+              }
+              this.batchingQueue.push(task);
+              _context.next = 29;
+              break;
+            case 18:
+              this.pendingTasks.add(task);
+              _context.prev = 19;
+              _context.next = 22;
+              return action.execute(_objectSpread(_objectSpread({}, context), {}, {
+                trigger: trigger
+              }));
+            case 22:
+              this.pendingTasks["delete"](task);
+              _context.next = 29;
+              break;
+            case 25:
+              _context.prev = 25;
+              _context.t3 = _context["catch"](19);
+              this.pendingTasks["delete"](task);
+              throw new Error(_context.t3);
+            case 29:
+              this.scheduleFlush();
+              return _context.abrupt("return", task.defer.promise);
+            case 31:
+            case "end":
+              return _context.stop();
+          }
+        }, _callee, this, [[19, 25]]);
+      }));
+      function execute(_x) {
+        return _execute.apply(this, arguments);
       }
-    }
-    this.scheduleFlush();
-    return task.defer.promise;
-  }
-  scheduleFlush() {
-    /**
-     * Have to delay at least until next macro task
-     * Otherwise chain:
-     * Trigger -> await action.execute() -> trigger -> action
-     * isn't batched
-     *
-     * This basically needed to support a chain of scheduled micro tasks (async/awaits) within uiActions code
-     */
-    setTimeout(() => {
-      if (this.pendingTasks.size === 0) {
-        const tasks = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["uniqBy"])(this.batchingQueue, t => t.action.id);
-        if (tasks.length === 1) {
-          this.executeSingleTask(tasks[0]);
+      return execute;
+    }()
+  }, {
+    key: "scheduleFlush",
+    value: function scheduleFlush() {
+      var _this = this;
+      /**
+       * Have to delay at least until next macro task
+       * Otherwise chain:
+       * Trigger -> await action.execute() -> trigger -> action
+       * isn't batched
+       *
+       * This basically needed to support a chain of scheduled micro tasks (async/awaits) within uiActions code
+       */
+      setTimeout(function () {
+        if (_this.pendingTasks.size === 0) {
+          var tasks = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["uniqBy"])(_this.batchingQueue, function (t) {
+            return t.action.id;
+          });
+          if (tasks.length === 1) {
+            _this.executeSingleTask(tasks[0]);
+          }
+          if (tasks.length > 1) {
+            _this.executeMultipleActions(tasks);
+          }
+          _this.batchingQueue.splice(0, _this.batchingQueue.length);
         }
-        if (tasks.length > 1) {
-          this.executeMultipleActions(tasks);
-        }
-        this.batchingQueue.splice(0, this.batchingQueue.length);
-      }
-    }, 0);
-  }
-  async executeSingleTask({
-    context,
-    action,
-    defer,
-    trigger
-  }) {
-    try {
-      await action.execute({
-        ...context,
-        trigger
-      });
-      defer.resolve();
-    } catch (e) {
-      defer.reject(e);
+      }, 0);
     }
-  }
-  async executeMultipleActions(tasks) {
-    const panels = await Object(_context_menu__WEBPACK_IMPORTED_MODULE_2__["buildContextMenuForActions"])({
-      actions: tasks.map(({
-        action,
-        context,
-        trigger
-      }) => ({
-        action,
-        context,
-        trigger
-      })),
-      title: '',
-      // intentionally don't have any title
-      closeMenu: () => {
-        tasks.forEach(t => t.defer.resolve());
-        session.close();
+  }, {
+    key: "executeSingleTask",
+    value: function () {
+      var _executeSingleTask = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2(_ref2) {
+        var context, action, defer, trigger;
+        return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+          while (1) switch (_context2.prev = _context2.next) {
+            case 0:
+              context = _ref2.context, action = _ref2.action, defer = _ref2.defer, trigger = _ref2.trigger;
+              _context2.prev = 1;
+              _context2.next = 4;
+              return action.execute(_objectSpread(_objectSpread({}, context), {}, {
+                trigger: trigger
+              }));
+            case 4:
+              defer.resolve();
+              _context2.next = 10;
+              break;
+            case 7:
+              _context2.prev = 7;
+              _context2.t0 = _context2["catch"](1);
+              defer.reject(_context2.t0);
+            case 10:
+            case "end":
+              return _context2.stop();
+          }
+        }, _callee2, null, [[1, 7]]);
+      }));
+      function executeSingleTask(_x2) {
+        return _executeSingleTask.apply(this, arguments);
       }
-    });
-    const session = Object(_context_menu__WEBPACK_IMPORTED_MODULE_2__["openContextMenu"])(panels, {
-      'data-test-subj': 'multipleActionsContextMenu'
-    });
-  }
-}
+      return executeSingleTask;
+    }()
+  }, {
+    key: "executeMultipleActions",
+    value: function () {
+      var _executeMultipleActions = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee3(tasks) {
+        var panels, session;
+        return _regeneratorRuntime().wrap(function _callee3$(_context3) {
+          while (1) switch (_context3.prev = _context3.next) {
+            case 0:
+              _context3.next = 2;
+              return Object(_context_menu__WEBPACK_IMPORTED_MODULE_2__["buildContextMenuForActions"])({
+                actions: tasks.map(function (_ref3) {
+                  var action = _ref3.action,
+                    context = _ref3.context,
+                    trigger = _ref3.trigger;
+                  return {
+                    action: action,
+                    context: context,
+                    trigger: trigger
+                  };
+                }),
+                title: '',
+                // intentionally don't have any title
+                closeMenu: function closeMenu() {
+                  tasks.forEach(function (t) {
+                    return t.defer.resolve();
+                  });
+                  session.close();
+                }
+              });
+            case 2:
+              panels = _context3.sent;
+              session = Object(_context_menu__WEBPACK_IMPORTED_MODULE_2__["openContextMenu"])(panels, {
+                'data-test-subj': 'multipleActionsContextMenu'
+              });
+            case 4:
+            case "end":
+              return _context3.stop();
+          }
+        }, _callee3);
+      }));
+      function executeMultipleActions(_x3) {
+        return _executeMultipleActions.apply(this, arguments);
+      }
+      return executeMultipleActions;
+    }()
+  }]);
+  return UiActionsExecutionService;
+}();
 
 /***/ }),
 
@@ -1907,9 +2262,29 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _actions__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../actions */ "./public/actions/index.ts");
 /* harmony import */ var _triggers_trigger_internal__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../triggers/trigger_internal */ "./public/triggers/trigger_internal.ts");
 /* harmony import */ var _ui_actions_execution_service__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./ui_actions_execution_service */ "./public/service/ui_actions_execution_service.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
+function _createForOfIteratorHelper(o, allowArrayLike) { var it = typeof Symbol !== "undefined" && o[Symbol.iterator] || o["@@iterator"]; if (!it) { if (Array.isArray(o) || (it = _unsupportedIterableToArray(o)) || allowArrayLike && o && typeof o.length === "number") { if (it) o = it; var i = 0; var F = function F() {}; return { s: F, n: function n() { if (i >= o.length) return { done: true }; return { done: false, value: o[i++] }; }, e: function e(_e) { throw _e; }, f: F }; } throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); } var normalCompletion = true, didErr = false, err; return { s: function s() { it = it.call(o); }, n: function n() { var step = it.next(); normalCompletion = step.done; return step; }, e: function e(_e2) { didErr = true; err = _e2; }, f: function f() { try { if (!normalCompletion && it["return"] != null) it["return"](); } finally { if (didErr) throw err; } } }; }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -1943,140 +2318,223 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-class UiActionsService {
-  constructor({
-    triggers: _triggers = new Map(),
-    actions: _actions = new Map(),
-    triggerToActions: _triggerToActions = new Map()
-  } = {}) {
-    _defineProperty(this, "executionService", new _ui_actions_execution_service__WEBPACK_IMPORTED_MODULE_2__["UiActionsExecutionService"]());
-    _defineProperty(this, "triggers", void 0);
-    _defineProperty(this, "actions", void 0);
-    _defineProperty(this, "triggerToActions", void 0);
-    _defineProperty(this, "registerTrigger", trigger => {
-      if (this.triggers.has(trigger.id)) {
-        throw new Error(`Trigger [trigger.id = ${trigger.id}] already registered.`);
+var UiActionsService = /*#__PURE__*/_createClass(function UiActionsService() {
+  var _this = this;
+  var _ref = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {},
+    _ref$triggers = _ref.triggers,
+    _triggers = _ref$triggers === void 0 ? new Map() : _ref$triggers,
+    _ref$actions = _ref.actions,
+    _actions = _ref$actions === void 0 ? new Map() : _ref$actions,
+    _ref$triggerToActions = _ref.triggerToActions,
+    _triggerToActions = _ref$triggerToActions === void 0 ? new Map() : _ref$triggerToActions;
+  _classCallCheck(this, UiActionsService);
+  _defineProperty(this, "executionService", new _ui_actions_execution_service__WEBPACK_IMPORTED_MODULE_2__["UiActionsExecutionService"]());
+  _defineProperty(this, "triggers", void 0);
+  _defineProperty(this, "actions", void 0);
+  _defineProperty(this, "triggerToActions", void 0);
+  _defineProperty(this, "registerTrigger", function (trigger) {
+    if (_this.triggers.has(trigger.id)) {
+      throw new Error("Trigger [trigger.id = ".concat(trigger.id, "] already registered."));
+    }
+    var triggerInternal = new _triggers_trigger_internal__WEBPACK_IMPORTED_MODULE_1__["TriggerInternal"](_this, trigger);
+    _this.triggers.set(trigger.id, triggerInternal);
+    _this.triggerToActions.set(trigger.id, []);
+  });
+  _defineProperty(this, "getTrigger", function (triggerId) {
+    var trigger = _this.triggers.get(triggerId);
+    if (!trigger) {
+      throw new Error("Trigger [triggerId = ".concat(triggerId, "] does not exist."));
+    }
+    return trigger.contract;
+  });
+  _defineProperty(this, "getTriggers", function () {
+    return _this.triggers;
+  });
+  _defineProperty(this, "registerAction", function (definition) {
+    if (_this.actions.has(definition.id)) {
+      throw new Error("Action [action.id = ".concat(definition.id, "] already registered."));
+    }
+    var action = new _actions__WEBPACK_IMPORTED_MODULE_0__["ActionInternal"](definition);
+    _this.actions.set(action.id, action);
+    return action;
+  });
+  _defineProperty(this, "unregisterAction", function (actionId) {
+    if (!_this.actions.has(actionId)) {
+      throw new Error("Action [action.id = ".concat(actionId, "] is not registered."));
+    }
+    _this.actions["delete"](actionId);
+  });
+  _defineProperty(this, "hasAction", function (actionId) {
+    return _this.actions.has(actionId);
+  });
+  _defineProperty(this, "attachAction", function (triggerId, actionId) {
+    var trigger = _this.triggers.get(triggerId);
+    if (!trigger) {
+      throw new Error("No trigger [triggerId = ".concat(triggerId, "] exists, for attaching action [actionId = ").concat(actionId, "]."));
+    }
+    var actionIds = _this.triggerToActions.get(triggerId);
+    if (!actionIds.find(function (id) {
+      return id === actionId;
+    })) {
+      _this.triggerToActions.set(triggerId, [].concat(_toConsumableArray(actionIds), [actionId]));
+    }
+  });
+  _defineProperty(this, "detachAction", function (triggerId, actionId) {
+    var trigger = _this.triggers.get(triggerId);
+    if (!trigger) {
+      throw new Error("No trigger [triggerId = ".concat(triggerId, "] exists, for detaching action [actionId = ").concat(actionId, "]."));
+    }
+    var actionIds = _this.triggerToActions.get(triggerId);
+    _this.triggerToActions.set(triggerId, actionIds.filter(function (id) {
+      return id !== actionId;
+    }));
+  });
+  /**
+   * `addTriggerAction` is similar to `attachAction` as it attaches action to a
+   * trigger, but it also registers the action, if it has not been registered, yet.
+   *
+   * `addTriggerAction` also infers better typing of the `action` argument.
+   */
+  _defineProperty(this, "addTriggerAction", function (triggerId, action) {
+    if (!_this.actions.has(action.id)) _this.registerAction(action);
+    _this.attachAction(triggerId, action.id);
+  });
+  _defineProperty(this, "getAction", function (id) {
+    if (!_this.actions.has(id)) {
+      throw new Error("Action [action.id = ".concat(id, "] not registered."));
+    }
+    return _this.actions.get(id);
+  });
+  _defineProperty(this, "getTriggerActions", function (triggerId) {
+    // This line checks if trigger exists, otherwise throws.
+    _this.getTrigger(triggerId);
+    var actionIds = _this.triggerToActions.get(triggerId);
+    var actions = actionIds.map(function (actionId) {
+      return _this.actions.get(actionId);
+    }).filter(Boolean);
+    return actions;
+  });
+  _defineProperty(this, "getTriggerCompatibleActions", /*#__PURE__*/function () {
+    var _ref2 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(triggerId, context) {
+      var actions, isCompatibles;
+      return _regeneratorRuntime().wrap(function _callee$(_context) {
+        while (1) switch (_context.prev = _context.next) {
+          case 0:
+            actions = _this.getTriggerActions(triggerId);
+            _context.next = 3;
+            return Promise.all(actions.map(function (action) {
+              return action.isCompatible(_objectSpread(_objectSpread({}, context), {}, {
+                trigger: _this.getTrigger(triggerId)
+              }));
+            }));
+          case 3:
+            isCompatibles = _context.sent;
+            return _context.abrupt("return", actions.reduce(function (acc, action, i) {
+              return isCompatibles[i] ? [].concat(_toConsumableArray(acc), [action]) : acc;
+            }, []));
+          case 5:
+          case "end":
+            return _context.stop();
+        }
+      }, _callee);
+    }));
+    return function (_x, _x2) {
+      return _ref2.apply(this, arguments);
+    };
+  }());
+  /**
+   * @deprecated
+   *
+   * Use `plugins.uiActions.getTrigger(triggerId).exec(params)` instead.
+   */
+  _defineProperty(this, "executeTriggerActions", /*#__PURE__*/function () {
+    var _ref3 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2(triggerId, context) {
+      var trigger;
+      return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+        while (1) switch (_context2.prev = _context2.next) {
+          case 0:
+            trigger = _this.getTrigger(triggerId);
+            _context2.next = 3;
+            return trigger.exec(context);
+          case 3:
+          case "end":
+            return _context2.stop();
+        }
+      }, _callee2);
+    }));
+    return function (_x3, _x4) {
+      return _ref3.apply(this, arguments);
+    };
+  }());
+  /**
+   * Removes all registered triggers and actions.
+   */
+  _defineProperty(this, "clear", function () {
+    _this.actions.clear();
+    _this.triggers.clear();
+    _this.triggerToActions.clear();
+  });
+  /**
+   * "Fork" a separate instance of `UiActionsService` that inherits all existing
+   * triggers and actions, but going forward all new triggers and actions added
+   * to this instance of `UiActionsService` are only available within this instance.
+   */
+  _defineProperty(this, "fork", function () {
+    var triggers = new Map();
+    var actions = new Map();
+    var triggerToActions = new Map();
+    var _iterator = _createForOfIteratorHelper(_this.triggers.entries()),
+      _step;
+    try {
+      for (_iterator.s(); !(_step = _iterator.n()).done;) {
+        var _step$value = _slicedToArray(_step.value, 2),
+          key = _step$value[0],
+          value = _step$value[1];
+        triggers.set(key, value);
       }
-      const triggerInternal = new _triggers_trigger_internal__WEBPACK_IMPORTED_MODULE_1__["TriggerInternal"](this, trigger);
-      this.triggers.set(trigger.id, triggerInternal);
-      this.triggerToActions.set(trigger.id, []);
-    });
-    _defineProperty(this, "getTrigger", triggerId => {
-      const trigger = this.triggers.get(triggerId);
-      if (!trigger) {
-        throw new Error(`Trigger [triggerId = ${triggerId}] does not exist.`);
+    } catch (err) {
+      _iterator.e(err);
+    } finally {
+      _iterator.f();
+    }
+    var _iterator2 = _createForOfIteratorHelper(_this.actions.entries()),
+      _step2;
+    try {
+      for (_iterator2.s(); !(_step2 = _iterator2.n()).done;) {
+        var _step2$value = _slicedToArray(_step2.value, 2),
+          _key = _step2$value[0],
+          _value = _step2$value[1];
+        actions.set(_key, _value);
       }
-      return trigger.contract;
-    });
-    _defineProperty(this, "getTriggers", () => {
-      return this.triggers;
-    });
-    _defineProperty(this, "registerAction", definition => {
-      if (this.actions.has(definition.id)) {
-        throw new Error(`Action [action.id = ${definition.id}] already registered.`);
+    } catch (err) {
+      _iterator2.e(err);
+    } finally {
+      _iterator2.f();
+    }
+    var _iterator3 = _createForOfIteratorHelper(_this.triggerToActions.entries()),
+      _step3;
+    try {
+      for (_iterator3.s(); !(_step3 = _iterator3.n()).done;) {
+        var _step3$value = _slicedToArray(_step3.value, 2),
+          _key2 = _step3$value[0],
+          _value2 = _step3$value[1];
+        triggerToActions.set(_key2, _toConsumableArray(_value2));
       }
-      const action = new _actions__WEBPACK_IMPORTED_MODULE_0__["ActionInternal"](definition);
-      this.actions.set(action.id, action);
-      return action;
+    } catch (err) {
+      _iterator3.e(err);
+    } finally {
+      _iterator3.f();
+    }
+    return new UiActionsService({
+      triggers: triggers,
+      actions: actions,
+      triggerToActions: triggerToActions
     });
-    _defineProperty(this, "unregisterAction", actionId => {
-      if (!this.actions.has(actionId)) {
-        throw new Error(`Action [action.id = ${actionId}] is not registered.`);
-      }
-      this.actions.delete(actionId);
-    });
-    _defineProperty(this, "hasAction", actionId => {
-      return this.actions.has(actionId);
-    });
-    _defineProperty(this, "attachAction", (triggerId, actionId) => {
-      const trigger = this.triggers.get(triggerId);
-      if (!trigger) {
-        throw new Error(`No trigger [triggerId = ${triggerId}] exists, for attaching action [actionId = ${actionId}].`);
-      }
-      const actionIds = this.triggerToActions.get(triggerId);
-      if (!actionIds.find(id => id === actionId)) {
-        this.triggerToActions.set(triggerId, [...actionIds, actionId]);
-      }
-    });
-    _defineProperty(this, "detachAction", (triggerId, actionId) => {
-      const trigger = this.triggers.get(triggerId);
-      if (!trigger) {
-        throw new Error(`No trigger [triggerId = ${triggerId}] exists, for detaching action [actionId = ${actionId}].`);
-      }
-      const actionIds = this.triggerToActions.get(triggerId);
-      this.triggerToActions.set(triggerId, actionIds.filter(id => id !== actionId));
-    });
-    /**
-     * `addTriggerAction` is similar to `attachAction` as it attaches action to a
-     * trigger, but it also registers the action, if it has not been registered, yet.
-     *
-     * `addTriggerAction` also infers better typing of the `action` argument.
-     */
-    _defineProperty(this, "addTriggerAction", (triggerId, action) => {
-      if (!this.actions.has(action.id)) this.registerAction(action);
-      this.attachAction(triggerId, action.id);
-    });
-    _defineProperty(this, "getAction", id => {
-      if (!this.actions.has(id)) {
-        throw new Error(`Action [action.id = ${id}] not registered.`);
-      }
-      return this.actions.get(id);
-    });
-    _defineProperty(this, "getTriggerActions", triggerId => {
-      // This line checks if trigger exists, otherwise throws.
-      this.getTrigger(triggerId);
-      const actionIds = this.triggerToActions.get(triggerId);
-      const actions = actionIds.map(actionId => this.actions.get(actionId)).filter(Boolean);
-      return actions;
-    });
-    _defineProperty(this, "getTriggerCompatibleActions", async (triggerId, context) => {
-      const actions = this.getTriggerActions(triggerId);
-      const isCompatibles = await Promise.all(actions.map(action => action.isCompatible({
-        ...context,
-        trigger: this.getTrigger(triggerId)
-      })));
-      return actions.reduce((acc, action, i) => isCompatibles[i] ? [...acc, action] : acc, []);
-    });
-    /**
-     * @deprecated
-     *
-     * Use `plugins.uiActions.getTrigger(triggerId).exec(params)` instead.
-     */
-    _defineProperty(this, "executeTriggerActions", async (triggerId, context) => {
-      const trigger = this.getTrigger(triggerId);
-      await trigger.exec(context);
-    });
-    /**
-     * Removes all registered triggers and actions.
-     */
-    _defineProperty(this, "clear", () => {
-      this.actions.clear();
-      this.triggers.clear();
-      this.triggerToActions.clear();
-    });
-    /**
-     * "Fork" a separate instance of `UiActionsService` that inherits all existing
-     * triggers and actions, but going forward all new triggers and actions added
-     * to this instance of `UiActionsService` are only available within this instance.
-     */
-    _defineProperty(this, "fork", () => {
-      const triggers = new Map();
-      const actions = new Map();
-      const triggerToActions = new Map();
-      for (const [key, value] of this.triggers.entries()) triggers.set(key, value);
-      for (const [key, value] of this.actions.entries()) actions.set(key, value);
-      for (const [key, value] of this.triggerToActions.entries()) triggerToActions.set(key, [...value]);
-      return new UiActionsService({
-        triggers,
-        actions,
-        triggerToActions
-      });
-    });
-    this.triggers = _triggers;
-    this.actions = _actions;
-    this.triggerToActions = _triggerToActions;
-  }
-}
+  });
+  this.triggers = _triggers;
+  this.actions = _actions;
+  this.triggerToActions = _triggerToActions;
+});
 
 /***/ }),
 
@@ -2124,8 +2582,8 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const APPLY_FILTER_TRIGGER = 'FILTER_TRIGGER';
-const applyFilterTrigger = {
+var APPLY_FILTER_TRIGGER = 'FILTER_TRIGGER';
+var applyFilterTrigger = {
   id: APPLY_FILTER_TRIGGER,
   title: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('uiActions.triggers.applyFilterTitle', {
     defaultMessage: 'Apply filter'
@@ -2178,8 +2636,8 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const DEFAULT_TRIGGER = '';
-const defaultTrigger = {
+var DEFAULT_TRIGGER = '';
+var defaultTrigger = {
   id: DEFAULT_TRIGGER,
   title: 'Unknown',
   description: 'Unknown trigger.'
@@ -2206,8 +2664,8 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const EXTERNAL_ACTION_TRIGGER = 'EXTERNAL_ACTION_TRIGGER';
-const externalActionTrigger = {
+var EXTERNAL_ACTION_TRIGGER = 'EXTERNAL_ACTION_TRIGGER';
+var externalActionTrigger = {
   id: EXTERNAL_ACTION_TRIGGER,
   title: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('uiActions.triggers.externalActionTitle', {
     defaultMessage: 'Single click'
@@ -2357,8 +2815,8 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const SELECT_RANGE_TRIGGER = 'SELECT_RANGE_TRIGGER';
-const selectRangeTrigger = {
+var SELECT_RANGE_TRIGGER = 'SELECT_RANGE_TRIGGER';
+var selectRangeTrigger = {
   id: SELECT_RANGE_TRIGGER,
   title: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('uiActions.triggers.selectRangeTitle', {
     defaultMessage: 'Range selection'
@@ -2393,9 +2851,16 @@ __webpack_require__.r(__webpack_exports__);
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "TriggerContract", function() { return TriggerContract; });
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -2429,33 +2894,47 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 /**
  * This is a public representation of a trigger that is provided to other plugins.
  */
-class TriggerContract {
-  constructor(internal) {
-    this.internal = internal;
-    /**
-     * Unique name of the trigger as identified in `ui_actions` plugin trigger
-     * registry, such as "SELECT_RANGE_TRIGGER" or "VALUE_CLICK_TRIGGER".
-     */
-    _defineProperty(this, "id", void 0);
-    /**
-     * User friendly name of the trigger.
-     */
-    _defineProperty(this, "title", void 0);
-    /**
-     * A longer user friendly description of the trigger.
-     */
-    _defineProperty(this, "description", void 0);
-    /**
-     * Use this method to execute action attached to this trigger.
-     */
-    _defineProperty(this, "exec", async context => {
-      await this.internal.execute(context);
-    });
-    this.id = this.internal.trigger.id;
-    this.title = this.internal.trigger.title;
-    this.description = this.internal.trigger.description;
-  }
-}
+var TriggerContract = /*#__PURE__*/_createClass(function TriggerContract(internal) {
+  var _this = this;
+  _classCallCheck(this, TriggerContract);
+  this.internal = internal;
+  /**
+   * Unique name of the trigger as identified in `ui_actions` plugin trigger
+   * registry, such as "SELECT_RANGE_TRIGGER" or "VALUE_CLICK_TRIGGER".
+   */
+  _defineProperty(this, "id", void 0);
+  /**
+   * User friendly name of the trigger.
+   */
+  _defineProperty(this, "title", void 0);
+  /**
+   * A longer user friendly description of the trigger.
+   */
+  _defineProperty(this, "description", void 0);
+  /**
+   * Use this method to execute action attached to this trigger.
+   */
+  _defineProperty(this, "exec", /*#__PURE__*/function () {
+    var _ref = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(context) {
+      return _regeneratorRuntime().wrap(function _callee$(_context) {
+        while (1) switch (_context.prev = _context.next) {
+          case 0:
+            _context.next = 2;
+            return _this.internal.execute(context);
+          case 2:
+          case "end":
+            return _context.stop();
+        }
+      }, _callee);
+    }));
+    return function (_x) {
+      return _ref.apply(this, arguments);
+    };
+  }());
+  this.id = this.internal.trigger.id;
+  this.title = this.internal.trigger.title;
+  this.description = this.internal.trigger.description;
+});
 
 /***/ }),
 
@@ -2470,9 +2949,16 @@ class TriggerContract {
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "TriggerInternal", function() { return TriggerInternal; });
 /* harmony import */ var _trigger_contract__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./trigger_contract */ "./public/triggers/trigger_contract.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -2508,22 +2994,49 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
  * Internal representation of a trigger kept for consumption only internally
  * within `ui_actions` plugin.
  */
-class TriggerInternal {
-  constructor(service, trigger) {
+var TriggerInternal = /*#__PURE__*/function () {
+  function TriggerInternal(service, trigger) {
+    _classCallCheck(this, TriggerInternal);
     this.service = service;
     this.trigger = trigger;
     _defineProperty(this, "contract", new _trigger_contract__WEBPACK_IMPORTED_MODULE_0__["TriggerContract"](this));
   }
-  async execute(context) {
-    const triggerId = this.trigger.id;
-    const actions = await this.service.getTriggerCompatibleActions(triggerId, context);
-    await Promise.all([actions.map(action => this.service.executionService.execute({
-      action,
-      context,
-      trigger: this.trigger
-    }))]);
-  }
-}
+  _createClass(TriggerInternal, [{
+    key: "execute",
+    value: function () {
+      var _execute = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(context) {
+        var _this = this;
+        var triggerId, actions;
+        return _regeneratorRuntime().wrap(function _callee$(_context) {
+          while (1) switch (_context.prev = _context.next) {
+            case 0:
+              triggerId = this.trigger.id;
+              _context.next = 3;
+              return this.service.getTriggerCompatibleActions(triggerId, context);
+            case 3:
+              actions = _context.sent;
+              _context.next = 6;
+              return Promise.all([actions.map(function (action) {
+                return _this.service.executionService.execute({
+                  action: action,
+                  context: context,
+                  trigger: _this.trigger
+                });
+              })]);
+            case 6:
+            case "end":
+              return _context.stop();
+          }
+        }, _callee, this);
+      }));
+      function execute(_x) {
+        return _execute.apply(this, arguments);
+      }
+      return execute;
+    }()
+  }]);
+  return TriggerInternal;
+}();
 
 /***/ }),
 
@@ -2571,8 +3084,8 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const VALUE_CLICK_TRIGGER = 'VALUE_CLICK_TRIGGER';
-const valueClickTrigger = {
+var VALUE_CLICK_TRIGGER = 'VALUE_CLICK_TRIGGER';
+var valueClickTrigger = {
   id: VALUE_CLICK_TRIGGER,
   title: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('uiActions.triggers.valueClickTitle', {
     defaultMessage: 'Single click'
@@ -2625,8 +3138,8 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const VISUALIZE_FIELD_TRIGGER = 'VISUALIZE_FIELD_TRIGGER';
-const visualizeFieldTrigger = {
+var VISUALIZE_FIELD_TRIGGER = 'VISUALIZE_FIELD_TRIGGER';
+var visualizeFieldTrigger = {
   id: VISUALIZE_FIELD_TRIGGER,
   title: 'Visualize field',
   description: 'Triggered when user wants to visualize a field.'
@@ -2675,8 +3188,8 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const VISUALIZE_GEO_FIELD_TRIGGER = 'VISUALIZE_GEO_FIELD_TRIGGER';
-const visualizeGeoFieldTrigger = {
+var VISUALIZE_GEO_FIELD_TRIGGER = 'VISUALIZE_GEO_FIELD_TRIGGER';
+var visualizeGeoFieldTrigger = {
   id: VISUALIZE_GEO_FIELD_TRIGGER,
   title: 'Visualize Geo field',
   description: 'Triggered when user wants to visualize a geo field.'
@@ -2728,10 +3241,10 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const DEFAULT_ACTION = '';
-const ACTION_VISUALIZE_FIELD = 'ACTION_VISUALIZE_FIELD';
-const ACTION_VISUALIZE_GEO_FIELD = 'ACTION_VISUALIZE_GEO_FIELD';
-const ACTION_VISUALIZE_LENS_FIELD = 'ACTION_VISUALIZE_LENS_FIELD';
+var DEFAULT_ACTION = '';
+var ACTION_VISUALIZE_FIELD = 'ACTION_VISUALIZE_FIELD';
+var ACTION_VISUALIZE_GEO_FIELD = 'ACTION_VISUALIZE_GEO_FIELD';
+var ACTION_VISUALIZE_LENS_FIELD = 'ACTION_VISUALIZE_LENS_FIELD';
 
 /***/ }),
 

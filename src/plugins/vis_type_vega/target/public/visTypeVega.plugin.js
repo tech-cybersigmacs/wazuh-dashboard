@@ -202,9 +202,9 @@
 /******/ ({
 
 /***/ "../../../node_modules/brace/mode/hjson.js":
-/*!*********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/brace/mode/hjson.js ***!
-  \*********************************************************************************************/
+/*!***************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/brace/mode/hjson.js ***!
+  \***************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -559,9 +559,9 @@ exports.Mode = Mode;
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/index.scss?v7dark":
-/*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-0-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-0-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-0-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-0-4!./public/index.scss?v7dark ***!
-  \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-0-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-0-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-0-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-0-4!./public/index.scss?v7dark ***!
+  \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -576,7 +576,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVis{display:flex;flex:1 1 100%;position:relative}.vgaVis__view{z-index:0;flex:1 1 100%;display:block;max-width:100%;max-height:100%;width:100%;height:100%}.vgaVis__view .vega-bindings{display:none !important}.vgaVis__controls{font-size:14px;font-size:0.875rem;line-height:1.5;display:flex}.vgaVis__controls:not(:empty){padding:8px 0}.vgaVis__controls.vgaVis__controls--column{flex-direction:column}.vgaVis__controls.vgaVis__controls--row{flex-direction:row}.vgaVis__controls.vgaVis__controls--row>.vega-bind{flex-grow:1}.vgaVis__controls>.vega-bind .vega-bind-name{display:inline-block;width:104px}.vgaVis__controls>.vega-bind input[type=range]{width:120px;display:inline-block;vertical-align:middle}.vgaVis__controls>.vega-bind label{margin:0 0 0 8px}.vgaVis__controls>.vega-bind select{max-width:160px}.vgaVis__controls>.vega-bind .vega-bind-radio label{margin:0 8px 0 4px}.vgaVis__messages{position:absolute;top:0;width:100%;margin:auto;opacity:.8;z-index:1;list-style:none}.vgaVis__message{margin:8px}.vgaVis__message .vgaVis__messageCode{white-space:pre-wrap;padding:8px}.vgaVis__message--warn .vgaVis__messageCode{background-color:#4d3e25;color:#ffce7a}.vgaVis__message--err .vgaVis__messageCode{background-color:#4d1f1f;color:#f66}.vgaVis__tooltip{max-width:100%;position:fixed}.vgaVis__tooltip h2{margin-bottom:8px}.vgaVis__tooltip td{max-width:100%;overflow:hidden !important;text-overflow:ellipsis !important;white-space:nowrap !important;word-wrap:normal !important;padding-top:4px;padding-bottom:4px}.vgaVis__tooltip td.key{color:#535966;max-width:160px;text-align:right;padding-right:4px}.vgaVis__tooltip td.value{max-width:240px;text-align:left}@media only screen and (max-width: 768px){.vgaVis__tooltip td.key{max-width:96px}.vgaVis__tooltip td.value{max-width:160px}}.visEditor--vega .visEditorSidebar__config{padding:0}@media only screen and (max-width: 574px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(152,162,179,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 575px)and (max-width: 767px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(152,162,179,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 768px)and (max-width: 991px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(152,162,179,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}.vgaEditor__aceEditorActions{position:absolute;z-index:1000;top:8px;right:40px;line-height:1}\n", "",{"version":3,"sources":["webpack://./public/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,QAAQ,YAAY,CAAC,aAAa,CAAC,iBAAiB,CAAC,cAAc,SAAS,CAAC,aAAa,CAAC,aAAa,CAAC,cAAc,CAAC,eAAe,CAAC,UAAU,CAAC,WAAW,CAAC,6BAA6B,uBAAuB,CAAC,kBAAkB,cAAc,CAAC,kBAAkB,CAAC,eAAe,CAAC,YAAY,CAAC,8BAA8B,aAAa,CAAC,2CAA2C,qBAAqB,CAAC,wCAAwC,kBAAkB,CAAC,mDAAmD,WAAW,CAAC,6CAA6C,oBAAoB,CAAC,WAAW,CAAC,+CAA+C,WAAW,CAAC,oBAAoB,CAAC,qBAAqB,CAAC,mCAAmC,gBAAgB,CAAC,oCAAoC,eAAe,CAAC,oDAAoD,kBAAkB,CAAC,kBAAkB,iBAAiB,CAAC,KAAK,CAAC,UAAU,CAAC,WAAW,CAAC,UAAU,CAAC,SAAS,CAAC,eAAe,CAAC,iBAAiB,UAAU,CAAC,sCAAsC,oBAAoB,CAAC,WAAW,CAAC,4CAA4C,wBAAwB,CAAC,aAAa,CAAC,2CAA2C,wBAAwB,CAAC,UAAU,CAAC,iBAAiB,cAAc,CAAC,cAAc,CAAC,oBAAoB,iBAAiB,CAAC,oBAAoB,cAAc,CAAC,0BAA0B,CAAC,iCAAiC,CAAC,6BAA6B,CAAC,2BAA2B,CAAC,eAAe,CAAC,kBAAkB,CAAC,wBAAwB,aAAa,CAAC,eAAe,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,0BAA0B,eAAe,CAAC,eAAe,CAAC,0CAA0C,wBAAwB,cAAc,CAAC,0BAA0B,eAAe,CAAC,CAAC,2CAA2C,SAAS,CAAC,0CAA0C,WAAW,oBAAoB,CAAC,gBAAgB,CAAC,eAAe,CAAC,8BAA8B,UAAU,CAAC,WAAW,CAAC,oCAAoC,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,yEAAyE,8BAA8B,CAAC,CAAC,gEAAgE,WAAW,oBAAoB,CAAC,gBAAgB,CAAC,eAAe,CAAC,8BAA8B,UAAU,CAAC,WAAW,CAAC,oCAAoC,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,yEAAyE,8BAA8B,CAAC,CAAC,gEAAgE,WAAW,oBAAoB,CAAC,gBAAgB,CAAC,eAAe,CAAC,8BAA8B,UAAU,CAAC,WAAW,CAAC,oCAAoC,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,yEAAyE,8BAA8B,CAAC,CAAC,6BAA6B,iBAAiB,CAAC,YAAY,CAAC,OAAO,CAAC,UAAU,CAAC,aAAa","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVis{display:flex;flex:1 1 100%;position:relative}.vgaVis__view{z-index:0;flex:1 1 100%;display:block;max-width:100%;max-height:100%;width:100%;height:100%}.vgaVis__view .vega-bindings{display:none !important}.vgaVis__controls{font-size:14px;font-size:0.875rem;line-height:1.5;display:flex}.vgaVis__controls:not(:empty){padding:8px 0}.vgaVis__controls.vgaVis__controls--column{flex-direction:column}.vgaVis__controls.vgaVis__controls--row{flex-direction:row}.vgaVis__controls.vgaVis__controls--row>.vega-bind{flex-grow:1}.vgaVis__controls>.vega-bind .vega-bind-name{display:inline-block;width:104px}.vgaVis__controls>.vega-bind input[type=range]{width:120px;display:inline-block;vertical-align:middle}.vgaVis__controls>.vega-bind label{margin:0 0 0 8px}.vgaVis__controls>.vega-bind select{max-width:160px}.vgaVis__controls>.vega-bind .vega-bind-radio label{margin:0 8px 0 4px}.vgaVis__messages{position:absolute;top:0;width:100%;margin:auto;opacity:.8;z-index:1;list-style:none}.vgaVis__message{margin:8px}.vgaVis__message .vgaVis__messageCode{white-space:pre-wrap;padding:8px}.vgaVis__message--warn .vgaVis__messageCode{background-color:#4d3e25;color:#ffce7a}.vgaVis__message--err .vgaVis__messageCode{background-color:#4d1f1f;color:#f66}.vgaVis__tooltip{max-width:100%;position:fixed}.vgaVis__tooltip h2{margin-bottom:8px}.vgaVis__tooltip td{max-width:100%;overflow:hidden !important;text-overflow:ellipsis !important;white-space:nowrap !important;word-wrap:normal !important;padding-top:4px;padding-bottom:4px}.vgaVis__tooltip td.key{color:#535966;max-width:160px;text-align:right;padding-right:4px}.vgaVis__tooltip td.value{max-width:240px;text-align:left}@media only screen and (max-width: 768px){.vgaVis__tooltip td.key{max-width:96px}.vgaVis__tooltip td.value{max-width:160px}}.visEditor--vega .visEditorSidebar__config{padding:0}@media only screen and (max-width: 574px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(152,162,179,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 575px)and (max-width: 767px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(152,162,179,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 768px)and (max-width: 991px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(152,162,179,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}.vgaEditor__aceEditorActions{position:absolute;z-index:1000;top:8px;right:40px;line-height:1}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVis{display:flex;flex:1 1 100%;position:relative}.vgaVis__view{z-index:0;flex:1 1 100%;display:block;max-width:100%;max-height:100%;width:100%;height:100%}.vgaVis__view .vega-bindings{display:none !important}.vgaVis__controls{font-size:14px;font-size:0.875rem;line-height:1.5;display:flex}.vgaVis__controls:not(:empty){padding:8px 0}.vgaVis__controls.vgaVis__controls--column{flex-direction:column}.vgaVis__controls.vgaVis__controls--row{flex-direction:row}.vgaVis__controls.vgaVis__controls--row>.vega-bind{flex-grow:1}.vgaVis__controls>.vega-bind .vega-bind-name{display:inline-block;width:104px}.vgaVis__controls>.vega-bind input[type=range]{width:120px;display:inline-block;vertical-align:middle}.vgaVis__controls>.vega-bind label{margin:0 0 0 8px}.vgaVis__controls>.vega-bind select{max-width:160px}.vgaVis__controls>.vega-bind .vega-bind-radio label{margin:0 8px 0 4px}.vgaVis__messages{position:absolute;top:0;width:100%;margin:auto;opacity:.8;z-index:1;list-style:none}.vgaVis__message{margin:8px}.vgaVis__message .vgaVis__messageCode{white-space:pre-wrap;padding:8px}.vgaVis__message--warn .vgaVis__messageCode{background-color:#4d3e25;color:#ffce7a}.vgaVis__message--err .vgaVis__messageCode{background-color:#4d1f1f;color:#f66}.vgaVis__tooltip{max-width:100%;position:fixed}.vgaVis__tooltip h2{margin-bottom:8px}.vgaVis__tooltip td{max-width:100%;overflow:hidden !important;text-overflow:ellipsis !important;white-space:nowrap !important;word-wrap:normal !important;padding-top:4px;padding-bottom:4px}.vgaVis__tooltip td.key{color:#535966;max-width:160px;text-align:right;padding-right:4px}.vgaVis__tooltip td.value{max-width:240px;text-align:left}@media only screen and (max-width: 768px){.vgaVis__tooltip td.key{max-width:96px}.vgaVis__tooltip td.value{max-width:160px}}.visEditor--vega .visEditorSidebar__config{padding:0}@media only screen and (max-width: 574px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(152,162,179,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 575px)and (max-width: 767px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(152,162,179,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 768px)and (max-width: 991px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(152,162,179,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}.vgaEditor__aceEditorActions{position:absolute;z-index:1000;top:8px;right:40px;line-height:1}\n", "",{"version":3,"sources":["webpack://./public/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,QAAQ,YAAY,CAAC,aAAa,CAAC,iBAAiB,CAAC,cAAc,SAAS,CAAC,aAAa,CAAC,aAAa,CAAC,cAAc,CAAC,eAAe,CAAC,UAAU,CAAC,WAAW,CAAC,6BAA6B,uBAAuB,CAAC,kBAAkB,cAAc,CAAC,kBAAkB,CAAC,eAAe,CAAC,YAAY,CAAC,8BAA8B,aAAa,CAAC,2CAA2C,qBAAqB,CAAC,wCAAwC,kBAAkB,CAAC,mDAAmD,WAAW,CAAC,6CAA6C,oBAAoB,CAAC,WAAW,CAAC,+CAA+C,WAAW,CAAC,oBAAoB,CAAC,qBAAqB,CAAC,mCAAmC,gBAAgB,CAAC,oCAAoC,eAAe,CAAC,oDAAoD,kBAAkB,CAAC,kBAAkB,iBAAiB,CAAC,KAAK,CAAC,UAAU,CAAC,WAAW,CAAC,UAAU,CAAC,SAAS,CAAC,eAAe,CAAC,iBAAiB,UAAU,CAAC,sCAAsC,oBAAoB,CAAC,WAAW,CAAC,4CAA4C,wBAAwB,CAAC,aAAa,CAAC,2CAA2C,wBAAwB,CAAC,UAAU,CAAC,iBAAiB,cAAc,CAAC,cAAc,CAAC,oBAAoB,iBAAiB,CAAC,oBAAoB,cAAc,CAAC,0BAA0B,CAAC,iCAAiC,CAAC,6BAA6B,CAAC,2BAA2B,CAAC,eAAe,CAAC,kBAAkB,CAAC,wBAAwB,aAAa,CAAC,eAAe,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,0BAA0B,eAAe,CAAC,eAAe,CAAC,0CAA0C,wBAAwB,cAAc,CAAC,0BAA0B,eAAe,CAAC,CAAC,2CAA2C,SAAS,CAAC,0CAA0C,WAAW,oBAAoB,CAAC,gBAAgB,CAAC,eAAe,CAAC,8BAA8B,UAAU,CAAC,WAAW,CAAC,oCAAoC,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,yEAAyE,8BAA8B,CAAC,CAAC,gEAAgE,WAAW,oBAAoB,CAAC,gBAAgB,CAAC,eAAe,CAAC,8BAA8B,UAAU,CAAC,WAAW,CAAC,oCAAoC,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,yEAAyE,8BAA8B,CAAC,CAAC,gEAAgE,WAAW,oBAAoB,CAAC,gBAAgB,CAAC,eAAe,CAAC,8BAA8B,UAAU,CAAC,WAAW,CAAC,oCAAoC,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,yEAAyE,8BAA8B,CAAC,CAAC,6BAA6B,iBAAiB,CAAC,YAAY,CAAC,OAAO,CAAC,UAAU,CAAC,aAAa","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVis{display:flex;flex:1 1 100%;position:relative}.vgaVis__view{z-index:0;flex:1 1 100%;display:block;max-width:100%;max-height:100%;width:100%;height:100%}.vgaVis__view .vega-bindings{display:none !important}.vgaVis__controls{font-size:14px;font-size:0.875rem;line-height:1.5;display:flex}.vgaVis__controls:not(:empty){padding:8px 0}.vgaVis__controls.vgaVis__controls--column{flex-direction:column}.vgaVis__controls.vgaVis__controls--row{flex-direction:row}.vgaVis__controls.vgaVis__controls--row>.vega-bind{flex-grow:1}.vgaVis__controls>.vega-bind .vega-bind-name{display:inline-block;width:104px}.vgaVis__controls>.vega-bind input[type=range]{width:120px;display:inline-block;vertical-align:middle}.vgaVis__controls>.vega-bind label{margin:0 0 0 8px}.vgaVis__controls>.vega-bind select{max-width:160px}.vgaVis__controls>.vega-bind .vega-bind-radio label{margin:0 8px 0 4px}.vgaVis__messages{position:absolute;top:0;width:100%;margin:auto;opacity:.8;z-index:1;list-style:none}.vgaVis__message{margin:8px}.vgaVis__message .vgaVis__messageCode{white-space:pre-wrap;padding:8px}.vgaVis__message--warn .vgaVis__messageCode{background-color:#4d3e25;color:#ffce7a}.vgaVis__message--err .vgaVis__messageCode{background-color:#4d1f1f;color:#f66}.vgaVis__tooltip{max-width:100%;position:fixed}.vgaVis__tooltip h2{margin-bottom:8px}.vgaVis__tooltip td{max-width:100%;overflow:hidden !important;text-overflow:ellipsis !important;white-space:nowrap !important;word-wrap:normal !important;padding-top:4px;padding-bottom:4px}.vgaVis__tooltip td.key{color:#535966;max-width:160px;text-align:right;padding-right:4px}.vgaVis__tooltip td.value{max-width:240px;text-align:left}@media only screen and (max-width: 768px){.vgaVis__tooltip td.key{max-width:96px}.vgaVis__tooltip td.value{max-width:160px}}.visEditor--vega .visEditorSidebar__config{padding:0}@media only screen and (max-width: 574px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(152,162,179,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 575px)and (max-width: 767px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(152,162,179,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 768px)and (max-width: 991px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(152,162,179,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}.vgaEditor__aceEditorActions{position:absolute;z-index:1000;top:8px;right:40px;line-height:1}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -584,9 +584,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/index.scss?v7light":
-/*!******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-1-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-1-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-1-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-1-4!./public/index.scss?v7light ***!
-  \******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-1-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-1-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-1-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-1-4!./public/index.scss?v7light ***!
+  \******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -601,7 +601,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVis{display:flex;flex:1 1 100%;position:relative}.vgaVis__view{z-index:0;flex:1 1 100%;display:block;max-width:100%;max-height:100%;width:100%;height:100%}.vgaVis__view .vega-bindings{display:none !important}.vgaVis__controls{font-size:14px;font-size:0.875rem;line-height:1.5;display:flex}.vgaVis__controls:not(:empty){padding:8px 0}.vgaVis__controls.vgaVis__controls--column{flex-direction:column}.vgaVis__controls.vgaVis__controls--row{flex-direction:row}.vgaVis__controls.vgaVis__controls--row>.vega-bind{flex-grow:1}.vgaVis__controls>.vega-bind .vega-bind-name{display:inline-block;width:104px}.vgaVis__controls>.vega-bind input[type=range]{width:120px;display:inline-block;vertical-align:middle}.vgaVis__controls>.vega-bind label{margin:0 0 0 8px}.vgaVis__controls>.vega-bind select{max-width:160px}.vgaVis__controls>.vega-bind .vega-bind-radio label{margin:0 8px 0 4px}.vgaVis__messages{position:absolute;top:0;width:100%;margin:auto;opacity:.8;z-index:1;list-style:none}.vgaVis__message{margin:8px}.vgaVis__message .vgaVis__messageCode{white-space:pre-wrap;padding:8px}.vgaVis__message--warn .vgaVis__messageCode{background-color:#fef6e6;color:#936400}.vgaVis__message--err .vgaVis__messageCode{background-color:#f8e9e9;color:#bd271e}.vgaVis__tooltip{max-width:100%;position:fixed}.vgaVis__tooltip h2{margin-bottom:8px}.vgaVis__tooltip td{max-width:100%;overflow:hidden !important;text-overflow:ellipsis !important;white-space:nowrap !important;word-wrap:normal !important;padding-top:4px;padding-bottom:4px}.vgaVis__tooltip td.key{color:#98a2b3;max-width:160px;text-align:right;padding-right:4px}.vgaVis__tooltip td.value{max-width:240px;text-align:left}@media only screen and (max-width: 768px){.vgaVis__tooltip td.key{max-width:96px}.vgaVis__tooltip td.value{max-width:160px}}.visEditor--vega .visEditorSidebar__config{padding:0}@media only screen and (max-width: 574px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(105,112,125,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 575px)and (max-width: 767px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(105,112,125,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 768px)and (max-width: 991px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(105,112,125,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}.vgaEditor__aceEditorActions{position:absolute;z-index:1000;top:8px;right:40px;line-height:1}\n", "",{"version":3,"sources":["webpack://./public/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,QAAQ,YAAY,CAAC,aAAa,CAAC,iBAAiB,CAAC,cAAc,SAAS,CAAC,aAAa,CAAC,aAAa,CAAC,cAAc,CAAC,eAAe,CAAC,UAAU,CAAC,WAAW,CAAC,6BAA6B,uBAAuB,CAAC,kBAAkB,cAAc,CAAC,kBAAkB,CAAC,eAAe,CAAC,YAAY,CAAC,8BAA8B,aAAa,CAAC,2CAA2C,qBAAqB,CAAC,wCAAwC,kBAAkB,CAAC,mDAAmD,WAAW,CAAC,6CAA6C,oBAAoB,CAAC,WAAW,CAAC,+CAA+C,WAAW,CAAC,oBAAoB,CAAC,qBAAqB,CAAC,mCAAmC,gBAAgB,CAAC,oCAAoC,eAAe,CAAC,oDAAoD,kBAAkB,CAAC,kBAAkB,iBAAiB,CAAC,KAAK,CAAC,UAAU,CAAC,WAAW,CAAC,UAAU,CAAC,SAAS,CAAC,eAAe,CAAC,iBAAiB,UAAU,CAAC,sCAAsC,oBAAoB,CAAC,WAAW,CAAC,4CAA4C,wBAAwB,CAAC,aAAa,CAAC,2CAA2C,wBAAwB,CAAC,aAAa,CAAC,iBAAiB,cAAc,CAAC,cAAc,CAAC,oBAAoB,iBAAiB,CAAC,oBAAoB,cAAc,CAAC,0BAA0B,CAAC,iCAAiC,CAAC,6BAA6B,CAAC,2BAA2B,CAAC,eAAe,CAAC,kBAAkB,CAAC,wBAAwB,aAAa,CAAC,eAAe,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,0BAA0B,eAAe,CAAC,eAAe,CAAC,0CAA0C,wBAAwB,cAAc,CAAC,0BAA0B,eAAe,CAAC,CAAC,2CAA2C,SAAS,CAAC,0CAA0C,WAAW,oBAAoB,CAAC,gBAAgB,CAAC,eAAe,CAAC,8BAA8B,UAAU,CAAC,WAAW,CAAC,oCAAoC,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,yEAAyE,8BAA8B,CAAC,CAAC,gEAAgE,WAAW,oBAAoB,CAAC,gBAAgB,CAAC,eAAe,CAAC,8BAA8B,UAAU,CAAC,WAAW,CAAC,oCAAoC,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,yEAAyE,8BAA8B,CAAC,CAAC,gEAAgE,WAAW,oBAAoB,CAAC,gBAAgB,CAAC,eAAe,CAAC,8BAA8B,UAAU,CAAC,WAAW,CAAC,oCAAoC,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,yEAAyE,8BAA8B,CAAC,CAAC,6BAA6B,iBAAiB,CAAC,YAAY,CAAC,OAAO,CAAC,UAAU,CAAC,aAAa","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVis{display:flex;flex:1 1 100%;position:relative}.vgaVis__view{z-index:0;flex:1 1 100%;display:block;max-width:100%;max-height:100%;width:100%;height:100%}.vgaVis__view .vega-bindings{display:none !important}.vgaVis__controls{font-size:14px;font-size:0.875rem;line-height:1.5;display:flex}.vgaVis__controls:not(:empty){padding:8px 0}.vgaVis__controls.vgaVis__controls--column{flex-direction:column}.vgaVis__controls.vgaVis__controls--row{flex-direction:row}.vgaVis__controls.vgaVis__controls--row>.vega-bind{flex-grow:1}.vgaVis__controls>.vega-bind .vega-bind-name{display:inline-block;width:104px}.vgaVis__controls>.vega-bind input[type=range]{width:120px;display:inline-block;vertical-align:middle}.vgaVis__controls>.vega-bind label{margin:0 0 0 8px}.vgaVis__controls>.vega-bind select{max-width:160px}.vgaVis__controls>.vega-bind .vega-bind-radio label{margin:0 8px 0 4px}.vgaVis__messages{position:absolute;top:0;width:100%;margin:auto;opacity:.8;z-index:1;list-style:none}.vgaVis__message{margin:8px}.vgaVis__message .vgaVis__messageCode{white-space:pre-wrap;padding:8px}.vgaVis__message--warn .vgaVis__messageCode{background-color:#fef6e6;color:#936400}.vgaVis__message--err .vgaVis__messageCode{background-color:#f8e9e9;color:#bd271e}.vgaVis__tooltip{max-width:100%;position:fixed}.vgaVis__tooltip h2{margin-bottom:8px}.vgaVis__tooltip td{max-width:100%;overflow:hidden !important;text-overflow:ellipsis !important;white-space:nowrap !important;word-wrap:normal !important;padding-top:4px;padding-bottom:4px}.vgaVis__tooltip td.key{color:#98a2b3;max-width:160px;text-align:right;padding-right:4px}.vgaVis__tooltip td.value{max-width:240px;text-align:left}@media only screen and (max-width: 768px){.vgaVis__tooltip td.key{max-width:96px}.vgaVis__tooltip td.value{max-width:160px}}.visEditor--vega .visEditorSidebar__config{padding:0}@media only screen and (max-width: 574px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(105,112,125,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 575px)and (max-width: 767px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(105,112,125,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 768px)and (max-width: 991px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(105,112,125,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}.vgaEditor__aceEditorActions{position:absolute;z-index:1000;top:8px;right:40px;line-height:1}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVis{display:flex;flex:1 1 100%;position:relative}.vgaVis__view{z-index:0;flex:1 1 100%;display:block;max-width:100%;max-height:100%;width:100%;height:100%}.vgaVis__view .vega-bindings{display:none !important}.vgaVis__controls{font-size:14px;font-size:0.875rem;line-height:1.5;display:flex}.vgaVis__controls:not(:empty){padding:8px 0}.vgaVis__controls.vgaVis__controls--column{flex-direction:column}.vgaVis__controls.vgaVis__controls--row{flex-direction:row}.vgaVis__controls.vgaVis__controls--row>.vega-bind{flex-grow:1}.vgaVis__controls>.vega-bind .vega-bind-name{display:inline-block;width:104px}.vgaVis__controls>.vega-bind input[type=range]{width:120px;display:inline-block;vertical-align:middle}.vgaVis__controls>.vega-bind label{margin:0 0 0 8px}.vgaVis__controls>.vega-bind select{max-width:160px}.vgaVis__controls>.vega-bind .vega-bind-radio label{margin:0 8px 0 4px}.vgaVis__messages{position:absolute;top:0;width:100%;margin:auto;opacity:.8;z-index:1;list-style:none}.vgaVis__message{margin:8px}.vgaVis__message .vgaVis__messageCode{white-space:pre-wrap;padding:8px}.vgaVis__message--warn .vgaVis__messageCode{background-color:#fef6e6;color:#936400}.vgaVis__message--err .vgaVis__messageCode{background-color:#f8e9e9;color:#bd271e}.vgaVis__tooltip{max-width:100%;position:fixed}.vgaVis__tooltip h2{margin-bottom:8px}.vgaVis__tooltip td{max-width:100%;overflow:hidden !important;text-overflow:ellipsis !important;white-space:nowrap !important;word-wrap:normal !important;padding-top:4px;padding-bottom:4px}.vgaVis__tooltip td.key{color:#98a2b3;max-width:160px;text-align:right;padding-right:4px}.vgaVis__tooltip td.value{max-width:240px;text-align:left}@media only screen and (max-width: 768px){.vgaVis__tooltip td.key{max-width:96px}.vgaVis__tooltip td.value{max-width:160px}}.visEditor--vega .visEditorSidebar__config{padding:0}@media only screen and (max-width: 574px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(105,112,125,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 575px)and (max-width: 767px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(105,112,125,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 768px)and (max-width: 991px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(105,112,125,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}.vgaEditor__aceEditorActions{position:absolute;z-index:1000;top:8px;right:40px;line-height:1}\n", "",{"version":3,"sources":["webpack://./public/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,QAAQ,YAAY,CAAC,aAAa,CAAC,iBAAiB,CAAC,cAAc,SAAS,CAAC,aAAa,CAAC,aAAa,CAAC,cAAc,CAAC,eAAe,CAAC,UAAU,CAAC,WAAW,CAAC,6BAA6B,uBAAuB,CAAC,kBAAkB,cAAc,CAAC,kBAAkB,CAAC,eAAe,CAAC,YAAY,CAAC,8BAA8B,aAAa,CAAC,2CAA2C,qBAAqB,CAAC,wCAAwC,kBAAkB,CAAC,mDAAmD,WAAW,CAAC,6CAA6C,oBAAoB,CAAC,WAAW,CAAC,+CAA+C,WAAW,CAAC,oBAAoB,CAAC,qBAAqB,CAAC,mCAAmC,gBAAgB,CAAC,oCAAoC,eAAe,CAAC,oDAAoD,kBAAkB,CAAC,kBAAkB,iBAAiB,CAAC,KAAK,CAAC,UAAU,CAAC,WAAW,CAAC,UAAU,CAAC,SAAS,CAAC,eAAe,CAAC,iBAAiB,UAAU,CAAC,sCAAsC,oBAAoB,CAAC,WAAW,CAAC,4CAA4C,wBAAwB,CAAC,aAAa,CAAC,2CAA2C,wBAAwB,CAAC,aAAa,CAAC,iBAAiB,cAAc,CAAC,cAAc,CAAC,oBAAoB,iBAAiB,CAAC,oBAAoB,cAAc,CAAC,0BAA0B,CAAC,iCAAiC,CAAC,6BAA6B,CAAC,2BAA2B,CAAC,eAAe,CAAC,kBAAkB,CAAC,wBAAwB,aAAa,CAAC,eAAe,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,0BAA0B,eAAe,CAAC,eAAe,CAAC,0CAA0C,wBAAwB,cAAc,CAAC,0BAA0B,eAAe,CAAC,CAAC,2CAA2C,SAAS,CAAC,0CAA0C,WAAW,oBAAoB,CAAC,gBAAgB,CAAC,eAAe,CAAC,8BAA8B,UAAU,CAAC,WAAW,CAAC,oCAAoC,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,yEAAyE,8BAA8B,CAAC,CAAC,gEAAgE,WAAW,oBAAoB,CAAC,gBAAgB,CAAC,eAAe,CAAC,8BAA8B,UAAU,CAAC,WAAW,CAAC,oCAAoC,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,yEAAyE,8BAA8B,CAAC,CAAC,gEAAgE,WAAW,oBAAoB,CAAC,gBAAgB,CAAC,eAAe,CAAC,8BAA8B,UAAU,CAAC,WAAW,CAAC,oCAAoC,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,yEAAyE,8BAA8B,CAAC,CAAC,6BAA6B,iBAAiB,CAAC,YAAY,CAAC,OAAO,CAAC,UAAU,CAAC,aAAa","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVis{display:flex;flex:1 1 100%;position:relative}.vgaVis__view{z-index:0;flex:1 1 100%;display:block;max-width:100%;max-height:100%;width:100%;height:100%}.vgaVis__view .vega-bindings{display:none !important}.vgaVis__controls{font-size:14px;font-size:0.875rem;line-height:1.5;display:flex}.vgaVis__controls:not(:empty){padding:8px 0}.vgaVis__controls.vgaVis__controls--column{flex-direction:column}.vgaVis__controls.vgaVis__controls--row{flex-direction:row}.vgaVis__controls.vgaVis__controls--row>.vega-bind{flex-grow:1}.vgaVis__controls>.vega-bind .vega-bind-name{display:inline-block;width:104px}.vgaVis__controls>.vega-bind input[type=range]{width:120px;display:inline-block;vertical-align:middle}.vgaVis__controls>.vega-bind label{margin:0 0 0 8px}.vgaVis__controls>.vega-bind select{max-width:160px}.vgaVis__controls>.vega-bind .vega-bind-radio label{margin:0 8px 0 4px}.vgaVis__messages{position:absolute;top:0;width:100%;margin:auto;opacity:.8;z-index:1;list-style:none}.vgaVis__message{margin:8px}.vgaVis__message .vgaVis__messageCode{white-space:pre-wrap;padding:8px}.vgaVis__message--warn .vgaVis__messageCode{background-color:#fef6e6;color:#936400}.vgaVis__message--err .vgaVis__messageCode{background-color:#f8e9e9;color:#bd271e}.vgaVis__tooltip{max-width:100%;position:fixed}.vgaVis__tooltip h2{margin-bottom:8px}.vgaVis__tooltip td{max-width:100%;overflow:hidden !important;text-overflow:ellipsis !important;white-space:nowrap !important;word-wrap:normal !important;padding-top:4px;padding-bottom:4px}.vgaVis__tooltip td.key{color:#98a2b3;max-width:160px;text-align:right;padding-right:4px}.vgaVis__tooltip td.value{max-width:240px;text-align:left}@media only screen and (max-width: 768px){.vgaVis__tooltip td.key{max-width:96px}.vgaVis__tooltip td.value{max-width:160px}}.visEditor--vega .visEditorSidebar__config{padding:0}@media only screen and (max-width: 574px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(105,112,125,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 575px)and (max-width: 767px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(105,112,125,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 768px)and (max-width: 991px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(105,112,125,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}.vgaEditor__aceEditorActions{position:absolute;z-index:1000;top:8px;right:40px;line-height:1}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -609,9 +609,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/index.scss?v8dark":
-/*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-2-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-2-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-2-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-2-4!./public/index.scss?v8dark ***!
-  \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-2-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-2-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-2-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-2-4!./public/index.scss?v8dark ***!
+  \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -626,7 +626,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVis{display:flex;flex:1 1 100%;position:relative}.vgaVis__view{z-index:0;flex:1 1 100%;display:block;max-width:100%;max-height:100%;width:100%;height:100%}.vgaVis__view .vega-bindings{display:none !important}.vgaVis__controls{font-size:15.75px;font-size:0.875rem;line-height:1.333333;display:flex}.vgaVis__controls:not(:empty){padding:8px 0}.vgaVis__controls.vgaVis__controls--column{flex-direction:column}.vgaVis__controls.vgaVis__controls--row{flex-direction:row}.vgaVis__controls.vgaVis__controls--row>.vega-bind{flex-grow:1}.vgaVis__controls>.vega-bind .vega-bind-name{display:inline-block;width:104px}.vgaVis__controls>.vega-bind input[type=range]{width:120px;display:inline-block;vertical-align:middle}.vgaVis__controls>.vega-bind label{margin:0 0 0 8px}.vgaVis__controls>.vega-bind select{max-width:160px}.vgaVis__controls>.vega-bind .vega-bind-radio label{margin:0 8px 0 4px}.vgaVis__messages{position:absolute;top:0;width:100%;margin:auto;opacity:.8;z-index:1;list-style:none}.vgaVis__message{margin:8px}.vgaVis__message .vgaVis__messageCode{white-space:pre-wrap;padding:8px}.vgaVis__message--warn .vgaVis__messageCode{background-color:#544a37;color:#ffce7a}.vgaVis__message--err .vgaVis__messageCode{background-color:#542b31;color:#ff7575}.vgaVis__tooltip{max-width:100%;position:fixed}.vgaVis__tooltip h2{margin-bottom:8px}.vgaVis__tooltip td{max-width:100%;overflow:hidden !important;text-overflow:ellipsis !important;white-space:nowrap !important;word-wrap:normal !important;padding-top:4px;padding-bottom:4px}.vgaVis__tooltip td.key{color:#5b6875;max-width:160px;text-align:right;padding-right:4px}.vgaVis__tooltip td.value{max-width:240px;text-align:left}@media only screen and (max-width: 768px){.vgaVis__tooltip td.key{max-width:96px}.vgaVis__tooltip td.value{max-width:160px}}.visEditor--vega .visEditorSidebar__config{padding:0}@media only screen and (max-width: 574px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(141,152,163,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 575px)and (max-width: 767px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(141,152,163,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 768px)and (max-width: 991px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(141,152,163,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}.vgaEditor__aceEditorActions{position:absolute;z-index:1000;top:8px;right:40px;line-height:1}\n", "",{"version":3,"sources":["webpack://./public/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,QAAQ,YAAY,CAAC,aAAa,CAAC,iBAAiB,CAAC,cAAc,SAAS,CAAC,aAAa,CAAC,aAAa,CAAC,cAAc,CAAC,eAAe,CAAC,UAAU,CAAC,WAAW,CAAC,6BAA6B,uBAAuB,CAAC,kBAAkB,iBAAiB,CAAC,kBAAkB,CAAC,oBAAoB,CAAC,YAAY,CAAC,8BAA8B,aAAa,CAAC,2CAA2C,qBAAqB,CAAC,wCAAwC,kBAAkB,CAAC,mDAAmD,WAAW,CAAC,6CAA6C,oBAAoB,CAAC,WAAW,CAAC,+CAA+C,WAAW,CAAC,oBAAoB,CAAC,qBAAqB,CAAC,mCAAmC,gBAAgB,CAAC,oCAAoC,eAAe,CAAC,oDAAoD,kBAAkB,CAAC,kBAAkB,iBAAiB,CAAC,KAAK,CAAC,UAAU,CAAC,WAAW,CAAC,UAAU,CAAC,SAAS,CAAC,eAAe,CAAC,iBAAiB,UAAU,CAAC,sCAAsC,oBAAoB,CAAC,WAAW,CAAC,4CAA4C,wBAAwB,CAAC,aAAa,CAAC,2CAA2C,wBAAwB,CAAC,aAAa,CAAC,iBAAiB,cAAc,CAAC,cAAc,CAAC,oBAAoB,iBAAiB,CAAC,oBAAoB,cAAc,CAAC,0BAA0B,CAAC,iCAAiC,CAAC,6BAA6B,CAAC,2BAA2B,CAAC,eAAe,CAAC,kBAAkB,CAAC,wBAAwB,aAAa,CAAC,eAAe,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,0BAA0B,eAAe,CAAC,eAAe,CAAC,0CAA0C,wBAAwB,cAAc,CAAC,0BAA0B,eAAe,CAAC,CAAC,2CAA2C,SAAS,CAAC,0CAA0C,WAAW,oBAAoB,CAAC,gBAAgB,CAAC,eAAe,CAAC,8BAA8B,UAAU,CAAC,WAAW,CAAC,oCAAoC,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,yEAAyE,8BAA8B,CAAC,CAAC,gEAAgE,WAAW,oBAAoB,CAAC,gBAAgB,CAAC,eAAe,CAAC,8BAA8B,UAAU,CAAC,WAAW,CAAC,oCAAoC,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,yEAAyE,8BAA8B,CAAC,CAAC,gEAAgE,WAAW,oBAAoB,CAAC,gBAAgB,CAAC,eAAe,CAAC,8BAA8B,UAAU,CAAC,WAAW,CAAC,oCAAoC,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,yEAAyE,8BAA8B,CAAC,CAAC,6BAA6B,iBAAiB,CAAC,YAAY,CAAC,OAAO,CAAC,UAAU,CAAC,aAAa","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVis{display:flex;flex:1 1 100%;position:relative}.vgaVis__view{z-index:0;flex:1 1 100%;display:block;max-width:100%;max-height:100%;width:100%;height:100%}.vgaVis__view .vega-bindings{display:none !important}.vgaVis__controls{font-size:15.75px;font-size:0.875rem;line-height:1.333333;display:flex}.vgaVis__controls:not(:empty){padding:8px 0}.vgaVis__controls.vgaVis__controls--column{flex-direction:column}.vgaVis__controls.vgaVis__controls--row{flex-direction:row}.vgaVis__controls.vgaVis__controls--row>.vega-bind{flex-grow:1}.vgaVis__controls>.vega-bind .vega-bind-name{display:inline-block;width:104px}.vgaVis__controls>.vega-bind input[type=range]{width:120px;display:inline-block;vertical-align:middle}.vgaVis__controls>.vega-bind label{margin:0 0 0 8px}.vgaVis__controls>.vega-bind select{max-width:160px}.vgaVis__controls>.vega-bind .vega-bind-radio label{margin:0 8px 0 4px}.vgaVis__messages{position:absolute;top:0;width:100%;margin:auto;opacity:.8;z-index:1;list-style:none}.vgaVis__message{margin:8px}.vgaVis__message .vgaVis__messageCode{white-space:pre-wrap;padding:8px}.vgaVis__message--warn .vgaVis__messageCode{background-color:#544a37;color:#ffce7a}.vgaVis__message--err .vgaVis__messageCode{background-color:#542b31;color:#ff7575}.vgaVis__tooltip{max-width:100%;position:fixed}.vgaVis__tooltip h2{margin-bottom:8px}.vgaVis__tooltip td{max-width:100%;overflow:hidden !important;text-overflow:ellipsis !important;white-space:nowrap !important;word-wrap:normal !important;padding-top:4px;padding-bottom:4px}.vgaVis__tooltip td.key{color:#5b6875;max-width:160px;text-align:right;padding-right:4px}.vgaVis__tooltip td.value{max-width:240px;text-align:left}@media only screen and (max-width: 768px){.vgaVis__tooltip td.key{max-width:96px}.vgaVis__tooltip td.value{max-width:160px}}.visEditor--vega .visEditorSidebar__config{padding:0}@media only screen and (max-width: 574px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(141,152,163,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 575px)and (max-width: 767px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(141,152,163,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 768px)and (max-width: 991px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(141,152,163,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}.vgaEditor__aceEditorActions{position:absolute;z-index:1000;top:8px;right:40px;line-height:1}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVis{display:flex;flex:1 1 100%;position:relative}.vgaVis__view{z-index:0;flex:1 1 100%;display:block;max-width:100%;max-height:100%;width:100%;height:100%}.vgaVis__view .vega-bindings{display:none !important}.vgaVis__controls{font-size:15.75px;font-size:0.875rem;line-height:1.333333;display:flex}.vgaVis__controls:not(:empty){padding:8px 0}.vgaVis__controls.vgaVis__controls--column{flex-direction:column}.vgaVis__controls.vgaVis__controls--row{flex-direction:row}.vgaVis__controls.vgaVis__controls--row>.vega-bind{flex-grow:1}.vgaVis__controls>.vega-bind .vega-bind-name{display:inline-block;width:104px}.vgaVis__controls>.vega-bind input[type=range]{width:120px;display:inline-block;vertical-align:middle}.vgaVis__controls>.vega-bind label{margin:0 0 0 8px}.vgaVis__controls>.vega-bind select{max-width:160px}.vgaVis__controls>.vega-bind .vega-bind-radio label{margin:0 8px 0 4px}.vgaVis__messages{position:absolute;top:0;width:100%;margin:auto;opacity:.8;z-index:1;list-style:none}.vgaVis__message{margin:8px}.vgaVis__message .vgaVis__messageCode{white-space:pre-wrap;padding:8px}.vgaVis__message--warn .vgaVis__messageCode{background-color:#544a37;color:#ffce7a}.vgaVis__message--err .vgaVis__messageCode{background-color:#542b31;color:#ff7575}.vgaVis__tooltip{max-width:100%;position:fixed}.vgaVis__tooltip h2{margin-bottom:8px}.vgaVis__tooltip td{max-width:100%;overflow:hidden !important;text-overflow:ellipsis !important;white-space:nowrap !important;word-wrap:normal !important;padding-top:4px;padding-bottom:4px}.vgaVis__tooltip td.key{color:#5b6875;max-width:160px;text-align:right;padding-right:4px}.vgaVis__tooltip td.value{max-width:240px;text-align:left}@media only screen and (max-width: 768px){.vgaVis__tooltip td.key{max-width:96px}.vgaVis__tooltip td.value{max-width:160px}}.visEditor--vega .visEditorSidebar__config{padding:0}@media only screen and (max-width: 574px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(141,152,163,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 575px)and (max-width: 767px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(141,152,163,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 768px)and (max-width: 991px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(141,152,163,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}.vgaEditor__aceEditorActions{position:absolute;z-index:1000;top:8px;right:40px;line-height:1}\n", "",{"version":3,"sources":["webpack://./public/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,QAAQ,YAAY,CAAC,aAAa,CAAC,iBAAiB,CAAC,cAAc,SAAS,CAAC,aAAa,CAAC,aAAa,CAAC,cAAc,CAAC,eAAe,CAAC,UAAU,CAAC,WAAW,CAAC,6BAA6B,uBAAuB,CAAC,kBAAkB,iBAAiB,CAAC,kBAAkB,CAAC,oBAAoB,CAAC,YAAY,CAAC,8BAA8B,aAAa,CAAC,2CAA2C,qBAAqB,CAAC,wCAAwC,kBAAkB,CAAC,mDAAmD,WAAW,CAAC,6CAA6C,oBAAoB,CAAC,WAAW,CAAC,+CAA+C,WAAW,CAAC,oBAAoB,CAAC,qBAAqB,CAAC,mCAAmC,gBAAgB,CAAC,oCAAoC,eAAe,CAAC,oDAAoD,kBAAkB,CAAC,kBAAkB,iBAAiB,CAAC,KAAK,CAAC,UAAU,CAAC,WAAW,CAAC,UAAU,CAAC,SAAS,CAAC,eAAe,CAAC,iBAAiB,UAAU,CAAC,sCAAsC,oBAAoB,CAAC,WAAW,CAAC,4CAA4C,wBAAwB,CAAC,aAAa,CAAC,2CAA2C,wBAAwB,CAAC,aAAa,CAAC,iBAAiB,cAAc,CAAC,cAAc,CAAC,oBAAoB,iBAAiB,CAAC,oBAAoB,cAAc,CAAC,0BAA0B,CAAC,iCAAiC,CAAC,6BAA6B,CAAC,2BAA2B,CAAC,eAAe,CAAC,kBAAkB,CAAC,wBAAwB,aAAa,CAAC,eAAe,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,0BAA0B,eAAe,CAAC,eAAe,CAAC,0CAA0C,wBAAwB,cAAc,CAAC,0BAA0B,eAAe,CAAC,CAAC,2CAA2C,SAAS,CAAC,0CAA0C,WAAW,oBAAoB,CAAC,gBAAgB,CAAC,eAAe,CAAC,8BAA8B,UAAU,CAAC,WAAW,CAAC,oCAAoC,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,yEAAyE,8BAA8B,CAAC,CAAC,gEAAgE,WAAW,oBAAoB,CAAC,gBAAgB,CAAC,eAAe,CAAC,8BAA8B,UAAU,CAAC,WAAW,CAAC,oCAAoC,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,yEAAyE,8BAA8B,CAAC,CAAC,gEAAgE,WAAW,oBAAoB,CAAC,gBAAgB,CAAC,eAAe,CAAC,8BAA8B,UAAU,CAAC,WAAW,CAAC,oCAAoC,qCAAqC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,yEAAyE,8BAA8B,CAAC,CAAC,6BAA6B,iBAAiB,CAAC,YAAY,CAAC,OAAO,CAAC,UAAU,CAAC,aAAa","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVis{display:flex;flex:1 1 100%;position:relative}.vgaVis__view{z-index:0;flex:1 1 100%;display:block;max-width:100%;max-height:100%;width:100%;height:100%}.vgaVis__view .vega-bindings{display:none !important}.vgaVis__controls{font-size:15.75px;font-size:0.875rem;line-height:1.333333;display:flex}.vgaVis__controls:not(:empty){padding:8px 0}.vgaVis__controls.vgaVis__controls--column{flex-direction:column}.vgaVis__controls.vgaVis__controls--row{flex-direction:row}.vgaVis__controls.vgaVis__controls--row>.vega-bind{flex-grow:1}.vgaVis__controls>.vega-bind .vega-bind-name{display:inline-block;width:104px}.vgaVis__controls>.vega-bind input[type=range]{width:120px;display:inline-block;vertical-align:middle}.vgaVis__controls>.vega-bind label{margin:0 0 0 8px}.vgaVis__controls>.vega-bind select{max-width:160px}.vgaVis__controls>.vega-bind .vega-bind-radio label{margin:0 8px 0 4px}.vgaVis__messages{position:absolute;top:0;width:100%;margin:auto;opacity:.8;z-index:1;list-style:none}.vgaVis__message{margin:8px}.vgaVis__message .vgaVis__messageCode{white-space:pre-wrap;padding:8px}.vgaVis__message--warn .vgaVis__messageCode{background-color:#544a37;color:#ffce7a}.vgaVis__message--err .vgaVis__messageCode{background-color:#542b31;color:#ff7575}.vgaVis__tooltip{max-width:100%;position:fixed}.vgaVis__tooltip h2{margin-bottom:8px}.vgaVis__tooltip td{max-width:100%;overflow:hidden !important;text-overflow:ellipsis !important;white-space:nowrap !important;word-wrap:normal !important;padding-top:4px;padding-bottom:4px}.vgaVis__tooltip td.key{color:#5b6875;max-width:160px;text-align:right;padding-right:4px}.vgaVis__tooltip td.value{max-width:240px;text-align:left}@media only screen and (max-width: 768px){.vgaVis__tooltip td.key{max-width:96px}.vgaVis__tooltip td.value{max-width:160px}}.visEditor--vega .visEditorSidebar__config{padding:0}@media only screen and (max-width: 574px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(141,152,163,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 575px)and (max-width: 767px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(141,152,163,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 768px)and (max-width: 991px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(141,152,163,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}.vgaEditor__aceEditorActions{position:absolute;z-index:1000;top:8px;right:40px;line-height:1}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -634,9 +634,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/index.scss?v8light":
-/*!******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-3-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-3-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-3-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-3-4!./public/index.scss?v8light ***!
-  \******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-3-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-3-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-3-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-3-4!./public/index.scss?v8light ***!
+  \******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -651,7 +651,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVis{display:flex;flex:1 1 100%;position:relative}.vgaVis__view{z-index:0;flex:1 1 100%;display:block;max-width:100%;max-height:100%;width:100%;height:100%}.vgaVis__view .vega-bindings{display:none !important}.vgaVis__controls{font-size:15.75px;font-size:0.875rem;line-height:1.333333;display:flex}.vgaVis__controls:not(:empty){padding:8px 0}.vgaVis__controls.vgaVis__controls--column{flex-direction:column}.vgaVis__controls.vgaVis__controls--row{flex-direction:row}.vgaVis__controls.vgaVis__controls--row>.vega-bind{flex-grow:1}.vgaVis__controls>.vega-bind .vega-bind-name{display:inline-block;width:104px}.vgaVis__controls>.vega-bind input[type=range]{width:120px;display:inline-block;vertical-align:middle}.vgaVis__controls>.vega-bind label{margin:0 0 0 8px}.vgaVis__controls>.vega-bind select{max-width:160px}.vgaVis__controls>.vega-bind .vega-bind-radio label{margin:0 8px 0 4px}.vgaVis__messages{position:absolute;top:0;width:100%;margin:auto;opacity:.8;z-index:1;list-style:none}.vgaVis__message{margin:8px}.vgaVis__message .vgaVis__messageCode{white-space:pre-wrap;padding:8px}.vgaVis__message--warn .vgaVis__messageCode{background-color:#fbf5e6;color:#8f680b}.vgaVis__message--err .vgaVis__messageCode{background-color:#f6e9e9;color:#bd271e}.vgaVis__tooltip{max-width:100%;position:fixed}.vgaVis__tooltip h2{margin-bottom:8px}.vgaVis__tooltip td{max-width:100%;overflow:hidden !important;text-overflow:ellipsis !important;white-space:nowrap !important;word-wrap:normal !important;padding-top:4px;padding-bottom:4px}.vgaVis__tooltip td.key{color:#adb4ba;max-width:160px;text-align:right;padding-right:4px}.vgaVis__tooltip td.value{max-width:240px;text-align:left}@media only screen and (max-width: 768px){.vgaVis__tooltip td.key{max-width:96px}.vgaVis__tooltip td.value{max-width:160px}}.visEditor--vega .visEditorSidebar__config{padding:0}@media only screen and (max-width: 574px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(90,104,117,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 575px)and (max-width: 767px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(90,104,117,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 768px)and (max-width: 991px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(90,104,117,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}.vgaEditor__aceEditorActions{position:absolute;z-index:1000;top:8px;right:40px;line-height:1}\n", "",{"version":3,"sources":["webpack://./public/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,QAAQ,YAAY,CAAC,aAAa,CAAC,iBAAiB,CAAC,cAAc,SAAS,CAAC,aAAa,CAAC,aAAa,CAAC,cAAc,CAAC,eAAe,CAAC,UAAU,CAAC,WAAW,CAAC,6BAA6B,uBAAuB,CAAC,kBAAkB,iBAAiB,CAAC,kBAAkB,CAAC,oBAAoB,CAAC,YAAY,CAAC,8BAA8B,aAAa,CAAC,2CAA2C,qBAAqB,CAAC,wCAAwC,kBAAkB,CAAC,mDAAmD,WAAW,CAAC,6CAA6C,oBAAoB,CAAC,WAAW,CAAC,+CAA+C,WAAW,CAAC,oBAAoB,CAAC,qBAAqB,CAAC,mCAAmC,gBAAgB,CAAC,oCAAoC,eAAe,CAAC,oDAAoD,kBAAkB,CAAC,kBAAkB,iBAAiB,CAAC,KAAK,CAAC,UAAU,CAAC,WAAW,CAAC,UAAU,CAAC,SAAS,CAAC,eAAe,CAAC,iBAAiB,UAAU,CAAC,sCAAsC,oBAAoB,CAAC,WAAW,CAAC,4CAA4C,wBAAwB,CAAC,aAAa,CAAC,2CAA2C,wBAAwB,CAAC,aAAa,CAAC,iBAAiB,cAAc,CAAC,cAAc,CAAC,oBAAoB,iBAAiB,CAAC,oBAAoB,cAAc,CAAC,0BAA0B,CAAC,iCAAiC,CAAC,6BAA6B,CAAC,2BAA2B,CAAC,eAAe,CAAC,kBAAkB,CAAC,wBAAwB,aAAa,CAAC,eAAe,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,0BAA0B,eAAe,CAAC,eAAe,CAAC,0CAA0C,wBAAwB,cAAc,CAAC,0BAA0B,eAAe,CAAC,CAAC,2CAA2C,SAAS,CAAC,0CAA0C,WAAW,oBAAoB,CAAC,gBAAgB,CAAC,eAAe,CAAC,8BAA8B,UAAU,CAAC,WAAW,CAAC,oCAAoC,oCAAoC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,yEAAyE,8BAA8B,CAAC,CAAC,gEAAgE,WAAW,oBAAoB,CAAC,gBAAgB,CAAC,eAAe,CAAC,8BAA8B,UAAU,CAAC,WAAW,CAAC,oCAAoC,oCAAoC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,yEAAyE,8BAA8B,CAAC,CAAC,gEAAgE,WAAW,oBAAoB,CAAC,gBAAgB,CAAC,eAAe,CAAC,8BAA8B,UAAU,CAAC,WAAW,CAAC,oCAAoC,oCAAoC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,yEAAyE,8BAA8B,CAAC,CAAC,6BAA6B,iBAAiB,CAAC,YAAY,CAAC,OAAO,CAAC,UAAU,CAAC,aAAa","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVis{display:flex;flex:1 1 100%;position:relative}.vgaVis__view{z-index:0;flex:1 1 100%;display:block;max-width:100%;max-height:100%;width:100%;height:100%}.vgaVis__view .vega-bindings{display:none !important}.vgaVis__controls{font-size:15.75px;font-size:0.875rem;line-height:1.333333;display:flex}.vgaVis__controls:not(:empty){padding:8px 0}.vgaVis__controls.vgaVis__controls--column{flex-direction:column}.vgaVis__controls.vgaVis__controls--row{flex-direction:row}.vgaVis__controls.vgaVis__controls--row>.vega-bind{flex-grow:1}.vgaVis__controls>.vega-bind .vega-bind-name{display:inline-block;width:104px}.vgaVis__controls>.vega-bind input[type=range]{width:120px;display:inline-block;vertical-align:middle}.vgaVis__controls>.vega-bind label{margin:0 0 0 8px}.vgaVis__controls>.vega-bind select{max-width:160px}.vgaVis__controls>.vega-bind .vega-bind-radio label{margin:0 8px 0 4px}.vgaVis__messages{position:absolute;top:0;width:100%;margin:auto;opacity:.8;z-index:1;list-style:none}.vgaVis__message{margin:8px}.vgaVis__message .vgaVis__messageCode{white-space:pre-wrap;padding:8px}.vgaVis__message--warn .vgaVis__messageCode{background-color:#fbf5e6;color:#8f680b}.vgaVis__message--err .vgaVis__messageCode{background-color:#f6e9e9;color:#bd271e}.vgaVis__tooltip{max-width:100%;position:fixed}.vgaVis__tooltip h2{margin-bottom:8px}.vgaVis__tooltip td{max-width:100%;overflow:hidden !important;text-overflow:ellipsis !important;white-space:nowrap !important;word-wrap:normal !important;padding-top:4px;padding-bottom:4px}.vgaVis__tooltip td.key{color:#adb4ba;max-width:160px;text-align:right;padding-right:4px}.vgaVis__tooltip td.value{max-width:240px;text-align:left}@media only screen and (max-width: 768px){.vgaVis__tooltip td.key{max-width:96px}.vgaVis__tooltip td.value{max-width:160px}}.visEditor--vega .visEditorSidebar__config{padding:0}@media only screen and (max-width: 574px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(90,104,117,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 575px)and (max-width: 767px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(90,104,117,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 768px)and (max-width: 991px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(90,104,117,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}.vgaEditor__aceEditorActions{position:absolute;z-index:1000;top:8px;right:40px;line-height:1}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVis{display:flex;flex:1 1 100%;position:relative}.vgaVis__view{z-index:0;flex:1 1 100%;display:block;max-width:100%;max-height:100%;width:100%;height:100%}.vgaVis__view .vega-bindings{display:none !important}.vgaVis__controls{font-size:15.75px;font-size:0.875rem;line-height:1.333333;display:flex}.vgaVis__controls:not(:empty){padding:8px 0}.vgaVis__controls.vgaVis__controls--column{flex-direction:column}.vgaVis__controls.vgaVis__controls--row{flex-direction:row}.vgaVis__controls.vgaVis__controls--row>.vega-bind{flex-grow:1}.vgaVis__controls>.vega-bind .vega-bind-name{display:inline-block;width:104px}.vgaVis__controls>.vega-bind input[type=range]{width:120px;display:inline-block;vertical-align:middle}.vgaVis__controls>.vega-bind label{margin:0 0 0 8px}.vgaVis__controls>.vega-bind select{max-width:160px}.vgaVis__controls>.vega-bind .vega-bind-radio label{margin:0 8px 0 4px}.vgaVis__messages{position:absolute;top:0;width:100%;margin:auto;opacity:.8;z-index:1;list-style:none}.vgaVis__message{margin:8px}.vgaVis__message .vgaVis__messageCode{white-space:pre-wrap;padding:8px}.vgaVis__message--warn .vgaVis__messageCode{background-color:#fbf5e6;color:#8f680b}.vgaVis__message--err .vgaVis__messageCode{background-color:#f6e9e9;color:#bd271e}.vgaVis__tooltip{max-width:100%;position:fixed}.vgaVis__tooltip h2{margin-bottom:8px}.vgaVis__tooltip td{max-width:100%;overflow:hidden !important;text-overflow:ellipsis !important;white-space:nowrap !important;word-wrap:normal !important;padding-top:4px;padding-bottom:4px}.vgaVis__tooltip td.key{color:#adb4ba;max-width:160px;text-align:right;padding-right:4px}.vgaVis__tooltip td.value{max-width:240px;text-align:left}@media only screen and (max-width: 768px){.vgaVis__tooltip td.key{max-width:96px}.vgaVis__tooltip td.value{max-width:160px}}.visEditor--vega .visEditorSidebar__config{padding:0}@media only screen and (max-width: 574px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(90,104,117,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 575px)and (max-width: 767px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(90,104,117,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 768px)and (max-width: 991px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(90,104,117,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}.vgaEditor__aceEditorActions{position:absolute;z-index:1000;top:8px;right:40px;line-height:1}\n", "",{"version":3,"sources":["webpack://./public/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,QAAQ,YAAY,CAAC,aAAa,CAAC,iBAAiB,CAAC,cAAc,SAAS,CAAC,aAAa,CAAC,aAAa,CAAC,cAAc,CAAC,eAAe,CAAC,UAAU,CAAC,WAAW,CAAC,6BAA6B,uBAAuB,CAAC,kBAAkB,iBAAiB,CAAC,kBAAkB,CAAC,oBAAoB,CAAC,YAAY,CAAC,8BAA8B,aAAa,CAAC,2CAA2C,qBAAqB,CAAC,wCAAwC,kBAAkB,CAAC,mDAAmD,WAAW,CAAC,6CAA6C,oBAAoB,CAAC,WAAW,CAAC,+CAA+C,WAAW,CAAC,oBAAoB,CAAC,qBAAqB,CAAC,mCAAmC,gBAAgB,CAAC,oCAAoC,eAAe,CAAC,oDAAoD,kBAAkB,CAAC,kBAAkB,iBAAiB,CAAC,KAAK,CAAC,UAAU,CAAC,WAAW,CAAC,UAAU,CAAC,SAAS,CAAC,eAAe,CAAC,iBAAiB,UAAU,CAAC,sCAAsC,oBAAoB,CAAC,WAAW,CAAC,4CAA4C,wBAAwB,CAAC,aAAa,CAAC,2CAA2C,wBAAwB,CAAC,aAAa,CAAC,iBAAiB,cAAc,CAAC,cAAc,CAAC,oBAAoB,iBAAiB,CAAC,oBAAoB,cAAc,CAAC,0BAA0B,CAAC,iCAAiC,CAAC,6BAA6B,CAAC,2BAA2B,CAAC,eAAe,CAAC,kBAAkB,CAAC,wBAAwB,aAAa,CAAC,eAAe,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,0BAA0B,eAAe,CAAC,eAAe,CAAC,0CAA0C,wBAAwB,cAAc,CAAC,0BAA0B,eAAe,CAAC,CAAC,2CAA2C,SAAS,CAAC,0CAA0C,WAAW,oBAAoB,CAAC,gBAAgB,CAAC,eAAe,CAAC,8BAA8B,UAAU,CAAC,WAAW,CAAC,oCAAoC,oCAAoC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,yEAAyE,8BAA8B,CAAC,CAAC,gEAAgE,WAAW,oBAAoB,CAAC,gBAAgB,CAAC,eAAe,CAAC,8BAA8B,UAAU,CAAC,WAAW,CAAC,oCAAoC,oCAAoC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,yEAAyE,8BAA8B,CAAC,CAAC,gEAAgE,WAAW,oBAAoB,CAAC,gBAAgB,CAAC,eAAe,CAAC,8BAA8B,UAAU,CAAC,WAAW,CAAC,oCAAoC,oCAAoC,CAAC,8BAA8B,CAAC,2BAA2B,CAAC,yEAAyE,8BAA8B,CAAC,CAAC,6BAA6B,iBAAiB,CAAC,YAAY,CAAC,OAAO,CAAC,UAAU,CAAC,aAAa","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVis{display:flex;flex:1 1 100%;position:relative}.vgaVis__view{z-index:0;flex:1 1 100%;display:block;max-width:100%;max-height:100%;width:100%;height:100%}.vgaVis__view .vega-bindings{display:none !important}.vgaVis__controls{font-size:15.75px;font-size:0.875rem;line-height:1.333333;display:flex}.vgaVis__controls:not(:empty){padding:8px 0}.vgaVis__controls.vgaVis__controls--column{flex-direction:column}.vgaVis__controls.vgaVis__controls--row{flex-direction:row}.vgaVis__controls.vgaVis__controls--row>.vega-bind{flex-grow:1}.vgaVis__controls>.vega-bind .vega-bind-name{display:inline-block;width:104px}.vgaVis__controls>.vega-bind input[type=range]{width:120px;display:inline-block;vertical-align:middle}.vgaVis__controls>.vega-bind label{margin:0 0 0 8px}.vgaVis__controls>.vega-bind select{max-width:160px}.vgaVis__controls>.vega-bind .vega-bind-radio label{margin:0 8px 0 4px}.vgaVis__messages{position:absolute;top:0;width:100%;margin:auto;opacity:.8;z-index:1;list-style:none}.vgaVis__message{margin:8px}.vgaVis__message .vgaVis__messageCode{white-space:pre-wrap;padding:8px}.vgaVis__message--warn .vgaVis__messageCode{background-color:#fbf5e6;color:#8f680b}.vgaVis__message--err .vgaVis__messageCode{background-color:#f6e9e9;color:#bd271e}.vgaVis__tooltip{max-width:100%;position:fixed}.vgaVis__tooltip h2{margin-bottom:8px}.vgaVis__tooltip td{max-width:100%;overflow:hidden !important;text-overflow:ellipsis !important;white-space:nowrap !important;word-wrap:normal !important;padding-top:4px;padding-bottom:4px}.vgaVis__tooltip td.key{color:#adb4ba;max-width:160px;text-align:right;padding-right:4px}.vgaVis__tooltip td.value{max-width:240px;text-align:left}@media only screen and (max-width: 768px){.vgaVis__tooltip td.key{max-width:96px}.vgaVis__tooltip td.value{max-width:160px}}.visEditor--vega .visEditorSidebar__config{padding:0}@media only screen and (max-width: 574px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(90,104,117,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 575px)and (max-width: 767px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(90,104,117,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}@media only screen and (min-width: 768px)and (max-width: 991px){.vgaEditor{scrollbar-width:thin;max-height:240px;overflow-y:auto}.vgaEditor::-webkit-scrollbar{width:16px;height:16px}.vgaEditor::-webkit-scrollbar-thumb{background-color:rgba(90,104,117,.5);border:6px solid rgba(0,0,0,0);background-clip:content-box}.vgaEditor::-webkit-scrollbar-corner,.vgaEditor::-webkit-scrollbar-track{background-color:rgba(0,0,0,0)}}.vgaEditor__aceEditorActions{position:absolute;z-index:1000;top:8px;right:40px;line-height:1}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -659,9 +659,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/vega_inspector/vega_data_inspector.scss?v7dark":
-/*!**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-0-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-0-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-0-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-0-4!./public/vega_inspector/vega_data_inspector.scss?v7dark ***!
-  \**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-0-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-0-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-0-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-0-4!./public/vega_inspector/vega_data_inspector.scss?v7dark ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -676,7 +676,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVegaDataInspector,.vgaVegaDataInspector__specViewer{height:100%}.vgaVegaDataInspector{display:flex;flex-direction:column}.vgaVegaDataInspector [role=tablist]{flex-shrink:0}.vgaVegaDataInspector [role=tabpanel]{flex-grow:1}\n", "",{"version":3,"sources":["webpack://./public/vega_inspector/vega_data_inspector.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,wDAAwD,WAAW,CAAC,sBAAsB,YAAY,CAAC,qBAAqB,CAAC,qCAAqC,aAAa,CAAC,sCAAsC,WAAW","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVegaDataInspector,.vgaVegaDataInspector__specViewer{height:100%}.vgaVegaDataInspector{display:flex;flex-direction:column}.vgaVegaDataInspector [role=tablist]{flex-shrink:0}.vgaVegaDataInspector [role=tabpanel]{flex-grow:1}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVegaDataInspector,.vgaVegaDataInspector__specViewer{height:100%}.vgaVegaDataInspector{display:flex;flex-direction:column}.vgaVegaDataInspector [role=tablist]{flex-shrink:0}.vgaVegaDataInspector [role=tabpanel]{flex-grow:1}\n", "",{"version":3,"sources":["webpack://./public/vega_inspector/vega_data_inspector.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,wDAAwD,WAAW,CAAC,sBAAsB,YAAY,CAAC,qBAAqB,CAAC,qCAAqC,aAAa,CAAC,sCAAsC,WAAW","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVegaDataInspector,.vgaVegaDataInspector__specViewer{height:100%}.vgaVegaDataInspector{display:flex;flex-direction:column}.vgaVegaDataInspector [role=tablist]{flex-shrink:0}.vgaVegaDataInspector [role=tabpanel]{flex-grow:1}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -684,9 +684,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/vega_inspector/vega_data_inspector.scss?v7light":
-/*!***********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-1-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-1-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-1-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-1-4!./public/vega_inspector/vega_data_inspector.scss?v7light ***!
-  \***********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!***********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-1-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-1-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-1-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-1-4!./public/vega_inspector/vega_data_inspector.scss?v7light ***!
+  \***********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -701,7 +701,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVegaDataInspector,.vgaVegaDataInspector__specViewer{height:100%}.vgaVegaDataInspector{display:flex;flex-direction:column}.vgaVegaDataInspector [role=tablist]{flex-shrink:0}.vgaVegaDataInspector [role=tabpanel]{flex-grow:1}\n", "",{"version":3,"sources":["webpack://./public/vega_inspector/vega_data_inspector.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,wDAAwD,WAAW,CAAC,sBAAsB,YAAY,CAAC,qBAAqB,CAAC,qCAAqC,aAAa,CAAC,sCAAsC,WAAW","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVegaDataInspector,.vgaVegaDataInspector__specViewer{height:100%}.vgaVegaDataInspector{display:flex;flex-direction:column}.vgaVegaDataInspector [role=tablist]{flex-shrink:0}.vgaVegaDataInspector [role=tabpanel]{flex-grow:1}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVegaDataInspector,.vgaVegaDataInspector__specViewer{height:100%}.vgaVegaDataInspector{display:flex;flex-direction:column}.vgaVegaDataInspector [role=tablist]{flex-shrink:0}.vgaVegaDataInspector [role=tabpanel]{flex-grow:1}\n", "",{"version":3,"sources":["webpack://./public/vega_inspector/vega_data_inspector.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,wDAAwD,WAAW,CAAC,sBAAsB,YAAY,CAAC,qBAAqB,CAAC,qCAAqC,aAAa,CAAC,sCAAsC,WAAW","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVegaDataInspector,.vgaVegaDataInspector__specViewer{height:100%}.vgaVegaDataInspector{display:flex;flex-direction:column}.vgaVegaDataInspector [role=tablist]{flex-shrink:0}.vgaVegaDataInspector [role=tabpanel]{flex-grow:1}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -709,9 +709,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/vega_inspector/vega_data_inspector.scss?v8dark":
-/*!**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-2-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-2-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-2-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-2-4!./public/vega_inspector/vega_data_inspector.scss?v8dark ***!
-  \**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-2-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-2-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-2-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-2-4!./public/vega_inspector/vega_data_inspector.scss?v8dark ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -726,7 +726,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVegaDataInspector,.vgaVegaDataInspector__specViewer{height:100%}.vgaVegaDataInspector{display:flex;flex-direction:column}.vgaVegaDataInspector [role=tablist]{flex-shrink:0}.vgaVegaDataInspector [role=tabpanel]{flex-grow:1}\n", "",{"version":3,"sources":["webpack://./public/vega_inspector/vega_data_inspector.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,wDAAwD,WAAW,CAAC,sBAAsB,YAAY,CAAC,qBAAqB,CAAC,qCAAqC,aAAa,CAAC,sCAAsC,WAAW","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVegaDataInspector,.vgaVegaDataInspector__specViewer{height:100%}.vgaVegaDataInspector{display:flex;flex-direction:column}.vgaVegaDataInspector [role=tablist]{flex-shrink:0}.vgaVegaDataInspector [role=tabpanel]{flex-grow:1}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVegaDataInspector,.vgaVegaDataInspector__specViewer{height:100%}.vgaVegaDataInspector{display:flex;flex-direction:column}.vgaVegaDataInspector [role=tablist]{flex-shrink:0}.vgaVegaDataInspector [role=tabpanel]{flex-grow:1}\n", "",{"version":3,"sources":["webpack://./public/vega_inspector/vega_data_inspector.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,wDAAwD,WAAW,CAAC,sBAAsB,YAAY,CAAC,qBAAqB,CAAC,qCAAqC,aAAa,CAAC,sCAAsC,WAAW","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVegaDataInspector,.vgaVegaDataInspector__specViewer{height:100%}.vgaVegaDataInspector{display:flex;flex-direction:column}.vgaVegaDataInspector [role=tablist]{flex-shrink:0}.vgaVegaDataInspector [role=tabpanel]{flex-grow:1}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -734,9 +734,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/vega_inspector/vega_data_inspector.scss?v8light":
-/*!***********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-3-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-3-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-3-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-3-4!./public/vega_inspector/vega_data_inspector.scss?v8light ***!
-  \***********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!***********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-3-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-3-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-3-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-3-4!./public/vega_inspector/vega_data_inspector.scss?v8light ***!
+  \***********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -751,7 +751,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVegaDataInspector,.vgaVegaDataInspector__specViewer{height:100%}.vgaVegaDataInspector{display:flex;flex-direction:column}.vgaVegaDataInspector [role=tablist]{flex-shrink:0}.vgaVegaDataInspector [role=tabpanel]{flex-grow:1}\n", "",{"version":3,"sources":["webpack://./public/vega_inspector/vega_data_inspector.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,wDAAwD,WAAW,CAAC,sBAAsB,YAAY,CAAC,qBAAqB,CAAC,qCAAqC,aAAa,CAAC,sCAAsC,WAAW","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVegaDataInspector,.vgaVegaDataInspector__specViewer{height:100%}.vgaVegaDataInspector{display:flex;flex-direction:column}.vgaVegaDataInspector [role=tablist]{flex-shrink:0}.vgaVegaDataInspector [role=tabpanel]{flex-grow:1}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVegaDataInspector,.vgaVegaDataInspector__specViewer{height:100%}.vgaVegaDataInspector{display:flex;flex-direction:column}.vgaVegaDataInspector [role=tablist]{flex-shrink:0}.vgaVegaDataInspector [role=tabpanel]{flex-grow:1}\n", "",{"version":3,"sources":["webpack://./public/vega_inspector/vega_data_inspector.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,wDAAwD,WAAW,CAAC,sBAAsB,YAAY,CAAC,qBAAqB,CAAC,qCAAqC,aAAa,CAAC,sCAAsC,WAAW","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.vgaVegaDataInspector,.vgaVegaDataInspector__specViewer{height:100%}.vgaVegaDataInspector{display:flex;flex-direction:column}.vgaVegaDataInspector [role=tablist]{flex-shrink:0}.vgaVegaDataInspector [role=tabpanel]{flex-grow:1}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -759,9 +759,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/runtime/api.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/runtime/api.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/runtime/api.js ***!
+  \**************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -836,9 +836,9 @@ module.exports = function (cssWithMappingToString) {
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/runtime/cssWithMappingToString.js":
-/*!***************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/runtime/cssWithMappingToString.js ***!
-  \***************************************************************************************************************************/
+/*!*********************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/runtime/cssWithMappingToString.js ***!
+  \*********************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -883,9 +883,9 @@ module.exports = function cssWithMappingToString(item) {
 /***/ }),
 
 /***/ "../../../node_modules/hjson/lib/hjson-comments.js":
-/*!*****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/hjson/lib/hjson-comments.js ***!
-  \*****************************************************************************************************/
+/*!***********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/hjson/lib/hjson-comments.js ***!
+  \***********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1097,9 +1097,9 @@ module.exports={
 /***/ }),
 
 /***/ "../../../node_modules/hjson/lib/hjson-common.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/hjson/lib/hjson-common.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/hjson/lib/hjson-common.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1217,9 +1217,9 @@ module.exports = {
 /***/ }),
 
 /***/ "../../../node_modules/hjson/lib/hjson-dsf.js":
-/*!************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/hjson/lib/hjson-dsf.js ***!
-  \************************************************************************************************/
+/*!******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/hjson/lib/hjson-dsf.js ***!
+  \******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1356,9 +1356,9 @@ module.exports = {
 /***/ }),
 
 /***/ "../../../node_modules/hjson/lib/hjson-parse.js":
-/*!**************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/hjson/lib/hjson-parse.js ***!
-  \**************************************************************************************************/
+/*!********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/hjson/lib/hjson-parse.js ***!
+  \********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1823,9 +1823,9 @@ module.exports = function(source, opt) {
 /***/ }),
 
 /***/ "../../../node_modules/hjson/lib/hjson-stringify.js":
-/*!******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/hjson/lib/hjson-stringify.js ***!
-  \******************************************************************************************************/
+/*!************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/hjson/lib/hjson-stringify.js ***!
+  \************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2235,9 +2235,9 @@ module.exports = function(data, opt) {
 /***/ }),
 
 /***/ "../../../node_modules/hjson/lib/hjson-version.js":
-/*!****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/hjson/lib/hjson-version.js ***!
-  \****************************************************************************************************/
+/*!**********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/hjson/lib/hjson-version.js ***!
+  \**********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -2247,9 +2247,9 @@ module.exports="3.2.1";
 /***/ }),
 
 /***/ "../../../node_modules/hjson/lib/hjson.js":
-/*!********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/hjson/lib/hjson.js ***!
-  \********************************************************************************************/
+/*!**************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/hjson/lib/hjson.js ***!
+  \**************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2442,9 +2442,9 @@ module.exports={
 /***/ }),
 
 /***/ "../../../node_modules/json-stringify-pretty-compact/index.js":
-/*!****************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/json-stringify-pretty-compact/index.js ***!
-  \****************************************************************************************************************/
+/*!**********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/json-stringify-pretty-compact/index.js ***!
+  \**********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -2545,9 +2545,9 @@ module.exports = stringify
 /***/ }),
 
 /***/ "../../../node_modules/os-browserify/browser.js":
-/*!**************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/os-browserify/browser.js ***!
-  \**************************************************************************************************/
+/*!********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/os-browserify/browser.js ***!
+  \********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -2605,9 +2605,9 @@ exports.homedir = function () {
 /***/ }),
 
 /***/ "../../../node_modules/raw-loader/dist/cjs.js!./public/default.spec.hjson":
-/*!****************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/raw-loader/dist/cjs.js!./public/default.spec.hjson ***!
-  \****************************************************************************************************************************/
+/*!**********************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/raw-loader/dist/cjs.js!./public/default.spec.hjson ***!
+  \**********************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -2618,9 +2618,9 @@ __webpack_require__.r(__webpack_exports__);
 /***/ }),
 
 /***/ "../../../node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js":
-/*!*******************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js ***!
-  \*******************************************************************************************************************************/
+/*!*************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js ***!
+  \*************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2898,9 +2898,9 @@ module.exports = function (list, options) {
 /***/ }),
 
 /***/ "../../../node_modules/val-loader/dist/cjs.js?key=visTypeVega!../../../packages/osd-ui-shared-deps/public_path_module_creator.js":
-/*!*******************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/val-loader/dist/cjs.js?key=visTypeVega!/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
-  \*******************************************************************************************************************************************************************************************************************************/
+/*!*******************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/val-loader/dist/cjs.js?key=visTypeVega!/home/openserach-123/Documents/wazuh-dashboard/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
+  \*******************************************************************************************************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2909,9 +2909,9 @@ __webpack_require__.p = window.__osdPublicPath__['visTypeVega']
 /***/ }),
 
 /***/ "../../../packages/osd-optimizer/target/worker/entry_point_creator.js":
-/*!************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
-  \************************************************************************************************************************/
+/*!******************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
+  \******************************************************************************************************************/
 /*! no exports provided */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -2987,6 +2987,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_3__);
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -3021,29 +3027,37 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function VegaActionsMenu({
-  formatHJson,
-  formatJson
-}) {
-  const [isPopoverOpen, setIsPopoverOpen] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false);
-  const onButtonClick = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => setIsPopoverOpen(isOpen => !isOpen), []);
-  const onHJsonCLick = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => {
+function VegaActionsMenu(_ref) {
+  var formatHJson = _ref.formatHJson,
+    formatJson = _ref.formatJson;
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false),
+    _useState2 = _slicedToArray(_useState, 2),
+    isPopoverOpen = _useState2[0],
+    setIsPopoverOpen = _useState2[1];
+  var onButtonClick = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    return setIsPopoverOpen(function (isOpen) {
+      return !isOpen;
+    });
+  }, []);
+  var onHJsonCLick = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
     formatHJson();
     setIsPopoverOpen(false);
   }, [formatHJson]);
-  const onJsonCLick = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => {
+  var onJsonCLick = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
     formatJson();
     setIsPopoverOpen(false);
   }, [formatJson]);
-  const closePopover = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => setIsPopoverOpen(false), []);
-  const button = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButtonIcon"], {
+  var closePopover = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    return setIsPopoverOpen(false);
+  }, []);
+  var button = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButtonIcon"], {
     iconType: "wrench",
     onClick: onButtonClick,
     "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visTypeVega.editor.vegaEditorOptionsButtonAriaLabel', {
       defaultMessage: 'Vega editor options'
     })
   });
-  const items = [/*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiContextMenuItem"], {
+  var items = [/*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiContextMenuItem"], {
     key: "hjson",
     onClick: onHJsonCLick
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
@@ -3091,6 +3105,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_3__);
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../../opensearch_dashboards_react/public */ "plugin/opensearchDashboardsReact/public");
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__);
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -3128,18 +3148,25 @@ __webpack_require__.r(__webpack_exports__);
 
 function VegaHelpMenu() {
   var _useOpenSearchDashboa;
-  const [isPopoverOpen, setIsPopoverOpen] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false);
-  const onButtonClick = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => setIsPopoverOpen(!isPopoverOpen), [isPopoverOpen]);
-  const closePopover = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => setIsPopoverOpen(false), []);
-  const vegaHelpDoc = (_useOpenSearchDashboa = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__["useOpenSearchDashboards"])().services.docLinks) === null || _useOpenSearchDashboa === void 0 ? void 0 : _useOpenSearchDashboa.links.noDocumentation.vega;
-  const button = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButtonIcon"], {
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false),
+    _useState2 = _slicedToArray(_useState, 2),
+    isPopoverOpen = _useState2[0],
+    setIsPopoverOpen = _useState2[1];
+  var onButtonClick = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    return setIsPopoverOpen(!isPopoverOpen);
+  }, [isPopoverOpen]);
+  var closePopover = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    return setIsPopoverOpen(false);
+  }, []);
+  var vegaHelpDoc = (_useOpenSearchDashboa = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__["useOpenSearchDashboards"])().services.docLinks) === null || _useOpenSearchDashboa === void 0 ? void 0 : _useOpenSearchDashboa.links.noDocumentation.vega;
+  var button = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButtonIcon"], {
     iconType: "questionInCircle",
     onClick: onButtonClick,
     "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visTypeVega.editor.vegaHelpButtonAriaLabel', {
       defaultMessage: 'Vega help'
     })
   });
-  const items = [/*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiContextMenuItem"], {
+  var items = [/*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiContextMenuItem"], {
     key: "vegaHelp",
     href: vegaHelpDoc,
     target: "_blank",
@@ -3243,7 +3270,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const aceOptions = {
+var aceOptions = {
   maxLines: Infinity,
   highlightActiveLine: false,
   showPrintMargin: false,
@@ -3251,13 +3278,13 @@ const aceOptions = {
   useSoftTabs: true,
   wrap: true
 };
-const hjsonStringifyOptions = {
+var hjsonStringifyOptions = {
   bracesSameLine: true,
   keepWsc: true
 };
 function format(value, stringify, options) {
   try {
-    const spec = hjson__WEBPACK_IMPORTED_MODULE_3___default.a.parse(value, {
+    var spec = hjson__WEBPACK_IMPORTED_MODULE_3___default.a.parse(value, {
       legacyRoot: false,
       keepWsc: true
     });
@@ -3272,15 +3299,18 @@ function format(value, stringify, options) {
     return value;
   }
 }
-function VegaVisEditor({
-  stateParams,
-  setValue
-}) {
-  const onChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(value => {
+function VegaVisEditor(_ref) {
+  var stateParams = _ref.stateParams,
+    setValue = _ref.setValue;
+  var onChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (value) {
     setValue('spec', value);
   }, [setValue]);
-  const formatJson = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => setValue('spec', format(stateParams.spec, json_stringify_pretty_compact__WEBPACK_IMPORTED_MODULE_2___default.a)), [setValue, stateParams.spec]);
-  const formatHJson = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => setValue('spec', format(stateParams.spec, hjson__WEBPACK_IMPORTED_MODULE_3___default.a.stringify, hjsonStringifyOptions)), [setValue, stateParams.spec]);
+  var formatJson = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    return setValue('spec', format(stateParams.spec, json_stringify_pretty_compact__WEBPACK_IMPORTED_MODULE_2___default.a));
+  }, [setValue, stateParams.spec]);
+  var formatHJson = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    return setValue('spec', format(stateParams.spec, hjson__WEBPACK_IMPORTED_MODULE_3___default.a.stringify, hjsonStringifyOptions));
+  }, [setValue, stateParams.spec]);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
     className: "vgaEditor"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiCodeEditor"], {
@@ -3319,6 +3349,15 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var rxjs_operators__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _data_public__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../../data/public */ "plugin/data/public");
 /* harmony import */ var _data_public__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_data_public__WEBPACK_IMPORTED_MODULE_2__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -3353,77 +3392,182 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-class SearchAPI {
-  constructor(dependencies, abortSignal, inspectorAdapters) {
+var SearchAPI = /*#__PURE__*/function () {
+  function SearchAPI(dependencies, abortSignal, inspectorAdapters) {
+    _classCallCheck(this, SearchAPI);
     this.dependencies = dependencies;
     this.abortSignal = abortSignal;
     this.inspectorAdapters = inspectorAdapters;
   }
-  async search(searchRequests) {
-    const {
-      search
-    } = this.dependencies.search;
-    const requestResponders = {};
-    return Object(rxjs__WEBPACK_IMPORTED_MODULE_0__["combineLatest"])(await Promise.all(searchRequests.map(async request => {
-      const requestId = request.name;
-      const dataSourceId = !!request.data_source_name ? await this.findDataSourceIdbyName(request.data_source_name) : undefined;
-      const params = Object(_data_public__WEBPACK_IMPORTED_MODULE_2__["getSearchParamsFromRequest"])(request, {
-        getConfig: this.dependencies.uiSettings.get.bind(this.dependencies.uiSettings)
-      });
-      if (this.inspectorAdapters) {
-        requestResponders[requestId] = this.inspectorAdapters.requests.start(requestId, request);
-        requestResponders[requestId].json(params.body);
+  _createClass(SearchAPI, [{
+    key: "search",
+    value: function () {
+      var _search = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2(searchRequests) {
+        var _this = this;
+        var search, requestResponders;
+        return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+          while (1) switch (_context2.prev = _context2.next) {
+            case 0:
+              search = this.dependencies.search.search;
+              requestResponders = {};
+              _context2.t0 = rxjs__WEBPACK_IMPORTED_MODULE_0__["combineLatest"];
+              _context2.next = 5;
+              return Promise.all(searchRequests.map( /*#__PURE__*/function () {
+                var _ref = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(request) {
+                  var requestId, dataSourceId, params, searchApiParams;
+                  return _regeneratorRuntime().wrap(function _callee$(_context) {
+                    while (1) switch (_context.prev = _context.next) {
+                      case 0:
+                        requestId = request.name;
+                        if (!request.data_source_name) {
+                          _context.next = 7;
+                          break;
+                        }
+                        _context.next = 4;
+                        return _this.findDataSourceIdbyName(request.data_source_name);
+                      case 4:
+                        _context.t0 = _context.sent;
+                        _context.next = 8;
+                        break;
+                      case 7:
+                        _context.t0 = undefined;
+                      case 8:
+                        dataSourceId = _context.t0;
+                        params = Object(_data_public__WEBPACK_IMPORTED_MODULE_2__["getSearchParamsFromRequest"])(request, {
+                          getConfig: _this.dependencies.uiSettings.get.bind(_this.dependencies.uiSettings)
+                        });
+                        if (_this.inspectorAdapters) {
+                          requestResponders[requestId] = _this.inspectorAdapters.requests.start(requestId, request);
+                          requestResponders[requestId].json(params.body);
+                        }
+                        searchApiParams = dataSourceId && _this.dependencies.dataSourceEnabled ? {
+                          params: params,
+                          dataSourceId: dataSourceId
+                        } : {
+                          params: params
+                        };
+                        return _context.abrupt("return", search(searchApiParams, {
+                          abortSignal: _this.abortSignal
+                        }).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["tap"])(function (data) {
+                          return _this.inspectSearchResult(data, requestResponders[requestId]);
+                        }), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["map"])(function (data) {
+                          return {
+                            name: requestId,
+                            rawResponse: data.rawResponse
+                          };
+                        })));
+                      case 13:
+                      case "end":
+                        return _context.stop();
+                    }
+                  }, _callee);
+                }));
+                return function (_x2) {
+                  return _ref.apply(this, arguments);
+                };
+              }()));
+            case 5:
+              _context2.t1 = _context2.sent;
+              return _context2.abrupt("return", (0, _context2.t0)(_context2.t1));
+            case 7:
+            case "end":
+              return _context2.stop();
+          }
+        }, _callee2, this);
+      }));
+      function search(_x) {
+        return _search.apply(this, arguments);
       }
-      const searchApiParams = dataSourceId && this.dependencies.dataSourceEnabled ? {
-        params,
-        dataSourceId
-      } : {
-        params
-      };
-      return search(searchApiParams, {
-        abortSignal: this.abortSignal
-      }).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["tap"])(data => this.inspectSearchResult(data, requestResponders[requestId])), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["map"])(data => ({
-        name: requestId,
-        rawResponse: data.rawResponse
-      })));
-    })));
-  }
-  async findDataSourceIdbyName(dataSourceName) {
-    var _possibleDataSourceId;
-    if (!this.dependencies.dataSourceEnabled) {
-      throw new Error('data_source_name cannot be used because data_source.enabled is false');
+      return search;
+    }()
+  }, {
+    key: "findDataSourceIdbyName",
+    value: function () {
+      var _findDataSourceIdbyName = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee3(dataSourceName) {
+        var _possibleDataSourceId;
+        var dataSources, possibleDataSourceIds;
+        return _regeneratorRuntime().wrap(function _callee3$(_context3) {
+          while (1) switch (_context3.prev = _context3.next) {
+            case 0:
+              if (this.dependencies.dataSourceEnabled) {
+                _context3.next = 2;
+                break;
+              }
+              throw new Error('data_source_name cannot be used because data_source.enabled is false');
+            case 2:
+              _context3.next = 4;
+              return this.dataSourceFindQuery(dataSourceName);
+            case 4:
+              dataSources = _context3.sent;
+              // In the case that data_source_name is a prefix of another name, match exact data_source_name
+              possibleDataSourceIds = dataSources.savedObjects.filter(function (obj) {
+                return obj.attributes.title === dataSourceName;
+              });
+              if (!(possibleDataSourceIds.length !== 1)) {
+                _context3.next = 8;
+                break;
+              }
+              throw new Error("Expected exactly 1 result for data_source_name \"".concat(dataSourceName, "\" but got ").concat(possibleDataSourceIds.length, " results"));
+            case 8:
+              return _context3.abrupt("return", (_possibleDataSourceId = possibleDataSourceIds.pop()) === null || _possibleDataSourceId === void 0 ? void 0 : _possibleDataSourceId.id);
+            case 9:
+            case "end":
+              return _context3.stop();
+          }
+        }, _callee3, this);
+      }));
+      function findDataSourceIdbyName(_x3) {
+        return _findDataSourceIdbyName.apply(this, arguments);
+      }
+      return findDataSourceIdbyName;
+    }()
+  }, {
+    key: "dataSourceFindQuery",
+    value: function () {
+      var _dataSourceFindQuery = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee4(dataSourceName) {
+        return _regeneratorRuntime().wrap(function _callee4$(_context4) {
+          while (1) switch (_context4.prev = _context4.next) {
+            case 0:
+              _context4.next = 2;
+              return this.dependencies.savedObjectsClient.find({
+                type: 'data-source',
+                perPage: 10,
+                search: "\"".concat(dataSourceName, "\""),
+                searchFields: ['title'],
+                fields: ['id', 'title']
+              });
+            case 2:
+              return _context4.abrupt("return", _context4.sent);
+            case 3:
+            case "end":
+              return _context4.stop();
+          }
+        }, _callee4, this);
+      }));
+      function dataSourceFindQuery(_x4) {
+        return _dataSourceFindQuery.apply(this, arguments);
+      }
+      return dataSourceFindQuery;
+    }()
+  }, {
+    key: "resetSearchStats",
+    value: function resetSearchStats() {
+      if (this.inspectorAdapters) {
+        this.inspectorAdapters.requests.reset();
+      }
     }
-    const dataSources = await this.dataSourceFindQuery(dataSourceName);
-
-    // In the case that data_source_name is a prefix of another name, match exact data_source_name
-    const possibleDataSourceIds = dataSources.savedObjects.filter(obj => obj.attributes.title === dataSourceName);
-    if (possibleDataSourceIds.length !== 1) {
-      throw new Error(`Expected exactly 1 result for data_source_name "${dataSourceName}" but got ${possibleDataSourceIds.length} results`);
+  }, {
+    key: "inspectSearchResult",
+    value: function inspectSearchResult(response, requestResponder) {
+      if (requestResponder) {
+        requestResponder.stats(_data_public__WEBPACK_IMPORTED_MODULE_2__["search"].getResponseInspectorStats(response.rawResponse)).ok({
+          json: response.rawResponse
+        });
+      }
     }
-    return (_possibleDataSourceId = possibleDataSourceIds.pop()) === null || _possibleDataSourceId === void 0 ? void 0 : _possibleDataSourceId.id;
-  }
-  async dataSourceFindQuery(dataSourceName) {
-    return await this.dependencies.savedObjectsClient.find({
-      type: 'data-source',
-      perPage: 10,
-      search: `"${dataSourceName}"`,
-      searchFields: ['title'],
-      fields: ['id', 'title']
-    });
-  }
-  resetSearchStats() {
-    if (this.inspectorAdapters) {
-      this.inspectorAdapters.requests.reset();
-    }
-  }
-  inspectSearchResult(response, requestResponder) {
-    if (requestResponder) {
-      requestResponder.stats(_data_public__WEBPACK_IMPORTED_MODULE_2__["search"].getResponseInspectorStats(response.rawResponse)).ok({
-        json: response.rawResponse
-      });
-    }
-  }
-}
+  }]);
+  return SearchAPI;
+}();
 
 /***/ }),
 
@@ -3437,9 +3581,13 @@ class SearchAPI {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "TimeCache", function() { return TimeCache; });
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -3475,13 +3623,14 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
  * @type {number}
  */
 
-const AlwaysCacheMaxAge = 40;
+var AlwaysCacheMaxAge = 40;
 
 /**
  * This class caches timefilter's bounds to minimize number of server requests
  */
-class TimeCache {
-  constructor(timefilter, maxAge) {
+var TimeCache = /*#__PURE__*/function () {
+  function TimeCache(timefilter, maxAge) {
+    _classCallCheck(this, TimeCache);
     _defineProperty(this, "_timefilter", void 0);
     _defineProperty(this, "_maxAge", void 0);
     _defineProperty(this, "_cachedBounds", void 0);
@@ -3494,56 +3643,66 @@ class TimeCache {
 
   // Simplifies unit testing
   // noinspection JSMethodCanBeStatic
-  _now() {
-    return Date.now();
-  }
+  _createClass(TimeCache, [{
+    key: "_now",
+    value: function _now() {
+      return Date.now();
+    }
 
-  /**
-   * Get cached time range values
-   * @returns {{min: number, max: number}}
-   */
-  getTimeBounds() {
-    const ts = this._now();
-    let bounds = null;
-    if (this._cachedBounds) {
-      const diff = ts - this._cacheTS;
+    /**
+     * Get cached time range values
+     * @returns {{min: number, max: number}}
+     */
+  }, {
+    key: "getTimeBounds",
+    value: function getTimeBounds() {
+      var ts = this._now();
+      var bounds = null;
+      if (this._cachedBounds) {
+        var diff = ts - this._cacheTS;
 
-      // For very rapid usage (multiple calls within a few milliseconds)
-      // Avoids expensive time parsing
-      if (diff < AlwaysCacheMaxAge) {
-        return this._cachedBounds;
-      }
-
-      // If the time is relative, mode hasn't changed, and time hasn't changed more than maxAge,
-      // return old time to avoid multiple near-identical server calls
-      if (diff < this._maxAge) {
-        bounds = this._getBounds();
-        if (Math.abs(bounds.min - this._cachedBounds.min) < this._maxAge && Math.abs(bounds.max - this._cachedBounds.max) < this._maxAge) {
+        // For very rapid usage (multiple calls within a few milliseconds)
+        // Avoids expensive time parsing
+        if (diff < AlwaysCacheMaxAge) {
           return this._cachedBounds;
         }
-      }
-    }
-    this._cacheTS = ts;
-    this._cachedBounds = bounds || this._getBounds();
-    return this._cachedBounds;
-  }
-  setTimeRange(timeRange) {
-    this._timeRange = timeRange;
-  }
 
-  /**
-   * Get parsed min/max values
-   * @returns {{min: number, max: number}}
-   * @private
-   */
-  _getBounds() {
-    const bounds = this._timefilter.calculateBounds(this._timeRange);
-    return {
-      min: bounds.min.valueOf(),
-      max: bounds.max.valueOf()
-    };
-  }
-}
+        // If the time is relative, mode hasn't changed, and time hasn't changed more than maxAge,
+        // return old time to avoid multiple near-identical server calls
+        if (diff < this._maxAge) {
+          bounds = this._getBounds();
+          if (Math.abs(bounds.min - this._cachedBounds.min) < this._maxAge && Math.abs(bounds.max - this._cachedBounds.max) < this._maxAge) {
+            return this._cachedBounds;
+          }
+        }
+      }
+      this._cacheTS = ts;
+      this._cachedBounds = bounds || this._getBounds();
+      return this._cachedBounds;
+    }
+  }, {
+    key: "setTimeRange",
+    value: function setTimeRange(timeRange) {
+      this._timeRange = timeRange;
+    }
+
+    /**
+     * Get parsed min/max values
+     * @returns {{min: number, max: number}}
+     * @private
+     */
+  }, {
+    key: "_getBounds",
+    value: function _getBounds() {
+      var bounds = this._timefilter.calculateBounds(this._timeRange);
+      return {
+        min: bounds.min.valueOf(),
+        max: bounds.max.valueOf()
+      };
+    }
+  }]);
+  return TimeCache;
+}();
 
 /***/ }),
 
@@ -3590,7 +3749,9 @@ __webpack_require__.r(__webpack_exports__);
 
 // @ts-ignore
 
-const getDefaultSpec = () => _raw_loader_default_spec_hjson__WEBPACK_IMPORTED_MODULE_0__["default"];
+var getDefaultSpec = function getDefaultSpec() {
+  return _raw_loader_default_spec_hjson__WEBPACK_IMPORTED_MODULE_0__["default"];
+};
 
 /***/ }),
 
@@ -3613,6 +3774,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "createSpecFromXYChartDatatable", function() { return createSpecFromXYChartDatatable; });
 /* harmony import */ var _vis_augmenter_public__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../../vis_augmenter/public */ "plugin/visAugmenter/public");
 /* harmony import */ var _vis_augmenter_public__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_vis_augmenter_public__WEBPACK_IMPORTED_MODULE_0__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -3624,10 +3795,12 @@ __webpack_require__.r(__webpack_exports__);
 
 // Get the first xaxis field as only 1 setup of X Axis will be supported and
 // there won't be support for split series and split chart
-const getXAxisId = (dimensions, columns) => {
-  return columns.filter(column => column.name === dimensions.x.label)[0].id;
+var getXAxisId = function getXAxisId(dimensions, columns) {
+  return columns.filter(function (column) {
+    return column.name === dimensions.x.label;
+  })[0].id;
 };
-const cleanString = rawString => {
+var cleanString = function cleanString(rawString) {
   return rawString.replaceAll('"', '');
 };
 
@@ -3636,11 +3809,14 @@ const cleanString = rawString => {
 // This works for horizontal positions (left/right), but breaks for vertical positions
 // (top/bottom). To make up for this, we set the offset to 0 for these positions such that
 // the chart will not get truncated or potentially cut off within the canvas.
-const calculateLegendOffset = legendPosition =>
-// 18 is the default offset as of vega lite 5
-legendPosition === 'top' || legendPosition === 'bottom' ? 0 : 18;
-const formatDatatable = datatable => {
-  datatable.columns.forEach(column => {
+var calculateLegendOffset = function calculateLegendOffset(legendPosition) {
+  return (
+    // 18 is the default offset as of vega lite 5
+    legendPosition === 'top' || legendPosition === 'bottom' ? 0 : 18
+  );
+};
+var formatDatatable = function formatDatatable(datatable) {
+  datatable.columns.forEach(function (column) {
     // clean quotation marks from names in columns
     column.name = cleanString(column.name);
     // clean ids to remove "." as that will cause vega to not process it correctly.
@@ -3649,17 +3825,20 @@ const formatDatatable = datatable => {
   });
 
   // clean row keys to remove "." as that will cause vega to not process it correctly
-  const updatedRows = datatable.rows.map(row => Object.entries(row).reduce((updatedRow, [key, value]) => {
-    const cleanKey = key.replaceAll('.', '-');
-    return Object.assign(updatedRow, {
-      [cleanKey]: value
-    });
-  }, {}));
+  var updatedRows = datatable.rows.map(function (row) {
+    return Object.entries(row).reduce(function (updatedRow, _ref) {
+      var _ref2 = _slicedToArray(_ref, 2),
+        key = _ref2[0],
+        value = _ref2[1];
+      var cleanKey = key.replaceAll('.', '-');
+      return Object.assign(updatedRow, _defineProperty({}, cleanKey, value));
+    }, {});
+  });
   datatable.rows = updatedRows;
   return datatable;
 };
-const setupConfig = (visParams, config) => {
-  const legendPosition = visParams.legendPosition;
+var setupConfig = function setupConfig(visParams, config) {
+  var legendPosition = visParams.legendPosition;
   return {
     view: {
       stroke: null
@@ -3680,7 +3859,7 @@ const setupConfig = (visParams, config) => {
     }
   };
 };
-const buildLayerMark = seriesParams => {
+var buildLayerMark = function buildLayerMark(seriesParams) {
   return {
     // Possible types are: line, area, histogram. The eligibility checker will
     // prevent area and histogram (though area works in vega-lite)
@@ -3693,7 +3872,7 @@ const buildLayerMark = seriesParams => {
     point: seriesParams.showCircles
   };
 };
-const buildXAxis = (xAxisTitle, xAxisId, visParams) => {
+var buildXAxis = function buildXAxis(xAxisTitle, xAxisId, visParams) {
   return {
     axis: {
       title: xAxisTitle,
@@ -3705,9 +3884,9 @@ const buildXAxis = (xAxisTitle, xAxisId, visParams) => {
     type: 'temporal'
   };
 };
-const buildYAxis = (column, valueAxis, visParams) => {
+var buildYAxis = function buildYAxis(column, valueAxis, visParams) {
   var _column$meta;
-  const subAxis = {
+  var subAxis = {
     title: cleanString(valueAxis.title.text) || column.name,
     grid: visParams.grid.valueAxis !== undefined,
     orient: valueAxis.position,
@@ -3724,19 +3903,19 @@ const buildYAxis = (column, valueAxis, visParams) => {
     type: 'quantitative'
   };
 };
-const isXAxisColumn = column => {
+var isXAxisColumn = function isXAxisColumn(column) {
   var _column$meta2;
   return ((_column$meta2 = column.meta) === null || _column$meta2 === void 0 || (_column$meta2 = _column$meta2.aggConfigParams) === null || _column$meta2 === void 0 ? void 0 : _column$meta2.interval) !== undefined;
 };
 
 // Given a chart's underlying datatable, generate a vega-lite spec.
 // Designed to be used with x-y / temporal visualizations only.
-const createSpecFromXYChartDatatable = (datatable, visParams, dimensions, config) => {
+var createSpecFromXYChartDatatable = function createSpecFromXYChartDatatable(datatable, visParams, dimensions, config) {
   var _visParams$valueAxes;
   // TODO: we can try to use VegaSpec type but it is currently very outdated, where many
   // of the fields and sub-fields don't have other optional params that we want for customizing.
   // For now, we make this more loosely-typed by just specifying it as a generic object.
-  const spec = {};
+  var spec = {};
   spec.$schema = 'https://vega.github.io/schema/vega-lite/v5.json';
   spec.data = {
     values: datatable.rows
@@ -3744,31 +3923,31 @@ const createSpecFromXYChartDatatable = (datatable, visParams, dimensions, config
   spec.config = setupConfig(visParams, config);
 
   // Get the valueAxes data and generate a map to easily fetch the different valueAxes data
-  const valueAxis = new Map();
-  visParams === null || visParams === void 0 || (_visParams$valueAxes = visParams.valueAxes) === null || _visParams$valueAxes === void 0 || _visParams$valueAxes.forEach(yAxis => {
+  var valueAxis = new Map();
+  visParams === null || visParams === void 0 || (_visParams$valueAxes = visParams.valueAxes) === null || _visParams$valueAxes === void 0 || _visParams$valueAxes.forEach(function (yAxis) {
     valueAxis.set(yAxis.id, yAxis);
   });
   spec.layer = [];
   if (datatable.rows.length > 0 && dimensions.x !== null) {
-    const xAxisId = getXAxisId(dimensions, datatable.columns);
-    const xAxisTitle = cleanString(dimensions.x.label);
-    datatable.columns.forEach((column, index) => {
+    var xAxisId = getXAxisId(dimensions, datatable.columns);
+    var xAxisTitle = cleanString(dimensions.x.label);
+    datatable.columns.forEach(function (column, index) {
       // Ignore columns that are for the x-axis and visLayers
       if (isXAxisColumn(column) || Object(_vis_augmenter_public__WEBPACK_IMPORTED_MODULE_0__["isVisLayerColumn"])(column)) return;
       // Get the series param id which is the 2nd value in the column id
       // Example: 'col-1-3', the seriesParamId is 3. 'col-1-2-6', the seriesParamId is 2.
-      const seriesParamsId = column.id.split('-')[2];
-      const currentSeriesParams = visParams.seriesParams.find(param => {
+      var seriesParamsId = column.id.split('-')[2];
+      var currentSeriesParams = visParams.seriesParams.find(function (param) {
         var _param$data;
         return (param === null || param === void 0 || (_param$data = param.data) === null || _param$data === void 0 ? void 0 : _param$data.id) === seriesParamsId;
       });
       if (!currentSeriesParams) {
         // eslint-disable-next-line no-console
-        console.error(`Failed to find matching series param for column of id: ${column.id}`);
+        console.error("Failed to find matching series param for column of id: ".concat(column.id));
         return;
       }
-      const currentValueAxis = valueAxis.get(currentSeriesParams.valueAxis.toString());
-      let tooltip = [];
+      var currentValueAxis = valueAxis.get(currentSeriesParams.valueAxis.toString());
+      var tooltip = [];
       if (visParams.addTooltip) {
         tooltip = [{
           field: xAxisId,
@@ -3785,7 +3964,7 @@ const createSpecFromXYChartDatatable = (datatable, visParams, dimensions, config
         encoding: {
           x: buildXAxis(xAxisTitle, xAxisId, visParams),
           y: buildYAxis(column, currentValueAxis, visParams),
-          tooltip,
+          tooltip: tooltip,
           color: {
             // This ensures all the different metrics have their own distinct and unique color
             datum: column.name
@@ -3817,7 +3996,7 @@ const createSpecFromXYChartDatatable = (datatable, visParams, dimensions, config
     });
   }
   if (visParams.thresholdLine.show) {
-    const layer = {
+    var layer = {
       mark: {
         type: 'rule',
         color: visParams.thresholdLine.color,
@@ -3888,6 +4067,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _vis_augmenter_public__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../../vis_augmenter/public */ "plugin/visAugmenter/public");
 /* harmony import */ var _vis_augmenter_public__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_vis_augmenter_public__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _helpers__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./helpers */ "./public/expressions/helpers.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -3897,62 +4080,75 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const createLineVegaSpecFn = dependencies => ({
-  name: 'line_vega_spec',
-  type: 'string',
-  inputTypes: ['opensearch_dashboards_datatable'],
-  help: _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeVega.function.helpSpec', {
-    defaultMessage: 'Construct line vega spec'
-  }),
-  args: {
-    visLayers: {
-      types: ['string', 'null'],
-      default: '',
-      help: ''
+var createLineVegaSpecFn = function createLineVegaSpecFn(dependencies) {
+  return {
+    name: 'line_vega_spec',
+    type: 'string',
+    inputTypes: ['opensearch_dashboards_datatable'],
+    help: _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeVega.function.helpSpec', {
+      defaultMessage: 'Construct line vega spec'
+    }),
+    args: {
+      visLayers: {
+        types: ['string', 'null'],
+        "default": '',
+        help: ''
+      },
+      visParams: {
+        types: ['string'],
+        "default": '""',
+        help: ''
+      },
+      dimensions: {
+        types: ['string'],
+        "default": '""',
+        help: ''
+      },
+      visAugmenterConfig: {
+        types: ['string'],
+        "default": '""',
+        help: ''
+      }
     },
-    visParams: {
-      types: ['string'],
-      default: '""',
-      help: ''
-    },
-    dimensions: {
-      types: ['string'],
-      default: '""',
-      help: ''
-    },
-    visAugmenterConfig: {
-      types: ['string'],
-      default: '""',
-      help: ''
-    }
-  },
-  async fn(input, args, context) {
-    let table = Object(_helpers__WEBPACK_IMPORTED_MODULE_3__["formatDatatable"])(Object(lodash__WEBPACK_IMPORTED_MODULE_0__["cloneDeep"])(input));
-    const visParams = JSON.parse(args.visParams);
-    const dimensions = JSON.parse(args.dimensions);
-    const allVisLayers = args.visLayers ? JSON.parse(args.visLayers) : [];
-    const visAugmenterConfig = JSON.parse(args.visAugmenterConfig);
+    fn: function fn(input, args, context) {
+      return _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee() {
+        var table, visParams, dimensions, allVisLayers, visAugmenterConfig, pointInTimeEventsVisLayers, spec;
+        return _regeneratorRuntime().wrap(function _callee$(_context) {
+          while (1) switch (_context.prev = _context.next) {
+            case 0:
+              table = Object(_helpers__WEBPACK_IMPORTED_MODULE_3__["formatDatatable"])(Object(lodash__WEBPACK_IMPORTED_MODULE_0__["cloneDeep"])(input));
+              visParams = JSON.parse(args.visParams);
+              dimensions = JSON.parse(args.dimensions);
+              allVisLayers = args.visLayers ? JSON.parse(args.visLayers) : [];
+              visAugmenterConfig = JSON.parse(args.visAugmenterConfig); // currently only supporting PointInTimeEventsVisLayer type
+              pointInTimeEventsVisLayers = allVisLayers.filter(function (visLayer) {
+                return Object(_vis_augmenter_public__WEBPACK_IMPORTED_MODULE_2__["isPointInTimeEventsVisLayer"])(visLayer);
+              });
+              if (!Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isEmpty"])(pointInTimeEventsVisLayers) && dimensions.x !== null) {
+                table = Object(_vis_augmenter_public__WEBPACK_IMPORTED_MODULE_2__["addPointInTimeEventsLayersToTable"])(table, dimensions, pointInTimeEventsVisLayers);
+              }
+              spec = Object(_helpers__WEBPACK_IMPORTED_MODULE_3__["createSpecFromXYChartDatatable"])(table, visParams, dimensions, visAugmenterConfig);
+              if (!Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isEmpty"])(pointInTimeEventsVisLayers) && dimensions.x !== null) {
+                spec = Object(_vis_augmenter_public__WEBPACK_IMPORTED_MODULE_2__["addPointInTimeEventsLayersToSpec"])(table, dimensions, spec);
+                // @ts-ignore
+                spec.config = Object(_vis_augmenter_public__WEBPACK_IMPORTED_MODULE_2__["enableVisLayersInSpecConfig"])(spec, pointInTimeEventsVisLayers);
+                // @ts-ignore
+                spec.config = Object(_vis_augmenter_public__WEBPACK_IMPORTED_MODULE_2__["addVisEventSignalsToSpecConfig"])(spec);
+              }
 
-    // currently only supporting PointInTimeEventsVisLayer type
-    const pointInTimeEventsVisLayers = allVisLayers.filter(visLayer => Object(_vis_augmenter_public__WEBPACK_IMPORTED_MODULE_2__["isPointInTimeEventsVisLayer"])(visLayer));
-    if (!Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isEmpty"])(pointInTimeEventsVisLayers) && dimensions.x !== null) {
-      table = Object(_vis_augmenter_public__WEBPACK_IMPORTED_MODULE_2__["addPointInTimeEventsLayersToTable"])(table, dimensions, pointInTimeEventsVisLayers);
+              // Apply other formatting changes to the spec (show vis data, hide axes, etc.) based on the
+              // vis augmenter config. Mostly used for customizing the views on the view events flyout.
+              spec = Object(_vis_augmenter_public__WEBPACK_IMPORTED_MODULE_2__["augmentEventChartSpec"])(visAugmenterConfig, spec);
+              return _context.abrupt("return", JSON.stringify(spec));
+            case 11:
+            case "end":
+              return _context.stop();
+          }
+        }, _callee);
+      }))();
     }
-    let spec = Object(_helpers__WEBPACK_IMPORTED_MODULE_3__["createSpecFromXYChartDatatable"])(table, visParams, dimensions, visAugmenterConfig);
-    if (!Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isEmpty"])(pointInTimeEventsVisLayers) && dimensions.x !== null) {
-      spec = Object(_vis_augmenter_public__WEBPACK_IMPORTED_MODULE_2__["addPointInTimeEventsLayersToSpec"])(table, dimensions, spec);
-      // @ts-ignore
-      spec.config = Object(_vis_augmenter_public__WEBPACK_IMPORTED_MODULE_2__["enableVisLayersInSpecConfig"])(spec, pointInTimeEventsVisLayers);
-      // @ts-ignore
-      spec.config = Object(_vis_augmenter_public__WEBPACK_IMPORTED_MODULE_2__["addVisEventSignalsToSpecConfig"])(spec);
-    }
-
-    // Apply other formatting changes to the spec (show vis data, hide axes, etc.) based on the
-    // vis augmenter config. Mostly used for customizing the views on the view events flyout.
-    spec = Object(_vis_augmenter_public__WEBPACK_IMPORTED_MODULE_2__["augmentEventChartSpec"])(visAugmenterConfig, spec);
-    return JSON.stringify(spec);
-  }
-});
+  };
+};
 
 /***/ }),
 
@@ -3971,6 +4167,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _vega_request_handler__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../vega_request_handler */ "./public/vega_request_handler.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -4004,43 +4204,59 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const createVegaFn = dependencies => ({
-  name: 'vega',
-  type: 'render',
-  inputTypes: ['opensearch_dashboards_context', 'null'],
-  help: _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeVega.function.help', {
-    defaultMessage: 'Vega visualization'
-  }),
-  args: {
-    spec: {
-      types: ['string'],
-      default: '',
-      help: ''
+var createVegaFn = function createVegaFn(dependencies) {
+  return {
+    name: 'vega',
+    type: 'render',
+    inputTypes: ['opensearch_dashboards_context', 'null'],
+    help: _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeVega.function.help', {
+      defaultMessage: 'Vega visualization'
+    }),
+    args: {
+      spec: {
+        types: ['string'],
+        "default": '',
+        help: ''
+      }
+    },
+    fn: function fn(input, args, context) {
+      return _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee() {
+        var vegaRequestHandler, response;
+        return _regeneratorRuntime().wrap(function _callee$(_context) {
+          while (1) switch (_context.prev = _context.next) {
+            case 0:
+              vegaRequestHandler = Object(_vega_request_handler__WEBPACK_IMPORTED_MODULE_2__["createVegaRequestHandler"])(dependencies, context);
+              _context.next = 3;
+              return vegaRequestHandler({
+                timeRange: Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(input, 'timeRange'),
+                query: Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(input, 'query'),
+                filters: Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(input, 'filters'),
+                visParams: {
+                  spec: args.spec
+                }
+              });
+            case 3:
+              response = _context.sent;
+              return _context.abrupt("return", {
+                type: 'render',
+                as: 'visualization',
+                value: {
+                  visData: response,
+                  visType: 'vega',
+                  visConfig: {
+                    spec: args.spec
+                  }
+                }
+              });
+            case 5:
+            case "end":
+              return _context.stop();
+          }
+        }, _callee);
+      }))();
     }
-  },
-  async fn(input, args, context) {
-    const vegaRequestHandler = Object(_vega_request_handler__WEBPACK_IMPORTED_MODULE_2__["createVegaRequestHandler"])(dependencies, context);
-    const response = await vegaRequestHandler({
-      timeRange: Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(input, 'timeRange'),
-      query: Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(input, 'query'),
-      filters: Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(input, 'filters'),
-      visParams: {
-        spec: args.spec
-      }
-    });
-    return {
-      type: 'render',
-      as: 'visualization',
-      value: {
-        visData: response,
-        visType: 'vega',
-        visConfig: {
-          spec: args.spec
-        }
-      }
-    };
-  }
-});
+  };
+};
 
 /***/ }),
 
@@ -4253,6 +4469,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! lodash */ "lodash");
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(lodash__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _services__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../services */ "./public/services.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -4285,24 +4505,41 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const extractIndexPatternsFromSpec = async spec => {
-  const {
-    indexPatterns
-  } = Object(_services__WEBPACK_IMPORTED_MODULE_1__["getData"])();
-  let data = [];
-  if (Array.isArray(spec.data)) {
-    data = spec.data;
-  } else if (spec.data) {
-    data = [spec.data];
-  }
-  return Object(lodash__WEBPACK_IMPORTED_MODULE_0__["flatten"])(await Promise.all(data.reduce((accumulator, currentValue) => {
-    var _currentValue$url;
-    if ((_currentValue$url = currentValue.url) !== null && _currentValue$url !== void 0 && _currentValue$url.index) {
-      accumulator.push(indexPatterns.find(currentValue.url.index));
-    }
-    return accumulator;
-  }, [])));
-};
+var extractIndexPatternsFromSpec = /*#__PURE__*/function () {
+  var _ref = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(spec) {
+    var _getData, indexPatterns, data;
+    return _regeneratorRuntime().wrap(function _callee$(_context) {
+      while (1) switch (_context.prev = _context.next) {
+        case 0:
+          _getData = Object(_services__WEBPACK_IMPORTED_MODULE_1__["getData"])(), indexPatterns = _getData.indexPatterns;
+          data = [];
+          if (Array.isArray(spec.data)) {
+            data = spec.data;
+          } else if (spec.data) {
+            data = [spec.data];
+          }
+          _context.t0 = lodash__WEBPACK_IMPORTED_MODULE_0__["flatten"];
+          _context.next = 6;
+          return Promise.all(data.reduce(function (accumulator, currentValue) {
+            var _currentValue$url;
+            if ((_currentValue$url = currentValue.url) !== null && _currentValue$url !== void 0 && _currentValue$url.index) {
+              accumulator.push(indexPatterns.find(currentValue.url.index));
+            }
+            return accumulator;
+          }, []));
+        case 6:
+          _context.t1 = _context.sent;
+          return _context.abrupt("return", (0, _context.t0)(_context.t1));
+        case 8:
+        case "end":
+          return _context.stop();
+      }
+    }, _callee);
+  }));
+  return function extractIndexPatternsFromSpec(_x) {
+    return _ref.apply(this, arguments);
+  };
+}();
 
 /***/ }),
 
@@ -4323,9 +4560,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _index_scss__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_index_scss__WEBPACK_IMPORTED_MODULE_3__);
 /* harmony import */ var _vega_inspector__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./vega_inspector */ "./public/vega_inspector/index.ts");
 /* harmony import */ var _expressions_line_vega_spec_fn__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./expressions/line_vega_spec_fn */ "./public/expressions/line_vega_spec_fn.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -4371,53 +4615,72 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 /** @internal */
 
 /** @internal */
-class VegaPlugin {
-  constructor(initializerContext) {
+var VegaPlugin = /*#__PURE__*/function () {
+  function VegaPlugin(initializerContext) {
+    _classCallCheck(this, VegaPlugin);
     _defineProperty(this, "initializerContext", void 0);
     this.initializerContext = initializerContext;
   }
-  async setup(core, {
-    inspector,
-    data,
-    expressions,
-    visualizations,
-    mapsLegacy,
-    dataSource
-  }) {
-    Object(_services__WEBPACK_IMPORTED_MODULE_0__["setInjectedVars"])({
-      enableExternalUrls: this.initializerContext.config.get().enableExternalUrls,
-      emsTileLayerId: core.injectedMetadata.getInjectedVar('emsTileLayerId', true)
-    });
-    Object(_services__WEBPACK_IMPORTED_MODULE_0__["setUISettings"])(core.uiSettings);
-    Object(_services__WEBPACK_IMPORTED_MODULE_0__["setMapsLegacyConfig"])(mapsLegacy.config);
-    Object(_services__WEBPACK_IMPORTED_MODULE_0__["setDataSourceEnabled"])({
-      enabled: !!dataSource
-    });
-    const visualizationDependencies = {
-      core,
-      plugins: {
-        data
-      },
-      getServiceSettings: mapsLegacy.getServiceSettings
-    };
-    inspector.registerView(Object(_vega_inspector__WEBPACK_IMPORTED_MODULE_4__["getVegaInspectorView"])({
-      uiSettings: core.uiSettings
-    }));
-    expressions.registerFunction(() => Object(_expressions_vega_fn__WEBPACK_IMPORTED_MODULE_1__["createVegaFn"])(visualizationDependencies));
-    expressions.registerFunction(() => Object(_expressions_line_vega_spec_fn__WEBPACK_IMPORTED_MODULE_5__["createLineVegaSpecFn"])(visualizationDependencies));
-    visualizations.createBaseVisualization(Object(_vega_type__WEBPACK_IMPORTED_MODULE_2__["createVegaTypeDefinition"])(visualizationDependencies));
-  }
-  start(core, {
-    data,
-    uiActions
-  }) {
-    Object(_services__WEBPACK_IMPORTED_MODULE_0__["setNotifications"])(core.notifications);
-    Object(_services__WEBPACK_IMPORTED_MODULE_0__["setData"])(data);
-    Object(_services__WEBPACK_IMPORTED_MODULE_0__["setSavedObjectsClient"])(core.savedObjects);
-    Object(_services__WEBPACK_IMPORTED_MODULE_0__["setUiActions"])(uiActions);
-    Object(_services__WEBPACK_IMPORTED_MODULE_0__["setInjectedMetadata"])(core.injectedMetadata);
-  }
-}
+  _createClass(VegaPlugin, [{
+    key: "setup",
+    value: function () {
+      var _setup = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(core, _ref) {
+        var inspector, data, expressions, visualizations, mapsLegacy, dataSource, visualizationDependencies;
+        return _regeneratorRuntime().wrap(function _callee$(_context) {
+          while (1) switch (_context.prev = _context.next) {
+            case 0:
+              inspector = _ref.inspector, data = _ref.data, expressions = _ref.expressions, visualizations = _ref.visualizations, mapsLegacy = _ref.mapsLegacy, dataSource = _ref.dataSource;
+              Object(_services__WEBPACK_IMPORTED_MODULE_0__["setInjectedVars"])({
+                enableExternalUrls: this.initializerContext.config.get().enableExternalUrls,
+                emsTileLayerId: core.injectedMetadata.getInjectedVar('emsTileLayerId', true)
+              });
+              Object(_services__WEBPACK_IMPORTED_MODULE_0__["setUISettings"])(core.uiSettings);
+              Object(_services__WEBPACK_IMPORTED_MODULE_0__["setMapsLegacyConfig"])(mapsLegacy.config);
+              Object(_services__WEBPACK_IMPORTED_MODULE_0__["setDataSourceEnabled"])({
+                enabled: !!dataSource
+              });
+              visualizationDependencies = {
+                core: core,
+                plugins: {
+                  data: data
+                },
+                getServiceSettings: mapsLegacy.getServiceSettings
+              };
+              inspector.registerView(Object(_vega_inspector__WEBPACK_IMPORTED_MODULE_4__["getVegaInspectorView"])({
+                uiSettings: core.uiSettings
+              }));
+              expressions.registerFunction(function () {
+                return Object(_expressions_vega_fn__WEBPACK_IMPORTED_MODULE_1__["createVegaFn"])(visualizationDependencies);
+              });
+              expressions.registerFunction(function () {
+                return Object(_expressions_line_vega_spec_fn__WEBPACK_IMPORTED_MODULE_5__["createLineVegaSpecFn"])(visualizationDependencies);
+              });
+              visualizations.createBaseVisualization(Object(_vega_type__WEBPACK_IMPORTED_MODULE_2__["createVegaTypeDefinition"])(visualizationDependencies));
+            case 10:
+            case "end":
+              return _context.stop();
+          }
+        }, _callee, this);
+      }));
+      function setup(_x, _x2) {
+        return _setup.apply(this, arguments);
+      }
+      return setup;
+    }()
+  }, {
+    key: "start",
+    value: function start(core, _ref2) {
+      var data = _ref2.data,
+        uiActions = _ref2.uiActions;
+      Object(_services__WEBPACK_IMPORTED_MODULE_0__["setNotifications"])(core.notifications);
+      Object(_services__WEBPACK_IMPORTED_MODULE_0__["setData"])(data);
+      Object(_services__WEBPACK_IMPORTED_MODULE_0__["setSavedObjectsClient"])(core.savedObjects);
+      Object(_services__WEBPACK_IMPORTED_MODULE_0__["setUiActions"])(uiActions);
+      Object(_services__WEBPACK_IMPORTED_MODULE_0__["setInjectedMetadata"])(core.injectedMetadata);
+    }
+  }]);
+  return VegaPlugin;
+}();
 
 /***/ }),
 
@@ -4453,6 +4716,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "getShowRegionDeniedWarning", function() { return getShowRegionDeniedWarning; });
 /* harmony import */ var _opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../opensearch_dashboards_utils/public */ "plugin/opensearchDashboardsUtils/public");
 /* harmony import */ var _opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__);
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -4484,18 +4753,60 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const [getData, setData] = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('Data');
-const [getDataSourceEnabled, setDataSourceEnabled] = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('DataSource');
-const [getSavedObjectsClient, setSavedObjectsClient] = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('SavedObjects');
-const [getNotifications, setNotifications] = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('Notifications');
-const [getUiActions, setUiActions] = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('UIActions');
-const [getUISettings, setUISettings] = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('UISettings');
-const [getInjectedMetadata, setInjectedMetadata] = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('InjectedMetadata');
-const [getInjectedVars, setInjectedVars] = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('InjectedVars');
-const [getMapsLegacyConfig, setMapsLegacyConfig] = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('MapsLegacyConfig');
-const getEnableExternalUrls = () => getInjectedVars().enableExternalUrls;
-const getEmsTileLayerId = () => getMapsLegacyConfig().emsTileLayerId;
-const getShowRegionDeniedWarning = () => getMapsLegacyConfig().showRegionDeniedWarning;
+var _createGetterSetter = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('Data'),
+  _createGetterSetter2 = _slicedToArray(_createGetterSetter, 2),
+  getData = _createGetterSetter2[0],
+  setData = _createGetterSetter2[1];
+
+var _createGetterSetter3 = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('DataSource'),
+  _createGetterSetter4 = _slicedToArray(_createGetterSetter3, 2),
+  getDataSourceEnabled = _createGetterSetter4[0],
+  setDataSourceEnabled = _createGetterSetter4[1];
+
+var _createGetterSetter5 = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('SavedObjects'),
+  _createGetterSetter6 = _slicedToArray(_createGetterSetter5, 2),
+  getSavedObjectsClient = _createGetterSetter6[0],
+  setSavedObjectsClient = _createGetterSetter6[1];
+
+var _createGetterSetter7 = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('Notifications'),
+  _createGetterSetter8 = _slicedToArray(_createGetterSetter7, 2),
+  getNotifications = _createGetterSetter8[0],
+  setNotifications = _createGetterSetter8[1];
+
+var _createGetterSetter9 = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('UIActions'),
+  _createGetterSetter10 = _slicedToArray(_createGetterSetter9, 2),
+  getUiActions = _createGetterSetter10[0],
+  setUiActions = _createGetterSetter10[1];
+
+var _createGetterSetter11 = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('UISettings'),
+  _createGetterSetter12 = _slicedToArray(_createGetterSetter11, 2),
+  getUISettings = _createGetterSetter12[0],
+  setUISettings = _createGetterSetter12[1];
+
+var _createGetterSetter13 = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('InjectedMetadata'),
+  _createGetterSetter14 = _slicedToArray(_createGetterSetter13, 2),
+  getInjectedMetadata = _createGetterSetter14[0],
+  setInjectedMetadata = _createGetterSetter14[1];
+
+var _createGetterSetter15 = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('InjectedVars'),
+  _createGetterSetter16 = _slicedToArray(_createGetterSetter15, 2),
+  getInjectedVars = _createGetterSetter16[0],
+  setInjectedVars = _createGetterSetter16[1];
+
+var _createGetterSetter17 = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('MapsLegacyConfig'),
+  _createGetterSetter18 = _slicedToArray(_createGetterSetter17, 2),
+  getMapsLegacyConfig = _createGetterSetter18[0],
+  setMapsLegacyConfig = _createGetterSetter18[1];
+
+var getEnableExternalUrls = function getEnableExternalUrls() {
+  return getInjectedVars().enableExternalUrls;
+};
+var getEmsTileLayerId = function getEmsTileLayerId() {
+  return getMapsLegacyConfig().emsTileLayerId;
+};
+var getShowRegionDeniedWarning = function getShowRegionDeniedWarning() {
+  return getMapsLegacyConfig().showRegionDeniedWarning;
+};
 
 /***/ }),
 
@@ -4516,7 +4827,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _inspector_data_grid__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./inspector_data_grid */ "./public/vega_inspector/components/inspector_data_grid.tsx");
+var _excluded = ["vegaAdapter"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -4551,38 +4871,50 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const getDataGridArialabel = view => _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeVega.inspector.dataViewer.gridAriaLabel', {
-  defaultMessage: '{name} data grid',
-  values: {
-    name: view.id
-  }
-});
-const dataSetAriaLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeVega.inspector.dataViewer.dataSetAriaLabel', {
+var getDataGridArialabel = function getDataGridArialabel(view) {
+  return _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeVega.inspector.dataViewer.gridAriaLabel', {
+    defaultMessage: '{name} data grid',
+    values: {
+      name: view.id
+    }
+  });
+};
+var dataSetAriaLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeVega.inspector.dataViewer.dataSetAriaLabel', {
   defaultMessage: 'Data set'
 });
-const DataViewer = ({
-  vegaAdapter,
-  ...rest
-}) => {
-  const [inspectDataSets, setInspectDataSets] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])([]);
-  const [selectedView, setSelectedView] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])();
-  const [dataGridAriaLabel, setDataGridAriaLabel] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])('');
-  const onViewChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(selectedOptions => {
-    const newView = inspectDataSets.find(view => view.id === selectedOptions[0].label);
+var DataViewer = function DataViewer(_ref) {
+  var vegaAdapter = _ref.vegaAdapter,
+    rest = _objectWithoutProperties(_ref, _excluded);
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])([]),
+    _useState2 = _slicedToArray(_useState, 2),
+    inspectDataSets = _useState2[0],
+    setInspectDataSets = _useState2[1];
+  var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(),
+    _useState4 = _slicedToArray(_useState3, 2),
+    selectedView = _useState4[0],
+    setSelectedView = _useState4[1];
+  var _useState5 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(''),
+    _useState6 = _slicedToArray(_useState5, 2),
+    dataGridAriaLabel = _useState6[0],
+    setDataGridAriaLabel = _useState6[1];
+  var onViewChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (selectedOptions) {
+    var newView = inspectDataSets.find(function (view) {
+      return view.id === selectedOptions[0].label;
+    });
     if (newView) {
       setDataGridAriaLabel(getDataGridArialabel(newView));
       setSelectedView(newView);
     }
   }, [inspectDataSets]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
-    const subscription = vegaAdapter.getDataSetsSubscription().subscribe(dataSets => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
+    var subscription = vegaAdapter.getDataSetsSubscription().subscribe(function (dataSets) {
       setInspectDataSets(dataSets);
     });
-    return () => {
+    return function () {
       subscription.unsubscribe();
     };
   }, [vegaAdapter]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     if (inspectDataSets) {
       if (!selectedView) {
         setSelectedView(inspectDataSets[0]);
@@ -4605,9 +4937,11 @@ const DataViewer = ({
     size: "s"
   }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiComboBox"], {
     fullWidth: true,
-    options: inspectDataSets.map(item => ({
-      label: item.id
-    })),
+    options: inspectDataSets.map(function (item) {
+      return {
+        label: item.id
+      };
+    }),
     "aria-label": dataSetAriaLabel,
     onChange: onViewChange,
     isClearable: false,
@@ -4696,6 +5030,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -4728,61 +5078,75 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const DEFAULT_PAGE_SIZE = 15;
-const InspectorDataGrid = ({
-  columns,
-  data,
-  dataGridAriaLabel
-}) => {
-  const [pagination, setPagination] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])({
-    pageIndex: 0,
-    pageSize: DEFAULT_PAGE_SIZE
-  });
-  const onChangeItemsPerPage = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(pageSize => setPagination(p => ({
-    ...p,
-    pageSize,
-    pageIndex: 0
-  })), [setPagination]);
-  const onChangePage = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(pageIndex => setPagination(p => ({
-    ...p,
-    pageIndex
-  })), [setPagination]);
+var DEFAULT_PAGE_SIZE = 15;
+var InspectorDataGrid = function InspectorDataGrid(_ref) {
+  var columns = _ref.columns,
+    data = _ref.data,
+    dataGridAriaLabel = _ref.dataGridAriaLabel;
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])({
+      pageIndex: 0,
+      pageSize: DEFAULT_PAGE_SIZE
+    }),
+    _useState2 = _slicedToArray(_useState, 2),
+    pagination = _useState2[0],
+    setPagination = _useState2[1];
+  var onChangeItemsPerPage = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (pageSize) {
+    return setPagination(function (p) {
+      return _objectSpread(_objectSpread({}, p), {}, {
+        pageSize: pageSize,
+        pageIndex: 0
+      });
+    });
+  }, [setPagination]);
+  var onChangePage = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (pageIndex) {
+    return setPagination(function (p) {
+      return _objectSpread(_objectSpread({}, p), {}, {
+        pageIndex: pageIndex
+      });
+    });
+  }, [setPagination]);
 
   // Column visibility
-  const [visibleColumns, setVisibleColumns] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])([]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
-    setPagination({
-      ...pagination,
+  var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])([]),
+    _useState4 = _slicedToArray(_useState3, 2),
+    visibleColumns = _useState4[0],
+    setVisibleColumns = _useState4[1];
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
+    setPagination(_objectSpread(_objectSpread({}, pagination), {}, {
       pageIndex: 0
-    });
-    setVisibleColumns(columns.map(column => column.id));
+    }));
+    setVisibleColumns(columns.map(function (column) {
+      return column.id;
+    }));
   },
   // eslint-disable-next-line react-hooks/exhaustive-deps
   [dataGridAriaLabel]);
 
   // Sorting
-  const [sortingColumns, setSortingColumns] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])([]);
-  const onSort = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(newSortingColumns => {
+  var _useState5 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])([]),
+    _useState6 = _slicedToArray(_useState5, 2),
+    sortingColumns = _useState6[0],
+    setSortingColumns = _useState6[1];
+  var onSort = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (newSortingColumns) {
     setSortingColumns(newSortingColumns);
   }, [setSortingColumns]);
-  let gridData = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => {
-    return [...data].sort((a, b) => {
-      for (let i = 0; i < sortingColumns.length; i++) {
-        const column = sortingColumns[i];
-        const aValue = a[column.id];
-        const bValue = b[column.id];
+  var gridData = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    return _toConsumableArray(data).sort(function (a, b) {
+      for (var i = 0; i < sortingColumns.length; i++) {
+        var column = sortingColumns[i];
+        var aValue = a[column.id];
+        var bValue = b[column.id];
         if (aValue < bValue) return column.direction === 'asc' ? -1 : 1;
         if (aValue > bValue) return column.direction === 'asc' ? 1 : -1;
       }
       return 0;
     });
   }, [data, sortingColumns]);
-  const renderCellValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => {
-    return ({
-      rowIndex,
-      columnId
-    }) => {
-      let adjustedRowIndex = rowIndex;
+  var renderCellValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    return function (_ref2) {
+      var rowIndex = _ref2.rowIndex,
+        columnId = _ref2.columnId;
+      var adjustedRowIndex = rowIndex;
 
       // If we are doing the pagination (instead of leaving that to the grid)
       // then the row index must be adjusted as `data` has already been pruned to the page size
@@ -4792,54 +5156,51 @@ const InspectorDataGrid = ({
   }, [gridData, pagination.pageIndex, pagination.pageSize]);
 
   // Pagination
-  gridData = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => {
-    const rowStart = pagination.pageIndex * pagination.pageSize;
-    const rowEnd = Math.min(rowStart + pagination.pageSize, gridData.length);
+  gridData = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    var rowStart = pagination.pageIndex * pagination.pageSize;
+    var rowEnd = Math.min(rowStart + pagination.pageSize, gridData.length);
     return gridData.slice(rowStart, rowEnd);
   }, [gridData, pagination]);
 
   // Resize
-  const [columnWidths, setColumnWidths] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])({});
-  const onColumnResize = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(({
-    columnId,
-    width
-  }) => {
-    setColumnWidths({
-      ...columnWidths,
-      [columnId]: width
-    });
+  var _useState7 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])({}),
+    _useState8 = _slicedToArray(_useState7, 2),
+    columnWidths = _useState8[0],
+    setColumnWidths = _useState8[1];
+  var onColumnResize = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (_ref3) {
+    var columnId = _ref3.columnId,
+      width = _ref3.width;
+    setColumnWidths(_objectSpread(_objectSpread({}, columnWidths), {}, _defineProperty({}, columnId, width)));
   }, [columnWidths]);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiDataGrid"], {
     "aria-label": dataGridAriaLabel,
-    columns: columns.map(column => {
+    columns: columns.map(function (column) {
       if (columnWidths[column.id]) {
-        return {
-          ...column,
+        return _objectSpread(_objectSpread({}, column), {}, {
           initialWidth: columnWidths[column.id]
-        };
+        });
       }
       return column;
     }),
     columnVisibility: {
-      visibleColumns,
-      setVisibleColumns
+      visibleColumns: visibleColumns,
+      setVisibleColumns: setVisibleColumns
     },
     rowCount: data.length,
     renderCellValue: renderCellValue,
     sorting: {
       columns: sortingColumns,
-      onSort
+      onSort: onSort
     },
     toolbarVisibility: {
       showFullScreenSelector: false
     },
     onColumnResize: onColumnResize,
-    pagination: {
-      ...pagination,
+    pagination: _objectSpread(_objectSpread({}, pagination), {}, {
       pageSizeOptions: [DEFAULT_PAGE_SIZE, 25, 50],
-      onChangeItemsPerPage,
-      onChangePage
-    }
+      onChangeItemsPerPage: onChangeItemsPerPage,
+      onChangePage: onChangePage
+    })
   });
 };
 
@@ -4862,6 +5223,18 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _inspector_data_grid__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./inspector_data_grid */ "./public/vega_inspector/components/inspector_data_grid.tsx");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -4896,21 +5269,23 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const initialSignalColumnWidth = 150;
-const signalDataGridAriaLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visTypeVega.inspector.signalViewer.gridAriaLabel', {
+var initialSignalColumnWidth = 150;
+var signalDataGridAriaLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visTypeVega.inspector.signalViewer.gridAriaLabel', {
   defaultMessage: 'Signal values data grid'
 });
-const SignalViewer = ({
-  vegaAdapter
-}) => {
-  const [inspectSignalsSets, setInspectSignalsSets] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])();
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
-    const subscription = vegaAdapter.getSignalsSetsSubscription().subscribe(signalSets => {
+var SignalViewer = function SignalViewer(_ref) {
+  var vegaAdapter = _ref.vegaAdapter;
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(),
+    _useState2 = _slicedToArray(_useState, 2),
+    inspectSignalsSets = _useState2[0],
+    setInspectSignalsSets = _useState2[1];
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
+    var subscription = vegaAdapter.getSignalsSetsSubscription().subscribe(function (signalSets) {
       if (signalSets) {
         setInspectSignalsSets(signalSets);
       }
     });
-    return () => {
+    return function () {
       subscription.unsubscribe();
     };
   }, [vegaAdapter]);
@@ -4920,12 +5295,11 @@ const SignalViewer = ({
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
     size: "s"
   }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_inspector_data_grid__WEBPACK_IMPORTED_MODULE_3__["InspectorDataGrid"], {
-    columns: inspectSignalsSets.columns.map((column, index) => {
+    columns: inspectSignalsSets.columns.map(function (column, index) {
       if (index === 0) {
-        return {
-          ...column,
+        return _objectSpread(_objectSpread({}, column), {}, {
           initialWidth: initialSignalColumnWidth
-        };
+        });
       }
       return column;
     }),
@@ -4954,7 +5328,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../../../../opensearch_dashboards_react/public */ "plugin/opensearchDashboardsReact/public");
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_3__);
+var _excluded = ["vegaAdapter"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -4989,21 +5372,23 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const copyToClipboardLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeVega.inspector.specViewer.copyToClipboardLabel', {
+var copyToClipboardLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeVega.inspector.specViewer.copyToClipboardLabel', {
   defaultMessage: 'Copy to clipboard'
 });
-const SpecViewer = ({
-  vegaAdapter,
-  ...rest
-}) => {
-  const [spec, setSpec] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])();
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
-    const subscription = vegaAdapter.getSpecSubscription().subscribe(data => {
+var SpecViewer = function SpecViewer(_ref) {
+  var vegaAdapter = _ref.vegaAdapter,
+    rest = _objectWithoutProperties(_ref, _excluded);
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(),
+    _useState2 = _slicedToArray(_useState, 2),
+    spec = _useState2[0],
+    setSpec = _useState2[1];
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
+    var subscription = vegaAdapter.getSpecSubscription().subscribe(function (data) {
       if (data) {
         setSpec(data);
       }
     });
-    return () => {
+    return function () {
       subscription.unsubscribe();
     };
   }, [vegaAdapter]);
@@ -5023,18 +5408,20 @@ const SpecViewer = ({
     className: "eui-textRight"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiCopy"], {
     textToCopy: spec
-  }, copy => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiButtonEmpty"], {
-    size: "xs",
-    flush: "right",
-    iconType: "copyClipboard",
-    onClick: copy,
-    "data-test-subj": "vegaDataInspectorCopyClipboardButton"
-  }, copyToClipboardLabel)))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], {
+  }, function (copy) {
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiButtonEmpty"], {
+      size: "xs",
+      flush: "right",
+      iconType: "copyClipboard",
+      onClick: copy,
+      "data-test-subj": "vegaDataInspectorCopyClipboardButton"
+    }, copyToClipboardLabel);
+  }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], {
     grow: true
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_3__["CodeEditor"], {
     languageId: "json",
     value: spec,
-    onChange: () => {},
+    onChange: function onChange() {},
     options: {
       readOnly: true,
       lineNumbers: 'off',
@@ -5118,9 +5505,19 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var rxjs_operators__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_2__);
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -5154,82 +5551,118 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-const vegaAdapterSignalLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visTypeVega.inspector.vegaAdapter.signal', {
+var vegaAdapterSignalLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visTypeVega.inspector.vegaAdapter.signal', {
   defaultMessage: 'Signal'
 });
-const vegaAdapterValueLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visTypeVega.inspector.vegaAdapter.value', {
+var vegaAdapterValueLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visTypeVega.inspector.vegaAdapter.value', {
   defaultMessage: 'Value'
 });
 
 /** Get Runtime Scope for Vega View
  * @link https://vega.github.io/vega/docs/api/debugging/#scope
  **/
-const getVegaRuntimeScope = debugValues => debugValues.view._runtime;
-const serializeColumns = (item, columns) => {
-  const nonSerializableFieldLabel = '(..)';
-  return columns.reduce((row, column) => {
+var getVegaRuntimeScope = function getVegaRuntimeScope(debugValues) {
+  return debugValues.view._runtime;
+};
+var serializeColumns = function serializeColumns(item, columns) {
+  var nonSerializableFieldLabel = '(..)';
+  return columns.reduce(function (row, column) {
     try {
-      const cell = item[column];
-      row[column] = typeof cell === 'object' ? JSON.stringify(cell) : `${cell}`;
+      var cell = item[column];
+      row[column] = _typeof(cell) === 'object' ? JSON.stringify(cell) : "".concat(cell);
     } catch (e) {
       row[column] = nonSerializableFieldLabel;
     }
     return row;
   }, {});
 };
-class VegaAdapter {
-  constructor() {
+var VegaAdapter = /*#__PURE__*/function () {
+  function VegaAdapter() {
+    _classCallCheck(this, VegaAdapter);
     _defineProperty(this, "debugValuesSubject", new rxjs__WEBPACK_IMPORTED_MODULE_0__["ReplaySubject"]());
   }
-  bindInspectValues(debugValues) {
-    this.debugValuesSubject.next(debugValues);
-  }
-  getDataSetsSubscription() {
-    return this.debugValuesSubject.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["filter"])(debugValues => Boolean(debugValues)), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["map"])(debugValues => {
-      const runtimeScope = getVegaRuntimeScope(debugValues);
-      return Object.keys(runtimeScope.data || []).reduce((acc, key) => {
-        const value = runtimeScope.data[key].values.value;
-        if (value && value[0]) {
-          const columns = Object.keys(value[0]);
-          acc.push({
-            id: key,
-            columns: columns.map(column => ({
-              id: column,
-              schema: 'json'
-            })),
-            data: value.map(item => serializeColumns(item, columns))
+  _createClass(VegaAdapter, [{
+    key: "bindInspectValues",
+    value: function bindInspectValues(debugValues) {
+      this.debugValuesSubject.next(debugValues);
+    }
+  }, {
+    key: "getDataSetsSubscription",
+    value: function getDataSetsSubscription() {
+      return this.debugValuesSubject.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["filter"])(function (debugValues) {
+        return Boolean(debugValues);
+      }), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["map"])(function (debugValues) {
+        var runtimeScope = getVegaRuntimeScope(debugValues);
+        return Object.keys(runtimeScope.data || []).reduce(function (acc, key) {
+          var value = runtimeScope.data[key].values.value;
+          if (value && value[0]) {
+            var columns = Object.keys(value[0]);
+            acc.push({
+              id: key,
+              columns: columns.map(function (column) {
+                return {
+                  id: column,
+                  schema: 'json'
+                };
+              }),
+              data: value.map(function (item) {
+                return serializeColumns(item, columns);
+              })
+            });
+          }
+          return acc;
+        }, []);
+      }));
+    }
+  }, {
+    key: "getSignalsSetsSubscription",
+    value: function getSignalsSetsSubscription() {
+      var signalsListener = this.debugValuesSubject.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["filter"])(function (debugValues) {
+        return Boolean(debugValues);
+      }), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["switchMap"])(function (debugValues) {
+        var runtimeScope = getVegaRuntimeScope(debugValues);
+        return rxjs__WEBPACK_IMPORTED_MODULE_0__["merge"].apply(void 0, _toConsumableArray(Object.keys(runtimeScope.signals).map(function (key) {
+          return Object(rxjs__WEBPACK_IMPORTED_MODULE_0__["fromEventPattern"])(function (handler) {
+            return debugValues.view.addSignalListener(key, handler);
+          }, function (handler) {
+            return debugValues.view.removeSignalListener(key, handler);
           });
-        }
-        return acc;
-      }, []);
-    }));
-  }
-  getSignalsSetsSubscription() {
-    const signalsListener = this.debugValuesSubject.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["filter"])(debugValues => Boolean(debugValues)), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["switchMap"])(debugValues => {
-      const runtimeScope = getVegaRuntimeScope(debugValues);
-      return Object(rxjs__WEBPACK_IMPORTED_MODULE_0__["merge"])(...Object.keys(runtimeScope.signals).map(key => Object(rxjs__WEBPACK_IMPORTED_MODULE_0__["fromEventPattern"])(handler => debugValues.view.addSignalListener(key, handler), handler => debugValues.view.removeSignalListener(key, handler)))).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["debounce"])(val => Object(rxjs__WEBPACK_IMPORTED_MODULE_0__["timer"])(350)), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["map"])(() => debugValues));
-    }));
-    return Object(rxjs__WEBPACK_IMPORTED_MODULE_0__["merge"])(this.debugValuesSubject, signalsListener).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["filter"])(debugValues => Boolean(debugValues)), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["map"])(debugValues => {
-      const runtimeScope = getVegaRuntimeScope(debugValues);
-      return {
-        columns: [{
-          id: vegaAdapterSignalLabel,
-          schema: 'text'
-        }, {
-          id: vegaAdapterValueLabel,
-          schema: 'json'
-        }],
-        data: Object.keys(runtimeScope.signals).map(key => serializeColumns({
-          [vegaAdapterSignalLabel]: key,
-          [vegaAdapterValueLabel]: runtimeScope.signals[key].value
-        }, [vegaAdapterSignalLabel, vegaAdapterValueLabel]))
-      };
-    }));
-  }
-  getSpecSubscription() {
-    return this.debugValuesSubject.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["filter"])(debugValues => Boolean(debugValues)), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["map"])(debugValues => JSON.stringify(debugValues.spec, null, 2)));
-  }
-}
+        }))).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["debounce"])(function (val) {
+          return Object(rxjs__WEBPACK_IMPORTED_MODULE_0__["timer"])(350);
+        }), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["map"])(function () {
+          return debugValues;
+        }));
+      }));
+      return Object(rxjs__WEBPACK_IMPORTED_MODULE_0__["merge"])(this.debugValuesSubject, signalsListener).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["filter"])(function (debugValues) {
+        return Boolean(debugValues);
+      }), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["map"])(function (debugValues) {
+        var runtimeScope = getVegaRuntimeScope(debugValues);
+        return {
+          columns: [{
+            id: vegaAdapterSignalLabel,
+            schema: 'text'
+          }, {
+            id: vegaAdapterValueLabel,
+            schema: 'json'
+          }],
+          data: Object.keys(runtimeScope.signals).map(function (key) {
+            return serializeColumns(_defineProperty(_defineProperty({}, vegaAdapterSignalLabel, key), vegaAdapterValueLabel, runtimeScope.signals[key].value), [vegaAdapterSignalLabel, vegaAdapterValueLabel]);
+          })
+        };
+      }));
+    }
+  }, {
+    key: "getSpecSubscription",
+    value: function getSpecSubscription() {
+      return this.debugValuesSubject.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["filter"])(function (debugValues) {
+        return Boolean(debugValues);
+      }), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["map"])(function (debugValues) {
+        return JSON.stringify(debugValues.spec, null, 2);
+      }));
+    }
+  }]);
+  return VegaAdapter;
+}();
 
 /***/ }),
 
@@ -5427,19 +5860,18 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const dataSetsLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visTypeVega.inspector.dataSetsLabel', {
+var dataSetsLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visTypeVega.inspector.dataSetsLabel', {
   defaultMessage: 'Data sets'
 });
-const signalValuesLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visTypeVega.inspector.signalValuesLabel', {
+var signalValuesLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visTypeVega.inspector.signalValuesLabel', {
   defaultMessage: 'Signal values'
 });
-const specLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visTypeVega.inspector.specLabel', {
+var specLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visTypeVega.inspector.specLabel', {
   defaultMessage: 'Spec'
 });
-const VegaDataInspector = ({
-  adapters
-}) => {
-  const tabs = [{
+var VegaDataInspector = function VegaDataInspector(_ref) {
+  var adapters = _ref.adapters;
+  var tabs = [{
     id: 'data-viewer--id',
     name: dataSetsLabel,
     content: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_components__WEBPACK_IMPORTED_MODULE_4__["DataViewer"], {
@@ -5530,22 +5962,28 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const vegaDebugLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeVega.inspector.vegaDebugLabel', {
+var vegaDebugLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeVega.inspector.vegaDebugLabel', {
   defaultMessage: 'Vega debug'
 });
-const getVegaInspectorView = dependencies => ({
-  title: vegaDebugLabel,
-  shouldShow(adapters) {
-    return Boolean(adapters.vega);
-  },
-  component: props => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__["OpenSearchDashboardsContextProvider"], {
-    services: dependencies
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_vega_data_inspector__WEBPACK_IMPORTED_MODULE_3__["VegaDataInspector"], props, " "))
-});
-const createInspectorAdapters = () => ({
-  requests: new _inspector_public__WEBPACK_IMPORTED_MODULE_5__["RequestAdapter"](),
-  vega: new _vega_adapter__WEBPACK_IMPORTED_MODULE_2__["VegaAdapter"]()
-});
+var getVegaInspectorView = function getVegaInspectorView(dependencies) {
+  return {
+    title: vegaDebugLabel,
+    shouldShow: function shouldShow(adapters) {
+      return Boolean(adapters.vega);
+    },
+    component: function component(props) {
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__["OpenSearchDashboardsContextProvider"], {
+        services: dependencies
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_vega_data_inspector__WEBPACK_IMPORTED_MODULE_3__["VegaDataInspector"], props, " "));
+    }
+  };
+};
+var createInspectorAdapters = function createInspectorAdapters() {
+  return {
+    requests: new _inspector_public__WEBPACK_IMPORTED_MODULE_5__["RequestAdapter"](),
+    vega: new _vega_adapter__WEBPACK_IMPORTED_MODULE_2__["VegaAdapter"]()
+  };
+};
 
 /***/ }),
 
@@ -5564,6 +6002,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _data_model_search_api__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./data_model/search_api */ "./public/data_model/search_api.ts");
 /* harmony import */ var _data_model_time_cache__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./data_model/time_cache */ "./public/data_model/time_cache.ts");
 /* harmony import */ var _services__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./services */ "./public/services.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -5598,44 +6040,54 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function createVegaRequestHandler({
-  plugins: {
-    data
-  },
-  core: {
-    uiSettings
-  },
-  getServiceSettings
-}, context = {}) {
-  let searchAPI;
-  const {
-    timefilter
-  } = data.query.timefilter;
-  const timeCache = new _data_model_time_cache__WEBPACK_IMPORTED_MODULE_2__["TimeCache"](timefilter, 3 * 1000);
-  return async function vegaRequestHandler({
-    timeRange,
-    filters,
-    query,
-    visParams
-  }) {
-    if (!searchAPI) {
-      searchAPI = new _data_model_search_api__WEBPACK_IMPORTED_MODULE_1__["SearchAPI"]({
-        uiSettings,
-        search: Object(_services__WEBPACK_IMPORTED_MODULE_3__["getData"])().search,
-        injectedMetadata: Object(_services__WEBPACK_IMPORTED_MODULE_3__["getInjectedMetadata"])(),
-        dataSourceEnabled: Object(_services__WEBPACK_IMPORTED_MODULE_3__["getDataSourceEnabled"])().enabled,
-        savedObjectsClient: Object(_services__WEBPACK_IMPORTED_MODULE_3__["getSavedObjectsClient"])().client
-      }, context.abortSignal, context.inspectorAdapters);
+function createVegaRequestHandler(_ref) {
+  var data = _ref.plugins.data,
+    uiSettings = _ref.core.uiSettings,
+    getServiceSettings = _ref.getServiceSettings;
+  var context = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
+  var searchAPI;
+  var timefilter = data.query.timefilter.timefilter;
+  var timeCache = new _data_model_time_cache__WEBPACK_IMPORTED_MODULE_2__["TimeCache"](timefilter, 3 * 1000);
+  return /*#__PURE__*/function () {
+    var _vegaRequestHandler = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(_ref2) {
+      var timeRange, filters, query, visParams, opensearchQueryConfigs, filtersDsl, _yield$import, VegaParser, vp;
+      return _regeneratorRuntime().wrap(function _callee$(_context) {
+        while (1) switch (_context.prev = _context.next) {
+          case 0:
+            timeRange = _ref2.timeRange, filters = _ref2.filters, query = _ref2.query, visParams = _ref2.visParams;
+            if (!searchAPI) {
+              searchAPI = new _data_model_search_api__WEBPACK_IMPORTED_MODULE_1__["SearchAPI"]({
+                uiSettings: uiSettings,
+                search: Object(_services__WEBPACK_IMPORTED_MODULE_3__["getData"])().search,
+                injectedMetadata: Object(_services__WEBPACK_IMPORTED_MODULE_3__["getInjectedMetadata"])(),
+                dataSourceEnabled: Object(_services__WEBPACK_IMPORTED_MODULE_3__["getDataSourceEnabled"])().enabled,
+                savedObjectsClient: Object(_services__WEBPACK_IMPORTED_MODULE_3__["getSavedObjectsClient"])().client
+              }, context.abortSignal, context.inspectorAdapters);
+            }
+            timeCache.setTimeRange(timeRange);
+            opensearchQueryConfigs = _data_public__WEBPACK_IMPORTED_MODULE_0__["opensearchQuery"].getOpenSearchQueryConfig(uiSettings);
+            filtersDsl = _data_public__WEBPACK_IMPORTED_MODULE_0__["opensearchQuery"].buildOpenSearchQuery(undefined, query, filters, opensearchQueryConfigs);
+            _context.next = 7;
+            return Promise.all(/*! import() */[__webpack_require__.e(0), __webpack_require__.e(1), __webpack_require__.e(2)]).then(__webpack_require__.bind(null, /*! ./data_model/vega_parser */ "./public/data_model/vega_parser.ts"));
+          case 7:
+            _yield$import = _context.sent;
+            VegaParser = _yield$import.VegaParser;
+            vp = new VegaParser(visParams.spec, searchAPI, timeCache, filtersDsl, getServiceSettings);
+            _context.next = 12;
+            return vp.parseAsync();
+          case 12:
+            return _context.abrupt("return", _context.sent);
+          case 13:
+          case "end":
+            return _context.stop();
+        }
+      }, _callee);
+    }));
+    function vegaRequestHandler(_x) {
+      return _vegaRequestHandler.apply(this, arguments);
     }
-    timeCache.setTimeRange(timeRange);
-    const opensearchQueryConfigs = _data_public__WEBPACK_IMPORTED_MODULE_0__["opensearchQuery"].getOpenSearchQueryConfig(uiSettings);
-    const filtersDsl = _data_public__WEBPACK_IMPORTED_MODULE_0__["opensearchQuery"].buildOpenSearchQuery(undefined, query, filters, opensearchQueryConfigs);
-    const {
-      VegaParser
-    } = await Promise.all(/*! import() */[__webpack_require__.e(0), __webpack_require__.e(1), __webpack_require__.e(2)]).then(__webpack_require__.bind(null, /*! ./data_model/vega_parser */ "./public/data_model/vega_parser.ts"));
-    const vp = new VegaParser(visParams.spec, searchAPI, timeCache, filtersDsl, getServiceSettings);
-    return await vp.parseAsync();
-  };
+    return vegaRequestHandler;
+  }();
 }
 
 /***/ }),
@@ -5664,6 +6116,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _vega_inspector__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./vega_inspector */ "./public/vega_inspector/index.ts");
 /* harmony import */ var _visualizations_public__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../../visualizations/public */ "plugin/visualizations/public");
 /* harmony import */ var _visualizations_public__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(_visualizations_public__WEBPACK_IMPORTED_MODULE_9__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -5705,9 +6161,9 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const createVegaTypeDefinition = dependencies => {
-  const requestHandler = Object(_vega_request_handler__WEBPACK_IMPORTED_MODULE_5__["createVegaRequestHandler"])(dependencies);
-  const visualization = Object(_vega_visualization__WEBPACK_IMPORTED_MODULE_6__["createVegaVisualization"])(dependencies);
+var createVegaTypeDefinition = function createVegaTypeDefinition(dependencies) {
+  var requestHandler = Object(_vega_request_handler__WEBPACK_IMPORTED_MODULE_5__["createVegaRequestHandler"])(dependencies);
+  var visualization = Object(_vega_visualization__WEBPACK_IMPORTED_MODULE_6__["createVegaVisualization"])(dependencies);
   return {
     name: 'vega',
     title: 'Vega',
@@ -5726,29 +6182,45 @@ const createVegaTypeDefinition = dependencies => {
       enableAutoApply: true,
       defaultSize: _vis_default_editor_public__WEBPACK_IMPORTED_MODULE_2__["DefaultEditorSize"].MEDIUM
     },
-    visualization,
-    requestHandler,
+    visualization: visualization,
+    requestHandler: requestHandler,
     responseHandler: 'none',
     options: {
       showIndexSelection: false,
       showQueryBar: true,
       showFilterBar: true
     },
-    getSupportedTriggers: () => {
+    getSupportedTriggers: function getSupportedTriggers() {
       return [_visualizations_public__WEBPACK_IMPORTED_MODULE_9__["VIS_EVENT_TO_TRIGGER"].applyFilter, _visualizations_public__WEBPACK_IMPORTED_MODULE_9__["VIS_EVENT_TO_TRIGGER"].externalAction];
     },
-    getUsedIndexPattern: async visParams => {
-      try {
-        const spec = Object(hjson__WEBPACK_IMPORTED_MODULE_1__["parse"])(visParams.spec, {
-          legacyRoot: false,
-          keepWsc: true
-        });
-        return Object(_lib_extract_index_pattern__WEBPACK_IMPORTED_MODULE_4__["extractIndexPatternsFromSpec"])(spec);
-      } catch (e) {
-        // spec is invalid
+    getUsedIndexPattern: function () {
+      var _getUsedIndexPattern = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(visParams) {
+        var spec;
+        return _regeneratorRuntime().wrap(function _callee$(_context) {
+          while (1) switch (_context.prev = _context.next) {
+            case 0:
+              _context.prev = 0;
+              spec = Object(hjson__WEBPACK_IMPORTED_MODULE_1__["parse"])(visParams.spec, {
+                legacyRoot: false,
+                keepWsc: true
+              });
+              return _context.abrupt("return", Object(_lib_extract_index_pattern__WEBPACK_IMPORTED_MODULE_4__["extractIndexPatternsFromSpec"])(spec));
+            case 5:
+              _context.prev = 5;
+              _context.t0 = _context["catch"](0);
+            case 7:
+              return _context.abrupt("return", []);
+            case 8:
+            case "end":
+              return _context.stop();
+          }
+        }, _callee, null, [[0, 5]]);
+      }));
+      function getUsedIndexPattern(_x) {
+        return _getUsedIndexPattern.apply(this, arguments);
       }
-      return [];
-    },
+      return getUsedIndexPattern;
+    }(),
     inspectorAdapters: _vega_inspector__WEBPACK_IMPORTED_MODULE_8__["createInspectorAdapters"]
   };
 };
@@ -5768,6 +6240,15 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _services__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./services */ "./public/services.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -5800,88 +6281,149 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const createVegaVisualization = ({
-  getServiceSettings
-}) => class VegaVisualization {
-  constructor(el, vis) {
-    this._el = el;
-    this._vis = vis;
-    this.dataPlugin = Object(_services__WEBPACK_IMPORTED_MODULE_1__["getData"])();
-  }
+var createVegaVisualization = function createVegaVisualization(_ref) {
+  var getServiceSettings = _ref.getServiceSettings;
+  return /*#__PURE__*/function () {
+    function VegaVisualization(el, vis) {
+      _classCallCheck(this, VegaVisualization);
+      this._el = el;
+      this._vis = vis;
+      this.dataPlugin = Object(_services__WEBPACK_IMPORTED_MODULE_1__["getData"])();
+    }
 
-  /**
-   *
-   * @param {VegaParser} visData
-   * @param {*} status
-   * @returns {Promise<void>}
-   */
-  async render(visData) {
-    const {
-      toasts
-    } = Object(_services__WEBPACK_IMPORTED_MODULE_1__["getNotifications"])();
-    if (!visData && !this._vegaView) {
-      toasts.addWarning(_osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeVega.visualization.unableToRenderWithoutDataWarningMessage', {
-        defaultMessage: 'Unable to render without data'
-      }));
-      return;
-    }
-    try {
-      await this._render(visData);
-    } catch (error) {
-      if (this._vegaView) {
-        this._vegaView.onError(error);
-      } else {
-        toasts.addError(error, {
-          title: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeVega.visualization.renderErrorTitle', {
-            defaultMessage: 'Vega error'
-          })
-        });
+    /**
+     *
+     * @param {VegaParser} visData
+     * @param {*} status
+     * @returns {Promise<void>}
+     */
+    _createClass(VegaVisualization, [{
+      key: "render",
+      value: function () {
+        var _render2 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(visData) {
+          var _getNotifications, toasts;
+          return _regeneratorRuntime().wrap(function _callee$(_context) {
+            while (1) switch (_context.prev = _context.next) {
+              case 0:
+                _getNotifications = Object(_services__WEBPACK_IMPORTED_MODULE_1__["getNotifications"])(), toasts = _getNotifications.toasts;
+                if (!(!visData && !this._vegaView)) {
+                  _context.next = 4;
+                  break;
+                }
+                toasts.addWarning(_osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeVega.visualization.unableToRenderWithoutDataWarningMessage', {
+                  defaultMessage: 'Unable to render without data'
+                }));
+                return _context.abrupt("return");
+              case 4:
+                _context.prev = 4;
+                _context.next = 7;
+                return this._render(visData);
+              case 7:
+                _context.next = 12;
+                break;
+              case 9:
+                _context.prev = 9;
+                _context.t0 = _context["catch"](4);
+                if (this._vegaView) {
+                  this._vegaView.onError(_context.t0);
+                } else {
+                  toasts.addError(_context.t0, {
+                    title: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeVega.visualization.renderErrorTitle', {
+                      defaultMessage: 'Vega error'
+                    })
+                  });
+                }
+              case 12:
+              case "end":
+                return _context.stop();
+            }
+          }, _callee, this, [[4, 9]]);
+        }));
+        function render(_x) {
+          return _render2.apply(this, arguments);
+        }
+        return render;
+      }()
+    }, {
+      key: "_render",
+      value: function () {
+        var _render3 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2(vegaParser) {
+          var serviceSettings, filterManager, timefilter, vegaViewParams, services, _yield$import, VegaMapView, _yield$import2, VegaView;
+          return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+            while (1) switch (_context2.prev = _context2.next) {
+              case 0:
+                if (!vegaParser) {
+                  _context2.next = 27;
+                  break;
+                }
+                if (!this._vegaView) {
+                  _context2.next = 5;
+                  break;
+                }
+                _context2.next = 4;
+                return this._vegaView.destroy();
+              case 4:
+                this._vegaView = null;
+              case 5:
+                _context2.next = 7;
+                return getServiceSettings();
+              case 7:
+                serviceSettings = _context2.sent;
+                filterManager = this.dataPlugin.query.filterManager;
+                timefilter = this.dataPlugin.query.timefilter.timefilter;
+                vegaViewParams = {
+                  parentEl: this._el,
+                  applyFilter: this._vis.API.events.applyFilter,
+                  vegaParser: vegaParser,
+                  serviceSettings: serviceSettings,
+                  filterManager: filterManager,
+                  timefilter: timefilter,
+                  externalAction: this._vis.API.events.externalAction
+                };
+                if (!vegaParser.useMap) {
+                  _context2.next = 20;
+                  break;
+                }
+                services = {
+                  toastService: Object(_services__WEBPACK_IMPORTED_MODULE_1__["getNotifications"])().toasts
+                };
+                _context2.next = 15;
+                return Promise.all(/*! import() */[__webpack_require__.e(0), __webpack_require__.e(1), __webpack_require__.e(3)]).then(__webpack_require__.bind(null, /*! ./vega_view/vega_map_view */ "./public/vega_view/vega_map_view.js"));
+              case 15:
+                _yield$import = _context2.sent;
+                VegaMapView = _yield$import.VegaMapView;
+                this._vegaView = new VegaMapView(vegaViewParams, services);
+                _context2.next = 25;
+                break;
+              case 20:
+                _context2.next = 22;
+                return Promise.all(/*! import() */[__webpack_require__.e(0), __webpack_require__.e(1), __webpack_require__.e(4)]).then(__webpack_require__.bind(null, /*! ./vega_view/vega_view */ "./public/vega_view/vega_view.js"));
+              case 22:
+                _yield$import2 = _context2.sent;
+                VegaView = _yield$import2.VegaView;
+                this._vegaView = new VegaView(vegaViewParams);
+              case 25:
+                _context2.next = 27;
+                return this._vegaView.init();
+              case 27:
+              case "end":
+                return _context2.stop();
+            }
+          }, _callee2, this);
+        }));
+        function _render(_x2) {
+          return _render3.apply(this, arguments);
+        }
+        return _render;
+      }()
+    }, {
+      key: "destroy",
+      value: function destroy() {
+        return this._vegaView && this._vegaView.destroy();
       }
-    }
-  }
-  async _render(vegaParser) {
-    if (vegaParser) {
-      // New data received, rebuild the graph
-      if (this._vegaView) {
-        await this._vegaView.destroy();
-        this._vegaView = null;
-      }
-      const serviceSettings = await getServiceSettings();
-      const {
-        filterManager
-      } = this.dataPlugin.query;
-      const {
-        timefilter
-      } = this.dataPlugin.query.timefilter;
-      const vegaViewParams = {
-        parentEl: this._el,
-        applyFilter: this._vis.API.events.applyFilter,
-        vegaParser,
-        serviceSettings,
-        filterManager,
-        timefilter,
-        externalAction: this._vis.API.events.externalAction
-      };
-      if (vegaParser.useMap) {
-        const services = {
-          toastService: Object(_services__WEBPACK_IMPORTED_MODULE_1__["getNotifications"])().toasts
-        };
-        const {
-          VegaMapView
-        } = await Promise.all(/*! import() */[__webpack_require__.e(0), __webpack_require__.e(1), __webpack_require__.e(3)]).then(__webpack_require__.bind(null, /*! ./vega_view/vega_map_view */ "./public/vega_view/vega_map_view.js"));
-        this._vegaView = new VegaMapView(vegaViewParams, services);
-      } else {
-        const {
-          VegaView
-        } = await Promise.all(/*! import() */[__webpack_require__.e(0), __webpack_require__.e(1), __webpack_require__.e(4)]).then(__webpack_require__.bind(null, /*! ./vega_view/vega_view */ "./public/vega_view/vega_view.js"));
-        this._vegaView = new VegaView(vegaViewParams);
-      }
-      await this._vegaView.init();
-    }
-  }
-  destroy() {
-    return this._vegaView && this._vegaView.destroy();
-  }
+    }]);
+    return VegaVisualization;
+  }();
 };
 
 /***/ }),

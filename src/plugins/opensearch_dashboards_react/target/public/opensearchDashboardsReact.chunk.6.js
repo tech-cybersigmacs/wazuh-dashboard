@@ -46,15 +46,16 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const markdownRenderers = {
+var markdownRenderers = {
   root: react__WEBPACK_IMPORTED_MODULE_0__["Fragment"]
 };
 // Render markdown string into JSX inside of a Fragment.
-const MarkdownSimple = ({
-  children
-}) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react_markdown__WEBPACK_IMPORTED_MODULE_1___default.a, {
-  renderers: markdownRenderers
-}, children);
+var MarkdownSimple = function MarkdownSimple(_ref) {
+  var children = _ref.children;
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react_markdown__WEBPACK_IMPORTED_MODULE_1___default.a, {
+    renderers: markdownRenderers
+  }, children);
+};
 
 // Needed for React.lazy
 // eslint-disable-next-line import/no-default-export

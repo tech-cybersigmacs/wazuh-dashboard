@@ -1,9 +1,9 @@
 (window["opensearchDashboardsReact_bundle_jsonpfunction"] = window["opensearchDashboardsReact_bundle_jsonpfunction"] || []).push([[1],{
 
 /***/ "../../../node_modules/bail/index.js":
-/*!***************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/bail/index.js ***!
-  \***************************************************************************************/
+/*!*********************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/bail/index.js ***!
+  \*********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -22,9 +22,9 @@ function bail(err) {
 /***/ }),
 
 /***/ "../../../node_modules/character-entities-legacy/index.json":
-/*!**************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/character-entities-legacy/index.json ***!
-  \**************************************************************************************************************/
+/*!********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/character-entities-legacy/index.json ***!
+  \********************************************************************************************************/
 /*! exports provided: AElig, AMP, Aacute, Acirc, Agrave, Aring, Atilde, Auml, COPY, Ccedil, ETH, Eacute, Ecirc, Egrave, Euml, GT, Iacute, Icirc, Igrave, Iuml, LT, Ntilde, Oacute, Ocirc, Ograve, Oslash, Otilde, Ouml, QUOT, REG, THORN, Uacute, Ucirc, Ugrave, Uuml, Yacute, aacute, acirc, acute, aelig, agrave, amp, aring, atilde, auml, brvbar, ccedil, cedil, cent, copy, curren, deg, divide, eacute, ecirc, egrave, eth, euml, frac12, frac14, frac34, gt, iacute, icirc, iexcl, igrave, iquest, iuml, laquo, lt, macr, micro, middot, nbsp, not, ntilde, oacute, ocirc, ograve, ordf, ordm, oslash, otilde, ouml, para, plusmn, pound, quot, raquo, reg, sect, shy, sup1, sup2, sup3, szlig, thorn, times, uacute, ucirc, ugrave, uml, uuml, yacute, yen, yuml, default */
 /***/ (function(module) {
 
@@ -33,9 +33,9 @@ module.exports = JSON.parse("{\"AElig\":\"Æ\",\"AMP\":\"&\",\"Aacute\":\"Á\",\
 /***/ }),
 
 /***/ "../../../node_modules/character-reference-invalid/index.json":
-/*!****************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/character-reference-invalid/index.json ***!
-  \****************************************************************************************************************/
+/*!**********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/character-reference-invalid/index.json ***!
+  \**********************************************************************************************************/
 /*! exports provided: 0, 128, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 142, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 158, 159, default */
 /***/ (function(module) {
 
@@ -44,9 +44,9 @@ module.exports = JSON.parse("{\"0\":\"�\",\"128\":\"€\",\"130\":\"‚\",\"13
 /***/ }),
 
 /***/ "../../../node_modules/collapse-white-space/index.js":
-/*!*******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/collapse-white-space/index.js ***!
-  \*******************************************************************************************************/
+/*!*************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/collapse-white-space/index.js ***!
+  \*************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -64,9 +64,9 @@ function collapse(value) {
 /***/ }),
 
 /***/ "../../../node_modules/extend/index.js":
-/*!*****************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/extend/index.js ***!
-  \*****************************************************************************************/
+/*!***********************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/extend/index.js ***!
+  \***********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -193,9 +193,9 @@ module.exports = function extend() {
 /***/ }),
 
 /***/ "../../../node_modules/inherits/inherits_browser.js":
-/*!******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/inherits/inherits_browser.js ***!
-  \******************************************************************************************************/
+/*!************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/inherits/inherits_browser.js ***!
+  \************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -231,9 +231,9 @@ if (typeof Object.create === 'function') {
 /***/ }),
 
 /***/ "../../../node_modules/is-alphabetical/index.js":
-/*!**************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/is-alphabetical/index.js ***!
-  \**************************************************************************************************/
+/*!********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/is-alphabetical/index.js ***!
+  \********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -257,9 +257,9 @@ function alphabetical(character) {
 /***/ }),
 
 /***/ "../../../node_modules/is-alphanumerical/index.js":
-/*!****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/is-alphanumerical/index.js ***!
-  \****************************************************************************************************/
+/*!**********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/is-alphanumerical/index.js ***!
+  \**********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -281,9 +281,9 @@ function alphanumerical(character) {
 /***/ }),
 
 /***/ "../../../node_modules/is-buffer/index.js":
-/*!********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/is-buffer/index.js ***!
-  \********************************************************************************************/
+/*!**************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/is-buffer/index.js ***!
+  \**************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -313,9 +313,9 @@ function isSlowBuffer (obj) {
 /***/ }),
 
 /***/ "../../../node_modules/is-decimal/index.js":
-/*!*********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/is-decimal/index.js ***!
-  \*********************************************************************************************/
+/*!***************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/is-decimal/index.js ***!
+  \***************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -336,9 +336,9 @@ function decimal(character) {
 /***/ }),
 
 /***/ "../../../node_modules/is-hexadecimal/index.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/is-hexadecimal/index.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/is-hexadecimal/index.js ***!
+  \*******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -363,9 +363,9 @@ function hexadecimal(character) {
 /***/ }),
 
 /***/ "../../../node_modules/is-plain-obj/index.js":
-/*!***********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/is-plain-obj/index.js ***!
-  \***********************************************************************************************/
+/*!*****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/is-plain-obj/index.js ***!
+  \*****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -382,9 +382,9 @@ module.exports = function (x) {
 /***/ }),
 
 /***/ "../../../node_modules/is-whitespace-character/index.js":
-/*!**********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/is-whitespace-character/index.js ***!
-  \**********************************************************************************************************/
+/*!****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/is-whitespace-character/index.js ***!
+  \****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -408,9 +408,9 @@ function whitespace(character) {
 /***/ }),
 
 /***/ "../../../node_modules/is-word-character/index.js":
-/*!****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/is-word-character/index.js ***!
-  \****************************************************************************************************/
+/*!**********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/is-word-character/index.js ***!
+  \**********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -434,9 +434,9 @@ function wordCharacter(character) {
 /***/ }),
 
 /***/ "../../../node_modules/markdown-escapes/index.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/markdown-escapes/index.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/markdown-escapes/index.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -503,9 +503,9 @@ function escapes(options) {
 /***/ }),
 
 /***/ "../../../node_modules/mdast-add-list-metadata/index.js":
-/*!**********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/mdast-add-list-metadata/index.js ***!
-  \**********************************************************************************************************/
+/*!****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/mdast-add-list-metadata/index.js ***!
+  \****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -535,9 +535,9 @@ module.exports = addListMetadata;
 /***/ }),
 
 /***/ "../../../node_modules/mdast-add-list-metadata/node_modules/unist-util-visit-parents/index.js":
-/*!************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/mdast-add-list-metadata/node_modules/unist-util-visit-parents/index.js ***!
-  \************************************************************************************************************************************************/
+/*!******************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/mdast-add-list-metadata/node_modules/unist-util-visit-parents/index.js ***!
+  \******************************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -599,9 +599,9 @@ function visitParents(tree, type, visitor) {
 /***/ }),
 
 /***/ "../../../node_modules/path-browserify/index.js":
-/*!**************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/path-browserify/index.js ***!
-  \**************************************************************************************************/
+/*!********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/path-browserify/index.js ***!
+  \********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -913,9 +913,9 @@ var substr = 'ab'.substr(-1) === 'b'
 /***/ }),
 
 /***/ "../../../node_modules/process/browser.js":
-/*!********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/process/browser.js ***!
-  \********************************************************************************************/
+/*!**************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/process/browser.js ***!
+  \**************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -1108,9 +1108,9 @@ process.umask = function() { return 0; };
 /***/ }),
 
 /***/ "../../../node_modules/react-markdown/lib/ast-to-react.js":
-/*!************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-markdown/lib/ast-to-react.js ***!
-  \************************************************************************************************************/
+/*!******************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-markdown/lib/ast-to-react.js ***!
+  \******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1389,9 +1389,9 @@ module.exports = astToReact;
 /***/ }),
 
 /***/ "../../../node_modules/react-markdown/lib/get-definitions.js":
-/*!***************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-markdown/lib/get-definitions.js ***!
-  \***************************************************************************************************************/
+/*!*********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-markdown/lib/get-definitions.js ***!
+  \*********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1415,9 +1415,9 @@ module.exports = function getDefinitions(node) {
 /***/ }),
 
 /***/ "../../../node_modules/react-markdown/lib/plugins/disallow-node.js":
-/*!*********************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-markdown/lib/plugins/disallow-node.js ***!
-  \*********************************************************************************************************************/
+/*!***************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-markdown/lib/plugins/disallow-node.js ***!
+  \***************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1471,9 +1471,9 @@ function untangle(node, index, parent, mode) {
 /***/ }),
 
 /***/ "../../../node_modules/react-markdown/lib/plugins/naive-html.js":
-/*!******************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-markdown/lib/plugins/naive-html.js ***!
-  \******************************************************************************************************************/
+/*!************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-markdown/lib/plugins/naive-html.js ***!
+  \************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1577,9 +1577,9 @@ function virtual(fromNode, toNode, parent) {
 /***/ }),
 
 /***/ "../../../node_modules/react-markdown/lib/react-markdown.js":
-/*!**************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-markdown/lib/react-markdown.js ***!
-  \**************************************************************************************************************/
+/*!********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-markdown/lib/react-markdown.js ***!
+  \********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1723,9 +1723,9 @@ module.exports = ReactMarkdown;
 /***/ }),
 
 /***/ "../../../node_modules/react-markdown/lib/renderers.js":
-/*!*********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-markdown/lib/renderers.js ***!
-  \*********************************************************************************************************/
+/*!***************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-markdown/lib/renderers.js ***!
+  \***************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1877,9 +1877,9 @@ function getCoreProps(props) {
 /***/ }),
 
 /***/ "../../../node_modules/react-markdown/lib/symbols.js":
-/*!*******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-markdown/lib/symbols.js ***!
-  \*******************************************************************************************************/
+/*!*************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-markdown/lib/symbols.js ***!
+  \*************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1892,9 +1892,9 @@ exports.HtmlParser = typeof Symbol === 'undefined' ? HtmlParser : Symbol(HtmlPar
 /***/ }),
 
 /***/ "../../../node_modules/react-markdown/lib/uri-transformer.js":
-/*!***************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-markdown/lib/uri-transformer.js ***!
-  \***************************************************************************************************************/
+/*!*********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-markdown/lib/uri-transformer.js ***!
+  \*********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1947,9 +1947,9 @@ module.exports = function uriTransformer(uri) {
 /***/ }),
 
 /***/ "../../../node_modules/react-markdown/lib/wrap-table-rows.js":
-/*!***************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-markdown/lib/wrap-table-rows.js ***!
-  \***************************************************************************************************************/
+/*!*********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-markdown/lib/wrap-table-rows.js ***!
+  \*********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1988,9 +1988,9 @@ function wrap(table) {
 /***/ }),
 
 /***/ "../../../node_modules/react-markdown/node_modules/unist-util-is/convert.js":
-/*!******************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-markdown/node_modules/unist-util-is/convert.js ***!
-  \******************************************************************************************************************************/
+/*!************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-markdown/node_modules/unist-util-is/convert.js ***!
+  \************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2087,9 +2087,9 @@ function ok() {
 /***/ }),
 
 /***/ "../../../node_modules/react-markdown/node_modules/unist-util-visit-parents/index.js":
-/*!***************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-markdown/node_modules/unist-util-visit-parents/index.js ***!
-  \***************************************************************************************************************************************/
+/*!*********************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-markdown/node_modules/unist-util-visit-parents/index.js ***!
+  \*********************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2177,9 +2177,9 @@ function toResult(value) {
 /***/ }),
 
 /***/ "../../../node_modules/react-markdown/node_modules/unist-util-visit/index.js":
-/*!*******************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-markdown/node_modules/unist-util-visit/index.js ***!
-  \*******************************************************************************************************************************/
+/*!*************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-markdown/node_modules/unist-util-visit/index.js ***!
+  \*************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2218,9 +2218,9 @@ function visit(tree, test, visitor, reverse) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/index.js":
-/*!***********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/index.js ***!
-  \***********************************************************************************************/
+/*!*****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/index.js ***!
+  \*****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2244,9 +2244,9 @@ function parse(options) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/block-elements.json":
-/*!**************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/block-elements.json ***!
-  \**************************************************************************************************************/
+/*!********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/block-elements.json ***!
+  \********************************************************************************************************/
 /*! exports provided: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, default */
 /***/ (function(module) {
 
@@ -2255,9 +2255,9 @@ module.exports = JSON.parse("[\"address\",\"article\",\"aside\",\"base\",\"basef
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/decode.js":
-/*!****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/decode.js ***!
-  \****************************************************************************************************/
+/*!**********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/decode.js ***!
+  \**********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2331,9 +2331,9 @@ function factory(ctx) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/defaults.js":
-/*!******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/defaults.js ***!
-  \******************************************************************************************************/
+/*!************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/defaults.js ***!
+  \************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2353,9 +2353,9 @@ module.exports = {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/locate/break.js":
-/*!**********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/locate/break.js ***!
-  \**********************************************************************************************************/
+/*!****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/locate/break.js ***!
+  \****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2382,9 +2382,9 @@ function locate(value, fromIndex) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/locate/code-inline.js":
-/*!****************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/locate/code-inline.js ***!
-  \****************************************************************************************************************/
+/*!**********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/locate/code-inline.js ***!
+  \**********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2401,9 +2401,9 @@ function locate(value, fromIndex) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/locate/delete.js":
-/*!***********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/locate/delete.js ***!
-  \***********************************************************************************************************/
+/*!*****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/locate/delete.js ***!
+  \*****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2420,9 +2420,9 @@ function locate(value, fromIndex) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/locate/emphasis.js":
-/*!*************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/locate/emphasis.js ***!
-  \*************************************************************************************************************/
+/*!*******************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/locate/emphasis.js ***!
+  \*******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2450,9 +2450,9 @@ function locate(value, fromIndex) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/locate/escape.js":
-/*!***********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/locate/escape.js ***!
-  \***********************************************************************************************************/
+/*!*****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/locate/escape.js ***!
+  \*****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2469,9 +2469,9 @@ function locate(value, fromIndex) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/locate/link.js":
-/*!*********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/locate/link.js ***!
-  \*********************************************************************************************************/
+/*!***************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/locate/link.js ***!
+  \***************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2497,9 +2497,9 @@ function locate(value, fromIndex) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/locate/strong.js":
-/*!***********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/locate/strong.js ***!
-  \***********************************************************************************************************/
+/*!*****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/locate/strong.js ***!
+  \*****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2527,9 +2527,9 @@ function locate(value, fromIndex) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/locate/tag.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/locate/tag.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/locate/tag.js ***!
+  \**************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2546,9 +2546,9 @@ function locate(value, fromIndex) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/locate/url.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/locate/url.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/locate/url.js ***!
+  \**************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2584,9 +2584,9 @@ function locate(value, fromIndex) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/parse.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/parse.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/parse.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2641,9 +2641,9 @@ function parse() {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/parser.js":
-/*!****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/parser.js ***!
-  \****************************************************************************************************/
+/*!**********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/parser.js ***!
+  \**********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2805,9 +2805,9 @@ function keys(value) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/set-options.js":
-/*!*********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/set-options.js ***!
-  \*********************************************************************************************************/
+/*!***************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/set-options.js ***!
+  \***************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2864,9 +2864,9 @@ function setOptions(options) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/auto-link.js":
-/*!****************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/auto-link.js ***!
-  \****************************************************************************************************************/
+/*!**********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/auto-link.js ***!
+  \**********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3021,9 +3021,9 @@ function autoLink(eat, value, silent) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/blockquote.js":
-/*!*****************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/blockquote.js ***!
-  \*****************************************************************************************************************/
+/*!***********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/blockquote.js ***!
+  \***********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3162,9 +3162,9 @@ function blockquote(eat, value, silent) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/break.js":
-/*!************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/break.js ***!
-  \************************************************************************************************************/
+/*!******************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/break.js ***!
+  \******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3214,9 +3214,9 @@ function hardBreak(eat, value, silent) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/code-fenced.js":
-/*!******************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/code-fenced.js ***!
-  \******************************************************************************************************************/
+/*!************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/code-fenced.js ***!
+  \************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3462,9 +3462,9 @@ function fencedCode(eat, value, silent) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/code-indented.js":
-/*!********************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/code-indented.js ***!
-  \********************************************************************************************************************/
+/*!**************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/code-indented.js ***!
+  \**************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3572,9 +3572,9 @@ function indentedCode(eat, value, silent) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/code-inline.js":
-/*!******************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/code-inline.js ***!
-  \******************************************************************************************************************/
+/*!************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/code-inline.js ***!
+  \************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3696,9 +3696,9 @@ function inlineCode(eat, value, silent) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/definition.js":
-/*!*****************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/definition.js ***!
-  \*****************************************************************************************************************/
+/*!***********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/definition.js ***!
+  \***********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3986,9 +3986,9 @@ function isUnclosedURLCharacter(character) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/delete.js":
-/*!*************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/delete.js ***!
-  \*************************************************************************************************************/
+/*!*******************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/delete.js ***!
+  \*******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4058,9 +4058,9 @@ function strikethrough(eat, value, silent) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/emphasis.js":
-/*!***************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/emphasis.js ***!
-  \***************************************************************************************************************/
+/*!*********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/emphasis.js ***!
+  \*********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4155,9 +4155,9 @@ function emphasis(eat, value, silent) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/escape.js":
-/*!*************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/escape.js ***!
-  \*************************************************************************************************************/
+/*!*******************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/escape.js ***!
+  \*******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4201,9 +4201,9 @@ function escape(eat, value, silent) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/footnote-definition.js":
-/*!**************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/footnote-definition.js ***!
-  \**************************************************************************************************************************/
+/*!********************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/footnote-definition.js ***!
+  \********************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4398,9 +4398,9 @@ function footnoteDefinition(eat, value, silent) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/heading-atx.js":
-/*!******************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/heading-atx.js ***!
-  \******************************************************************************************************************/
+/*!************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/heading-atx.js ***!
+  \************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4551,9 +4551,9 @@ function atxHeading(eat, value, silent) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/heading-setext.js":
-/*!*********************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/heading-setext.js ***!
-  \*********************************************************************************************************************/
+/*!***************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/heading-setext.js ***!
+  \***************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4670,9 +4670,9 @@ function setextHeading(eat, value, silent) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/html-block.js":
-/*!*****************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/html-block.js ***!
-  \*****************************************************************************************************************/
+/*!***********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/html-block.js ***!
+  \***********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4776,9 +4776,9 @@ function blockHTML(eat, value, silent) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/html-inline.js":
-/*!******************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/html-inline.js ***!
-  \******************************************************************************************************************/
+/*!************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/html-inline.js ***!
+  \************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4842,9 +4842,9 @@ function inlineHTML(eat, value, silent) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/link.js":
-/*!***********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/link.js ***!
-  \***********************************************************************************************************/
+/*!*****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/link.js ***!
+  \*****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5246,9 +5246,9 @@ function link(eat, value, silent) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/list.js":
-/*!***********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/list.js ***!
-  \***********************************************************************************************************/
+/*!*****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/list.js ***!
+  \*****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5732,9 +5732,9 @@ function normalListItem(ctx, value, position) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/newline.js":
-/*!**************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/newline.js ***!
-  \**************************************************************************************************************/
+/*!********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/newline.js ***!
+  \********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5791,9 +5791,9 @@ function newline(eat, value, silent) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/paragraph.js":
-/*!****************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/paragraph.js ***!
-  \****************************************************************************************************************/
+/*!**********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/paragraph.js ***!
+  \**********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5925,9 +5925,9 @@ function paragraph(eat, value, silent) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/reference.js":
-/*!****************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/reference.js ***!
-  \****************************************************************************************************************/
+/*!**********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/reference.js ***!
+  \**********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6143,9 +6143,9 @@ function reference(eat, value, silent) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/strong.js":
-/*!*************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/strong.js ***!
-  \*************************************************************************************************************/
+/*!*******************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/strong.js ***!
+  \*******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6239,9 +6239,9 @@ function strong(eat, value, silent) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/table.js":
-/*!************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/table.js ***!
-  \************************************************************************************************************/
+/*!******************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/table.js ***!
+  \******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6517,9 +6517,9 @@ function table(eat, value, silent) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/text.js":
-/*!***********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/text.js ***!
-  \***********************************************************************************************************/
+/*!*****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/text.js ***!
+  \*****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6587,9 +6587,9 @@ function text(eat, value, silent) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/thematic-break.js":
-/*!*********************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/thematic-break.js ***!
-  \*********************************************************************************************************************/
+/*!***************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/thematic-break.js ***!
+  \***************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6669,9 +6669,9 @@ function thematicBreak(eat, value, silent) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenize/url.js":
-/*!**********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenize/url.js ***!
-  \**********************************************************************************************************/
+/*!****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenize/url.js ***!
+  \****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6825,9 +6825,9 @@ function url(eat, value, silent) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/tokenizer.js":
-/*!*******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/tokenizer.js ***!
-  \*******************************************************************************************************/
+/*!*************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/tokenizer.js ***!
+  \*************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -7168,9 +7168,9 @@ function factory(type) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/unescape.js":
-/*!******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/unescape.js ***!
-  \******************************************************************************************************/
+/*!************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/unescape.js ***!
+  \************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -7217,9 +7217,9 @@ function factory(ctx, key) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/util/get-indentation.js":
-/*!******************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/util/get-indentation.js ***!
-  \******************************************************************************************************************/
+/*!************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/util/get-indentation.js ***!
+  \************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -7261,9 +7261,9 @@ function indentation(value) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/util/html.js":
-/*!*******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/util/html.js ***!
-  \*******************************************************************************************************/
+/*!*************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/util/html.js ***!
+  \*************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -7298,9 +7298,9 @@ exports.tag = new RegExp('^(?:' +
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/util/interrupt.js":
-/*!************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/util/interrupt.js ***!
-  \************************************************************************************************************/
+/*!******************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/util/interrupt.js ***!
+  \******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -7353,9 +7353,9 @@ function interrupt(interruptors, tokenizers, ctx, params) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/util/normalize.js":
-/*!************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/util/normalize.js ***!
-  \************************************************************************************************************/
+/*!******************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/util/normalize.js ***!
+  \******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -7376,9 +7376,9 @@ function normalize(value) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/lib/util/remove-indentation.js":
-/*!*********************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/lib/util/remove-indentation.js ***!
-  \*********************************************************************************************************************/
+/*!***************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/lib/util/remove-indentation.js ***!
+  \***************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -7466,9 +7466,9 @@ function indentation(value, maximum) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/node_modules/parse-entities/decode-entity.browser.js":
-/*!*******************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/node_modules/parse-entities/decode-entity.browser.js ***!
-  \*******************************************************************************************************************************************/
+/*!*************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/node_modules/parse-entities/decode-entity.browser.js ***!
+  \*************************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -7508,9 +7508,9 @@ function decodeEntity(characters) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/node_modules/parse-entities/index.js":
-/*!***************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/node_modules/parse-entities/index.js ***!
-  \***************************************************************************************************************************/
+/*!*********************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/node_modules/parse-entities/index.js ***!
+  \*********************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -7970,9 +7970,9 @@ function disallowed(code) {
 /***/ }),
 
 /***/ "../../../node_modules/remark-parse/node_modules/vfile-location/index.js":
-/*!***************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/remark-parse/node_modules/vfile-location/index.js ***!
-  \***************************************************************************************************************************/
+/*!*********************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/remark-parse/node_modules/vfile-location/index.js ***!
+  \*********************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -8056,9 +8056,9 @@ function indices(value) {
 /***/ }),
 
 /***/ "../../../node_modules/repeat-string/index.js":
-/*!************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/repeat-string/index.js ***!
-  \************************************************************************************************/
+/*!******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/repeat-string/index.js ***!
+  \******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -8138,9 +8138,9 @@ function repeat(str, num) {
 /***/ }),
 
 /***/ "../../../node_modules/state-toggle/index.js":
-/*!***********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/state-toggle/index.js ***!
-  \***********************************************************************************************/
+/*!*****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/state-toggle/index.js ***!
+  \*****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -8173,9 +8173,9 @@ function factory(key, state, ctx) {
 /***/ }),
 
 /***/ "../../../node_modules/trim-trailing-lines/index.js":
-/*!******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/trim-trailing-lines/index.js ***!
-  \******************************************************************************************************/
+/*!************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/trim-trailing-lines/index.js ***!
+  \************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -8193,9 +8193,9 @@ function trimTrailingLines(value) {
 /***/ }),
 
 /***/ "../../../node_modules/trim/index.js":
-/*!***************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/trim/index.js ***!
-  \***************************************************************************************/
+/*!*********************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/trim/index.js ***!
+  \*********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -8226,9 +8226,9 @@ exports.right = function(str){
 /***/ }),
 
 /***/ "../../../node_modules/trough/index.js":
-/*!*****************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/trough/index.js ***!
-  \*****************************************************************************************/
+/*!***********************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/trough/index.js ***!
+  \***********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -8312,9 +8312,9 @@ function trough() {
 /***/ }),
 
 /***/ "../../../node_modules/trough/wrap.js":
-/*!****************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/trough/wrap.js ***!
-  \****************************************************************************************/
+/*!**********************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/trough/wrap.js ***!
+  \**********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -8388,9 +8388,9 @@ function wrap(fn, callback) {
 /***/ }),
 
 /***/ "../../../node_modules/unherit/index.js":
-/*!******************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/unherit/index.js ***!
-  \******************************************************************************************/
+/*!************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/unherit/index.js ***!
+  \************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -8445,9 +8445,9 @@ function unherit(Super) {
 /***/ }),
 
 /***/ "../../../node_modules/unified/index.js":
-/*!******************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/unified/index.js ***!
-  \******************************************************************************************/
+/*!************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/unified/index.js ***!
+  \************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -8923,9 +8923,9 @@ function assertDone(name, asyncName, complete) {
 /***/ }),
 
 /***/ "../../../node_modules/unified/node_modules/replace-ext/index.js":
-/*!*******************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/unified/node_modules/replace-ext/index.js ***!
-  \*******************************************************************************************************************/
+/*!*************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/unified/node_modules/replace-ext/index.js ***!
+  \*************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -8953,9 +8953,9 @@ module.exports = replaceExt;
 /***/ }),
 
 /***/ "../../../node_modules/unified/node_modules/vfile-message/index.js":
-/*!*********************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/unified/node_modules/vfile-message/index.js ***!
-  \*********************************************************************************************************************/
+/*!***************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/unified/node_modules/vfile-message/index.js ***!
+  \***************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -9059,9 +9059,9 @@ function parseOrigin(origin) {
 /***/ }),
 
 /***/ "../../../node_modules/unified/node_modules/vfile/core.js":
-/*!************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/unified/node_modules/vfile/core.js ***!
-  \************************************************************************************************************/
+/*!******************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/unified/node_modules/vfile/core.js ***!
+  \******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -9241,9 +9241,9 @@ function assertPath(path, name) {
 /***/ }),
 
 /***/ "../../../node_modules/unified/node_modules/vfile/index.js":
-/*!*************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/unified/node_modules/vfile/index.js ***!
-  \*************************************************************************************************************/
+/*!*******************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/unified/node_modules/vfile/index.js ***!
+  \*******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -9306,9 +9306,9 @@ function info() {
 /***/ }),
 
 /***/ "../../../node_modules/unist-util-remove-position/index.js":
-/*!*************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/unist-util-remove-position/index.js ***!
-  \*************************************************************************************************************/
+/*!*******************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/unist-util-remove-position/index.js ***!
+  \*******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -9336,9 +9336,9 @@ function soft(node) {
 /***/ }),
 
 /***/ "../../../node_modules/unist-util-remove-position/node_modules/unist-util-is/convert.js":
-/*!******************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/unist-util-remove-position/node_modules/unist-util-is/convert.js ***!
-  \******************************************************************************************************************************************/
+/*!************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/unist-util-remove-position/node_modules/unist-util-is/convert.js ***!
+  \************************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -9435,9 +9435,9 @@ function ok() {
 /***/ }),
 
 /***/ "../../../node_modules/unist-util-remove-position/node_modules/unist-util-visit-parents/index.js":
-/*!***************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/unist-util-remove-position/node_modules/unist-util-visit-parents/index.js ***!
-  \***************************************************************************************************************************************************/
+/*!*********************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/unist-util-remove-position/node_modules/unist-util-visit-parents/index.js ***!
+  \*********************************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -9525,9 +9525,9 @@ function toResult(value) {
 /***/ }),
 
 /***/ "../../../node_modules/unist-util-remove-position/node_modules/unist-util-visit/index.js":
-/*!*******************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/unist-util-remove-position/node_modules/unist-util-visit/index.js ***!
-  \*******************************************************************************************************************************************/
+/*!*************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/unist-util-remove-position/node_modules/unist-util-visit/index.js ***!
+  \*************************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -9566,9 +9566,9 @@ function visit(tree, test, visitor, reverse) {
 /***/ }),
 
 /***/ "../../../node_modules/unist-util-stringify-position/index.js":
-/*!****************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/unist-util-stringify-position/index.js ***!
-  \****************************************************************************************************************/
+/*!**********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/unist-util-stringify-position/index.js ***!
+  \**********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -9628,9 +9628,9 @@ function index(value) {
 /***/ }),
 
 /***/ "../../../node_modules/x-is-string/index.js":
-/*!**********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/x-is-string/index.js ***!
-  \**********************************************************************************************/
+/*!****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/x-is-string/index.js ***!
+  \****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -9646,9 +9646,9 @@ function isString(obj) {
 /***/ }),
 
 /***/ "../../../node_modules/xtend/immutable.js":
-/*!********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/xtend/immutable.js ***!
-  \********************************************************************************************/
+/*!**************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/xtend/immutable.js ***!
+  \**************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 

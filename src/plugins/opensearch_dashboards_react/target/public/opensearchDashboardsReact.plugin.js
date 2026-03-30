@@ -202,9 +202,9 @@
 /******/ ({
 
 /***/ "../../../node_modules/classnames/index.js":
-/*!*********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/classnames/index.js ***!
-  \*********************************************************************************************/
+/*!***************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/classnames/index.js ***!
+  \***************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -270,9 +270,9 @@ var __WEBPACK_AMD_DEFINE_ARRAY__, __WEBPACK_AMD_DEFINE_RESULT__;/*!
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/exit_full_screen_button/index.scss?v7dark":
-/*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-0-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-0-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-0-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-0-4!./public/exit_full_screen_button/index.scss?v7dark ***!
-  \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-0-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-0-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-0-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-0-4!./public/exit_full_screen_button/index.scss?v7dark ***!
+  \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -287,7 +287,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.dshExitFullScreenButton{box-shadow:0 12px 24px 0 rgba(0,0,0,.1),0 6px 12px 0 rgba(0,0,0,.1),0 4px 4px 0 rgba(0,0,0,.1),0 2px 2px 0 rgba(0,0,0,.1);left:8px;bottom:8px;position:fixed;display:block;padding:4px 8px;border:none;z-index:5;background:#fff;border-radius:4px;text-align:left}.dshExitFullScreenButton:hover{background:#fff}.dshExitFullScreenButton:hover .dshExitFullScreenButton__icon{color:#1d1e24}.dshExitFullScreenButton__text{line-height:1.2;color:#535966}.dshExitFullScreenButton__icon{color:#535966}\n", "",{"version":3,"sources":["webpack://./public/exit_full_screen_button/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,yBAAyB,yHAAyH,CAAC,QAAQ,CAAC,UAAU,CAAC,cAAc,CAAC,aAAa,CAAC,eAAe,CAAC,WAAW,CAAC,SAAS,CAAC,eAAe,CAAC,iBAAiB,CAAC,eAAe,CAAC,+BAA+B,eAAe,CAAC,8DAA8D,aAAa,CAAC,+BAA+B,eAAe,CAAC,aAAa,CAAC,+BAA+B,aAAa","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.dshExitFullScreenButton{box-shadow:0 12px 24px 0 rgba(0,0,0,.1),0 6px 12px 0 rgba(0,0,0,.1),0 4px 4px 0 rgba(0,0,0,.1),0 2px 2px 0 rgba(0,0,0,.1);left:8px;bottom:8px;position:fixed;display:block;padding:4px 8px;border:none;z-index:5;background:#fff;border-radius:4px;text-align:left}.dshExitFullScreenButton:hover{background:#fff}.dshExitFullScreenButton:hover .dshExitFullScreenButton__icon{color:#1d1e24}.dshExitFullScreenButton__text{line-height:1.2;color:#535966}.dshExitFullScreenButton__icon{color:#535966}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.dshExitFullScreenButton{box-shadow:0 12px 24px 0 rgba(0,0,0,.1),0 6px 12px 0 rgba(0,0,0,.1),0 4px 4px 0 rgba(0,0,0,.1),0 2px 2px 0 rgba(0,0,0,.1);left:8px;bottom:8px;position:fixed;display:block;padding:4px 8px;border:none;z-index:5;background:#fff;border-radius:4px;text-align:left}.dshExitFullScreenButton:hover{background:#fff}.dshExitFullScreenButton:hover .dshExitFullScreenButton__icon{color:#1d1e24}.dshExitFullScreenButton__text{line-height:1.2;color:#535966}.dshExitFullScreenButton__icon{color:#535966}\n", "",{"version":3,"sources":["webpack://./public/exit_full_screen_button/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,yBAAyB,yHAAyH,CAAC,QAAQ,CAAC,UAAU,CAAC,cAAc,CAAC,aAAa,CAAC,eAAe,CAAC,WAAW,CAAC,SAAS,CAAC,eAAe,CAAC,iBAAiB,CAAC,eAAe,CAAC,+BAA+B,eAAe,CAAC,8DAA8D,aAAa,CAAC,+BAA+B,eAAe,CAAC,aAAa,CAAC,+BAA+B,aAAa","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.dshExitFullScreenButton{box-shadow:0 12px 24px 0 rgba(0,0,0,.1),0 6px 12px 0 rgba(0,0,0,.1),0 4px 4px 0 rgba(0,0,0,.1),0 2px 2px 0 rgba(0,0,0,.1);left:8px;bottom:8px;position:fixed;display:block;padding:4px 8px;border:none;z-index:5;background:#fff;border-radius:4px;text-align:left}.dshExitFullScreenButton:hover{background:#fff}.dshExitFullScreenButton:hover .dshExitFullScreenButton__icon{color:#1d1e24}.dshExitFullScreenButton__text{line-height:1.2;color:#535966}.dshExitFullScreenButton__icon{color:#535966}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -295,9 +295,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/exit_full_screen_button/index.scss?v7light":
-/*!******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-1-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-1-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-1-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-1-4!./public/exit_full_screen_button/index.scss?v7light ***!
-  \******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-1-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-1-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-1-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-1-4!./public/exit_full_screen_button/index.scss?v7light ***!
+  \******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -312,7 +312,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.dshExitFullScreenButton{box-shadow:0 12px 24px 0 rgba(65,78,101,.1),0 6px 12px 0 rgba(65,78,101,.1),0 4px 4px 0 rgba(65,78,101,.1),0 2px 2px 0 rgba(65,78,101,.1);left:8px;bottom:8px;position:fixed;display:block;padding:4px 8px;border:none;z-index:5;background:#000;border-radius:4px;text-align:left}.dshExitFullScreenButton:hover{background:#000}.dshExitFullScreenButton:hover .dshExitFullScreenButton__icon{color:#fff}.dshExitFullScreenButton__text{line-height:1.2;color:#98a2b3}.dshExitFullScreenButton__icon{color:#98a2b3}\n", "",{"version":3,"sources":["webpack://./public/exit_full_screen_button/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,yBAAyB,yIAAyI,CAAC,QAAQ,CAAC,UAAU,CAAC,cAAc,CAAC,aAAa,CAAC,eAAe,CAAC,WAAW,CAAC,SAAS,CAAC,eAAe,CAAC,iBAAiB,CAAC,eAAe,CAAC,+BAA+B,eAAe,CAAC,8DAA8D,UAAU,CAAC,+BAA+B,eAAe,CAAC,aAAa,CAAC,+BAA+B,aAAa","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.dshExitFullScreenButton{box-shadow:0 12px 24px 0 rgba(65,78,101,.1),0 6px 12px 0 rgba(65,78,101,.1),0 4px 4px 0 rgba(65,78,101,.1),0 2px 2px 0 rgba(65,78,101,.1);left:8px;bottom:8px;position:fixed;display:block;padding:4px 8px;border:none;z-index:5;background:#000;border-radius:4px;text-align:left}.dshExitFullScreenButton:hover{background:#000}.dshExitFullScreenButton:hover .dshExitFullScreenButton__icon{color:#fff}.dshExitFullScreenButton__text{line-height:1.2;color:#98a2b3}.dshExitFullScreenButton__icon{color:#98a2b3}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.dshExitFullScreenButton{box-shadow:0 12px 24px 0 rgba(65,78,101,.1),0 6px 12px 0 rgba(65,78,101,.1),0 4px 4px 0 rgba(65,78,101,.1),0 2px 2px 0 rgba(65,78,101,.1);left:8px;bottom:8px;position:fixed;display:block;padding:4px 8px;border:none;z-index:5;background:#000;border-radius:4px;text-align:left}.dshExitFullScreenButton:hover{background:#000}.dshExitFullScreenButton:hover .dshExitFullScreenButton__icon{color:#fff}.dshExitFullScreenButton__text{line-height:1.2;color:#98a2b3}.dshExitFullScreenButton__icon{color:#98a2b3}\n", "",{"version":3,"sources":["webpack://./public/exit_full_screen_button/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,yBAAyB,yIAAyI,CAAC,QAAQ,CAAC,UAAU,CAAC,cAAc,CAAC,aAAa,CAAC,eAAe,CAAC,WAAW,CAAC,SAAS,CAAC,eAAe,CAAC,iBAAiB,CAAC,eAAe,CAAC,+BAA+B,eAAe,CAAC,8DAA8D,UAAU,CAAC,+BAA+B,eAAe,CAAC,aAAa,CAAC,+BAA+B,aAAa","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.dshExitFullScreenButton{box-shadow:0 12px 24px 0 rgba(65,78,101,.1),0 6px 12px 0 rgba(65,78,101,.1),0 4px 4px 0 rgba(65,78,101,.1),0 2px 2px 0 rgba(65,78,101,.1);left:8px;bottom:8px;position:fixed;display:block;padding:4px 8px;border:none;z-index:5;background:#000;border-radius:4px;text-align:left}.dshExitFullScreenButton:hover{background:#000}.dshExitFullScreenButton:hover .dshExitFullScreenButton__icon{color:#fff}.dshExitFullScreenButton__text{line-height:1.2;color:#98a2b3}.dshExitFullScreenButton__icon{color:#98a2b3}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -320,9 +320,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/exit_full_screen_button/index.scss?v8dark":
-/*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-2-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-2-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-2-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-2-4!./public/exit_full_screen_button/index.scss?v8dark ***!
-  \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-2-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-2-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-2-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-2-4!./public/exit_full_screen_button/index.scss?v8dark ***!
+  \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -337,7 +337,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.dshExitFullScreenButton{box-shadow:0 12px 24px 0 rgba(0,0,0,.1),0 6px 12px 0 rgba(0,0,0,.1),0 4px 4px 0 rgba(0,0,0,.1),0 2px 2px 0 rgba(0,0,0,.1);left:8px;bottom:8px;position:fixed;display:block;padding:4px 8px;border:none;z-index:5;background:#fcfeff;border-radius:4px;text-align:left}.dshExitFullScreenButton:hover{background:#fcfeff}.dshExitFullScreenButton:hover .dshExitFullScreenButton__icon{color:#0a121a}.dshExitFullScreenButton__text{line-height:1.2;color:#5b6875}.dshExitFullScreenButton__icon{color:#5b6875}\n", "",{"version":3,"sources":["webpack://./public/exit_full_screen_button/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,yBAAyB,yHAAyH,CAAC,QAAQ,CAAC,UAAU,CAAC,cAAc,CAAC,aAAa,CAAC,eAAe,CAAC,WAAW,CAAC,SAAS,CAAC,kBAAkB,CAAC,iBAAiB,CAAC,eAAe,CAAC,+BAA+B,kBAAkB,CAAC,8DAA8D,aAAa,CAAC,+BAA+B,eAAe,CAAC,aAAa,CAAC,+BAA+B,aAAa","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.dshExitFullScreenButton{box-shadow:0 12px 24px 0 rgba(0,0,0,.1),0 6px 12px 0 rgba(0,0,0,.1),0 4px 4px 0 rgba(0,0,0,.1),0 2px 2px 0 rgba(0,0,0,.1);left:8px;bottom:8px;position:fixed;display:block;padding:4px 8px;border:none;z-index:5;background:#fcfeff;border-radius:4px;text-align:left}.dshExitFullScreenButton:hover{background:#fcfeff}.dshExitFullScreenButton:hover .dshExitFullScreenButton__icon{color:#0a121a}.dshExitFullScreenButton__text{line-height:1.2;color:#5b6875}.dshExitFullScreenButton__icon{color:#5b6875}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.dshExitFullScreenButton{box-shadow:0 12px 24px 0 rgba(0,0,0,.1),0 6px 12px 0 rgba(0,0,0,.1),0 4px 4px 0 rgba(0,0,0,.1),0 2px 2px 0 rgba(0,0,0,.1);left:8px;bottom:8px;position:fixed;display:block;padding:4px 8px;border:none;z-index:5;background:#fcfeff;border-radius:4px;text-align:left}.dshExitFullScreenButton:hover{background:#fcfeff}.dshExitFullScreenButton:hover .dshExitFullScreenButton__icon{color:#0a121a}.dshExitFullScreenButton__text{line-height:1.2;color:#5b6875}.dshExitFullScreenButton__icon{color:#5b6875}\n", "",{"version":3,"sources":["webpack://./public/exit_full_screen_button/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,yBAAyB,yHAAyH,CAAC,QAAQ,CAAC,UAAU,CAAC,cAAc,CAAC,aAAa,CAAC,eAAe,CAAC,WAAW,CAAC,SAAS,CAAC,kBAAkB,CAAC,iBAAiB,CAAC,eAAe,CAAC,+BAA+B,kBAAkB,CAAC,8DAA8D,aAAa,CAAC,+BAA+B,eAAe,CAAC,aAAa,CAAC,+BAA+B,aAAa","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.dshExitFullScreenButton{box-shadow:0 12px 24px 0 rgba(0,0,0,.1),0 6px 12px 0 rgba(0,0,0,.1),0 4px 4px 0 rgba(0,0,0,.1),0 2px 2px 0 rgba(0,0,0,.1);left:8px;bottom:8px;position:fixed;display:block;padding:4px 8px;border:none;z-index:5;background:#fcfeff;border-radius:4px;text-align:left}.dshExitFullScreenButton:hover{background:#fcfeff}.dshExitFullScreenButton:hover .dshExitFullScreenButton__icon{color:#0a121a}.dshExitFullScreenButton__text{line-height:1.2;color:#5b6875}.dshExitFullScreenButton__icon{color:#5b6875}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -345,9 +345,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/exit_full_screen_button/index.scss?v8light":
-/*!******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-3-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-3-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-3-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-3-4!./public/exit_full_screen_button/index.scss?v8light ***!
-  \******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-3-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-3-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-3-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-3-4!./public/exit_full_screen_button/index.scss?v8light ***!
+  \******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -362,7 +362,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.dshExitFullScreenButton{box-shadow:0 12px 24px 0 rgba(82,100,116,.1),0 6px 12px 0 rgba(82,100,116,.1),0 4px 4px 0 rgba(82,100,116,.1),0 2px 2px 0 rgba(82,100,116,.1);left:8px;bottom:8px;position:fixed;display:block;padding:4px 8px;border:none;z-index:5;background:#0a1219;border-radius:4px;text-align:left}.dshExitFullScreenButton:hover{background:#0a1219}.dshExitFullScreenButton:hover .dshExitFullScreenButton__icon{color:#fcfeff}.dshExitFullScreenButton__text{line-height:1.2;color:#adb4ba}.dshExitFullScreenButton__icon{color:#adb4ba}\n", "",{"version":3,"sources":["webpack://./public/exit_full_screen_button/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,yBAAyB,6IAA6I,CAAC,QAAQ,CAAC,UAAU,CAAC,cAAc,CAAC,aAAa,CAAC,eAAe,CAAC,WAAW,CAAC,SAAS,CAAC,kBAAkB,CAAC,iBAAiB,CAAC,eAAe,CAAC,+BAA+B,kBAAkB,CAAC,8DAA8D,aAAa,CAAC,+BAA+B,eAAe,CAAC,aAAa,CAAC,+BAA+B,aAAa","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.dshExitFullScreenButton{box-shadow:0 12px 24px 0 rgba(82,100,116,.1),0 6px 12px 0 rgba(82,100,116,.1),0 4px 4px 0 rgba(82,100,116,.1),0 2px 2px 0 rgba(82,100,116,.1);left:8px;bottom:8px;position:fixed;display:block;padding:4px 8px;border:none;z-index:5;background:#0a1219;border-radius:4px;text-align:left}.dshExitFullScreenButton:hover{background:#0a1219}.dshExitFullScreenButton:hover .dshExitFullScreenButton__icon{color:#fcfeff}.dshExitFullScreenButton__text{line-height:1.2;color:#adb4ba}.dshExitFullScreenButton__icon{color:#adb4ba}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.dshExitFullScreenButton{box-shadow:0 12px 24px 0 rgba(82,100,116,.1),0 6px 12px 0 rgba(82,100,116,.1),0 4px 4px 0 rgba(82,100,116,.1),0 2px 2px 0 rgba(82,100,116,.1);left:8px;bottom:8px;position:fixed;display:block;padding:4px 8px;border:none;z-index:5;background:#0a1219;border-radius:4px;text-align:left}.dshExitFullScreenButton:hover{background:#0a1219}.dshExitFullScreenButton:hover .dshExitFullScreenButton__icon{color:#fcfeff}.dshExitFullScreenButton__text{line-height:1.2;color:#adb4ba}.dshExitFullScreenButton__icon{color:#adb4ba}\n", "",{"version":3,"sources":["webpack://./public/exit_full_screen_button/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,yBAAyB,6IAA6I,CAAC,QAAQ,CAAC,UAAU,CAAC,cAAc,CAAC,aAAa,CAAC,eAAe,CAAC,WAAW,CAAC,SAAS,CAAC,kBAAkB,CAAC,iBAAiB,CAAC,eAAe,CAAC,+BAA+B,kBAAkB,CAAC,8DAA8D,aAAa,CAAC,+BAA+B,eAAe,CAAC,aAAa,CAAC,+BAA+B,aAAa","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.dshExitFullScreenButton{box-shadow:0 12px 24px 0 rgba(82,100,116,.1),0 6px 12px 0 rgba(82,100,116,.1),0 4px 4px 0 rgba(82,100,116,.1),0 2px 2px 0 rgba(82,100,116,.1);left:8px;bottom:8px;position:fixed;display:block;padding:4px 8px;border:none;z-index:5;background:#0a1219;border-radius:4px;text-align:left}.dshExitFullScreenButton:hover{background:#0a1219}.dshExitFullScreenButton:hover .dshExitFullScreenButton__icon{color:#fcfeff}.dshExitFullScreenButton__text{line-height:1.2;color:#adb4ba}.dshExitFullScreenButton__icon{color:#adb4ba}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -370,9 +370,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/field_button/field_button.scss?v7dark":
-/*!*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-0-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-0-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-0-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-0-4!./public/field_button/field_button.scss?v7dark ***!
-  \*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-0-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-0-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-0-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-0-4!./public/field_button/field_button.scss?v7dark ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -387,7 +387,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdFieldButton{font-size:14px;font-size:0.875rem;line-height:1.5;border-radius:4px;margin-bottom:4px;display:flex;align-items:center;transition:box-shadow 150ms cubic-bezier(0.694, 0.0482, 0.335, 1),background-color 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.osdFieldButton:focus-within,.osdFieldButton-isActive{animation:350ms cubic-bezier(0.694, 0.0482, 0.335, 1) 1 normal forwards focusRingAnimate !important}.osdFieldButton--isDraggable{background:#25262e}.osdFieldButton--isDraggable:hover,.osdFieldButton--isDraggable:focus,.osdFieldButton--isDraggable:focus-within{box-shadow:0 6px 12px -1px rgba(0,0,0,.2),0 4px 4px -1px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.2);border-radius:4px;z-index:2}.osdFieldButton--isDraggable .osdFieldButton__button:hover,.osdFieldButton--isDraggable .osdFieldButton__button:focus{cursor:grab}.osdFieldButton__button{flex-grow:1;text-align:left;padding:8px;display:flex;align-items:flex-start}.osdFieldButton__fieldIcon{flex-shrink:0;line-height:0;margin-right:8px}.osdFieldButton__name{flex-grow:1;word-break:break-word}.osdFieldButton__infoIcon{flex-shrink:0;margin-left:4px}.osdFieldButton__fieldAction{margin-right:8px}.osdFieldButton--small{font-size:12px}.osdFieldButton--small .osdFieldButton__button{padding:4px}.osdFieldButton--small .osdFieldButton__fieldIcon,.osdFieldButton--small .osdFieldButton__fieldAction{margin-right:4px}\n", "",{"version":3,"sources":["webpack://./public/field_button/field_button.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,gBAAgB,cAAc,CAAC,kBAAkB,CAAC,eAAe,CAAC,iBAAiB,CAAC,iBAAiB,CAAC,YAAY,CAAC,kBAAkB,CAAC,8HAA8H,CAAC,sDAAsD,mGAAmG,CAAC,6BAA6B,kBAAkB,CAAC,gHAAgH,kGAAkG,CAAC,iBAAiB,CAAC,SAAS,CAAC,sHAAsH,WAAW,CAAC,wBAAwB,WAAW,CAAC,eAAe,CAAC,WAAW,CAAC,YAAY,CAAC,sBAAsB,CAAC,2BAA2B,aAAa,CAAC,aAAa,CAAC,gBAAgB,CAAC,sBAAsB,WAAW,CAAC,qBAAqB,CAAC,0BAA0B,aAAa,CAAC,eAAe,CAAC,6BAA6B,gBAAgB,CAAC,uBAAuB,cAAc,CAAC,+CAA+C,WAAW,CAAC,sGAAsG,gBAAgB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdFieldButton{font-size:14px;font-size:0.875rem;line-height:1.5;border-radius:4px;margin-bottom:4px;display:flex;align-items:center;transition:box-shadow 150ms cubic-bezier(0.694, 0.0482, 0.335, 1),background-color 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.osdFieldButton:focus-within,.osdFieldButton-isActive{animation:350ms cubic-bezier(0.694, 0.0482, 0.335, 1) 1 normal forwards focusRingAnimate !important}.osdFieldButton--isDraggable{background:#25262e}.osdFieldButton--isDraggable:hover,.osdFieldButton--isDraggable:focus,.osdFieldButton--isDraggable:focus-within{box-shadow:0 6px 12px -1px rgba(0,0,0,.2),0 4px 4px -1px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.2);border-radius:4px;z-index:2}.osdFieldButton--isDraggable .osdFieldButton__button:hover,.osdFieldButton--isDraggable .osdFieldButton__button:focus{cursor:grab}.osdFieldButton__button{flex-grow:1;text-align:left;padding:8px;display:flex;align-items:flex-start}.osdFieldButton__fieldIcon{flex-shrink:0;line-height:0;margin-right:8px}.osdFieldButton__name{flex-grow:1;word-break:break-word}.osdFieldButton__infoIcon{flex-shrink:0;margin-left:4px}.osdFieldButton__fieldAction{margin-right:8px}.osdFieldButton--small{font-size:12px}.osdFieldButton--small .osdFieldButton__button{padding:4px}.osdFieldButton--small .osdFieldButton__fieldIcon,.osdFieldButton--small .osdFieldButton__fieldAction{margin-right:4px}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdFieldButton{font-size:14px;font-size:0.875rem;line-height:1.5;border-radius:4px;margin-bottom:4px;display:flex;align-items:center;transition:box-shadow 150ms cubic-bezier(0.694, 0.0482, 0.335, 1),background-color 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.osdFieldButton:focus-within,.osdFieldButton-isActive{animation:350ms cubic-bezier(0.694, 0.0482, 0.335, 1) 1 normal forwards focusRingAnimate !important}.osdFieldButton--isDraggable{background:#25262e}.osdFieldButton--isDraggable:hover,.osdFieldButton--isDraggable:focus,.osdFieldButton--isDraggable:focus-within{box-shadow:0 6px 12px -1px rgba(0,0,0,.2),0 4px 4px -1px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.2);border-radius:4px;z-index:2}.osdFieldButton--isDraggable .osdFieldButton__button:hover,.osdFieldButton--isDraggable .osdFieldButton__button:focus{cursor:grab}.osdFieldButton__button{flex-grow:1;text-align:left;padding:8px;display:flex;align-items:flex-start}.osdFieldButton__fieldIcon{flex-shrink:0;line-height:0;margin-right:8px}.osdFieldButton__name{flex-grow:1;word-break:break-word}.osdFieldButton__infoIcon{flex-shrink:0;margin-left:4px}.osdFieldButton__fieldAction{margin-right:8px}.osdFieldButton--small{font-size:12px}.osdFieldButton--small .osdFieldButton__button{padding:4px}.osdFieldButton--small .osdFieldButton__fieldIcon,.osdFieldButton--small .osdFieldButton__fieldAction{margin-right:4px}\n", "",{"version":3,"sources":["webpack://./public/field_button/field_button.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,gBAAgB,cAAc,CAAC,kBAAkB,CAAC,eAAe,CAAC,iBAAiB,CAAC,iBAAiB,CAAC,YAAY,CAAC,kBAAkB,CAAC,8HAA8H,CAAC,sDAAsD,mGAAmG,CAAC,6BAA6B,kBAAkB,CAAC,gHAAgH,kGAAkG,CAAC,iBAAiB,CAAC,SAAS,CAAC,sHAAsH,WAAW,CAAC,wBAAwB,WAAW,CAAC,eAAe,CAAC,WAAW,CAAC,YAAY,CAAC,sBAAsB,CAAC,2BAA2B,aAAa,CAAC,aAAa,CAAC,gBAAgB,CAAC,sBAAsB,WAAW,CAAC,qBAAqB,CAAC,0BAA0B,aAAa,CAAC,eAAe,CAAC,6BAA6B,gBAAgB,CAAC,uBAAuB,cAAc,CAAC,+CAA+C,WAAW,CAAC,sGAAsG,gBAAgB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdFieldButton{font-size:14px;font-size:0.875rem;line-height:1.5;border-radius:4px;margin-bottom:4px;display:flex;align-items:center;transition:box-shadow 150ms cubic-bezier(0.694, 0.0482, 0.335, 1),background-color 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.osdFieldButton:focus-within,.osdFieldButton-isActive{animation:350ms cubic-bezier(0.694, 0.0482, 0.335, 1) 1 normal forwards focusRingAnimate !important}.osdFieldButton--isDraggable{background:#25262e}.osdFieldButton--isDraggable:hover,.osdFieldButton--isDraggable:focus,.osdFieldButton--isDraggable:focus-within{box-shadow:0 6px 12px -1px rgba(0,0,0,.2),0 4px 4px -1px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.2);border-radius:4px;z-index:2}.osdFieldButton--isDraggable .osdFieldButton__button:hover,.osdFieldButton--isDraggable .osdFieldButton__button:focus{cursor:grab}.osdFieldButton__button{flex-grow:1;text-align:left;padding:8px;display:flex;align-items:flex-start}.osdFieldButton__fieldIcon{flex-shrink:0;line-height:0;margin-right:8px}.osdFieldButton__name{flex-grow:1;word-break:break-word}.osdFieldButton__infoIcon{flex-shrink:0;margin-left:4px}.osdFieldButton__fieldAction{margin-right:8px}.osdFieldButton--small{font-size:12px}.osdFieldButton--small .osdFieldButton__button{padding:4px}.osdFieldButton--small .osdFieldButton__fieldIcon,.osdFieldButton--small .osdFieldButton__fieldAction{margin-right:4px}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -395,9 +395,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/field_button/field_button.scss?v7light":
-/*!**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-1-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-1-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-1-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-1-4!./public/field_button/field_button.scss?v7light ***!
-  \**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-1-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-1-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-1-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-1-4!./public/field_button/field_button.scss?v7light ***!
+  \**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -412,7 +412,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdFieldButton{font-size:14px;font-size:0.875rem;line-height:1.5;border-radius:4px;margin-bottom:4px;display:flex;align-items:center;transition:box-shadow 150ms cubic-bezier(0.694, 0.0482, 0.335, 1),background-color 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.osdFieldButton:focus-within,.osdFieldButton-isActive{animation:350ms cubic-bezier(0.694, 0.0482, 0.335, 1) 1 normal forwards focusRingAnimate !important}.osdFieldButton--isDraggable{background:#fff}.osdFieldButton--isDraggable:hover,.osdFieldButton--isDraggable:focus,.osdFieldButton--isDraggable:focus-within{box-shadow:0 6px 12px -1px rgba(152,162,179,.2),0 4px 4px -1px rgba(152,162,179,.2),0 2px 2px 0 rgba(152,162,179,.2);border-radius:4px;z-index:2}.osdFieldButton--isDraggable .osdFieldButton__button:hover,.osdFieldButton--isDraggable .osdFieldButton__button:focus{cursor:grab}.osdFieldButton__button{flex-grow:1;text-align:left;padding:8px;display:flex;align-items:flex-start}.osdFieldButton__fieldIcon{flex-shrink:0;line-height:0;margin-right:8px}.osdFieldButton__name{flex-grow:1;word-break:break-word}.osdFieldButton__infoIcon{flex-shrink:0;margin-left:4px}.osdFieldButton__fieldAction{margin-right:8px}.osdFieldButton--small{font-size:12px}.osdFieldButton--small .osdFieldButton__button{padding:4px}.osdFieldButton--small .osdFieldButton__fieldIcon,.osdFieldButton--small .osdFieldButton__fieldAction{margin-right:4px}\n", "",{"version":3,"sources":["webpack://./public/field_button/field_button.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,gBAAgB,cAAc,CAAC,kBAAkB,CAAC,eAAe,CAAC,iBAAiB,CAAC,iBAAiB,CAAC,YAAY,CAAC,kBAAkB,CAAC,8HAA8H,CAAC,sDAAsD,mGAAmG,CAAC,6BAA6B,eAAe,CAAC,gHAAgH,oHAAoH,CAAC,iBAAiB,CAAC,SAAS,CAAC,sHAAsH,WAAW,CAAC,wBAAwB,WAAW,CAAC,eAAe,CAAC,WAAW,CAAC,YAAY,CAAC,sBAAsB,CAAC,2BAA2B,aAAa,CAAC,aAAa,CAAC,gBAAgB,CAAC,sBAAsB,WAAW,CAAC,qBAAqB,CAAC,0BAA0B,aAAa,CAAC,eAAe,CAAC,6BAA6B,gBAAgB,CAAC,uBAAuB,cAAc,CAAC,+CAA+C,WAAW,CAAC,sGAAsG,gBAAgB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdFieldButton{font-size:14px;font-size:0.875rem;line-height:1.5;border-radius:4px;margin-bottom:4px;display:flex;align-items:center;transition:box-shadow 150ms cubic-bezier(0.694, 0.0482, 0.335, 1),background-color 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.osdFieldButton:focus-within,.osdFieldButton-isActive{animation:350ms cubic-bezier(0.694, 0.0482, 0.335, 1) 1 normal forwards focusRingAnimate !important}.osdFieldButton--isDraggable{background:#fff}.osdFieldButton--isDraggable:hover,.osdFieldButton--isDraggable:focus,.osdFieldButton--isDraggable:focus-within{box-shadow:0 6px 12px -1px rgba(152,162,179,.2),0 4px 4px -1px rgba(152,162,179,.2),0 2px 2px 0 rgba(152,162,179,.2);border-radius:4px;z-index:2}.osdFieldButton--isDraggable .osdFieldButton__button:hover,.osdFieldButton--isDraggable .osdFieldButton__button:focus{cursor:grab}.osdFieldButton__button{flex-grow:1;text-align:left;padding:8px;display:flex;align-items:flex-start}.osdFieldButton__fieldIcon{flex-shrink:0;line-height:0;margin-right:8px}.osdFieldButton__name{flex-grow:1;word-break:break-word}.osdFieldButton__infoIcon{flex-shrink:0;margin-left:4px}.osdFieldButton__fieldAction{margin-right:8px}.osdFieldButton--small{font-size:12px}.osdFieldButton--small .osdFieldButton__button{padding:4px}.osdFieldButton--small .osdFieldButton__fieldIcon,.osdFieldButton--small .osdFieldButton__fieldAction{margin-right:4px}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdFieldButton{font-size:14px;font-size:0.875rem;line-height:1.5;border-radius:4px;margin-bottom:4px;display:flex;align-items:center;transition:box-shadow 150ms cubic-bezier(0.694, 0.0482, 0.335, 1),background-color 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.osdFieldButton:focus-within,.osdFieldButton-isActive{animation:350ms cubic-bezier(0.694, 0.0482, 0.335, 1) 1 normal forwards focusRingAnimate !important}.osdFieldButton--isDraggable{background:#fff}.osdFieldButton--isDraggable:hover,.osdFieldButton--isDraggable:focus,.osdFieldButton--isDraggable:focus-within{box-shadow:0 6px 12px -1px rgba(152,162,179,.2),0 4px 4px -1px rgba(152,162,179,.2),0 2px 2px 0 rgba(152,162,179,.2);border-radius:4px;z-index:2}.osdFieldButton--isDraggable .osdFieldButton__button:hover,.osdFieldButton--isDraggable .osdFieldButton__button:focus{cursor:grab}.osdFieldButton__button{flex-grow:1;text-align:left;padding:8px;display:flex;align-items:flex-start}.osdFieldButton__fieldIcon{flex-shrink:0;line-height:0;margin-right:8px}.osdFieldButton__name{flex-grow:1;word-break:break-word}.osdFieldButton__infoIcon{flex-shrink:0;margin-left:4px}.osdFieldButton__fieldAction{margin-right:8px}.osdFieldButton--small{font-size:12px}.osdFieldButton--small .osdFieldButton__button{padding:4px}.osdFieldButton--small .osdFieldButton__fieldIcon,.osdFieldButton--small .osdFieldButton__fieldAction{margin-right:4px}\n", "",{"version":3,"sources":["webpack://./public/field_button/field_button.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,gBAAgB,cAAc,CAAC,kBAAkB,CAAC,eAAe,CAAC,iBAAiB,CAAC,iBAAiB,CAAC,YAAY,CAAC,kBAAkB,CAAC,8HAA8H,CAAC,sDAAsD,mGAAmG,CAAC,6BAA6B,eAAe,CAAC,gHAAgH,oHAAoH,CAAC,iBAAiB,CAAC,SAAS,CAAC,sHAAsH,WAAW,CAAC,wBAAwB,WAAW,CAAC,eAAe,CAAC,WAAW,CAAC,YAAY,CAAC,sBAAsB,CAAC,2BAA2B,aAAa,CAAC,aAAa,CAAC,gBAAgB,CAAC,sBAAsB,WAAW,CAAC,qBAAqB,CAAC,0BAA0B,aAAa,CAAC,eAAe,CAAC,6BAA6B,gBAAgB,CAAC,uBAAuB,cAAc,CAAC,+CAA+C,WAAW,CAAC,sGAAsG,gBAAgB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdFieldButton{font-size:14px;font-size:0.875rem;line-height:1.5;border-radius:4px;margin-bottom:4px;display:flex;align-items:center;transition:box-shadow 150ms cubic-bezier(0.694, 0.0482, 0.335, 1),background-color 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.osdFieldButton:focus-within,.osdFieldButton-isActive{animation:350ms cubic-bezier(0.694, 0.0482, 0.335, 1) 1 normal forwards focusRingAnimate !important}.osdFieldButton--isDraggable{background:#fff}.osdFieldButton--isDraggable:hover,.osdFieldButton--isDraggable:focus,.osdFieldButton--isDraggable:focus-within{box-shadow:0 6px 12px -1px rgba(152,162,179,.2),0 4px 4px -1px rgba(152,162,179,.2),0 2px 2px 0 rgba(152,162,179,.2);border-radius:4px;z-index:2}.osdFieldButton--isDraggable .osdFieldButton__button:hover,.osdFieldButton--isDraggable .osdFieldButton__button:focus{cursor:grab}.osdFieldButton__button{flex-grow:1;text-align:left;padding:8px;display:flex;align-items:flex-start}.osdFieldButton__fieldIcon{flex-shrink:0;line-height:0;margin-right:8px}.osdFieldButton__name{flex-grow:1;word-break:break-word}.osdFieldButton__infoIcon{flex-shrink:0;margin-left:4px}.osdFieldButton__fieldAction{margin-right:8px}.osdFieldButton--small{font-size:12px}.osdFieldButton--small .osdFieldButton__button{padding:4px}.osdFieldButton--small .osdFieldButton__fieldIcon,.osdFieldButton--small .osdFieldButton__fieldAction{margin-right:4px}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -420,9 +420,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/field_button/field_button.scss?v8dark":
-/*!*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-2-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-2-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-2-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-2-4!./public/field_button/field_button.scss?v8dark ***!
-  \*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-2-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-2-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-2-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-2-4!./public/field_button/field_button.scss?v8dark ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -437,7 +437,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdFieldButton{font-size:15.75px;font-size:0.875rem;line-height:1.333333;border-radius:4px;margin-bottom:4px;display:flex;align-items:center;transition:box-shadow 150ms cubic-bezier(0.694, 0.0482, 0.335, 1),background-color 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.osdFieldButton:focus-within,.osdFieldButton-isActive{animation:350ms cubic-bezier(0.694, 0.0482, 0.335, 1) 1 normal forwards focusRingAnimate !important}.osdFieldButton--isDraggable{background:#101b25}.osdFieldButton--isDraggable:hover,.osdFieldButton--isDraggable:focus,.osdFieldButton--isDraggable:focus-within{box-shadow:0 6px 12px -1px rgba(0,0,0,.2),0 4px 4px -1px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.2);border-radius:4px;z-index:2}.osdFieldButton--isDraggable .osdFieldButton__button:hover,.osdFieldButton--isDraggable .osdFieldButton__button:focus{cursor:grab}.osdFieldButton__button{flex-grow:1;text-align:left;padding:8px;display:flex;align-items:flex-start}.osdFieldButton__fieldIcon{flex-shrink:0;line-height:0;margin-right:8px}.osdFieldButton__name{flex-grow:1;word-break:break-word}.osdFieldButton__infoIcon{flex-shrink:0;margin-left:4px}.osdFieldButton__fieldAction{margin-right:8px}.osdFieldButton--small{font-size:13.5px}.osdFieldButton--small .osdFieldButton__button{padding:4px}.osdFieldButton--small .osdFieldButton__fieldIcon,.osdFieldButton--small .osdFieldButton__fieldAction{margin-right:4px}\n", "",{"version":3,"sources":["webpack://./public/field_button/field_button.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,gBAAgB,iBAAiB,CAAC,kBAAkB,CAAC,oBAAoB,CAAC,iBAAiB,CAAC,iBAAiB,CAAC,YAAY,CAAC,kBAAkB,CAAC,8HAA8H,CAAC,sDAAsD,mGAAmG,CAAC,6BAA6B,kBAAkB,CAAC,gHAAgH,kGAAkG,CAAC,iBAAiB,CAAC,SAAS,CAAC,sHAAsH,WAAW,CAAC,wBAAwB,WAAW,CAAC,eAAe,CAAC,WAAW,CAAC,YAAY,CAAC,sBAAsB,CAAC,2BAA2B,aAAa,CAAC,aAAa,CAAC,gBAAgB,CAAC,sBAAsB,WAAW,CAAC,qBAAqB,CAAC,0BAA0B,aAAa,CAAC,eAAe,CAAC,6BAA6B,gBAAgB,CAAC,uBAAuB,gBAAgB,CAAC,+CAA+C,WAAW,CAAC,sGAAsG,gBAAgB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdFieldButton{font-size:15.75px;font-size:0.875rem;line-height:1.333333;border-radius:4px;margin-bottom:4px;display:flex;align-items:center;transition:box-shadow 150ms cubic-bezier(0.694, 0.0482, 0.335, 1),background-color 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.osdFieldButton:focus-within,.osdFieldButton-isActive{animation:350ms cubic-bezier(0.694, 0.0482, 0.335, 1) 1 normal forwards focusRingAnimate !important}.osdFieldButton--isDraggable{background:#101b25}.osdFieldButton--isDraggable:hover,.osdFieldButton--isDraggable:focus,.osdFieldButton--isDraggable:focus-within{box-shadow:0 6px 12px -1px rgba(0,0,0,.2),0 4px 4px -1px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.2);border-radius:4px;z-index:2}.osdFieldButton--isDraggable .osdFieldButton__button:hover,.osdFieldButton--isDraggable .osdFieldButton__button:focus{cursor:grab}.osdFieldButton__button{flex-grow:1;text-align:left;padding:8px;display:flex;align-items:flex-start}.osdFieldButton__fieldIcon{flex-shrink:0;line-height:0;margin-right:8px}.osdFieldButton__name{flex-grow:1;word-break:break-word}.osdFieldButton__infoIcon{flex-shrink:0;margin-left:4px}.osdFieldButton__fieldAction{margin-right:8px}.osdFieldButton--small{font-size:13.5px}.osdFieldButton--small .osdFieldButton__button{padding:4px}.osdFieldButton--small .osdFieldButton__fieldIcon,.osdFieldButton--small .osdFieldButton__fieldAction{margin-right:4px}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdFieldButton{font-size:15.75px;font-size:0.875rem;line-height:1.333333;border-radius:4px;margin-bottom:4px;display:flex;align-items:center;transition:box-shadow 150ms cubic-bezier(0.694, 0.0482, 0.335, 1),background-color 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.osdFieldButton:focus-within,.osdFieldButton-isActive{animation:350ms cubic-bezier(0.694, 0.0482, 0.335, 1) 1 normal forwards focusRingAnimate !important}.osdFieldButton--isDraggable{background:#101b25}.osdFieldButton--isDraggable:hover,.osdFieldButton--isDraggable:focus,.osdFieldButton--isDraggable:focus-within{box-shadow:0 6px 12px -1px rgba(0,0,0,.2),0 4px 4px -1px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.2);border-radius:4px;z-index:2}.osdFieldButton--isDraggable .osdFieldButton__button:hover,.osdFieldButton--isDraggable .osdFieldButton__button:focus{cursor:grab}.osdFieldButton__button{flex-grow:1;text-align:left;padding:8px;display:flex;align-items:flex-start}.osdFieldButton__fieldIcon{flex-shrink:0;line-height:0;margin-right:8px}.osdFieldButton__name{flex-grow:1;word-break:break-word}.osdFieldButton__infoIcon{flex-shrink:0;margin-left:4px}.osdFieldButton__fieldAction{margin-right:8px}.osdFieldButton--small{font-size:13.5px}.osdFieldButton--small .osdFieldButton__button{padding:4px}.osdFieldButton--small .osdFieldButton__fieldIcon,.osdFieldButton--small .osdFieldButton__fieldAction{margin-right:4px}\n", "",{"version":3,"sources":["webpack://./public/field_button/field_button.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,gBAAgB,iBAAiB,CAAC,kBAAkB,CAAC,oBAAoB,CAAC,iBAAiB,CAAC,iBAAiB,CAAC,YAAY,CAAC,kBAAkB,CAAC,8HAA8H,CAAC,sDAAsD,mGAAmG,CAAC,6BAA6B,kBAAkB,CAAC,gHAAgH,kGAAkG,CAAC,iBAAiB,CAAC,SAAS,CAAC,sHAAsH,WAAW,CAAC,wBAAwB,WAAW,CAAC,eAAe,CAAC,WAAW,CAAC,YAAY,CAAC,sBAAsB,CAAC,2BAA2B,aAAa,CAAC,aAAa,CAAC,gBAAgB,CAAC,sBAAsB,WAAW,CAAC,qBAAqB,CAAC,0BAA0B,aAAa,CAAC,eAAe,CAAC,6BAA6B,gBAAgB,CAAC,uBAAuB,gBAAgB,CAAC,+CAA+C,WAAW,CAAC,sGAAsG,gBAAgB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdFieldButton{font-size:15.75px;font-size:0.875rem;line-height:1.333333;border-radius:4px;margin-bottom:4px;display:flex;align-items:center;transition:box-shadow 150ms cubic-bezier(0.694, 0.0482, 0.335, 1),background-color 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.osdFieldButton:focus-within,.osdFieldButton-isActive{animation:350ms cubic-bezier(0.694, 0.0482, 0.335, 1) 1 normal forwards focusRingAnimate !important}.osdFieldButton--isDraggable{background:#101b25}.osdFieldButton--isDraggable:hover,.osdFieldButton--isDraggable:focus,.osdFieldButton--isDraggable:focus-within{box-shadow:0 6px 12px -1px rgba(0,0,0,.2),0 4px 4px -1px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.2);border-radius:4px;z-index:2}.osdFieldButton--isDraggable .osdFieldButton__button:hover,.osdFieldButton--isDraggable .osdFieldButton__button:focus{cursor:grab}.osdFieldButton__button{flex-grow:1;text-align:left;padding:8px;display:flex;align-items:flex-start}.osdFieldButton__fieldIcon{flex-shrink:0;line-height:0;margin-right:8px}.osdFieldButton__name{flex-grow:1;word-break:break-word}.osdFieldButton__infoIcon{flex-shrink:0;margin-left:4px}.osdFieldButton__fieldAction{margin-right:8px}.osdFieldButton--small{font-size:13.5px}.osdFieldButton--small .osdFieldButton__button{padding:4px}.osdFieldButton--small .osdFieldButton__fieldIcon,.osdFieldButton--small .osdFieldButton__fieldAction{margin-right:4px}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -445,9 +445,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/field_button/field_button.scss?v8light":
-/*!**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-3-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-3-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-3-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-3-4!./public/field_button/field_button.scss?v8light ***!
-  \**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-3-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-3-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-3-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-3-4!./public/field_button/field_button.scss?v8light ***!
+  \**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -462,7 +462,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdFieldButton{font-size:15.75px;font-size:0.875rem;line-height:1.333333;border-radius:4px;margin-bottom:4px;display:flex;align-items:center;transition:box-shadow 150ms cubic-bezier(0.694, 0.0482, 0.335, 1),background-color 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.osdFieldButton:focus-within,.osdFieldButton-isActive{animation:350ms cubic-bezier(0.694, 0.0482, 0.335, 1) 1 normal forwards focusRingAnimate !important}.osdFieldButton--isDraggable{background:#fcfeff}.osdFieldButton--isDraggable:hover,.osdFieldButton--isDraggable:focus,.osdFieldButton--isDraggable:focus-within{box-shadow:0 6px 12px -1px rgba(173,180,186,.2),0 4px 4px -1px rgba(173,180,186,.2),0 2px 2px 0 rgba(173,180,186,.2);border-radius:4px;z-index:2}.osdFieldButton--isDraggable .osdFieldButton__button:hover,.osdFieldButton--isDraggable .osdFieldButton__button:focus{cursor:grab}.osdFieldButton__button{flex-grow:1;text-align:left;padding:8px;display:flex;align-items:flex-start}.osdFieldButton__fieldIcon{flex-shrink:0;line-height:0;margin-right:8px}.osdFieldButton__name{flex-grow:1;word-break:break-word}.osdFieldButton__infoIcon{flex-shrink:0;margin-left:4px}.osdFieldButton__fieldAction{margin-right:8px}.osdFieldButton--small{font-size:13.5px}.osdFieldButton--small .osdFieldButton__button{padding:4px}.osdFieldButton--small .osdFieldButton__fieldIcon,.osdFieldButton--small .osdFieldButton__fieldAction{margin-right:4px}\n", "",{"version":3,"sources":["webpack://./public/field_button/field_button.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,gBAAgB,iBAAiB,CAAC,kBAAkB,CAAC,oBAAoB,CAAC,iBAAiB,CAAC,iBAAiB,CAAC,YAAY,CAAC,kBAAkB,CAAC,8HAA8H,CAAC,sDAAsD,mGAAmG,CAAC,6BAA6B,kBAAkB,CAAC,gHAAgH,oHAAoH,CAAC,iBAAiB,CAAC,SAAS,CAAC,sHAAsH,WAAW,CAAC,wBAAwB,WAAW,CAAC,eAAe,CAAC,WAAW,CAAC,YAAY,CAAC,sBAAsB,CAAC,2BAA2B,aAAa,CAAC,aAAa,CAAC,gBAAgB,CAAC,sBAAsB,WAAW,CAAC,qBAAqB,CAAC,0BAA0B,aAAa,CAAC,eAAe,CAAC,6BAA6B,gBAAgB,CAAC,uBAAuB,gBAAgB,CAAC,+CAA+C,WAAW,CAAC,sGAAsG,gBAAgB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdFieldButton{font-size:15.75px;font-size:0.875rem;line-height:1.333333;border-radius:4px;margin-bottom:4px;display:flex;align-items:center;transition:box-shadow 150ms cubic-bezier(0.694, 0.0482, 0.335, 1),background-color 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.osdFieldButton:focus-within,.osdFieldButton-isActive{animation:350ms cubic-bezier(0.694, 0.0482, 0.335, 1) 1 normal forwards focusRingAnimate !important}.osdFieldButton--isDraggable{background:#fcfeff}.osdFieldButton--isDraggable:hover,.osdFieldButton--isDraggable:focus,.osdFieldButton--isDraggable:focus-within{box-shadow:0 6px 12px -1px rgba(173,180,186,.2),0 4px 4px -1px rgba(173,180,186,.2),0 2px 2px 0 rgba(173,180,186,.2);border-radius:4px;z-index:2}.osdFieldButton--isDraggable .osdFieldButton__button:hover,.osdFieldButton--isDraggable .osdFieldButton__button:focus{cursor:grab}.osdFieldButton__button{flex-grow:1;text-align:left;padding:8px;display:flex;align-items:flex-start}.osdFieldButton__fieldIcon{flex-shrink:0;line-height:0;margin-right:8px}.osdFieldButton__name{flex-grow:1;word-break:break-word}.osdFieldButton__infoIcon{flex-shrink:0;margin-left:4px}.osdFieldButton__fieldAction{margin-right:8px}.osdFieldButton--small{font-size:13.5px}.osdFieldButton--small .osdFieldButton__button{padding:4px}.osdFieldButton--small .osdFieldButton__fieldIcon,.osdFieldButton--small .osdFieldButton__fieldAction{margin-right:4px}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdFieldButton{font-size:15.75px;font-size:0.875rem;line-height:1.333333;border-radius:4px;margin-bottom:4px;display:flex;align-items:center;transition:box-shadow 150ms cubic-bezier(0.694, 0.0482, 0.335, 1),background-color 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.osdFieldButton:focus-within,.osdFieldButton-isActive{animation:350ms cubic-bezier(0.694, 0.0482, 0.335, 1) 1 normal forwards focusRingAnimate !important}.osdFieldButton--isDraggable{background:#fcfeff}.osdFieldButton--isDraggable:hover,.osdFieldButton--isDraggable:focus,.osdFieldButton--isDraggable:focus-within{box-shadow:0 6px 12px -1px rgba(173,180,186,.2),0 4px 4px -1px rgba(173,180,186,.2),0 2px 2px 0 rgba(173,180,186,.2);border-radius:4px;z-index:2}.osdFieldButton--isDraggable .osdFieldButton__button:hover,.osdFieldButton--isDraggable .osdFieldButton__button:focus{cursor:grab}.osdFieldButton__button{flex-grow:1;text-align:left;padding:8px;display:flex;align-items:flex-start}.osdFieldButton__fieldIcon{flex-shrink:0;line-height:0;margin-right:8px}.osdFieldButton__name{flex-grow:1;word-break:break-word}.osdFieldButton__infoIcon{flex-shrink:0;margin-left:4px}.osdFieldButton__fieldAction{margin-right:8px}.osdFieldButton--small{font-size:13.5px}.osdFieldButton--small .osdFieldButton__button{padding:4px}.osdFieldButton--small .osdFieldButton__fieldIcon,.osdFieldButton--small .osdFieldButton__fieldAction{margin-right:4px}\n", "",{"version":3,"sources":["webpack://./public/field_button/field_button.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,gBAAgB,iBAAiB,CAAC,kBAAkB,CAAC,oBAAoB,CAAC,iBAAiB,CAAC,iBAAiB,CAAC,YAAY,CAAC,kBAAkB,CAAC,8HAA8H,CAAC,sDAAsD,mGAAmG,CAAC,6BAA6B,kBAAkB,CAAC,gHAAgH,oHAAoH,CAAC,iBAAiB,CAAC,SAAS,CAAC,sHAAsH,WAAW,CAAC,wBAAwB,WAAW,CAAC,eAAe,CAAC,WAAW,CAAC,YAAY,CAAC,sBAAsB,CAAC,2BAA2B,aAAa,CAAC,aAAa,CAAC,gBAAgB,CAAC,sBAAsB,WAAW,CAAC,qBAAqB,CAAC,0BAA0B,aAAa,CAAC,eAAe,CAAC,6BAA6B,gBAAgB,CAAC,uBAAuB,gBAAgB,CAAC,+CAA+C,WAAW,CAAC,sGAAsG,gBAAgB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdFieldButton{font-size:15.75px;font-size:0.875rem;line-height:1.333333;border-radius:4px;margin-bottom:4px;display:flex;align-items:center;transition:box-shadow 150ms cubic-bezier(0.694, 0.0482, 0.335, 1),background-color 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.osdFieldButton:focus-within,.osdFieldButton-isActive{animation:350ms cubic-bezier(0.694, 0.0482, 0.335, 1) 1 normal forwards focusRingAnimate !important}.osdFieldButton--isDraggable{background:#fcfeff}.osdFieldButton--isDraggable:hover,.osdFieldButton--isDraggable:focus,.osdFieldButton--isDraggable:focus-within{box-shadow:0 6px 12px -1px rgba(173,180,186,.2),0 4px 4px -1px rgba(173,180,186,.2),0 2px 2px 0 rgba(173,180,186,.2);border-radius:4px;z-index:2}.osdFieldButton--isDraggable .osdFieldButton__button:hover,.osdFieldButton--isDraggable .osdFieldButton__button:focus{cursor:grab}.osdFieldButton__button{flex-grow:1;text-align:left;padding:8px;display:flex;align-items:flex-start}.osdFieldButton__fieldIcon{flex-shrink:0;line-height:0;margin-right:8px}.osdFieldButton__name{flex-grow:1;word-break:break-word}.osdFieldButton__infoIcon{flex-shrink:0;margin-left:4px}.osdFieldButton__fieldAction{margin-right:8px}.osdFieldButton--small{font-size:13.5px}.osdFieldButton--small .osdFieldButton__button{padding:4px}.osdFieldButton--small .osdFieldButton__fieldIcon,.osdFieldButton--small .osdFieldButton__fieldAction{margin-right:4px}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -470,9 +470,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/overview_page/overview_page_header/index.scss?v7dark":
-/*!****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-0-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-0-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-0-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-0-4!./public/overview_page/overview_page_header/index.scss?v7dark ***!
-  \****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-0-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-0-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-0-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-0-4!./public/overview_page/overview_page_header/index.scss?v7dark ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -487,7 +487,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdOverviewPageHeader{background-color:#141519;border-bottom:1px solid #343741}.osdOverviewPageHeader__inner{margin:0 auto;max-width:1200px;padding:32px 16px}.osdOverviewPageHeader--hasOverlap .osdOverviewPageHeader__inner{padding-bottom:56px}\n", "",{"version":3,"sources":["webpack://./public/overview_page/overview_page_header/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,uBAAuB,wBAAwB,CAAC,+BAA+B,CAAC,8BAA8B,aAAa,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,iEAAiE,mBAAmB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdOverviewPageHeader{background-color:#141519;border-bottom:1px solid #343741}.osdOverviewPageHeader__inner{margin:0 auto;max-width:1200px;padding:32px 16px}.osdOverviewPageHeader--hasOverlap .osdOverviewPageHeader__inner{padding-bottom:56px}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdOverviewPageHeader{background-color:#317b74;border-bottom:1px solid #343741}.osdOverviewPageHeader__inner{margin:0 auto;max-width:1200px;padding:32px 16px}.osdOverviewPageHeader--hasOverlap .osdOverviewPageHeader__inner{padding-bottom:56px}\n", "",{"version":3,"sources":["webpack://./public/overview_page/overview_page_header/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,uBAAuB,wBAAwB,CAAC,+BAA+B,CAAC,8BAA8B,aAAa,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,iEAAiE,mBAAmB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdOverviewPageHeader{background-color:#317b74;border-bottom:1px solid #343741}.osdOverviewPageHeader__inner{margin:0 auto;max-width:1200px;padding:32px 16px}.osdOverviewPageHeader--hasOverlap .osdOverviewPageHeader__inner{padding-bottom:56px}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -495,9 +495,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/overview_page/overview_page_header/index.scss?v7light":
-/*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-1-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-1-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-1-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-1-4!./public/overview_page/overview_page_header/index.scss?v7light ***!
-  \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-1-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-1-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-1-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-1-4!./public/overview_page/overview_page_header/index.scss?v7light ***!
+  \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -512,7 +512,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdOverviewPageHeader{background-color:#fafbfd;border-bottom:1px solid #d3dae6}.osdOverviewPageHeader__inner{margin:0 auto;max-width:1200px;padding:32px 16px}.osdOverviewPageHeader--hasOverlap .osdOverviewPageHeader__inner{padding-bottom:56px}\n", "",{"version":3,"sources":["webpack://./public/overview_page/overview_page_header/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,uBAAuB,wBAAwB,CAAC,+BAA+B,CAAC,8BAA8B,aAAa,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,iEAAiE,mBAAmB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdOverviewPageHeader{background-color:#fafbfd;border-bottom:1px solid #d3dae6}.osdOverviewPageHeader__inner{margin:0 auto;max-width:1200px;padding:32px 16px}.osdOverviewPageHeader--hasOverlap .osdOverviewPageHeader__inner{padding-bottom:56px}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdOverviewPageHeader{background-color:#317b74;border-bottom:1px solid #d3dae6}.osdOverviewPageHeader__inner{margin:0 auto;max-width:1200px;padding:32px 16px}.osdOverviewPageHeader--hasOverlap .osdOverviewPageHeader__inner{padding-bottom:56px}\n", "",{"version":3,"sources":["webpack://./public/overview_page/overview_page_header/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,uBAAuB,wBAAwB,CAAC,+BAA+B,CAAC,8BAA8B,aAAa,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,iEAAiE,mBAAmB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdOverviewPageHeader{background-color:#317b74;border-bottom:1px solid #d3dae6}.osdOverviewPageHeader__inner{margin:0 auto;max-width:1200px;padding:32px 16px}.osdOverviewPageHeader--hasOverlap .osdOverviewPageHeader__inner{padding-bottom:56px}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -520,9 +520,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/overview_page/overview_page_header/index.scss?v8dark":
-/*!****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-2-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-2-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-2-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-2-4!./public/overview_page/overview_page_header/index.scss?v8dark ***!
-  \****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-2-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-2-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-2-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-2-4!./public/overview_page/overview_page_header/index.scss?v8dark ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -537,7 +537,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdOverviewPageHeader{background-color:#172430;border-bottom:1px solid #293847}.osdOverviewPageHeader__inner{margin:0 auto;max-width:1200px;padding:32px 16px}.osdOverviewPageHeader--hasOverlap .osdOverviewPageHeader__inner{padding-bottom:56px}\n", "",{"version":3,"sources":["webpack://./public/overview_page/overview_page_header/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,uBAAuB,wBAAwB,CAAC,+BAA+B,CAAC,8BAA8B,aAAa,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,iEAAiE,mBAAmB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdOverviewPageHeader{background-color:#172430;border-bottom:1px solid #293847}.osdOverviewPageHeader__inner{margin:0 auto;max-width:1200px;padding:32px 16px}.osdOverviewPageHeader--hasOverlap .osdOverviewPageHeader__inner{padding-bottom:56px}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdOverviewPageHeader{background-color:#317b74;border-bottom:1px solid #293847}.osdOverviewPageHeader__inner{margin:0 auto;max-width:1200px;padding:32px 16px}.osdOverviewPageHeader--hasOverlap .osdOverviewPageHeader__inner{padding-bottom:56px}\n", "",{"version":3,"sources":["webpack://./public/overview_page/overview_page_header/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,uBAAuB,wBAAwB,CAAC,+BAA+B,CAAC,8BAA8B,aAAa,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,iEAAiE,mBAAmB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdOverviewPageHeader{background-color:#317b74;border-bottom:1px solid #293847}.osdOverviewPageHeader__inner{margin:0 auto;max-width:1200px;padding:32px 16px}.osdOverviewPageHeader--hasOverlap .osdOverviewPageHeader__inner{padding-bottom:56px}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -545,9 +545,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/overview_page/overview_page_header/index.scss?v8light":
-/*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-3-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-3-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-3-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-3-4!./public/overview_page/overview_page_header/index.scss?v8light ***!
-  \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-3-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-3-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-3-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-3-4!./public/overview_page/overview_page_header/index.scss?v8light ***!
+  \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -562,7 +562,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdOverviewPageHeader{background-color:#f0f2f4;border-bottom:1px solid #d6d9dd}.osdOverviewPageHeader__inner{margin:0 auto;max-width:1200px;padding:32px 16px}.osdOverviewPageHeader--hasOverlap .osdOverviewPageHeader__inner{padding-bottom:56px}\n", "",{"version":3,"sources":["webpack://./public/overview_page/overview_page_header/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,uBAAuB,wBAAwB,CAAC,+BAA+B,CAAC,8BAA8B,aAAa,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,iEAAiE,mBAAmB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdOverviewPageHeader{background-color:#f0f2f4;border-bottom:1px solid #d6d9dd}.osdOverviewPageHeader__inner{margin:0 auto;max-width:1200px;padding:32px 16px}.osdOverviewPageHeader--hasOverlap .osdOverviewPageHeader__inner{padding-bottom:56px}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdOverviewPageHeader{background-color:#317b74;border-bottom:1px solid #d6d9dd}.osdOverviewPageHeader__inner{margin:0 auto;max-width:1200px;padding:32px 16px}.osdOverviewPageHeader--hasOverlap .osdOverviewPageHeader__inner{padding-bottom:56px}\n", "",{"version":3,"sources":["webpack://./public/overview_page/overview_page_header/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,uBAAuB,wBAAwB,CAAC,+BAA+B,CAAC,8BAA8B,aAAa,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,iEAAiE,mBAAmB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdOverviewPageHeader{background-color:#317b74;border-bottom:1px solid #d6d9dd}.osdOverviewPageHeader__inner{margin:0 auto;max-width:1200px;padding:32px 16px}.osdOverviewPageHeader--hasOverlap .osdOverviewPageHeader__inner{padding-bottom:56px}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -570,9 +570,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/runtime/api.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/runtime/api.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/runtime/api.js ***!
+  \**************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -647,9 +647,9 @@ module.exports = function (cssWithMappingToString) {
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/runtime/cssWithMappingToString.js":
-/*!***************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/runtime/cssWithMappingToString.js ***!
-  \***************************************************************************************************************************/
+/*!*********************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/runtime/cssWithMappingToString.js ***!
+  \*********************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -694,9 +694,9 @@ module.exports = function cssWithMappingToString(item) {
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useIsomorphicLayoutEffect.js":
-/*!********************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useIsomorphicLayoutEffect.js ***!
-  \********************************************************************************************************************/
+/*!**************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useIsomorphicLayoutEffect.js ***!
+  \**************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -711,9 +711,9 @@ exports.default = useIsomorphicLayoutEffect;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useObservable.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useObservable.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useObservable.js ***!
+  \**************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -737,9 +737,9 @@ exports.default = useObservable;
 /***/ }),
 
 /***/ "../../../node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js":
-/*!*******************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js ***!
-  \*******************************************************************************************************************************/
+/*!*************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js ***!
+  \*************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1017,9 +1017,9 @@ module.exports = function (list, options) {
 /***/ }),
 
 /***/ "../../../node_modules/val-loader/dist/cjs.js?key=opensearchDashboardsReact!../../../packages/osd-ui-shared-deps/public_path_module_creator.js":
-/*!*********************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/val-loader/dist/cjs.js?key=opensearchDashboardsReact!/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
-  \*********************************************************************************************************************************************************************************************************************************************/
+/*!*********************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/val-loader/dist/cjs.js?key=opensearchDashboardsReact!/home/openserach-123/Documents/wazuh-dashboard/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
+  \*********************************************************************************************************************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1028,9 +1028,9 @@ __webpack_require__.p = window.__osdPublicPath__['opensearchDashboardsReact']
 /***/ }),
 
 /***/ "../../../packages/osd-optimizer/target/worker/entry_point_creator.js":
-/*!************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
-  \************************************************************************************************************************/
+/*!******************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
+  \******************************************************************************************************************/
 /*! no exports provided */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -1143,20 +1143,22 @@ __webpack_require__.r(__webpack_exports__);
  *
  * @param ReactComp A React component.
  */
-const reactToUiComponent = ReactComp => () => {
-  let lastEl;
-  const render = (el, props) => {
-    lastEl = el;
-    Object(react_dom__WEBPACK_IMPORTED_MODULE_1__["render"])( /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["createElement"])(ReactComp, props), el);
+var reactToUiComponent = function reactToUiComponent(ReactComp) {
+  return function () {
+    var lastEl;
+    var render = function render(el, props) {
+      lastEl = el;
+      Object(react_dom__WEBPACK_IMPORTED_MODULE_1__["render"])( /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["createElement"])(ReactComp, props), el);
+    };
+    var unmount = function unmount() {
+      if (lastEl) Object(react_dom__WEBPACK_IMPORTED_MODULE_1__["unmountComponentAtNode"])(lastEl);
+    };
+    var comp = {
+      render: render,
+      unmount: unmount
+    };
+    return comp;
   };
-  const unmount = () => {
-    if (lastEl) Object(react_dom__WEBPACK_IMPORTED_MODULE_1__["unmountComponentAtNode"])(lastEl);
-  };
-  const comp = {
-    render,
-    unmount
-  };
-  return comp;
 };
 
 /***/ }),
@@ -1207,22 +1209,27 @@ __webpack_require__.r(__webpack_exports__);
 /**
  * Transforms `UiComponent` into a React component.
  */
-const uiToReactComponent = (Comp, as = 'div') => props => {
-  const ref = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])();
-  const comp = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => Comp(), [Comp]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useLayoutEffect"])(() => {
-    if (!ref.current) return;
-    comp.render(ref.current, props);
-  });
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useLayoutEffect"])(() => {
-    if (!comp.unmount) return;
-    return () => {
-      if (comp.unmount) comp.unmount();
-    };
-  }, [comp]);
-  return /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["createElement"])(as, {
-    ref
-  });
+var uiToReactComponent = function uiToReactComponent(Comp) {
+  var as = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 'div';
+  return function (props) {
+    var ref = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])();
+    var comp = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+      return Comp();
+    }, [Comp]);
+    Object(react__WEBPACK_IMPORTED_MODULE_0__["useLayoutEffect"])(function () {
+      if (!ref.current) return;
+      comp.render(ref.current, props);
+    });
+    Object(react__WEBPACK_IMPORTED_MODULE_0__["useLayoutEffect"])(function () {
+      if (!comp.unmount) return;
+      return function () {
+        if (comp.unmount) comp.unmount();
+      };
+    }, [comp]);
+    return /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["createElement"])(as, {
+      ref: ref
+    });
+  };
 };
 
 /***/ }),
@@ -1269,17 +1276,16 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const createNavigateToUrlClickHandler = ({
-  container,
-  navigateToUrl
-}) => {
-  return e => {
+var createNavigateToUrlClickHandler = function createNavigateToUrlClickHandler(_ref) {
+  var container = _ref.container,
+    navigateToUrl = _ref.navigateToUrl;
+  return function (e) {
     if (container == null) {
       return;
     }
     // see https://github.com/DefinitelyTyped/DefinitelyTyped/pull/12239
-    const target = e.target;
-    const link = Object(_utils__WEBPACK_IMPORTED_MODULE_0__["getClosestLink"])(target, container);
+    var target = e.target;
+    var link = Object(_utils__WEBPACK_IMPORTED_MODULE_0__["getClosestLink"])(target, container);
     if (!link) {
       return;
     }
@@ -1364,7 +1370,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react_use_lib_useObservable__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! react-use/lib/useObservable */ "../../../node_modules/react-use/lib/useObservable.js");
 /* harmony import */ var react_use_lib_useObservable__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(react_use_lib_useObservable__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _click_handler__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./click_handler */ "./public/app_links/click_handler.ts");
+var _excluded = ["application", "children", "className"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -1416,18 +1425,19 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
  * require to handle the links. A good practice is to consider it as a context provider and to use it
  * at the root level of an application or of the page that require the feature.
  */
-const RedirectAppLinks = ({
-  application,
-  children,
-  className,
-  ...otherProps
-}) => {
-  const currentAppId = react_use_lib_useObservable__WEBPACK_IMPORTED_MODULE_2___default()(application.currentAppId$, undefined);
-  const containerRef = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(null);
-  const clickHandler = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => containerRef.current && currentAppId ? Object(_click_handler__WEBPACK_IMPORTED_MODULE_3__["createNavigateToUrlClickHandler"])({
-    container: containerRef.current,
-    navigateToUrl: application.navigateToUrl
-  }) : undefined, [containerRef.current, application, currentAppId]);
+var RedirectAppLinks = function RedirectAppLinks(_ref) {
+  var application = _ref.application,
+    children = _ref.children,
+    className = _ref.className,
+    otherProps = _objectWithoutProperties(_ref, _excluded);
+  var currentAppId = react_use_lib_useObservable__WEBPACK_IMPORTED_MODULE_2___default()(application.currentAppId$, undefined);
+  var containerRef = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(null);
+  var clickHandler = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    return containerRef.current && currentAppId ? Object(_click_handler__WEBPACK_IMPORTED_MODULE_3__["createNavigateToUrlClickHandler"])({
+      container: containerRef.current,
+      navigateToUrl: application.navigateToUrl
+    }) : undefined;
+  }, [containerRef.current, application, currentAppId]);
   return (
     /*#__PURE__*/
     // eslint-disable-next-line jsx-a11y/click-events-have-key-events
@@ -1485,20 +1495,20 @@ __webpack_require__.r(__webpack_exports__);
 /**
  * Returns true if any modifier key is active on the event, false otherwise.
  */
-const hasActiveModifierKey = event => {
+var hasActiveModifierKey = function hasActiveModifierKey(event) {
   return event.metaKey || event.altKey || event.ctrlKey || event.shiftKey;
 };
 
 /**
  * Returns the closest anchor (`<a>`) element in the element parents (self included) up to the given container (excluded), or undefined if none is found.
  */
-const getClosestLink = (element, container) => {
-  let current = element;
+var getClosestLink = function getClosestLink(element, container) {
+  var current = element;
   while (true) {
     if (current.tagName.toLowerCase() === 'a') {
       return current;
     }
-    const parent = current.parentElement;
+    var parent = current.parentElement;
     if (!parent || parent === document.body || parent === container) {
       break;
     }
@@ -1558,12 +1568,16 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const LazyBaseEditor = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.lazy(() => Promise.all(/*! import() */[__webpack_require__.e(0), __webpack_require__.e(3), __webpack_require__.e(4)]).then(__webpack_require__.bind(null, /*! ./code_editor */ "./public/code_editor/code_editor.tsx")));
-const Fallback = () => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiDelayRender"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiLoadingContent"], {
-  lines: 3
-}));
-const CodeEditor = props => {
-  const darkMode = Object(_ui_settings__WEBPACK_IMPORTED_MODULE_2__["useUiSetting"])('theme:darkMode');
+var LazyBaseEditor = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.lazy(function () {
+  return Promise.all(/*! import() */[__webpack_require__.e(0), __webpack_require__.e(3), __webpack_require__.e(4)]).then(__webpack_require__.bind(null, /*! ./code_editor */ "./public/code_editor/code_editor.tsx"));
+});
+var Fallback = function Fallback() {
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiDelayRender"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiLoadingContent"], {
+    lines: 3
+  }));
+};
+var CodeEditor = function CodeEditor(props) {
+  var darkMode = Object(_ui_settings__WEBPACK_IMPORTED_MODULE_2__["useUiSetting"])('theme:darkMode');
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Suspense, {
     fallback: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(Fallback, null)
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(LazyBaseEditor, _extends({}, props, {
@@ -1592,6 +1606,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _overlays__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../overlays */ "./public/overlays/index.tsx");
 /* harmony import */ var _notifications__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../notifications */ "./public/notifications/index.tsx");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -1625,64 +1645,61 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const {
-  useMemo,
-  useContext,
-  createElement,
-  createContext
-} = react__WEBPACK_IMPORTED_MODULE_0__;
-const defaultContextValue = {
+var useMemo = react__WEBPACK_IMPORTED_MODULE_0__["useMemo"],
+  useContext = react__WEBPACK_IMPORTED_MODULE_0__["useContext"],
+  createElement = react__WEBPACK_IMPORTED_MODULE_0__["createElement"],
+  createContext = react__WEBPACK_IMPORTED_MODULE_0__["createContext"];
+var defaultContextValue = {
   services: {},
   overlays: Object(_overlays__WEBPACK_IMPORTED_MODULE_1__["createReactOverlays"])({}),
   notifications: Object(_notifications__WEBPACK_IMPORTED_MODULE_2__["createNotifications"])({})
 };
-const context = createContext(defaultContextValue);
-const useOpenSearchDashboards = () => useContext(context);
-const withOpenSearchDashboards = type => {
-  const EnhancedType = props => {
-    const opensearchDashboards = useOpenSearchDashboards();
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__["createElement"](type, {
-      ...props,
-      opensearchDashboards
-    });
+var context = createContext(defaultContextValue);
+var useOpenSearchDashboards = function useOpenSearchDashboards() {
+  return useContext(context);
+};
+var withOpenSearchDashboards = function withOpenSearchDashboards(type) {
+  var EnhancedType = function EnhancedType(props) {
+    var opensearchDashboards = useOpenSearchDashboards();
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__["createElement"](type, _objectSpread(_objectSpread({}, props), {}, {
+      opensearchDashboards: opensearchDashboards
+    }));
   };
   return EnhancedType;
 };
-const UseOpenSearchDashboards = ({
-  children
-}) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__["createElement"](react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, children(useOpenSearchDashboards()));
-const createOpenSearchDashboardsReactContext = services => {
-  const value = {
-    services,
+var UseOpenSearchDashboards = function UseOpenSearchDashboards(_ref) {
+  var children = _ref.children;
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__["createElement"](react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, children(useOpenSearchDashboards()));
+};
+var createOpenSearchDashboardsReactContext = function createOpenSearchDashboardsReactContext(services) {
+  var value = {
+    services: services,
     overlays: Object(_overlays__WEBPACK_IMPORTED_MODULE_1__["createReactOverlays"])(services),
     notifications: Object(_notifications__WEBPACK_IMPORTED_MODULE_2__["createNotifications"])(services)
   };
-  const Provider = ({
-    services: newServices = {},
-    children
-  }) => {
-    const oldValue = useOpenSearchDashboards();
-    const {
-      value: newValue
-    } = useMemo(() => createOpenSearchDashboardsReactContext({
-      ...services,
-      ...oldValue.services,
-      ...newServices
-    }), [services, oldValue, newServices]);
+  var Provider = function Provider(_ref2) {
+    var _ref2$services = _ref2.services,
+      newServices = _ref2$services === void 0 ? {} : _ref2$services,
+      children = _ref2.children;
+    var oldValue = useOpenSearchDashboards();
+    var _useMemo = useMemo(function () {
+        return createOpenSearchDashboardsReactContext(_objectSpread(_objectSpread(_objectSpread({}, services), oldValue.services), newServices));
+      }, [services, oldValue, newServices]),
+      newValue = _useMemo.value;
     return createElement(context.Provider, {
       value: newValue,
-      children
+      children: children
     });
   };
   return {
-    value,
-    Provider,
+    value: value,
+    Provider: Provider,
     Consumer: context.Consumer
   };
 };
-const {
-  Provider: OpenSearchDashboardsContextProvider
-} = createOpenSearchDashboardsReactContext({});
+var _createOpenSearchDash = createOpenSearchDashboardsReactContext({}),
+  OpenSearchDashboardsContextProvider = _createOpenSearchDash.Provider;
+
 
 /***/ }),
 
@@ -1781,9 +1798,20 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _index_scss__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./index.scss */ "./public/exit_full_screen_button/index.scss");
 /* harmony import */ var _index_scss__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_index_scss__WEBPACK_IMPORTED_MODULE_3__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -1819,61 +1847,77 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-class ExitFullScreenButtonUi extends react__WEBPACK_IMPORTED_MODULE_1__["PureComponent"] {
-  constructor(...args) {
-    super(...args);
-    _defineProperty(this, "onKeyDown", e => {
+var ExitFullScreenButtonUi = /*#__PURE__*/function (_PureComponent) {
+  _inherits(ExitFullScreenButtonUi, _PureComponent);
+  var _super = _createSuper(ExitFullScreenButtonUi);
+  function ExitFullScreenButtonUi() {
+    var _this;
+    _classCallCheck(this, ExitFullScreenButtonUi);
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    _this = _super.call.apply(_super, [this].concat(args));
+    _defineProperty(_assertThisInitialized(_this), "onKeyDown", function (e) {
       if (e.key === _elastic_eui__WEBPACK_IMPORTED_MODULE_2__["keys"].ESCAPE) {
-        this.props.onExitFullScreenMode();
+        _this.props.onExitFullScreenMode();
       }
     });
+    return _this;
   }
-  UNSAFE_componentWillMount() {
-    document.addEventListener('keydown', this.onKeyDown, false);
-  }
-  componentWillUnmount() {
-    document.removeEventListener('keydown', this.onKeyDown, false);
-  }
-  render() {
-    const colorScheme = this.props.logos.colorScheme !== 'dark' ? 'dark' : 'light';
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiScreenReaderOnly"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", {
-      "aria-live": "polite"
-    }, _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('opensearch-dashboards-react.exitFullScreenButton.fullScreenModeDescription', {
-      defaultMessage: 'In full screen mode, press ESC to exit.'
-    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("button", {
-      "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('opensearch-dashboards-react.exitFullScreenButton.exitFullScreenModeButtonAriaLabel', {
-        defaultMessage: 'Exit full screen mode'
-      }),
-      className: "dshExitFullScreenButton",
-      onClick: this.props.onExitFullScreenMode,
-      "data-test-subj": "exitFullScreenModeLogo"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexGroup"], {
-      component: "span",
-      responsive: false,
-      alignItems: "center",
-      gutterSize: "s"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], {
-      grow: false
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiIcon"], {
-      type: this.props.logos.Mark[colorScheme].url,
-      size: "l"
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], {
-      grow: false,
-      "data-test-subj": "exitFullScreenModeText"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiText"], {
-      size: "s",
-      className: "dshExitFullScreenButton__text"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", null, _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('opensearch-dashboards-react.exitFullScreenButton.exitFullScreenModeButtonText', {
-      defaultMessage: 'Exit full screen'
-    }))))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], {
-      grow: false
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiIcon"], {
-      type: "fullScreen",
-      className: "dshExitFullScreenButton__icon"
-    }))))));
-  }
-}
-const ExitFullScreenButton = ExitFullScreenButtonUi;
+  _createClass(ExitFullScreenButtonUi, [{
+    key: "UNSAFE_componentWillMount",
+    value: function UNSAFE_componentWillMount() {
+      document.addEventListener('keydown', this.onKeyDown, false);
+    }
+  }, {
+    key: "componentWillUnmount",
+    value: function componentWillUnmount() {
+      document.removeEventListener('keydown', this.onKeyDown, false);
+    }
+  }, {
+    key: "render",
+    value: function render() {
+      var colorScheme = this.props.logos.colorScheme !== 'dark' ? 'dark' : 'light';
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiScreenReaderOnly"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", {
+        "aria-live": "polite"
+      }, _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('opensearch-dashboards-react.exitFullScreenButton.fullScreenModeDescription', {
+        defaultMessage: 'In full screen mode, press ESC to exit.'
+      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("button", {
+        "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('opensearch-dashboards-react.exitFullScreenButton.exitFullScreenModeButtonAriaLabel', {
+          defaultMessage: 'Exit full screen mode'
+        }),
+        className: "dshExitFullScreenButton",
+        onClick: this.props.onExitFullScreenMode,
+        "data-test-subj": "exitFullScreenModeLogo"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexGroup"], {
+        component: "span",
+        responsive: false,
+        alignItems: "center",
+        gutterSize: "s"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], {
+        grow: false
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiIcon"], {
+        type: this.props.logos.Mark[colorScheme].url,
+        size: "l"
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], {
+        grow: false,
+        "data-test-subj": "exitFullScreenModeText"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiText"], {
+        size: "s",
+        className: "dshExitFullScreenButton__text"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", null, _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('opensearch-dashboards-react.exitFullScreenButton.exitFullScreenModeButtonText', {
+        defaultMessage: 'Exit full screen'
+      }))))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], {
+        grow: false
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiIcon"], {
+        type: "fullScreen",
+        className: "dshExitFullScreenButton__icon"
+      }))))));
+    }
+  }]);
+  return ExitFullScreenButtonUi;
+}(react__WEBPACK_IMPORTED_MODULE_1__["PureComponent"]);
+var ExitFullScreenButton = ExitFullScreenButtonUi;
 
 /***/ }),
 
@@ -2222,7 +2266,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var classnames__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(classnames__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! react */ "react");
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_2__);
+var _excluded = ["size", "isActive", "fieldIcon", "fieldName", "fieldInfoIcon", "fieldAction", "className", "isDraggable", "onClick", "dataTestSubj", "buttonProps"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -2256,32 +2303,34 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const sizeToClassNameMap = {
+var sizeToClassNameMap = {
   s: 'osdFieldButton--small',
   m: null
 };
-const SIZES = Object.keys(sizeToClassNameMap);
-function FieldButton({
-  size = 'm',
-  isActive = false,
-  fieldIcon,
-  fieldName,
-  fieldInfoIcon,
-  fieldAction,
-  className,
-  isDraggable = false,
-  onClick,
-  dataTestSubj,
-  buttonProps,
-  ...rest
-}) {
-  const classes = classnames__WEBPACK_IMPORTED_MODULE_1___default()('osdFieldButton', size ? sizeToClassNameMap[size] : null, {
+var SIZES = Object.keys(sizeToClassNameMap);
+function FieldButton(_ref) {
+  var _ref$size = _ref.size,
+    size = _ref$size === void 0 ? 'm' : _ref$size,
+    _ref$isActive = _ref.isActive,
+    isActive = _ref$isActive === void 0 ? false : _ref$isActive,
+    fieldIcon = _ref.fieldIcon,
+    fieldName = _ref.fieldName,
+    fieldInfoIcon = _ref.fieldInfoIcon,
+    fieldAction = _ref.fieldAction,
+    className = _ref.className,
+    _ref$isDraggable = _ref.isDraggable,
+    isDraggable = _ref$isDraggable === void 0 ? false : _ref$isDraggable,
+    _onClick = _ref.onClick,
+    dataTestSubj = _ref.dataTestSubj,
+    buttonProps = _ref.buttonProps,
+    rest = _objectWithoutProperties(_ref, _excluded);
+  var classes = classnames__WEBPACK_IMPORTED_MODULE_1___default()('osdFieldButton', size ? sizeToClassNameMap[size] : null, {
     'osdFieldButton-isActive': isActive
   }, {
     'osdFieldButton--isDraggable': isDraggable
   }, className);
-  const contentClasses = classnames__WEBPACK_IMPORTED_MODULE_1___default()('osd-resetFocusState', 'osdFieldButton__button');
-  const innerContent = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_2___default.a.Fragment, null, fieldIcon && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("span", {
+  var contentClasses = classnames__WEBPACK_IMPORTED_MODULE_1___default()('osd-resetFocusState', 'osdFieldButton__button');
+  var innerContent = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_2___default.a.Fragment, null, fieldIcon && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("span", {
     className: "osdFieldButton__fieldIcon"
   }, fieldIcon), fieldName && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("span", {
     className: "osdFieldButton__name"
@@ -2290,12 +2339,12 @@ function FieldButton({
   }, fieldInfoIcon));
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", _extends({
     className: classes
-  }, rest), onClick ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("button", _extends({
-    onClick: e => {
+  }, rest), _onClick ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("button", _extends({
+    onClick: function onClick(e) {
       if (e.type === 'click') {
         e.currentTarget.focus();
       }
-      onClick();
+      _onClick();
     },
     "data-test-subj": dataTestSubj,
     className: contentClasses
@@ -2374,7 +2423,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var classnames__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(classnames__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__);
+var _excluded = ["type", "label", "size", "scripted", "className"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -2409,12 +2461,12 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 // defaultIcon => a unknown datatype
-const defaultIcon = {
+var defaultIcon = {
   iconType: 'questionInCircle',
   color: 'gray'
 };
-const typeToEuiIconMap = {
-  boolean: {
+var typeToEuiIconMap = {
+  "boolean": {
     iconType: 'tokenBoolean'
   },
   // icon for an index pattern mapping conflict in discover
@@ -2456,15 +2508,15 @@ const typeToEuiIconMap = {
 /**
  * Field token icon used across the app
  */
-function FieldIcon({
-  type,
-  label,
-  size = 's',
-  scripted,
-  className,
-  ...rest
-}) {
-  const token = typeToEuiIconMap[type] || defaultIcon;
+function FieldIcon(_ref) {
+  var type = _ref.type,
+    label = _ref.label,
+    _ref$size = _ref.size,
+    size = _ref$size === void 0 ? 's' : _ref$size,
+    scripted = _ref.scripted,
+    className = _ref.className,
+    rest = _objectWithoutProperties(_ref, _excluded);
+  var token = typeToEuiIconMap[type] || defaultIcon;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiToken"], _extends({}, token, {
     className: classnames__WEBPACK_IMPORTED_MODULE_1___default()('osdFieldIcon', className),
     "aria-label": label || type,
@@ -2626,6 +2678,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _app_links__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! ./app_links */ "./public/app_links/index.ts");
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "RedirectAppLinks", function() { return _app_links__WEBPACK_IMPORTED_MODULE_17__["RedirectAppLinks"]; });
 
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -2679,10 +2737,19 @@ __webpack_require__.r(__webpack_exports__);
 
 /** dummy plugin, we just want opensearchDashboardsReact to have its own bundle */
 function plugin() {
-  return new class OpenSearchDashboardsReactPlugin {
-    setup() {}
-    start() {}
-  }();
+  return new ( /*#__PURE__*/function () {
+    function OpenSearchDashboardsReactPlugin() {
+      _classCallCheck(this, OpenSearchDashboardsReactPlugin);
+    }
+    _createClass(OpenSearchDashboardsReactPlugin, [{
+      key: "setup",
+      value: function setup() {}
+    }, {
+      key: "start",
+      value: function start() {}
+    }]);
+    return OpenSearchDashboardsReactPlugin;
+  }())();
 }
 
 /***/ }),
@@ -2734,17 +2801,27 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const Fallback = () => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiDelayRender"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiLoadingContent"], {
-  lines: 3
-}));
-const LazyMarkdownSimple = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.lazy(() => Promise.all(/*! import() */[__webpack_require__.e(0), __webpack_require__.e(1), __webpack_require__.e(6)]).then(__webpack_require__.bind(null, /*! ./markdown_simple */ "./public/markdown/markdown_simple.tsx")));
-const MarkdownSimple = props => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Suspense, {
-  fallback: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(Fallback, null)
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(LazyMarkdownSimple, props));
-const LazyMarkdown = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.lazy(() => Promise.all(/*! import() */[__webpack_require__.e(2), __webpack_require__.e(5)]).then(__webpack_require__.bind(null, /*! ./markdown */ "./public/markdown/markdown.tsx")));
-const Markdown = props => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Suspense, {
-  fallback: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(Fallback, null)
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(LazyMarkdown, props));
+var Fallback = function Fallback() {
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiDelayRender"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiLoadingContent"], {
+    lines: 3
+  }));
+};
+var LazyMarkdownSimple = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.lazy(function () {
+  return Promise.all(/*! import() */[__webpack_require__.e(0), __webpack_require__.e(1), __webpack_require__.e(6)]).then(__webpack_require__.bind(null, /*! ./markdown_simple */ "./public/markdown/markdown_simple.tsx"));
+});
+var MarkdownSimple = function MarkdownSimple(props) {
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Suspense, {
+    fallback: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(Fallback, null)
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(LazyMarkdownSimple, props));
+};
+var LazyMarkdown = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.lazy(function () {
+  return Promise.all(/*! import() */[__webpack_require__.e(2), __webpack_require__.e(5)]).then(__webpack_require__.bind(null, /*! ./markdown */ "./public/markdown/markdown.tsx"));
+});
+var Markdown = function Markdown(props) {
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Suspense, {
+    fallback: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(Fallback, null)
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(LazyMarkdown, props));
+};
 
 /***/ }),
 
@@ -2761,6 +2838,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "react");
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _util__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../util */ "./public/util/index.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -2793,48 +2876,50 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const createNotifications = services => {
-  const show = ({
-    title,
-    body,
-    color,
-    iconType,
-    toastLifeTimeMs,
-    onClose
-  }) => {
+var createNotifications = function createNotifications(services) {
+  var show = function show(_ref) {
+    var title = _ref.title,
+      body = _ref.body,
+      color = _ref.color,
+      iconType = _ref.iconType,
+      toastLifeTimeMs = _ref.toastLifeTimeMs,
+      onClose = _ref.onClose;
     if (!services.notifications) {
       throw new TypeError('Could not show notification as notifications service is not available.');
     }
     services.notifications.toasts.add({
       title: Object(_util__WEBPACK_IMPORTED_MODULE_1__["toMountPoint"])(title),
       text: Object(_util__WEBPACK_IMPORTED_MODULE_1__["toMountPoint"])( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__["createElement"](react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, body || null)),
-      color,
-      iconType,
-      toastLifeTimeMs,
-      onClose
+      color: color,
+      iconType: iconType,
+      toastLifeTimeMs: toastLifeTimeMs,
+      onClose: onClose
     });
   };
-  const success = input => show({
-    color: 'success',
-    iconType: 'check',
-    ...input
-  });
-  const warning = input => show({
-    color: 'warning',
-    iconType: 'help',
-    ...input
-  });
-  const danger = input => show({
-    color: 'danger',
-    iconType: 'alert',
-    ...input
-  });
-  const notifications = {
+  var success = function success(input) {
+    return show(_objectSpread({
+      color: 'success',
+      iconType: 'check'
+    }, input));
+  };
+  var warning = function warning(input) {
+    return show(_objectSpread({
+      color: 'warning',
+      iconType: 'help'
+    }, input));
+  };
+  var danger = function danger(input) {
+    return show(_objectSpread({
+      color: 'danger',
+      iconType: 'alert'
+    }, input));
+  };
+  var notifications = {
     toasts: {
-      show,
-      success,
-      warning,
-      danger
+      show: show,
+      success: success,
+      warning: warning,
+      danger: danger
     }
   };
   return notifications;
@@ -2948,28 +3033,28 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const createReactOverlays = services => {
-  const checkCoreService = () => {
+var createReactOverlays = function createReactOverlays(services) {
+  var checkCoreService = function checkCoreService() {
     if (!services.overlays) {
       throw new TypeError('Could not show overlay as overlays service is not available.');
     }
   };
-  const openFlyout = (node, options) => {
+  var openFlyout = function openFlyout(node, options) {
     checkCoreService();
     return services.overlays.openFlyout(Object(_util__WEBPACK_IMPORTED_MODULE_1__["toMountPoint"])( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__["createElement"](react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, node)), options);
   };
-  const openModal = (node, options) => {
+  var openModal = function openModal(node, options) {
     checkCoreService();
     return services.overlays.openModal(Object(_util__WEBPACK_IMPORTED_MODULE_1__["toMountPoint"])( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__["createElement"](react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, node)), options);
   };
-  const sidecar = () => {
+  var sidecar = function sidecar() {
     checkCoreService();
     return services.overlays.sidecar;
   };
-  const overlays = {
-    openFlyout,
-    openModal,
-    sidecar
+  var overlays = {
+    openFlyout: openFlyout,
+    openModal: openModal,
+    sidecar: sidecar
   };
   return overlays;
 };
@@ -3154,6 +3239,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _app_links__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../app_links */ "./public/app_links/index.ts");
 /* harmony import */ var _context__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../../context */ "./public/context/index.ts");
 /* harmony import */ var _ui_settings__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../../ui_settings */ "./public/ui_settings/index.ts");
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -3191,26 +3282,23 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const OverviewPageFooter = ({
-  addBasePath,
-  path
-}) => {
+var OverviewPageFooter = function OverviewPageFooter(_ref) {
   var _application$capabili;
-  const [defaultRoute, setDefaultRoute] = Object(_ui_settings__WEBPACK_IMPORTED_MODULE_6__["useUiSetting$"])('defaultRoute');
-  const {
-    services: {
-      application,
-      notifications: {
-        toasts
-      }
-    }
-  } = Object(_context__WEBPACK_IMPORTED_MODULE_5__["useOpenSearchDashboards"])();
-  const {
-    show,
-    save
-  } = (_application$capabili = application.capabilities.advancedSettings) !== null && _application$capabili !== void 0 ? _application$capabili : {};
-  const isAdvancedSettingsEnabled = show && save;
-  const defaultRoutebutton = defaultRoute === path ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_app_links__WEBPACK_IMPORTED_MODULE_4__["RedirectAppLinks"], {
+  var addBasePath = _ref.addBasePath,
+    path = _ref.path;
+  var _useUiSetting$ = Object(_ui_settings__WEBPACK_IMPORTED_MODULE_6__["useUiSetting$"])('defaultRoute'),
+    _useUiSetting$2 = _slicedToArray(_useUiSetting$, 2),
+    defaultRoute = _useUiSetting$2[0],
+    setDefaultRoute = _useUiSetting$2[1];
+  var _useOpenSearchDashboa = Object(_context__WEBPACK_IMPORTED_MODULE_5__["useOpenSearchDashboards"])(),
+    _useOpenSearchDashboa2 = _useOpenSearchDashboa.services,
+    application = _useOpenSearchDashboa2.application,
+    toasts = _useOpenSearchDashboa2.notifications.toasts;
+  var _ref2 = (_application$capabili = application.capabilities.advancedSettings) !== null && _application$capabili !== void 0 ? _application$capabili : {},
+    show = _ref2.show,
+    save = _ref2.save;
+  var isAdvancedSettingsEnabled = show && save;
+  var defaultRoutebutton = defaultRoute === path ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_app_links__WEBPACK_IMPORTED_MODULE_4__["RedirectAppLinks"], {
     application: application
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButtonEmpty"], {
     className: "osdOverviewPageFooter__button",
@@ -3225,7 +3313,7 @@ const OverviewPageFooter = ({
     className: "osdOverviewPageFooter__button",
     flush: "both",
     iconType: "home",
-    onClick: () => {
+    onClick: function onClick() {
       setDefaultRoute(path);
       toasts.addSuccess({
         title: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearch-dashboards-react.pageFooter.changeDefaultRouteSuccessToast', {
@@ -3505,27 +3593,23 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const OverviewPageHeader = ({
-  hideToolbar,
-  showIcon = false,
-  overlap,
-  showDevToolsLink,
-  showManagementLink,
-  title,
-  addBasePath,
-  logos
-}) => {
-  const {
-    services: {
-      application
-    }
-  } = Object(_context__WEBPACK_IMPORTED_MODULE_4__["useOpenSearchDashboards"])();
-  const {
-    management: isManagementEnabled,
-    dev_tools: isDevToolsEnabled
-  } = application.capabilities.navLinks;
+var OverviewPageHeader = function OverviewPageHeader(_ref) {
+  var hideToolbar = _ref.hideToolbar,
+    _ref$showIcon = _ref.showIcon,
+    showIcon = _ref$showIcon === void 0 ? false : _ref$showIcon,
+    overlap = _ref.overlap,
+    showDevToolsLink = _ref.showDevToolsLink,
+    showManagementLink = _ref.showManagementLink,
+    title = _ref.title,
+    addBasePath = _ref.addBasePath,
+    logos = _ref.logos;
+  var _useOpenSearchDashboa = Object(_context__WEBPACK_IMPORTED_MODULE_4__["useOpenSearchDashboards"])(),
+    application = _useOpenSearchDashboa.services.application;
+  var _application$capabili = application.capabilities.navLinks,
+    isManagementEnabled = _application$capabili.management,
+    isDevToolsEnabled = _application$capabili.dev_tools;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("header", {
-    className: `osdOverviewPageHeader ${overlap ? 'osdOverviewPageHeader--hasOverlap' : 'osdOverviewPageHeader--noOverlap'}`
+    className: "osdOverviewPageHeader ".concat(overlap ? 'osdOverviewPageHeader--hasOverlap' : 'osdOverviewPageHeader--noOverlap')
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
     className: "osdOverviewPageHeader__inner"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexGroup"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexGroup"], {
@@ -3536,7 +3620,7 @@ const OverviewPageHeader = ({
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiIcon"], {
     size: "xxl",
     type: logos.Mark.url,
-    "data-test-subj": `osdOverviewPageHeaderLogo`,
+    "data-test-subj": "osdOverviewPageHeaderLogo",
     "data-test-logo": logos.Mark.url
   })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiTitle"], {
     size: "m"
@@ -3679,32 +3763,42 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const isModifiedEvent = event => !!(event.metaKey || event.altKey || event.ctrlKey || event.shiftKey);
-const isLeftClickEvent = event => event.button === 0;
-const toLocationObject = to => typeof to === 'string' ? {
-  pathname: to
-} : to;
-const reactRouterNavigate = (history, to, onClickCallback) => ({
-  href: history.createHref(toLocationObject(to)),
-  onClick: reactRouterOnClickHandler(history, toLocationObject(to), onClickCallback)
-});
-const reactRouterOnClickHandler = (history, to, onClickCallback) => event => {
-  if (onClickCallback) {
-    onClickCallback(event);
-  }
-  if (event.defaultPrevented) {
-    return;
-  }
-  if (event.target.getAttribute('target')) {
-    return;
-  }
-  if (isModifiedEvent(event) || !isLeftClickEvent(event)) {
-    return;
-  }
+var isModifiedEvent = function isModifiedEvent(event) {
+  return !!(event.metaKey || event.altKey || event.ctrlKey || event.shiftKey);
+};
+var isLeftClickEvent = function isLeftClickEvent(event) {
+  return event.button === 0;
+};
+var toLocationObject = function toLocationObject(to) {
+  return typeof to === 'string' ? {
+    pathname: to
+  } : to;
+};
+var reactRouterNavigate = function reactRouterNavigate(history, to, onClickCallback) {
+  return {
+    href: history.createHref(toLocationObject(to)),
+    onClick: reactRouterOnClickHandler(history, toLocationObject(to), onClickCallback)
+  };
+};
+var reactRouterOnClickHandler = function reactRouterOnClickHandler(history, to, onClickCallback) {
+  return function (event) {
+    if (onClickCallback) {
+      onClickCallback(event);
+    }
+    if (event.defaultPrevented) {
+      return;
+    }
+    if (event.target.getAttribute('target')) {
+      return;
+    }
+    if (isModifiedEvent(event) || !isLeftClickEvent(event)) {
+      return;
+    }
 
-  // prevents page reload
-  event.preventDefault();
-  history.push(toLocationObject(to));
+    // prevents page reload
+    event.preventDefault();
+    history.push(toLocationObject(to));
+  };
 };
 
 /***/ }),
@@ -3785,6 +3879,18 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "react");
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _context__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../context */ "./public/split_panel/context.tsx");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -3817,25 +3923,28 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function Panel({
-  children,
-  className,
-  initialWidth = 100,
-  style = {}
-}) {
-  const [width, setWidth] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(`${initialWidth}%`);
-  const {
-    registry
-  } = Object(_context__WEBPACK_IMPORTED_MODULE_1__["usePanelContext"])();
-  const divRef = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(null);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+function Panel(_ref) {
+  var children = _ref.children,
+    className = _ref.className,
+    _ref$initialWidth = _ref.initialWidth,
+    initialWidth = _ref$initialWidth === void 0 ? 100 : _ref$initialWidth,
+    _ref$style = _ref.style,
+    style = _ref$style === void 0 ? {} : _ref$style;
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])("".concat(initialWidth, "%")),
+    _useState2 = _slicedToArray(_useState, 2),
+    width = _useState2[0],
+    _setWidth = _useState2[1];
+  var _usePanelContext = Object(_context__WEBPACK_IMPORTED_MODULE_1__["usePanelContext"])(),
+    registry = _usePanelContext.registry;
+  var divRef = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(null);
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     registry.registerPanel({
       width: initialWidth,
-      setWidth(value) {
-        setWidth(value + '%');
+      setWidth: function setWidth(value) {
+        _setWidth(value + '%');
         this.width = value;
       },
-      getWidth() {
+      getWidth: function getWidth() {
         return divRef.current.getBoundingClientRect().width;
       }
     });
@@ -3843,11 +3952,10 @@ function Panel({
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
     className: className,
     ref: divRef,
-    style: {
-      ...style,
-      width,
+    style: _objectSpread(_objectSpread({}, style), {}, {
+      width: width,
       display: 'flex'
-    }
+    })
   }, children);
 }
 
@@ -3870,6 +3978,18 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _context__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../context */ "./public/split_panel/context.tsx");
 /* harmony import */ var _components_resizer__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../components/resizer */ "./public/split_panel/components/resizer.tsx");
 /* harmony import */ var _registry__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../registry */ "./public/split_panel/registry.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -3905,44 +4025,48 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const initialState = {
+var initialState = {
   isDragging: false,
   currentResizerPos: -1
 };
-const pxToPercent = (proportion, whole) => proportion / whole * 100;
-function PanelsContainer({
-  children,
-  className,
-  onPanelWidthChange,
-  resizerClassName
-}) {
-  const childrenArray = react__WEBPACK_IMPORTED_MODULE_0__["Children"].toArray(children);
-  const [firstChild, secondChild] = childrenArray;
-  const registryRef = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(new _registry__WEBPACK_IMPORTED_MODULE_4__["PanelRegistry"]());
-  const containerRef = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(null);
-  const [state, setState] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(initialState);
-  const getContainerWidth = () => {
+var pxToPercent = function pxToPercent(proportion, whole) {
+  return proportion / whole * 100;
+};
+function PanelsContainer(_ref) {
+  var children = _ref.children,
+    className = _ref.className,
+    onPanelWidthChange = _ref.onPanelWidthChange,
+    resizerClassName = _ref.resizerClassName;
+  var childrenArray = react__WEBPACK_IMPORTED_MODULE_0__["Children"].toArray(children);
+  var _childrenArray = _slicedToArray(childrenArray, 2),
+    firstChild = _childrenArray[0],
+    secondChild = _childrenArray[1];
+  var registryRef = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(new _registry__WEBPACK_IMPORTED_MODULE_4__["PanelRegistry"]());
+  var containerRef = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(null);
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(initialState),
+    _useState2 = _slicedToArray(_useState, 2),
+    state = _useState2[0],
+    setState = _useState2[1];
+  var getContainerWidth = function getContainerWidth() {
     return containerRef.current.getBoundingClientRect().width;
   };
-  const handleMouseDown = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(event => {
-    setState({
-      ...state,
+  var handleMouseDown = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (event) {
+    setState(_objectSpread(_objectSpread({}, state), {}, {
       isDragging: true,
       currentResizerPos: event.clientX
-    });
+    }));
   }, [state]);
-  const handleKeyDown = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(ev => {
-    const {
-      key
-    } = ev;
+  var handleKeyDown = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (ev) {
+    var key = ev.key;
     if (key === _elastic_eui__WEBPACK_IMPORTED_MODULE_1__["keys"].ARROW_LEFT || key === _elastic_eui__WEBPACK_IMPORTED_MODULE_1__["keys"].ARROW_RIGHT) {
       ev.preventDefault();
-      const {
-        current: registry
-      } = registryRef;
-      const [left, right] = registry.getPanels();
-      const leftPercent = left.width - (key === _elastic_eui__WEBPACK_IMPORTED_MODULE_1__["keys"].ARROW_LEFT ? 1 : -1);
-      const rightPercent = right.width - (key === _elastic_eui__WEBPACK_IMPORTED_MODULE_1__["keys"].ARROW_RIGHT ? 1 : -1);
+      var registry = registryRef.current;
+      var _registry$getPanels = registry.getPanels(),
+        _registry$getPanels2 = _slicedToArray(_registry$getPanels, 2),
+        left = _registry$getPanels2[0],
+        right = _registry$getPanels2[1];
+      var leftPercent = left.width - (key === _elastic_eui__WEBPACK_IMPORTED_MODULE_1__["keys"].ARROW_LEFT ? 1 : -1);
+      var rightPercent = right.width - (key === _elastic_eui__WEBPACK_IMPORTED_MODULE_1__["keys"].ARROW_RIGHT ? 1 : -1);
       left.setWidth(leftPercent);
       right.setWidth(rightPercent);
       if (onPanelWidthChange) {
@@ -3950,7 +4074,7 @@ function PanelsContainer({
       }
     }
   }, [onPanelWidthChange]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     if (true) {
       // For now we only support bi-split
       if (childrenArray.length > 2) {
@@ -3959,7 +4083,7 @@ function PanelsContainer({
       }
     }
   }, [childrenArray.length]);
-  const childrenWithResizer = [firstChild, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_components_resizer__WEBPACK_IMPORTED_MODULE_3__["Resizer"], {
+  var childrenWithResizer = [firstChild, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_components_resizer__WEBPACK_IMPORTED_MODULE_3__["Resizer"], {
     key: 'resizer',
     className: resizerClassName,
     onKeyDown: handleKeyDown,
@@ -3975,31 +4099,29 @@ function PanelsContainer({
       height: '100%',
       width: '100%'
     },
-    onMouseMove: event => {
+    onMouseMove: function onMouseMove(event) {
       if (state.isDragging) {
-        const {
-          clientX: x
-        } = event;
-        const {
-          current: registry
-        } = registryRef;
-        const [left, right] = registry.getPanels();
-        const delta = x - state.currentResizerPos;
-        const containerWidth = getContainerWidth();
-        const leftPercent = pxToPercent(left.getWidth() + delta, containerWidth);
-        const rightPercent = pxToPercent(right.getWidth() - delta, containerWidth);
+        var x = event.clientX;
+        var registry = registryRef.current;
+        var _registry$getPanels3 = registry.getPanels(),
+          _registry$getPanels4 = _slicedToArray(_registry$getPanels3, 2),
+          left = _registry$getPanels4[0],
+          right = _registry$getPanels4[1];
+        var delta = x - state.currentResizerPos;
+        var containerWidth = getContainerWidth();
+        var leftPercent = pxToPercent(left.getWidth() + delta, containerWidth);
+        var rightPercent = pxToPercent(right.getWidth() - delta, containerWidth);
         left.setWidth(leftPercent);
         right.setWidth(rightPercent);
         if (onPanelWidthChange) {
           onPanelWidthChange([leftPercent, rightPercent]);
         }
-        setState({
-          ...state,
+        setState(_objectSpread(_objectSpread({}, state), {}, {
           currentResizerPos: x
-        });
+        }));
       }
     },
-    onMouseUp: () => {
+    onMouseUp: function onMouseUp() {
       setState(initialState);
     }
   }, childrenWithResizer));
@@ -4053,21 +4175,20 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const PanelContext = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["createContext"])({
+var PanelContext = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["createContext"])({
   registry: new _registry__WEBPACK_IMPORTED_MODULE_1__["PanelRegistry"]()
 });
-function PanelContextProvider({
-  children,
-  registry
-}) {
+function PanelContextProvider(_ref) {
+  var children = _ref.children,
+    registry = _ref.registry;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(PanelContext.Provider, {
     value: {
-      registry
+      registry: registry
     }
   }, children);
 }
-const usePanelContext = () => {
-  const context = Object(react__WEBPACK_IMPORTED_MODULE_0__["useContext"])(PanelContext);
+var usePanelContext = function usePanelContext() {
+  var context = Object(react__WEBPACK_IMPORTED_MODULE_0__["useContext"])(PanelContext);
   if (context === undefined) {
     throw new Error('usePanelContext must be used within a <PanelContextProvider />');
   }
@@ -4136,9 +4257,13 @@ __webpack_require__.r(__webpack_exports__);
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "PanelRegistry", function() { return PanelRegistry; });
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -4169,17 +4294,24 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
  * under the License.
  */
 
-class PanelRegistry {
-  constructor() {
+var PanelRegistry = /*#__PURE__*/function () {
+  function PanelRegistry() {
+    _classCallCheck(this, PanelRegistry);
     _defineProperty(this, "panels", []);
   }
-  registerPanel(panel) {
-    this.panels.push(panel);
-  }
-  getPanels() {
-    return this.panels;
-  }
-}
+  _createClass(PanelRegistry, [{
+    key: "registerPanel",
+    value: function registerPanel(panel) {
+      this.panels.push(panel);
+    }
+  }, {
+    key: "getPanels",
+    value: function getPanels() {
+      return this.panels;
+    }
+  }]);
+  return PanelRegistry;
+}();
 
 /***/ }),
 
@@ -4250,9 +4382,23 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__);
 /* harmony import */ var _util__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../util */ "./public/util/index.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -4294,92 +4440,138 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 // and not supporting server-side paging.
 // This component does not try to tackle these problems (yet) and is just feature matching the legacy component
 // TODO support server side sorting/paging once title and description are sortable on the server.
-class TableListView extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Component {
-  constructor(props) {
-    super(props);
-    _defineProperty(this, "pagination", {});
-    _defineProperty(this, "_isMounted", false);
-    _defineProperty(this, "debouncedFetch", Object(lodash__WEBPACK_IMPORTED_MODULE_3__["debounce"])(async filter => {
-      try {
-        const response = await this.props.findItems(filter);
-        if (!this._isMounted) {
-          return;
-        }
-
-        // We need this check to handle the case where search results come back in a different
-        // order than they were sent out. Only load results for the most recent search.
-        // Also, in case filter is empty, items are being pre-sorted alphabetically.
-        if (filter === this.state.filter) {
-          this.setState({
-            hasInitialFetchReturned: true,
-            isFetchingItems: false,
-            items: !filter ? Object(lodash__WEBPACK_IMPORTED_MODULE_3__["sortBy"])(response.hits, 'title') : response.hits,
-            totalItems: response.total,
-            showLimitError: response.total > this.props.listingLimit
-          });
-        }
-      } catch (fetchError) {
-        this.setState({
-          hasInitialFetchReturned: true,
-          isFetchingItems: false,
-          items: [],
-          totalItems: 0,
-          showLimitError: false,
-          fetchError
-        });
-      }
-    }, 300));
-    _defineProperty(this, "fetchItems", () => {
-      this.setState({
+var TableListView = /*#__PURE__*/function (_React$Component) {
+  _inherits(TableListView, _React$Component);
+  var _super = _createSuper(TableListView);
+  function TableListView(props) {
+    var _this;
+    _classCallCheck(this, TableListView);
+    _this = _super.call(this, props);
+    _defineProperty(_assertThisInitialized(_this), "pagination", {});
+    _defineProperty(_assertThisInitialized(_this), "_isMounted", false);
+    _defineProperty(_assertThisInitialized(_this), "debouncedFetch", Object(lodash__WEBPACK_IMPORTED_MODULE_3__["debounce"])( /*#__PURE__*/function () {
+      var _ref = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(filter) {
+        var response;
+        return _regeneratorRuntime().wrap(function _callee$(_context) {
+          while (1) switch (_context.prev = _context.next) {
+            case 0:
+              _context.prev = 0;
+              _context.next = 3;
+              return _this.props.findItems(filter);
+            case 3:
+              response = _context.sent;
+              if (_this._isMounted) {
+                _context.next = 6;
+                break;
+              }
+              return _context.abrupt("return");
+            case 6:
+              // We need this check to handle the case where search results come back in a different
+              // order than they were sent out. Only load results for the most recent search.
+              // Also, in case filter is empty, items are being pre-sorted alphabetically.
+              if (filter === _this.state.filter) {
+                _this.setState({
+                  hasInitialFetchReturned: true,
+                  isFetchingItems: false,
+                  items: !filter ? Object(lodash__WEBPACK_IMPORTED_MODULE_3__["sortBy"])(response.hits, 'title') : response.hits,
+                  totalItems: response.total,
+                  showLimitError: response.total > _this.props.listingLimit
+                });
+              }
+              _context.next = 12;
+              break;
+            case 9:
+              _context.prev = 9;
+              _context.t0 = _context["catch"](0);
+              _this.setState({
+                hasInitialFetchReturned: true,
+                isFetchingItems: false,
+                items: [],
+                totalItems: 0,
+                showLimitError: false,
+                fetchError: _context.t0
+              });
+            case 12:
+            case "end":
+              return _context.stop();
+          }
+        }, _callee, null, [[0, 9]]);
+      }));
+      return function (_x) {
+        return _ref.apply(this, arguments);
+      };
+    }(), 300));
+    _defineProperty(_assertThisInitialized(_this), "fetchItems", function () {
+      _this.setState({
         isFetchingItems: true,
         fetchError: undefined
-      }, this.debouncedFetch.bind(null, this.state.filter));
+      }, _this.debouncedFetch.bind(null, _this.state.filter));
     });
-    _defineProperty(this, "deleteSelectedItems", async () => {
-      if (this.state.isDeletingItems || !this.props.deleteItems) {
-        return;
-      }
-      this.setState({
-        isDeletingItems: true
-      });
-      try {
-        const itemsById = Object(lodash__WEBPACK_IMPORTED_MODULE_3__["keyBy"])(this.state.items, 'id');
-        await this.props.deleteItems(this.state.selectedIds.map(id => itemsById[id]));
-      } catch (error) {
-        this.props.toastNotifications.addDanger({
-          title: Object(_util__WEBPACK_IMPORTED_MODULE_5__["toMountPoint"])( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
-            id: "opensearch-dashboards-react.tableListView.listing.unableToDeleteDangerMessage",
-            defaultMessage: "Unable to delete {entityName}(s)",
-            values: {
-              entityName: this.props.entityName
+    _defineProperty(_assertThisInitialized(_this), "deleteSelectedItems", /*#__PURE__*/_asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2() {
+      var itemsById;
+      return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+        while (1) switch (_context2.prev = _context2.next) {
+          case 0:
+            if (!(_this.state.isDeletingItems || !_this.props.deleteItems)) {
+              _context2.next = 2;
+              break;
             }
-          })),
-          text: `${error}`
-        });
-      }
-      this.fetchItems();
-      this.setState({
-        isDeletingItems: false,
-        selectedIds: []
-      });
-      this.closeDeleteModal();
-    });
-    _defineProperty(this, "closeDeleteModal", () => {
-      this.setState({
+            return _context2.abrupt("return");
+          case 2:
+            _this.setState({
+              isDeletingItems: true
+            });
+            _context2.prev = 3;
+            itemsById = Object(lodash__WEBPACK_IMPORTED_MODULE_3__["keyBy"])(_this.state.items, 'id');
+            _context2.next = 7;
+            return _this.props.deleteItems(_this.state.selectedIds.map(function (id) {
+              return itemsById[id];
+            }));
+          case 7:
+            _context2.next = 12;
+            break;
+          case 9:
+            _context2.prev = 9;
+            _context2.t0 = _context2["catch"](3);
+            _this.props.toastNotifications.addDanger({
+              title: Object(_util__WEBPACK_IMPORTED_MODULE_5__["toMountPoint"])( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
+                id: "opensearch-dashboards-react.tableListView.listing.unableToDeleteDangerMessage",
+                defaultMessage: "Unable to delete {entityName}(s)",
+                values: {
+                  entityName: _this.props.entityName
+                }
+              })),
+              text: "".concat(_context2.t0)
+            });
+          case 12:
+            _this.fetchItems();
+            _this.setState({
+              isDeletingItems: false,
+              selectedIds: []
+            });
+            _this.closeDeleteModal();
+          case 15:
+          case "end":
+            return _context2.stop();
+        }
+      }, _callee2, null, [[3, 9]]);
+    })));
+    _defineProperty(_assertThisInitialized(_this), "closeDeleteModal", function () {
+      _this.setState({
         showDeleteModal: false
       });
     });
-    _defineProperty(this, "openDeleteModal", () => {
-      this.setState({
+    _defineProperty(_assertThisInitialized(_this), "openDeleteModal", function () {
+      _this.setState({
         showDeleteModal: true
       });
     });
-    this.pagination = {
+    _this.pagination = {
       initialPageIndex: 0,
       initialPageSize: props.initialPageSize,
       pageSizeOptions: Object(lodash__WEBPACK_IMPORTED_MODULE_3__["uniq"])([10, 20, 50, props.initialPageSize]).sort()
     };
-    this.state = {
+    _this.state = {
       items: [],
       totalItems: 0,
       hasInitialFetchReturned: false,
@@ -4391,267 +4583,306 @@ class TableListView extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Compone
       selectedIds: [],
       isCreatePopoverOpen: false
     };
+    return _this;
   }
-  UNSAFE_componentWillMount() {
-    this._isMounted = true;
-  }
-  componentWillUnmount() {
-    this._isMounted = false;
-    this.debouncedFetch.cancel();
-  }
-  componentDidMount() {
-    this.fetchItems();
-  }
-  setFilter({
-    queryText
-  }) {
-    // If the user is searching, we want to clear the sort order so that
-    // results are ordered by Elasticsearch's relevance.
-    this.setState({
-      filter: queryText
-    }, this.fetchItems);
-  }
-  hasNoItems() {
-    return !this.state.isFetchingItems && this.state.items.length === 0 && !this.state.filter;
-  }
-  renderConfirmDeleteModal() {
-    let deleteButton = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
-      id: "opensearch-dashboards-react.tableListView.listing.deleteSelectedItemsConfirmModal.confirmButtonLabel",
-      defaultMessage: "Delete"
-    });
-    if (this.state.isDeletingItems) {
-      deleteButton = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
-        id: "opensearch-dashboards-react.tableListView.listing.deleteSelectedItemsConfirmModal.confirmButtonLabelDeleting",
-        defaultMessage: "Deleting"
+  _createClass(TableListView, [{
+    key: "UNSAFE_componentWillMount",
+    value: function UNSAFE_componentWillMount() {
+      this._isMounted = true;
+    }
+  }, {
+    key: "componentWillUnmount",
+    value: function componentWillUnmount() {
+      this._isMounted = false;
+      this.debouncedFetch.cancel();
+    }
+  }, {
+    key: "componentDidMount",
+    value: function componentDidMount() {
+      this.fetchItems();
+    }
+  }, {
+    key: "setFilter",
+    value: function setFilter(_ref3) {
+      var queryText = _ref3.queryText;
+      // If the user is searching, we want to clear the sort order so that
+      // results are ordered by Elasticsearch's relevance.
+      this.setState({
+        filter: queryText
+      }, this.fetchItems);
+    }
+  }, {
+    key: "hasNoItems",
+    value: function hasNoItems() {
+      return !this.state.isFetchingItems && this.state.items.length === 0 && !this.state.filter;
+    }
+  }, {
+    key: "renderConfirmDeleteModal",
+    value: function renderConfirmDeleteModal() {
+      var deleteButton = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
+        id: "opensearch-dashboards-react.tableListView.listing.deleteSelectedItemsConfirmModal.confirmButtonLabel",
+        defaultMessage: "Delete"
       });
-    }
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiConfirmModal"], {
-      title: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
-        id: "opensearch-dashboards-react.tableListView.listing.deleteSelectedConfirmModal.title",
-        defaultMessage: "Delete {itemCount} {entityName}?",
-        values: {
-          itemCount: this.state.selectedIds.length,
-          entityName: this.state.selectedIds.length === 1 ? this.props.entityName : this.props.entityNamePlural
-        }
-      }),
-      buttonColor: "danger",
-      onCancel: this.closeDeleteModal,
-      onConfirm: this.deleteSelectedItems,
-      cancelButtonText: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
-        id: "opensearch-dashboards-react.tableListView.listing.deleteSelectedItemsConfirmModal.cancelButtonLabel",
-        defaultMessage: "Cancel"
-      }),
-      confirmButtonText: deleteButton,
-      defaultFocusedButton: "cancel"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
-      id: "opensearch-dashboards-react.tableListView.listing.deleteConfirmModalDescription",
-      defaultMessage: "You can't recover deleted {entityNamePlural}.",
-      values: {
-        entityNamePlural: this.props.entityNamePlural
+      if (this.state.isDeletingItems) {
+        deleteButton = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
+          id: "opensearch-dashboards-react.tableListView.listing.deleteSelectedItemsConfirmModal.confirmButtonLabelDeleting",
+          defaultMessage: "Deleting"
+        });
       }
-    })));
-  }
-  renderListingLimitWarning() {
-    if (this.state.showLimitError) {
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiCallOut"], {
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiConfirmModal"], {
         title: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
-          id: "opensearch-dashboards-react.tableListView.listing.listingLimitExceededTitle",
-          defaultMessage: "Listing limit exceeded"
+          id: "opensearch-dashboards-react.tableListView.listing.deleteSelectedConfirmModal.title",
+          defaultMessage: "Delete {itemCount} {entityName}?",
+          values: {
+            itemCount: this.state.selectedIds.length,
+            entityName: this.state.selectedIds.length === 1 ? this.props.entityName : this.props.entityNamePlural
+          }
         }),
-        color: "warning",
-        iconType: "help"
+        buttonColor: "danger",
+        onCancel: this.closeDeleteModal,
+        onConfirm: this.deleteSelectedItems,
+        cancelButtonText: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
+          id: "opensearch-dashboards-react.tableListView.listing.deleteSelectedItemsConfirmModal.cancelButtonLabel",
+          defaultMessage: "Cancel"
+        }),
+        confirmButtonText: deleteButton,
+        defaultFocusedButton: "cancel"
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
-        id: "opensearch-dashboards-react.tableListView.listing.listingLimitExceededDescription",
-        defaultMessage: "You have {totalItems} {entityNamePlural}, but your {listingLimitText} setting prevents the table below from displaying more than {listingLimitValue}. You can change this setting under {advancedSettingsLink}.",
+        id: "opensearch-dashboards-react.tableListView.listing.deleteConfirmModalDescription",
+        defaultMessage: "You can't recover deleted {entityNamePlural}.",
         values: {
-          entityNamePlural: this.props.entityNamePlural,
-          totalItems: this.state.totalItems,
-          listingLimitValue: this.props.listingLimit,
-          listingLimitText: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("strong", null, "listingLimit"),
-          advancedSettingsLink: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiLink"], {
-            href: "#/management/opensearch-dashboards/settings"
-          }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
-            id: "opensearch-dashboards-react.tableListView.listing.listingLimitExceeded.advancedSettingsLinkText",
-            defaultMessage: "Advanced Settings"
-          }))
+          entityNamePlural: this.props.entityNamePlural
         }
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSpacer"], {
-        size: "m"
-      }));
+      })));
     }
-  }
-  renderFetchError() {
-    if (this.state.fetchError) {
-      var _this$state$fetchErro;
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiCallOut"], {
-        title: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
-          id: "opensearch-dashboards-react.tableListView.listing.fetchErrorTitle",
-          defaultMessage: "Fetching listing failed"
-        }),
+  }, {
+    key: "renderListingLimitWarning",
+    value: function renderListingLimitWarning() {
+      if (this.state.showLimitError) {
+        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiCallOut"], {
+          title: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
+            id: "opensearch-dashboards-react.tableListView.listing.listingLimitExceededTitle",
+            defaultMessage: "Listing limit exceeded"
+          }),
+          color: "warning",
+          iconType: "help"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
+          id: "opensearch-dashboards-react.tableListView.listing.listingLimitExceededDescription",
+          defaultMessage: "You have {totalItems} {entityNamePlural}, but your {listingLimitText} setting prevents the table below from displaying more than {listingLimitValue}. You can change this setting under {advancedSettingsLink}.",
+          values: {
+            entityNamePlural: this.props.entityNamePlural,
+            totalItems: this.state.totalItems,
+            listingLimitValue: this.props.listingLimit,
+            listingLimitText: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("strong", null, "listingLimit"),
+            advancedSettingsLink: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiLink"], {
+              href: "#/management/opensearch-dashboards/settings"
+            }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
+              id: "opensearch-dashboards-react.tableListView.listing.listingLimitExceeded.advancedSettingsLinkText",
+              defaultMessage: "Advanced Settings"
+            }))
+          }
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSpacer"], {
+          size: "m"
+        }));
+      }
+    }
+  }, {
+    key: "renderFetchError",
+    value: function renderFetchError() {
+      if (this.state.fetchError) {
+        var _this$state$fetchErro;
+        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiCallOut"], {
+          title: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
+            id: "opensearch-dashboards-react.tableListView.listing.fetchErrorTitle",
+            defaultMessage: "Fetching listing failed"
+          }),
+          color: "danger",
+          iconType: "alert"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
+          id: "opensearch-dashboards-react.tableListView.listing.fetchErrorDescription",
+          defaultMessage: "The {entityName} listing could not be fetched: {message}.",
+          values: {
+            entityName: this.props.entityName,
+            message: ((_this$state$fetchErro = this.state.fetchError.body) === null || _this$state$fetchErro === void 0 ? void 0 : _this$state$fetchErro.message) || this.state.fetchError.message
+          }
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSpacer"], {
+          size: "m"
+        }));
+      }
+    }
+  }, {
+    key: "renderNoItemsMessage",
+    value: function renderNoItemsMessage() {
+      if (this.props.noItemsFragment) {
+        return this.props.noItemsFragment;
+      } else {
+        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
+          id: "opensearch-dashboards-react.tableListView.listing.noAvailableItemsMessage",
+          defaultMessage: "No {entityNamePlural} available.",
+          values: {
+            entityNamePlural: this.props.entityNamePlural
+          }
+        });
+      }
+    }
+  }, {
+    key: "renderToolsLeft",
+    value: function renderToolsLeft() {
+      var _this2 = this;
+      var selection = this.state.selectedIds;
+      if (selection.length === 0) {
+        return;
+      }
+      var onClick = function onClick() {
+        _this2.openDeleteModal();
+      };
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiButton"], {
         color: "danger",
-        iconType: "alert"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
-        id: "opensearch-dashboards-react.tableListView.listing.fetchErrorDescription",
-        defaultMessage: "The {entityName} listing could not be fetched: {message}.",
+        iconType: "trash",
+        onClick: onClick,
+        "data-test-subj": "deleteSelectedItems"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
+        id: "opensearch-dashboards-react.tableListView.listing.deleteButtonMessage",
+        defaultMessage: "Delete {itemCount} {entityName}",
         values: {
-          entityName: this.props.entityName,
-          message: ((_this$state$fetchErro = this.state.fetchError.body) === null || _this$state$fetchErro === void 0 ? void 0 : _this$state$fetchErro.message) || this.state.fetchError.message
+          itemCount: selection.length,
+          entityName: selection.length === 1 ? this.props.entityName : this.props.entityNamePlural
         }
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSpacer"], {
-        size: "m"
       }));
     }
-  }
-  renderNoItemsMessage() {
-    if (this.props.noItemsFragment) {
-      return this.props.noItemsFragment;
-    } else {
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
-        id: "opensearch-dashboards-react.tableListView.listing.noAvailableItemsMessage",
-        defaultMessage: "No {entityNamePlural} available.",
+  }, {
+    key: "renderTable",
+    value: function renderTable() {
+      var _this3 = this;
+      var selection = this.props.deleteItems ? {
+        onSelectionChange: function onSelectionChange(obj) {
+          _this3.setState({
+            selectedIds: obj.map(function (item) {
+              return item.id;
+            }).filter(function (id) {
+              return Boolean(id);
+            })
+          });
+        }
+      } : undefined;
+      var actions = [{
+        name: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('opensearch-dashboards-react.tableListView.listing.table.editActionName', {
+          defaultMessage: 'Edit'
+        }),
+        description: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('opensearch-dashboards-react.tableListView.listing.table.editActionDescription', {
+          defaultMessage: 'Edit'
+        }),
+        icon: 'pencil',
+        type: 'icon',
+        enabled: function enabled(_ref4) {
+          var error = _ref4.error;
+          return !error;
+        },
+        onClick: this.props.editItem
+      }];
+      var search = {
+        onChange: this.setFilter.bind(this),
+        toolsLeft: this.renderToolsLeft(),
+        defaultQuery: this.state.filter,
+        box: {
+          incremental: true
+        }
+      };
+      var columns = this.props.tableColumns.slice();
+      if (this.props.editItem) {
+        columns.push({
+          name: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('opensearch-dashboards-react.tableListView.listing.table.actionTitle', {
+            defaultMessage: 'Actions'
+          }),
+          width: '100px',
+          actions: actions
+        });
+      }
+      var noItemsMessage = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
+        id: "opensearch-dashboards-react.tableListView.listing.noMatchedItemsMessage",
+        defaultMessage: "No {entityNamePlural} matched your search.",
         values: {
           entityNamePlural: this.props.entityNamePlural
         }
       });
-    }
-  }
-  renderToolsLeft() {
-    const selection = this.state.selectedIds;
-    if (selection.length === 0) {
-      return;
-    }
-    const onClick = () => {
-      this.openDeleteModal();
-    };
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiButton"], {
-      color: "danger",
-      iconType: "trash",
-      onClick: onClick,
-      "data-test-subj": "deleteSelectedItems"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
-      id: "opensearch-dashboards-react.tableListView.listing.deleteButtonMessage",
-      defaultMessage: "Delete {itemCount} {entityName}",
-      values: {
-        itemCount: selection.length,
-        entityName: selection.length === 1 ? this.props.entityName : this.props.entityNamePlural
-      }
-    }));
-  }
-  renderTable() {
-    const selection = this.props.deleteItems ? {
-      onSelectionChange: obj => {
-        this.setState({
-          selectedIds: obj.map(item => item.id).filter(id => Boolean(id))
-        });
-      }
-    } : undefined;
-    const actions = [{
-      name: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('opensearch-dashboards-react.tableListView.listing.table.editActionName', {
-        defaultMessage: 'Edit'
-      }),
-      description: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('opensearch-dashboards-react.tableListView.listing.table.editActionDescription', {
-        defaultMessage: 'Edit'
-      }),
-      icon: 'pencil',
-      type: 'icon',
-      enabled: ({
-        error
-      }) => !error,
-      onClick: this.props.editItem
-    }];
-    const search = {
-      onChange: this.setFilter.bind(this),
-      toolsLeft: this.renderToolsLeft(),
-      defaultQuery: this.state.filter,
-      box: {
-        incremental: true
-      }
-    };
-    const columns = this.props.tableColumns.slice();
-    if (this.props.editItem) {
-      columns.push({
-        name: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('opensearch-dashboards-react.tableListView.listing.table.actionTitle', {
-          defaultMessage: 'Actions'
-        }),
-        width: '100px',
-        actions
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiInMemoryTable"], {
+        itemId: "id",
+        items: this.state.items,
+        columns: columns // EuiBasicTableColumn is stricter than Column
+        ,
+        pagination: this.pagination,
+        loading: this.state.isFetchingItems,
+        message: noItemsMessage,
+        selection: selection,
+        search: search,
+        sorting: true,
+        "data-test-subj": "itemsInMemTable"
       });
     }
-    const noItemsMessage = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
-      id: "opensearch-dashboards-react.tableListView.listing.noMatchedItemsMessage",
-      defaultMessage: "No {entityNamePlural} matched your search.",
-      values: {
-        entityNamePlural: this.props.entityNamePlural
+  }, {
+    key: "renderListingOrEmptyState",
+    value: function renderListingOrEmptyState() {
+      if (!this.state.fetchError && this.hasNoItems()) {
+        return this.renderNoItemsMessage();
       }
-    });
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiInMemoryTable"], {
-      itemId: "id",
-      items: this.state.items,
-      columns: columns // EuiBasicTableColumn is stricter than Column
-      ,
-      pagination: this.pagination,
-      loading: this.state.isFetchingItems,
-      message: noItemsMessage,
-      selection: selection,
-      search: search,
-      sorting: true,
-      "data-test-subj": "itemsInMemTable"
-    });
-  }
-  renderListingOrEmptyState() {
-    if (!this.state.fetchError && this.hasNoItems()) {
-      return this.renderNoItemsMessage();
+      return this.renderListing();
     }
-    return this.renderListing();
-  }
-  renderListing() {
-    const defaultCreateButton = this.props.createItem ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexItem"], {
-      grow: false
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiButton"], {
-      onClick: this.props.createItem,
-      "data-test-subj": "newItemButton",
-      iconType: "plusInCircle",
-      fill: true
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
-      id: "opensearch-dashboards-react.tableListView.listing.createNewItemButtonLabel",
-      defaultMessage: "Create {entityName}",
-      values: {
-        entityName: this.props.entityName
+  }, {
+    key: "renderListing",
+    value: function renderListing() {
+      var defaultCreateButton = this.props.createItem ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexItem"], {
+        grow: false
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiButton"], {
+        onClick: this.props.createItem,
+        "data-test-subj": "newItemButton",
+        iconType: "plusInCircle",
+        fill: true
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
+        id: "opensearch-dashboards-react.tableListView.listing.createNewItemButtonLabel",
+        defaultMessage: "Create {entityName}",
+        values: {
+          entityName: this.props.entityName
+        }
+      }))) : false;
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", null, this.state.showDeleteModal && this.renderConfirmDeleteModal(), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexGroup"], {
+        justifyContent: "spaceBetween",
+        alignItems: "flexEnd",
+        "data-test-subj": "top-nav"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexItem"], {
+        grow: false
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiTitle"], {
+        size: "l"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h1", {
+        id: this.props.headingId
+      }, this.props.tableListTitle))), this.props.createButton || defaultCreateButton), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSpacer"], {
+        size: "m"
+      }), this.renderListingLimitWarning(), this.renderFetchError(), this.renderTable());
+    }
+  }, {
+    key: "renderPageContent",
+    value: function renderPageContent() {
+      if (!this.state.hasInitialFetchReturned) {
+        return;
       }
-    }))) : false;
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", null, this.state.showDeleteModal && this.renderConfirmDeleteModal(), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexGroup"], {
-      justifyContent: "spaceBetween",
-      alignItems: "flexEnd",
-      "data-test-subj": "top-nav"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexItem"], {
-      grow: false
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiTitle"], {
-      size: "l"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h1", {
-      id: this.props.headingId
-    }, this.props.tableListTitle))), this.props.createButton || defaultCreateButton), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSpacer"], {
-      size: "m"
-    }), this.renderListingLimitWarning(), this.renderFetchError(), this.renderTable());
-  }
-  renderPageContent() {
-    if (!this.state.hasInitialFetchReturned) {
-      return;
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiPageContent"], {
+        horizontalPosition: "center"
+      }, this.renderListingOrEmptyState());
     }
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiPageContent"], {
-      horizontalPosition: "center"
-    }, this.renderListingOrEmptyState());
-  }
-  render() {
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiPage"], {
-      "data-test-subj": this.props.entityName + 'LandingPage',
-      className: "itemListing__page",
-      restrictWidth: true
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiPageBody"], {
-      component: "main",
-      "aria-labelledby": this.state.hasInitialFetchReturned ? this.props.headingId : undefined
-    }, this.renderPageContent()));
-  }
-}
+  }, {
+    key: "render",
+    value: function render() {
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiPage"], {
+        "data-test-subj": this.props.entityName + 'LandingPage',
+        className: "itemListing__page",
+        restrictWidth: true
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiPageBody"], {
+        component: "main",
+        "aria-labelledby": this.state.hasInitialFetchReturned ? this.props.headingId : undefined
+      }, this.renderPageContent()));
+    }
+  }]);
+  return TableListView;
+}(react__WEBPACK_IMPORTED_MODULE_0___default.a.Component);
 
 
 // eslint-disable-next-line import/no-default-export
@@ -4723,6 +4954,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react_use_lib_useObservable__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! react-use/lib/useObservable */ "../../../node_modules/react-use/lib/useObservable.js");
 /* harmony import */ var react_use_lib_useObservable__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(react_use_lib_useObservable__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _context__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../context */ "./public/context/index.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -4766,11 +4998,10 @@ __webpack_require__.r(__webpack_exports__);
  * const darkMode = useUiSetting('theme:darkMode');
  * ```
  */
-const useUiSetting = (key, defaultValue) => {
-  const {
-    services
-  } = Object(_context__WEBPACK_IMPORTED_MODULE_2__["useOpenSearchDashboards"])();
-  if (typeof services.uiSettings !== 'object') {
+var useUiSetting = function useUiSetting(key, defaultValue) {
+  var _useOpenSearchDashboa = Object(_context__WEBPACK_IMPORTED_MODULE_2__["useOpenSearchDashboards"])(),
+    services = _useOpenSearchDashboa.services;
+  if (_typeof(services.uiSettings) !== 'object') {
     throw new TypeError('uiSettings service not available in opensearch-dashboards-react context.');
   }
   return services.uiSettings.get(key, defaultValue);
@@ -4788,16 +5019,19 @@ const useUiSetting = (key, defaultValue) => {
  * const [darkMode, setDarkMode] = useUiSetting$('theme:darkMode');
  * ```
  */
-const useUiSetting$ = (key, defaultValue) => {
-  const {
-    services
-  } = Object(_context__WEBPACK_IMPORTED_MODULE_2__["useOpenSearchDashboards"])();
-  if (typeof services.uiSettings !== 'object') {
+var useUiSetting$ = function useUiSetting$(key, defaultValue) {
+  var _useOpenSearchDashboa2 = Object(_context__WEBPACK_IMPORTED_MODULE_2__["useOpenSearchDashboards"])(),
+    services = _useOpenSearchDashboa2.services;
+  if (_typeof(services.uiSettings) !== 'object') {
     throw new TypeError('uiSettings service not available in opensearch-dashboards-react context.');
   }
-  const observable$ = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => services.uiSettings.get$(key, defaultValue), [key, defaultValue, services.uiSettings]);
-  const value = react_use_lib_useObservable__WEBPACK_IMPORTED_MODULE_1___default()(observable$, services.uiSettings.get(key, defaultValue));
-  const set = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(newValue => services.uiSettings.set(key, newValue), [key]);
+  var observable$ = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    return services.uiSettings.get$(key, defaultValue);
+  }, [key, defaultValue, services.uiSettings]);
+  var value = react_use_lib_useObservable__WEBPACK_IMPORTED_MODULE_1___default()(observable$, services.uiSettings.get(key, defaultValue));
+  var set = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (newValue) {
+    return services.uiSettings.set(key, newValue);
+  }, [key]);
   return [value, set];
 };
 
@@ -4907,15 +5141,19 @@ __webpack_require__.r(__webpack_exports__);
  * @param shouldRestoreUrl - cb if url should be restored
  * @param storage - storage to use. window.sessionStorage is default
  */
-function useUrlTracker(key, history, shouldRestoreUrl = () => true, storage = sessionStorage) {
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useLayoutEffect"])(() => {
-    const urlTracker = Object(_opensearch_dashboards_utils_public___WEBPACK_IMPORTED_MODULE_1__["createUrlTracker"])(key, storage);
-    const urlToRestore = urlTracker.getTrackedUrl();
+function useUrlTracker(key, history) {
+  var shouldRestoreUrl = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : function () {
+    return true;
+  };
+  var storage = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : sessionStorage;
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useLayoutEffect"])(function () {
+    var urlTracker = Object(_opensearch_dashboards_utils_public___WEBPACK_IMPORTED_MODULE_1__["createUrlTracker"])(key, storage);
+    var urlToRestore = urlTracker.getTrackedUrl();
     if (urlToRestore && shouldRestoreUrl(urlToRestore)) {
       history.replace(urlToRestore);
     }
-    const stopTrackingUrl = urlTracker.startTrackingUrl(history);
-    return () => {
+    var stopTrackingUrl = urlTracker.startTrackingUrl(history);
+    return function () {
       stopTrackingUrl();
     };
   }, [key, history]);
@@ -4994,9 +5232,26 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! react-dom */ "react-dom");
 /* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(react_dom__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./utils */ "./public/util/utils.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -5034,32 +5289,34 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 /**
  * Utility component to portal a part of a react application into the provided `MountPoint`.
  */
-const MountPointPortal = ({
-  children,
-  setMountPoint
-}) => {
+var MountPointPortal = function MountPointPortal(_ref) {
+  var children = _ref.children,
+    setMountPoint = _ref.setMountPoint;
   // state used to force re-renders when the element changes
-  const [shouldRender, setShouldRender] = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])(false);
-  const el = Object(react__WEBPACK_IMPORTED_MODULE_1__["useRef"])();
-  const ifMounted = Object(_utils__WEBPACK_IMPORTED_MODULE_3__["useIfMounted"])();
-  Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(() => {
-    setMountPoint(element => {
-      ifMounted(() => {
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])(false),
+    _useState2 = _slicedToArray(_useState, 2),
+    shouldRender = _useState2[0],
+    setShouldRender = _useState2[1];
+  var el = Object(react__WEBPACK_IMPORTED_MODULE_1__["useRef"])();
+  var ifMounted = Object(_utils__WEBPACK_IMPORTED_MODULE_3__["useIfMounted"])();
+  Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(function () {
+    setMountPoint(function (element) {
+      ifMounted(function () {
         el.current = element;
         setShouldRender(true);
       });
-      return () => {
+      return function () {
         // the component can be unmounted from the dom before the portal target actually
         // calls the `unmount` function. This is a no-op but show a scary warning in the console
         // so we use a ifMounted effect to avoid it.
-        ifMounted(() => {
+        ifMounted(function () {
           setShouldRender(false);
           el.current = undefined;
         });
       };
     });
-    return () => {
-      ifMounted(() => {
+    return function () {
+      ifMounted(function () {
         setShouldRender(false);
         el.current = undefined;
       });
@@ -5071,30 +5328,46 @@ const MountPointPortal = ({
     return null;
   }
 };
-class MountPointPortalErrorBoundary extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  constructor(...args) {
-    super(...args);
-    _defineProperty(this, "state", {
+var MountPointPortalErrorBoundary = /*#__PURE__*/function (_Component) {
+  _inherits(MountPointPortalErrorBoundary, _Component);
+  var _super = _createSuper(MountPointPortalErrorBoundary);
+  function MountPointPortalErrorBoundary() {
+    var _this;
+    _classCallCheck(this, MountPointPortalErrorBoundary);
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    _this = _super.call.apply(_super, [this].concat(args));
+    _defineProperty(_assertThisInitialized(_this), "state", {
       error: undefined
     });
+    return _this;
   }
-  static getDerivedStateFromError(error) {
-    return {
-      error
-    };
-  }
-  componentDidCatch() {
-    // nothing, will just rerender to display the error message
-  }
-  render() {
-    if (this.state.error) {
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", null, _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('opensearch-dashboards-react.mountPointPortal.errorMessage', {
-        defaultMessage: 'Error rendering portal content'
-      }));
+  _createClass(MountPointPortalErrorBoundary, [{
+    key: "componentDidCatch",
+    value: function componentDidCatch() {
+      // nothing, will just rerender to display the error message
     }
-    return this.props.children;
-  }
-}
+  }, {
+    key: "render",
+    value: function render() {
+      if (this.state.error) {
+        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", null, _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('opensearch-dashboards-react.mountPointPortal.errorMessage', {
+          defaultMessage: 'Error rendering portal content'
+        }));
+      }
+      return this.props.children;
+    }
+  }], [{
+    key: "getDerivedStateFromError",
+    value: function getDerivedStateFromError(error) {
+      return {
+        error: error
+      };
+    }
+  }]);
+  return MountPointPortalErrorBoundary;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
 
 /***/ }),
 
@@ -5152,10 +5425,12 @@ __webpack_require__.r(__webpack_exports__);
  *
  * @param node to get a mount point for
  */
-const toMountPoint = node => {
-  const mount = element => {
+var toMountPoint = function toMountPoint(node) {
+  var mount = function mount(element) {
     react_dom__WEBPACK_IMPORTED_MODULE_1___default.a.render( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["I18nProvider"], null, node), element);
-    return () => react_dom__WEBPACK_IMPORTED_MODULE_1___default.a.unmountComponentAtNode(element);
+    return function () {
+      return react_dom__WEBPACK_IMPORTED_MODULE_1___default.a.unmountComponentAtNode(element);
+    };
   };
   // only used for tests and snapshots serialization
   if (true) {
@@ -5209,12 +5484,14 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const useIfMounted = () => {
-  const isMounted = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(true);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => () => {
-    isMounted.current = false;
+var useIfMounted = function useIfMounted() {
+  var isMounted = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(true);
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
+    return function () {
+      isMounted.current = false;
+    };
   }, []);
-  const ifMounted = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(func => {
+  var ifMounted = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (func) {
     if (isMounted.current && func) {
       func();
     }
@@ -5315,23 +5592,27 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const LOWER_VALUE_INDEX = 0;
-const UPPER_VALUE_INDEX = 1;
-function isRangeValid(value = [0, 0], min = 0, max = 0, allowEmptyRange) {
+var LOWER_VALUE_INDEX = 0;
+var UPPER_VALUE_INDEX = 1;
+function isRangeValid() {
+  var value = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : [0, 0];
+  var min = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 0;
+  var max = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 0;
+  var allowEmptyRange = arguments.length > 3 ? arguments[3] : undefined;
   allowEmptyRange = typeof allowEmptyRange === 'boolean' ? allowEmptyRange : true; // cannot use default props since that uses falsy check
-  let lowerValue = isNaN(value[LOWER_VALUE_INDEX]) ? '' : `${value[LOWER_VALUE_INDEX]}`;
-  let upperValue = isNaN(value[UPPER_VALUE_INDEX]) ? '' : `${value[UPPER_VALUE_INDEX]}`;
-  const isLowerValueValid = lowerValue.toString() !== '';
-  const isUpperValueValid = upperValue.toString() !== '';
+  var lowerValue = isNaN(value[LOWER_VALUE_INDEX]) ? '' : "".concat(value[LOWER_VALUE_INDEX]);
+  var upperValue = isNaN(value[UPPER_VALUE_INDEX]) ? '' : "".concat(value[UPPER_VALUE_INDEX]);
+  var isLowerValueValid = lowerValue.toString() !== '';
+  var isUpperValueValid = upperValue.toString() !== '';
   if (isLowerValueValid) {
     lowerValue = parseFloat(lowerValue);
   }
   if (isUpperValueValid) {
     upperValue = parseFloat(upperValue);
   }
-  let isValid = true;
-  let errorMessage = '';
-  const bothMustBeSetErrorMessage = _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('opensearch-dashboards-react.dualRangeControl.mustSetBothErrorMessage', {
+  var isValid = true;
+  var errorMessage = '';
+  var bothMustBeSetErrorMessage = _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('opensearch-dashboards-react.dualRangeControl.mustSetBothErrorMessage', {
     defaultMessage: 'Both lower and upper values must be set'
   });
   if (!allowEmptyRange && (!isLowerValueValid || !isUpperValueValid)) {
@@ -5345,8 +5626,8 @@ function isRangeValid(value = [0, 0], min = 0, max = 0, allowEmptyRange) {
     errorMessage = _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('opensearch-dashboards-react.dualRangeControl.outsideOfRangeErrorMessage', {
       defaultMessage: 'Values must be on or between {min} and {max}',
       values: {
-        min,
-        max
+        min: min,
+        max: max
       }
     });
   } else if (isLowerValueValid && isUpperValueValid && upperValue < lowerValue) {
@@ -5356,8 +5637,8 @@ function isRangeValid(value = [0, 0], min = 0, max = 0, allowEmptyRange) {
     });
   }
   return {
-    isValid,
-    errorMessage
+    isValid: isValid,
+    errorMessage: errorMessage
   };
 }
 
@@ -5380,10 +5661,24 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _is_range_valid__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./is_range_valid */ "./public/validated_range/is_range_valid.ts");
+var _excluded = ["fullWidth", "label", "formRowDisplay", "value", "onChange", "allowEmptyRange"];
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -5421,75 +5716,86 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 // Wrapper around EuiDualRange that ensures onChange callback is only called when range value
 // is valid and within min/max
-class ValidatedDualRange extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  constructor(...args) {
-    super(...args);
+var ValidatedDualRange = /*#__PURE__*/function (_Component) {
+  _inherits(ValidatedDualRange, _Component);
+  var _super = _createSuper(ValidatedDualRange);
+  function ValidatedDualRange() {
+    var _this;
+    _classCallCheck(this, ValidatedDualRange);
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    _this = _super.call.apply(_super, [this].concat(args));
     // @ts-ignore state populated by getDerivedStateFromProps
-    _defineProperty(this, "state", {});
-    _defineProperty(this, "_onChange", value => {
-      const {
-        isValid,
-        errorMessage
-      } = Object(_is_range_valid__WEBPACK_IMPORTED_MODULE_3__["isRangeValid"])(value, this.props.min, this.props.max, this.props.allowEmptyRange);
-      this.setState({
-        value,
-        isValid,
-        errorMessage
+    _defineProperty(_assertThisInitialized(_this), "state", {});
+    _defineProperty(_assertThisInitialized(_this), "_onChange", function (value) {
+      var _isRangeValid = Object(_is_range_valid__WEBPACK_IMPORTED_MODULE_3__["isRangeValid"])(value, _this.props.min, _this.props.max, _this.props.allowEmptyRange),
+        isValid = _isRangeValid.isValid,
+        errorMessage = _isRangeValid.errorMessage;
+      _this.setState({
+        value: value,
+        isValid: isValid,
+        errorMessage: errorMessage
       });
-      if (this.props.onChange && isValid) {
-        this.props.onChange([value[0], value[1]]);
+      if (_this.props.onChange && isValid) {
+        _this.props.onChange([value[0], value[1]]);
       }
     });
+    return _this;
   }
-  static getDerivedStateFromProps(nextProps, prevState) {
-    if (nextProps.value !== prevState.prevValue) {
-      const {
-        isValid,
-        errorMessage
-      } = Object(_is_range_valid__WEBPACK_IMPORTED_MODULE_3__["isRangeValid"])(nextProps.value, nextProps.min, nextProps.max, nextProps.allowEmptyRange);
-      return {
-        value: nextProps.value,
-        prevValue: nextProps.value,
-        isValid,
-        errorMessage
-      };
+  _createClass(ValidatedDualRange, [{
+    key: "render",
+    value: function render() {
+      var _this$props = this.props,
+        fullWidth = _this$props.fullWidth,
+        label = _this$props.label,
+        formRowDisplay = _this$props.formRowDisplay,
+        value = _this$props.value,
+        onChange = _this$props.onChange,
+        allowEmptyRange = _this$props.allowEmptyRange,
+        rest = _objectWithoutProperties(_this$props, _excluded);
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFormRow"], {
+        fullWidth: fullWidth,
+        isInvalid: !this.state.isValid,
+        error: this.state.errorMessage ? [this.state.errorMessage] : [],
+        label: label,
+        display: formRowDisplay
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiDualRange"], _extends({
+        compressed: formRowDisplay === 'rowCompressed',
+        fullWidth: fullWidth,
+        value: this.state.value,
+        onChange: this._onChange,
+        minInputProps: {
+          'aria-label': _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('opensearch-dashboards-react.dualRangeControl.minInputAriaLabel', {
+            defaultMessage: 'Range minimum'
+          })
+        },
+        maxInputProps: {
+          'aria-label': _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('opensearch-dashboards-react.dualRangeControl.maxInputAriaLabel', {
+            defaultMessage: 'Range maximum'
+          })
+        }
+      }, rest)));
     }
-    return null;
-  }
-  render() {
-    const {
-      fullWidth,
-      label,
-      formRowDisplay,
-      value,
-      onChange,
-      allowEmptyRange,
-      ...rest // TODO: Consider alternatives for spread operator in component
-    } = this.props;
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFormRow"], {
-      fullWidth: fullWidth,
-      isInvalid: !this.state.isValid,
-      error: this.state.errorMessage ? [this.state.errorMessage] : [],
-      label: label,
-      display: formRowDisplay
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiDualRange"], _extends({
-      compressed: formRowDisplay === 'rowCompressed',
-      fullWidth: fullWidth,
-      value: this.state.value,
-      onChange: this._onChange,
-      minInputProps: {
-        'aria-label': _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('opensearch-dashboards-react.dualRangeControl.minInputAriaLabel', {
-          defaultMessage: 'Range minimum'
-        })
-      },
-      maxInputProps: {
-        'aria-label': _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('opensearch-dashboards-react.dualRangeControl.maxInputAriaLabel', {
-          defaultMessage: 'Range maximum'
-        })
+  }], [{
+    key: "getDerivedStateFromProps",
+    value: function getDerivedStateFromProps(nextProps, prevState) {
+      if (nextProps.value !== prevState.prevValue) {
+        var _isRangeValid2 = Object(_is_range_valid__WEBPACK_IMPORTED_MODULE_3__["isRangeValid"])(nextProps.value, nextProps.min, nextProps.max, nextProps.allowEmptyRange),
+          isValid = _isRangeValid2.isValid,
+          errorMessage = _isRangeValid2.errorMessage;
+        return {
+          value: nextProps.value,
+          prevValue: nextProps.value,
+          isValid: isValid,
+          errorMessage: errorMessage
+        };
       }
-    }, rest)));
-  }
-}
+      return null;
+    }
+  }]);
+  return ValidatedDualRange;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
 _defineProperty(ValidatedDualRange, "defaultProps", {
   allowEmptyRange: true,
   fullWidth: false

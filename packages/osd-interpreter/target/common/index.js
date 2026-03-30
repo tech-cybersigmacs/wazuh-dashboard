@@ -5,73 +5,73 @@ Object.defineProperty(exports, "__esModule", {
 });
 Object.defineProperty(exports, "Fn", {
   enumerable: true,
-  get: function () {
+  get: function get() {
     return _fn.Fn;
   }
 });
 Object.defineProperty(exports, "Registry", {
   enumerable: true,
-  get: function () {
+  get: function get() {
     return _registry.Registry;
   }
 });
 Object.defineProperty(exports, "addRegistries", {
   enumerable: true,
-  get: function () {
+  get: function get() {
     return _registries.addRegistries;
   }
 });
 Object.defineProperty(exports, "castProvider", {
   enumerable: true,
-  get: function () {
+  get: function get() {
     return _cast.castProvider;
   }
 });
 Object.defineProperty(exports, "fromExpression", {
   enumerable: true,
-  get: function () {
+  get: function get() {
     return _ast.fromExpression;
   }
 });
 Object.defineProperty(exports, "getByAlias", {
   enumerable: true,
-  get: function () {
+  get: function get() {
     return _get_by_alias.getByAlias;
   }
 });
 Object.defineProperty(exports, "getType", {
   enumerable: true,
-  get: function () {
+  get: function get() {
     return _get_type.getType;
   }
 });
 Object.defineProperty(exports, "parse", {
   enumerable: true,
-  get: function () {
+  get: function get() {
     return _grammar.parse;
   }
 });
 Object.defineProperty(exports, "register", {
   enumerable: true,
-  get: function () {
+  get: function get() {
     return _registries.register;
   }
 });
 Object.defineProperty(exports, "registryFactory", {
   enumerable: true,
-  get: function () {
+  get: function get() {
     return _registries.registryFactory;
   }
 });
 Object.defineProperty(exports, "safeElementFromExpression", {
   enumerable: true,
-  get: function () {
+  get: function get() {
     return _ast.safeElementFromExpression;
   }
 });
 Object.defineProperty(exports, "toExpression", {
   enumerable: true,
-  get: function () {
+  get: function get() {
     return _ast.toExpression;
   }
 });

@@ -55,3 +55,31 @@
     margin-top: 0 !important;
   }
 }
+
+// Ensure good contrast for the Home header on the green background
+.homWrapper #osdOverviewPageHeader__title.euiTitle--medium {
+  color: #ffffff;
+}
+
+.homWrapper .osdOverviewPageHeader .euiButtonEmpty,
+.homWrapper .osdOverviewPageHeader .euiButtonEmpty__text {
+  color: #ffffff;
+}
+
+.homWrapper .osdOverviewPageHeader .euiButtonEmpty svg {
+  fill: #ffffff;
+  stroke: #ffffff;
+}
+
+.homWrapper .osdOverviewPageHeader .euiButtonEmpty:hover,
+.homWrapper .osdOverviewPageHeader .euiButtonEmpty:focus {
+  color: #ffffff;
+  text-decoration: underline;
+  text-decoration-color: #ffffff;
+}
+
+.homWrapper .osdOverviewPageHeader .euiButtonEmpty:hover svg,
+.homWrapper .osdOverviewPageHeader .euiButtonEmpty:focus svg {
+  fill: #ffffff;
+  stroke: #ffffff;
+}

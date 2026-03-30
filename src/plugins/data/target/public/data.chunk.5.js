@@ -60,18 +60,17 @@ __webpack_require__.r(__webpack_exports__);
 
 // Needed for React.lazy
 // eslint-disable-next-line import/no-default-export
-function FilterLabel({
-  filter,
-  valueLabel,
-  filterLabelStatus
-}) {
-  const prefixText = filter.meta.negate ? ` ${_osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('data.filter.filterBar.negatedFilterPrefix', {
+function FilterLabel(_ref) {
+  var filter = _ref.filter,
+    valueLabel = _ref.valueLabel,
+    filterLabelStatus = _ref.filterLabelStatus;
+  var prefixText = filter.meta.negate ? " ".concat(_osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('data.filter.filterBar.negatedFilterPrefix', {
     defaultMessage: 'NOT '
-  })}` : '';
-  const prefix = filter.meta.negate && !filter.meta.disabled ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiTextColor"], {
+  })) : '';
+  var prefix = filter.meta.negate && !filter.meta.disabled ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiTextColor"], {
     color: "danger"
   }, prefixText) : prefixText;
-  const getValue = text => {
+  var getValue = function getValue(text) {
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("span", {
       className: "globalFilterLabel__value"
     }, text);
@@ -81,20 +80,20 @@ function FilterLabel({
   }
   switch (filter.meta.type) {
     case _common__WEBPACK_IMPORTED_MODULE_5__["FILTERS"].EXISTS:
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, prefix, filter.meta.key, ": ", getValue(`${_filter_operators__WEBPACK_IMPORTED_MODULE_4__["existsOperator"].message}`));
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, prefix, filter.meta.key, ": ", getValue("".concat(_filter_operators__WEBPACK_IMPORTED_MODULE_4__["existsOperator"].message)));
     case _common__WEBPACK_IMPORTED_MODULE_5__["FILTERS"].GEO_BOUNDING_BOX:
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, prefix, filter.meta.key, ": ", getValue(valueLabel));
     case _common__WEBPACK_IMPORTED_MODULE_5__["FILTERS"].GEO_POLYGON:
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, prefix, filter.meta.key, ": ", getValue(valueLabel));
     case _common__WEBPACK_IMPORTED_MODULE_5__["FILTERS"].PHRASES:
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, prefix, filter.meta.key, ": ", getValue(`${_filter_operators__WEBPACK_IMPORTED_MODULE_4__["isOneOfOperator"].message} ${valueLabel}`));
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, prefix, filter.meta.key, ": ", getValue("".concat(_filter_operators__WEBPACK_IMPORTED_MODULE_4__["isOneOfOperator"].message, " ").concat(valueLabel)));
     case _common__WEBPACK_IMPORTED_MODULE_5__["FILTERS"].QUERY_STRING:
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, prefix, getValue(`${valueLabel}`));
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, prefix, getValue("".concat(valueLabel)));
     case _common__WEBPACK_IMPORTED_MODULE_5__["FILTERS"].PHRASE:
     case _common__WEBPACK_IMPORTED_MODULE_5__["FILTERS"].RANGE:
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, prefix, filter.meta.key, ": ", getValue(valueLabel));
     default:
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, prefix, getValue(`${Object(_osd_std__WEBPACK_IMPORTED_MODULE_3__["stringify"])(filter.query) || filter.meta.value}`));
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, prefix, getValue("".concat(Object(_osd_std__WEBPACK_IMPORTED_MODULE_3__["stringify"])(filter.query) || filter.meta.value)));
   }
 }
 
@@ -153,21 +152,21 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const isOperator = {
+var isOperator = {
   message: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('data.filter.filterEditor.isOperatorOptionLabel', {
     defaultMessage: 'is'
   }),
   type: _common_opensearch_query_filters__WEBPACK_IMPORTED_MODULE_1__["FILTERS"].PHRASE,
   negate: false
 };
-const isNotOperator = {
+var isNotOperator = {
   message: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('data.filter.filterEditor.isNotOperatorOptionLabel', {
     defaultMessage: 'is not'
   }),
   type: _common_opensearch_query_filters__WEBPACK_IMPORTED_MODULE_1__["FILTERS"].PHRASE,
   negate: true
 };
-const isOneOfOperator = {
+var isOneOfOperator = {
   message: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('data.filter.filterEditor.isOneOfOperatorOptionLabel', {
     defaultMessage: 'is one of'
   }),
@@ -175,7 +174,7 @@ const isOneOfOperator = {
   negate: false,
   fieldTypes: ['string', 'number', 'date', 'ip', 'geo_point', 'geo_shape']
 };
-const isNotOneOfOperator = {
+var isNotOneOfOperator = {
   message: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('data.filter.filterEditor.isNotOneOfOperatorOptionLabel', {
     defaultMessage: 'is not one of'
   }),
@@ -183,7 +182,7 @@ const isNotOneOfOperator = {
   negate: true,
   fieldTypes: ['string', 'number', 'date', 'ip', 'geo_point', 'geo_shape']
 };
-const isBetweenOperator = {
+var isBetweenOperator = {
   message: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('data.filter.filterEditor.isBetweenOperatorOptionLabel', {
     defaultMessage: 'is between'
   }),
@@ -191,7 +190,7 @@ const isBetweenOperator = {
   negate: false,
   fieldTypes: ['number', 'date', 'ip']
 };
-const isNotBetweenOperator = {
+var isNotBetweenOperator = {
   message: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('data.filter.filterEditor.isNotBetweenOperatorOptionLabel', {
     defaultMessage: 'is not between'
   }),
@@ -199,21 +198,21 @@ const isNotBetweenOperator = {
   negate: true,
   fieldTypes: ['number', 'date', 'ip']
 };
-const existsOperator = {
+var existsOperator = {
   message: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('data.filter.filterEditor.existsOperatorOptionLabel', {
     defaultMessage: 'exists'
   }),
   type: _common_opensearch_query_filters__WEBPACK_IMPORTED_MODULE_1__["FILTERS"].EXISTS,
   negate: false
 };
-const doesNotExistOperator = {
+var doesNotExistOperator = {
   message: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('data.filter.filterEditor.doesNotExistOperatorOptionLabel', {
     defaultMessage: 'does not exist'
   }),
   type: _common_opensearch_query_filters__WEBPACK_IMPORTED_MODULE_1__["FILTERS"].EXISTS,
   negate: true
 };
-const FILTER_OPERATORS = [isOperator, isNotOperator, isOneOfOperator, isNotOneOfOperator, isBetweenOperator, isNotBetweenOperator, existsOperator, doesNotExistOperator];
+var FILTER_OPERATORS = [isOperator, isNotOperator, isOneOfOperator, isNotOneOfOperator, isBetweenOperator, isNotBetweenOperator, existsOperator, doesNotExistOperator];
 
 /***/ })
 

@@ -87,9 +87,9 @@
 /******/ ({
 
 /***/ "../../../node_modules/val-loader/dist/cjs.js?key=dataSource!../../../packages/osd-ui-shared-deps/public_path_module_creator.js":
-/*!******************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/val-loader/dist/cjs.js?key=dataSource!/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
-  \******************************************************************************************************************************************************************************************************************************/
+/*!******************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/val-loader/dist/cjs.js?key=dataSource!/home/openserach-123/Documents/wazuh-dashboard/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
+  \******************************************************************************************************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -98,9 +98,9 @@ __webpack_require__.p = window.__osdPublicPath__['dataSource']
 /***/ }),
 
 /***/ "../../../packages/osd-optimizer/target/worker/entry_point_creator.js":
-/*!************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
-  \************************************************************************************************************************/
+/*!******************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
+  \******************************************************************************************************************/
 /*! no exports provided */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -158,13 +158,13 @@ __webpack_require__.r(__webpack_exports__);
  * which makes no sense to store the credentials.
  */
 
-let AuthType = /*#__PURE__*/function (AuthType) {
+var AuthType = /*#__PURE__*/function (AuthType) {
   AuthType["NoAuth"] = "no_auth";
   AuthType["UsernamePasswordType"] = "username_password";
   AuthType["SigV4"] = "sigv4";
   return AuthType;
 }({});
-let SigV4ServiceName = /*#__PURE__*/function (SigV4ServiceName) {
+var SigV4ServiceName = /*#__PURE__*/function (SigV4ServiceName) {
   SigV4ServiceName["OpenSearch"] = "es";
   SigV4ServiceName["OpenSearchServerless"] = "aoss";
   return SigV4ServiceName;
@@ -214,37 +214,52 @@ function plugin(initializerContext) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "DataSourcePlugin", function() { return DataSourcePlugin; });
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
  */
 
-class DataSourcePlugin {
-  constructor(initializerContext) {
+var DataSourcePlugin = /*#__PURE__*/function () {
+  function DataSourcePlugin(initializerContext) {
+    _classCallCheck(this, DataSourcePlugin);
     this.initializerContext = initializerContext;
   }
-  setup(core) {
-    const config = this.initializerContext.config.get();
-    return {
-      dataSourceEnabled: config.enabled,
-      hideLocalCluster: config.hideLocalCluster,
-      noAuthenticationTypeEnabled: config.authTypes.NoAuthentication.enabled,
-      usernamePasswordAuthEnabled: config.authTypes.UsernamePassword.enabled,
-      awsSigV4AuthEnabled: config.authTypes.AWSSigV4.enabled
-    };
-  }
-  start(core) {
-    const config = this.initializerContext.config.get();
-    return {
-      dataSourceEnabled: config.enabled,
-      hideLocalCluster: config.hideLocalCluster,
-      noAuthenticationTypeEnabled: config.authTypes.NoAuthentication.enabled,
-      usernamePasswordAuthEnabled: config.authTypes.UsernamePassword.enabled,
-      awsSigV4AuthEnabled: config.authTypes.AWSSigV4.enabled
-    };
-  }
-  stop() {}
-}
+  _createClass(DataSourcePlugin, [{
+    key: "setup",
+    value: function setup(core) {
+      var config = this.initializerContext.config.get();
+      return {
+        dataSourceEnabled: config.enabled,
+        hideLocalCluster: config.hideLocalCluster,
+        noAuthenticationTypeEnabled: config.authTypes.NoAuthentication.enabled,
+        usernamePasswordAuthEnabled: config.authTypes.UsernamePassword.enabled,
+        awsSigV4AuthEnabled: config.authTypes.AWSSigV4.enabled
+      };
+    }
+  }, {
+    key: "start",
+    value: function start(core) {
+      var config = this.initializerContext.config.get();
+      return {
+        dataSourceEnabled: config.enabled,
+        hideLocalCluster: config.hideLocalCluster,
+        noAuthenticationTypeEnabled: config.authTypes.NoAuthentication.enabled,
+        usernamePasswordAuthEnabled: config.authTypes.UsernamePassword.enabled,
+        awsSigV4AuthEnabled: config.authTypes.AWSSigV4.enabled
+      };
+    }
+  }, {
+    key: "stop",
+    value: function stop() {}
+  }]);
+  return DataSourcePlugin;
+}();
 
 /***/ }),
 

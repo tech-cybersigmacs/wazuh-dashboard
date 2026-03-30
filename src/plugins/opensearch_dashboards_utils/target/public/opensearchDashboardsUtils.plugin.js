@@ -202,9 +202,9 @@
 /******/ ({
 
 /***/ "../../../node_modules/decode-uri-component/index.js":
-/*!*******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/decode-uri-component/index.js ***!
-  \*******************************************************************************************************/
+/*!*************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/decode-uri-component/index.js ***!
+  \*************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -308,9 +308,9 @@ module.exports = function (encodedURI) {
 /***/ }),
 
 /***/ "../../../node_modules/deep-freeze-strict/index.js":
-/*!*****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/deep-freeze-strict/index.js ***!
-  \*****************************************************************************************************/
+/*!***********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/deep-freeze-strict/index.js ***!
+  \***********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -337,9 +337,9 @@ module.exports = function deepFreeze (o) {
 /***/ }),
 
 /***/ "../../../node_modules/fast-deep-equal/index.js":
-/*!**************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/fast-deep-equal/index.js ***!
-  \**************************************************************************************************/
+/*!********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/fast-deep-equal/index.js ***!
+  \********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -395,9 +395,9 @@ module.exports = function equal(a, b) {
 /***/ }),
 
 /***/ "../../../node_modules/filter-obj/index.js":
-/*!*********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/filter-obj/index.js ***!
-  \*********************************************************************************************/
+/*!***************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/filter-obj/index.js ***!
+  \***************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -424,9 +424,9 @@ module.exports = function (obj, predicate) {
 /***/ }),
 
 /***/ "../../../node_modules/history/cjs/history.js":
-/*!************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/history/cjs/history.js ***!
-  \************************************************************************************************/
+/*!******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/history/cjs/history.js ***!
+  \******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1384,9 +1384,9 @@ exports.createPath = createPath;
 /***/ }),
 
 /***/ "../../../node_modules/history/index.js":
-/*!******************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/history/index.js ***!
-  \******************************************************************************************/
+/*!************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/history/index.js ***!
+  \************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1401,9 +1401,9 @@ if (false) {} else {
 /***/ }),
 
 /***/ "../../../node_modules/node-libs-browser/node_modules/events/events.js":
-/*!*************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/node-libs-browser/node_modules/events/events.js ***!
-  \*************************************************************************************************************************/
+/*!*******************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/node-libs-browser/node_modules/events/events.js ***!
+  \*******************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1910,9 +1910,9 @@ function eventTargetAgnosticAddListener(emitter, name, listener, flags) {
 /***/ }),
 
 /***/ "../../../node_modules/node-libs-browser/node_modules/punycode/punycode.js":
-/*!*****************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/node-libs-browser/node_modules/punycode/punycode.js ***!
-  \*****************************************************************************************************************************/
+/*!***********************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/node-libs-browser/node_modules/punycode/punycode.js ***!
+  \***********************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2441,9 +2441,9 @@ function eventTargetAgnosticAddListener(emitter, name, listener, flags) {
 /***/ }),
 
 /***/ "../../../node_modules/node-libs-browser/node_modules/url/url.js":
-/*!*******************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/node-libs-browser/node_modules/url/url.js ***!
-  \*******************************************************************************************************************/
+/*!*************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/node-libs-browser/node_modules/url/url.js ***!
+  \*************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3185,9 +3185,9 @@ Url.prototype.parseHost = function() {
 /***/ }),
 
 /***/ "../../../node_modules/node-libs-browser/node_modules/url/util.js":
-/*!********************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/node-libs-browser/node_modules/url/util.js ***!
-  \********************************************************************************************************************/
+/*!**************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/node-libs-browser/node_modules/url/util.js ***!
+  \**************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3213,9 +3213,9 @@ module.exports = {
 /***/ }),
 
 /***/ "../../../node_modules/query-string/index.js":
-/*!***********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/query-string/index.js ***!
-  \***********************************************************************************************/
+/*!*****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/query-string/index.js ***!
+  \*****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3629,9 +3629,9 @@ exports.exclude = (input, filter, options) => {
 /***/ }),
 
 /***/ "../../../node_modules/querystring-es3/decode.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/querystring-es3/decode.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/querystring-es3/decode.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3725,9 +3725,9 @@ var isArray = Array.isArray || function (xs) {
 /***/ }),
 
 /***/ "../../../node_modules/querystring-es3/encode.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/querystring-es3/encode.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/querystring-es3/encode.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3822,9 +3822,9 @@ var objectKeys = Object.keys || function (obj) {
 /***/ }),
 
 /***/ "../../../node_modules/querystring-es3/index.js":
-/*!**************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/querystring-es3/index.js ***!
-  \**************************************************************************************************/
+/*!********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/querystring-es3/index.js ***!
+  \********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3838,9 +3838,9 @@ exports.encode = exports.stringify = __webpack_require__(/*! ./encode */ "../../
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useIsomorphicLayoutEffect.js":
-/*!********************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useIsomorphicLayoutEffect.js ***!
-  \********************************************************************************************************************/
+/*!**************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useIsomorphicLayoutEffect.js ***!
+  \**************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3855,9 +3855,9 @@ exports.default = useIsomorphicLayoutEffect;
 /***/ }),
 
 /***/ "../../../node_modules/react-use/lib/useObservable.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-use/lib/useObservable.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-use/lib/useObservable.js ***!
+  \**************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3881,9 +3881,9 @@ exports.default = useObservable;
 /***/ }),
 
 /***/ "../../../node_modules/resize-observer-polyfill/dist/ResizeObserver.js":
-/*!*************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/resize-observer-polyfill/dist/ResizeObserver.js ***!
-  \*************************************************************************************************************************/
+/*!*******************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/resize-observer-polyfill/dist/ResizeObserver.js ***!
+  \*******************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4828,9 +4828,9 @@ exports.default = useObservable;
 /***/ }),
 
 /***/ "../../../node_modules/resolve-pathname/cjs/resolve-pathname.js":
-/*!******************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/resolve-pathname/cjs/resolve-pathname.js ***!
-  \******************************************************************************************************************/
+/*!************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/resolve-pathname/cjs/resolve-pathname.js ***!
+  \************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4917,9 +4917,9 @@ module.exports = resolvePathname;
 /***/ }),
 
 /***/ "../../../node_modules/resolve-pathname/index.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/resolve-pathname/index.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/resolve-pathname/index.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4934,9 +4934,9 @@ if (false) {} else {
 /***/ }),
 
 /***/ "../../../node_modules/rison-node/js/rison.js":
-/*!************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/rison-node/js/rison.js ***!
-  \************************************************************************************************/
+/*!******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/rison-node/js/rison.js ***!
+  \******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5462,9 +5462,9 @@ return rison;
 /***/ }),
 
 /***/ "../../../node_modules/split-on-first/index.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/split-on-first/index.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/split-on-first/index.js ***!
+  \*******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5496,9 +5496,9 @@ module.exports = (string, separator) => {
 /***/ }),
 
 /***/ "../../../node_modules/strict-uri-encode/index.js":
-/*!****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/strict-uri-encode/index.js ***!
-  \****************************************************************************************************/
+/*!**********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/strict-uri-encode/index.js ***!
+  \**********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5510,9 +5510,9 @@ module.exports = str => encodeURIComponent(str).replace(/[!'()*]/g, x => `%${x.c
 /***/ }),
 
 /***/ "../../../node_modules/tiny-invariant/dist/tiny-invariant.cjs.js":
-/*!*******************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/tiny-invariant/dist/tiny-invariant.cjs.js ***!
-  \*******************************************************************************************************************/
+/*!*************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/tiny-invariant/dist/tiny-invariant.cjs.js ***!
+  \*************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5539,9 +5539,9 @@ module.exports = invariant;
 /***/ }),
 
 /***/ "../../../node_modules/tiny-warning/dist/tiny-warning.cjs.js":
-/*!***************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/tiny-warning/dist/tiny-warning.cjs.js ***!
-  \***************************************************************************************************************/
+/*!*********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/tiny-warning/dist/tiny-warning.cjs.js ***!
+  \*********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5573,9 +5573,9 @@ module.exports = warning;
 /***/ }),
 
 /***/ "../../../node_modules/val-loader/dist/cjs.js?key=opensearchDashboardsUtils!../../../packages/osd-ui-shared-deps/public_path_module_creator.js":
-/*!*********************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/val-loader/dist/cjs.js?key=opensearchDashboardsUtils!/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
-  \*********************************************************************************************************************************************************************************************************************************************/
+/*!*********************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/val-loader/dist/cjs.js?key=opensearchDashboardsUtils!/home/openserach-123/Documents/wazuh-dashboard/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
+  \*********************************************************************************************************************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5584,9 +5584,9 @@ __webpack_require__.p = window.__osdPublicPath__['opensearchDashboardsUtils']
 /***/ }),
 
 /***/ "../../../node_modules/value-equal/cjs/value-equal.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/value-equal/cjs/value-equal.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/value-equal/cjs/value-equal.js ***!
+  \**************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5634,9 +5634,9 @@ module.exports = valueEqual;
 /***/ }),
 
 /***/ "../../../node_modules/value-equal/index.js":
-/*!**********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/value-equal/index.js ***!
-  \**********************************************************************************************/
+/*!****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/value-equal/index.js ***!
+  \****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5715,9 +5715,9 @@ module.exports = function(module) {
 /***/ }),
 
 /***/ "../../../packages/osd-optimizer/target/worker/entry_point_creator.js":
-/*!************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
-  \************************************************************************************************************************/
+/*!******************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
+  \******************************************************************************************************************/
 /*! no exports provided */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -5742,6 +5742,7 @@ __osdBundles__.define('plugin/opensearchDashboardsUtils/common/state_containers'
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "calculateObjectHash", function() { return calculateObjectHash; });
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -5781,9 +5782,9 @@ function pad(hash, len) {
   return hash;
 }
 function fold(hash, text) {
-  let i;
-  let chr;
-  let len;
+  var i;
+  var chr;
+  var len;
   if (text.length === 0) {
     return hash;
   }
@@ -5803,14 +5804,14 @@ function foldObject(hash, o, seen) {
   return Object.keys(o).sort().reduce(foldKey, hash);
 }
 function foldValue(input, value, key, seen) {
-  const hash = fold(fold(fold(input, key), toString(value)), typeof value);
+  var hash = fold(fold(fold(input, key), toString(value)), _typeof(value));
   if (value === null) {
     return fold(hash, 'null');
   }
   if (value === undefined) {
     return fold(hash, 'undefined');
   }
-  if (typeof value === 'object') {
+  if (_typeof(value) === 'object') {
     // skip vis object from hash calculation
     if (key === 'vis' && value.constructor.name === 'Vis') {
       return hash;
@@ -5829,7 +5830,7 @@ function toString(o) {
 function sum(o) {
   return pad(foldValue(0, o, '', []).toString(16), 8);
 }
-const calculateObjectHash = sum;
+var calculateObjectHash = sum;
 
 /***/ }),
 
@@ -5873,13 +5874,13 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const createGetterSetter = name => {
-  let value;
-  const get = () => {
-    if (!value) throw new Error(`${name} was not set.`);
+var createGetterSetter = function createGetterSetter(name) {
+  var value;
+  var get = function get() {
+    if (!value) throw new Error("".concat(name, " was not set."));
     return value;
   };
-  const set = newValue => {
+  var set = function set(newValue) {
     value = newValue;
   };
   return [get, set];
@@ -5898,9 +5899,13 @@ const createGetterSetter = name => {
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "Defer", function() { return Defer; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "defer", function() { return defer; });
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -5943,17 +5948,19 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
  * future.resolve(123);
  * ```
  */
-class Defer {
-  constructor() {
-    _defineProperty(this, "resolve", void 0);
-    _defineProperty(this, "reject", void 0);
-    _defineProperty(this, "promise", new Promise((resolve, reject) => {
-      this.resolve = resolve;
-      this.reject = reject;
-    }));
-  }
-}
-const defer = () => new Defer();
+var Defer = /*#__PURE__*/_createClass(function Defer() {
+  var _this = this;
+  _classCallCheck(this, Defer);
+  _defineProperty(this, "resolve", void 0);
+  _defineProperty(this, "reject", void 0);
+  _defineProperty(this, "promise", new Promise(function (resolve, reject) {
+    _this.resolve = resolve;
+    _this.reject = reject;
+  }));
+});
+var defer = function defer() {
+  return new Defer();
+};
 
 /***/ }),
 
@@ -5971,6 +5978,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var rxjs__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(rxjs__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var rxjs_operators__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! rxjs/operators */ "rxjs/operators");
 /* harmony import */ var rxjs_operators__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -6004,10 +6012,12 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function distinctUntilChangedWithInitialValue(initialValue, compare) {
-  return input$ => Object(rxjs__WEBPACK_IMPORTED_MODULE_0__["scheduled"])([isPromise(initialValue) ? Object(rxjs__WEBPACK_IMPORTED_MODULE_0__["from"])(initialValue) : [initialValue], input$], rxjs__WEBPACK_IMPORTED_MODULE_0__["queueScheduler"]).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["concatAll"])(), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["distinctUntilChanged"])(compare), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["skip"])(1));
+  return function (input$) {
+    return Object(rxjs__WEBPACK_IMPORTED_MODULE_0__["scheduled"])([isPromise(initialValue) ? Object(rxjs__WEBPACK_IMPORTED_MODULE_0__["from"])(initialValue) : [initialValue], input$], rxjs__WEBPACK_IMPORTED_MODULE_0__["queueScheduler"]).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["concatAll"])(), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["distinctUntilChanged"])(compare), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["skip"])(1));
+  };
 }
 function isPromise(value) {
-  return !!value && typeof value === 'object' && 'then' in value && typeof value.then === 'function' && !('subscribe' in value);
+  return !!value && _typeof(value) === 'object' && 'then' in value && typeof value.then === 'function' && !('subscribe' in value);
 }
 
 /***/ }),
@@ -6025,9 +6035,23 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "DuplicateField", function() { return DuplicateField; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "SavedObjectNotFound", function() { return SavedObjectNotFound; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "InvalidJSONProperty", function() { return InvalidJSONProperty; });
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _wrapNativeSuper(Class) { var _cache = typeof Map === "function" ? new Map() : undefined; _wrapNativeSuper = function _wrapNativeSuper(Class) { if (Class === null || !_isNativeFunction(Class)) return Class; if (typeof Class !== "function") { throw new TypeError("Super expression must either be null or a function"); } if (typeof _cache !== "undefined") { if (_cache.has(Class)) return _cache.get(Class); _cache.set(Class, Wrapper); } function Wrapper() { return _construct(Class, arguments, _getPrototypeOf(this).constructor); } Wrapper.prototype = Object.create(Class.prototype, { constructor: { value: Wrapper, enumerable: false, writable: true, configurable: true } }); return _setPrototypeOf(Wrapper, Class); }; return _wrapNativeSuper(Class); }
+function _construct(Parent, args, Class) { if (_isNativeReflectConstruct()) { _construct = Reflect.construct.bind(); } else { _construct = function _construct(Parent, args, Class) { var a = [null]; a.push.apply(a, args); var Constructor = Function.bind.apply(Parent, a); var instance = new Constructor(); if (Class) _setPrototypeOf(instance, Class.prototype); return instance; }; } return _construct.apply(null, arguments); }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _isNativeFunction(fn) { try { return Function.toString.call(fn).indexOf("[native code]") !== -1; } catch (e) { return typeof fn === "function"; } }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -6061,51 +6085,71 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 /* eslint-disable max-classes-per-file */
 
 // abstract error class
-class OsdError extends Error {
-  constructor(message) {
-    super(message);
-    Object.setPrototypeOf(this, new.target.prototype);
+var OsdError = /*#__PURE__*/function (_Error) {
+  _inherits(OsdError, _Error);
+  var _super = _createSuper(OsdError);
+  function OsdError(message) {
+    var _this;
+    _classCallCheck(this, OsdError);
+    _this = _super.call(this, message);
+    Object.setPrototypeOf(_assertThisInitialized(_this), (this instanceof OsdError ? this.constructor : void 0).prototype);
+    return _this;
   }
-}
+  return _createClass(OsdError);
+}( /*#__PURE__*/_wrapNativeSuper(Error));
 
 /**
  * when a mapping already exists for a field the user is attempting to add
  * @param {String} name - the field name
  */
-class DuplicateField extends OsdError {
-  constructor(name) {
-    super(`The field "${name}" already exists in this mapping`);
+var DuplicateField = /*#__PURE__*/function (_OsdError) {
+  _inherits(DuplicateField, _OsdError);
+  var _super2 = _createSuper(DuplicateField);
+  function DuplicateField(name) {
+    _classCallCheck(this, DuplicateField);
+    return _super2.call(this, "The field \"".concat(name, "\" already exists in this mapping"));
   }
-}
+  return _createClass(DuplicateField);
+}(OsdError);
 
 /**
  * A saved object was not found
  */
-class SavedObjectNotFound extends OsdError {
-  constructor(type, id, link) {
-    const idMsg = id ? ` (id: ${id})` : '';
-    let message = `Could not locate that ${type}${idMsg}`;
+var SavedObjectNotFound = /*#__PURE__*/function (_OsdError2) {
+  _inherits(SavedObjectNotFound, _OsdError2);
+  var _super3 = _createSuper(SavedObjectNotFound);
+  function SavedObjectNotFound(type, id, link) {
+    var _this2;
+    _classCallCheck(this, SavedObjectNotFound);
+    var idMsg = id ? " (id: ".concat(id, ")") : '';
+    var message = "Could not locate that ".concat(type).concat(idMsg);
     if (link) {
-      message += `, [click here to re-create it](${link})`;
+      message += ", [click here to re-create it](".concat(link, ")");
     }
-    super(message);
-    _defineProperty(this, "savedObjectType", void 0);
-    _defineProperty(this, "savedObjectId", void 0);
-    this.savedObjectType = type;
-    this.savedObjectId = id;
+    _this2 = _super3.call(this, message);
+    _defineProperty(_assertThisInitialized(_this2), "savedObjectType", void 0);
+    _defineProperty(_assertThisInitialized(_this2), "savedObjectId", void 0);
+    _this2.savedObjectType = type;
+    _this2.savedObjectId = id;
+    return _this2;
   }
-}
+  return _createClass(SavedObjectNotFound);
+}(OsdError);
 
 /**
  * This error is for scenarios where a saved object is detected that has invalid JSON properties.
  * There was a scenario where we were importing objects with double-encoded JSON, and the system
  * was silently failing. This error is now thrown in those scenarios.
  */
-class InvalidJSONProperty extends OsdError {
-  constructor(message) {
-    super(message);
+var InvalidJSONProperty = /*#__PURE__*/function (_OsdError3) {
+  _inherits(InvalidJSONProperty, _OsdError3);
+  var _super4 = _createSuper(InvalidJSONProperty);
+  function InvalidJSONProperty(message) {
+    _classCallCheck(this, InvalidJSONProperty);
+    return _super4.call(this, message);
   }
-}
+  return _createClass(InvalidJSONProperty);
+}(OsdError);
 
 /***/ }),
 
@@ -6208,25 +6252,31 @@ __webpack_require__.r(__webpack_exports__);
 
 
 // @internal
-const makeRegEx = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["memoize"])(function makeRegEx(glob) {
-  const globRegex = glob.split('*').map(lodash__WEBPACK_IMPORTED_MODULE_0__["escapeRegExp"]).join('.*');
-  return new RegExp(`^${globRegex}$`);
+var makeRegEx = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["memoize"])(function makeRegEx(glob) {
+  var globRegex = glob.split('*').map(lodash__WEBPACK_IMPORTED_MODULE_0__["escapeRegExp"]).join('.*');
+  return new RegExp("^".concat(globRegex, "$"));
 });
 
 // Note that this will return an essentially noop function if globs is undefined.
-function fieldWildcardMatcher(globs = [], metaFields = []) {
+function fieldWildcardMatcher() {
+  var globs = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : [];
+  var metaFields = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : [];
   return function matcher(val) {
     // do not test metaFields or keyword
     if (metaFields.indexOf(val) !== -1) {
       return false;
     }
-    return globs.some(p => makeRegEx(p).test(`${val}`));
+    return globs.some(function (p) {
+      return makeRegEx(p).test("".concat(val));
+    });
   };
 }
 
 // Note that this will return an essentially noop function if globs is undefined.
-function fieldWildcardFilter(globs = [], metaFields = []) {
-  const matcher = fieldWildcardMatcher(globs, metaFields);
+function fieldWildcardFilter() {
+  var globs = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : [];
+  var metaFields = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : [];
+  var matcher = fieldWildcardMatcher(globs, metaFields);
   return function filter(val) {
     return !matcher(val);
   };
@@ -6400,6 +6450,7 @@ __webpack_require__.r(__webpack_exports__);
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "now", function() { return now; });
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -6434,7 +6485,7 @@ __webpack_require__.r(__webpack_exports__);
  * Function that returns number in milliseconds since some undefined point in
  * time. Use this function for performance measurements.
  */
-const now = typeof performance === 'object' ? performance.now.bind(performance) : Date.now;
+var now = (typeof performance === "undefined" ? "undefined" : _typeof(performance)) === 'object' ? performance.now.bind(performance) : Date.now;
 
 /***/ }),
 
@@ -6448,6 +6499,10 @@ const now = typeof performance === 'object' ? performance.now.bind(performance) 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "of", function() { return of; });
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -6487,13 +6542,32 @@ __webpack_require__.r(__webpack_exports__);
  *
  * @param promise Promise to convert to 3-tuple.
  */
-const of = async promise => {
-  try {
-    return [await promise, undefined, true];
-  } catch (error) {
-    return [undefined, error, false];
-  }
-};
+var of = /*#__PURE__*/function () {
+  var _ref = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(promise) {
+    return _regeneratorRuntime().wrap(function _callee$(_context) {
+      while (1) switch (_context.prev = _context.next) {
+        case 0:
+          _context.prev = 0;
+          _context.next = 3;
+          return promise;
+        case 3:
+          _context.t0 = _context.sent;
+          _context.t1 = undefined;
+          return _context.abrupt("return", [_context.t0, _context.t1, true]);
+        case 8:
+          _context.prev = 8;
+          _context.t2 = _context["catch"](0);
+          return _context.abrupt("return", [undefined, _context.t2, false]);
+        case 11:
+        case "end":
+          return _context.stop();
+      }
+    }, _callee, null, [[0, 8]]);
+  }));
+  return function of(_x) {
+    return _ref.apply(this, arguments);
+  };
+}();
 
 /***/ }),
 
@@ -6526,6 +6600,18 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var rxjs_operators__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var deep_freeze_strict__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! deep-freeze-strict */ "../../../node_modules/deep-freeze-strict/index.js");
 /* harmony import */ var deep_freeze_strict__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(deep_freeze_strict__WEBPACK_IMPORTED_MODULE_2__);
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -6559,11 +6645,13 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const $$observable = typeof Symbol === 'function' && Symbol.observable || '@@observable';
-const $$setActionType = '@@SET';
-const isProduction = typeof window === 'object' ? "development" === 'production' :  false || "development" === 'production';
-const defaultFreeze = isProduction ? value => value : value => {
-  const isFreezable = value !== null && typeof value === 'object';
+var $$observable = typeof Symbol === 'function' && Symbol.observable || '@@observable';
+var $$setActionType = '@@SET';
+var isProduction = (typeof window === "undefined" ? "undefined" : _typeof(window)) === 'object' ? "development" === 'production' :  false || "development" === 'production';
+var defaultFreeze = isProduction ? function (value) {
+  return value;
+} : function (value) {
+  var isFreezable = value !== null && _typeof(value) === 'object';
   if (isFreezable) return deep_freeze_strict__WEBPACK_IMPORTED_MODULE_2___default()(value);
   return value;
 };
@@ -6601,54 +6689,68 @@ const defaultFreeze = isProduction ? value => value : value => {
 /**
  * @internal
  */
-function createStateContainer(defaultState, pureTransitions = {},
-// TODO: https://github.com/elastic/kibana/issues/54439
-pureSelectors = {},
-// TODO: https://github.com/elastic/kibana/issues/54439
-options = {}) {
-  const {
-    freeze = defaultFreeze
-  } = options;
-  const data$ = new rxjs__WEBPACK_IMPORTED_MODULE_0__["BehaviorSubject"](freeze(defaultState));
-  const state$ = data$.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["skip"])(1));
-  const get = () => data$.getValue();
-  const container = {
-    get,
-    state$,
-    getState: () => data$.getValue(),
-    set: state => {
+function createStateContainer(defaultState) {
+  var pureTransitions = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
+  var pureSelectors = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : {};
+  var options = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : {};
+  var _options$freeze = options.freeze,
+    freeze = _options$freeze === void 0 ? defaultFreeze : _options$freeze;
+  var data$ = new rxjs__WEBPACK_IMPORTED_MODULE_0__["BehaviorSubject"](freeze(defaultState));
+  var state$ = data$.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["skip"])(1));
+  var get = function get() {
+    return data$.getValue();
+  };
+  var container = _defineProperty({
+    get: get,
+    state$: state$,
+    getState: function getState() {
+      return data$.getValue();
+    },
+    set: function set(state) {
       container.dispatch({
         type: $$setActionType,
         args: [state]
       });
     },
-    reducer: (state, action) => {
+    reducer: function reducer(state, action) {
       if (action.type === $$setActionType) {
         return freeze(action.args[0]);
       }
-      const pureTransition = pureTransitions[action.type];
-      return pureTransition ? freeze(pureTransition(state)(...action.args)) : state;
+      var pureTransition = pureTransitions[action.type];
+      return pureTransition ? freeze(pureTransition(state).apply(void 0, _toConsumableArray(action.args))) : state;
     },
-    replaceReducer: nextReducer => container.reducer = nextReducer,
-    dispatch: action => data$.next(container.reducer(get(), action)),
-    transitions: Object.keys(pureTransitions).reduce((acc, type) => ({
-      ...acc,
-      [type]: (...args) => container.dispatch({
-        type,
-        args
-      })
-    }), {}),
-    selectors: Object.keys(pureSelectors).reduce((acc, selector) => ({
-      ...acc,
-      [selector]: (...args) => pureSelectors[selector](get())(...args)
-    }), {}),
-    addMiddleware: middleware => container.dispatch = middleware(container)(container.dispatch),
-    subscribe: listener => {
-      const subscription = state$.subscribe(listener);
-      return () => subscription.unsubscribe();
+    replaceReducer: function replaceReducer(nextReducer) {
+      return container.reducer = nextReducer;
     },
-    [$$observable]: state$
-  };
+    dispatch: function dispatch(action) {
+      return data$.next(container.reducer(get(), action));
+    },
+    transitions: Object.keys(pureTransitions).reduce(function (acc, type) {
+      return _objectSpread(_objectSpread({}, acc), {}, _defineProperty({}, type, function () {
+        for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+          args[_key] = arguments[_key];
+        }
+        return container.dispatch({
+          type: type,
+          args: args
+        });
+      }));
+    }, {}),
+    selectors: Object.keys(pureSelectors).reduce(function (acc, selector) {
+      return _objectSpread(_objectSpread({}, acc), {}, _defineProperty({}, selector, function () {
+        return pureSelectors[selector](get()).apply(void 0, arguments);
+      }));
+    }, {}),
+    addMiddleware: function addMiddleware(middleware) {
+      return container.dispatch = middleware(container)(container.dispatch);
+    },
+    subscribe: function subscribe(listener) {
+      var subscription = state$.subscribe(listener);
+      return function () {
+        return subscription.unsubscribe();
+      };
+    }
+  }, $$observable, state$);
   return container;
 }
 
@@ -6672,6 +6774,18 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react_use_lib_useObservable__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(react_use_lib_useObservable__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var fast_deep_equal__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! fast-deep-equal */ "../../../node_modules/fast-deep-equal/index.js");
 /* harmony import */ var fast_deep_equal__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(fast_deep_equal__WEBPACK_IMPORTED_MODULE_2__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -6705,12 +6819,10 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const {
-  useContext,
-  useLayoutEffect,
-  useRef,
-  createElement: h
-} = react__WEBPACK_IMPORTED_MODULE_0___default.a;
+var useContext = react__WEBPACK_IMPORTED_MODULE_0___default.a.useContext,
+  useLayoutEffect = react__WEBPACK_IMPORTED_MODULE_0___default.a.useLayoutEffect,
+  useRef = react__WEBPACK_IMPORTED_MODULE_0___default.a.useRef,
+  h = react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement;
 
 /**
  * React hooks that returns the latest state of a {@link StateContainer}.
@@ -6719,7 +6831,9 @@ const {
  * @returns - latest {@link StateContainer} state
  * @public
  */
-const useContainerState = container => react_use_lib_useObservable__WEBPACK_IMPORTED_MODULE_1___default()(container.state$, container.get());
+var useContainerState = function useContainerState(container) {
+  return react_use_lib_useObservable__WEBPACK_IMPORTED_MODULE_1___default()(container.state$, container.get());
+};
 
 /**
  * React hook to apply selector to state container to extract only needed information. Will
@@ -6733,26 +6847,30 @@ const useContainerState = container => react_use_lib_useObservable__WEBPACK_IMPO
  * @returns - result of a selector(state)
  * @public
  */
-const useContainerSelector = (container, selector, comparator = fast_deep_equal__WEBPACK_IMPORTED_MODULE_2___default.a) => {
-  const {
-    state$,
-    get
-  } = container;
-  const lastValueRef = useRef(get());
-  const [value, setValue] = react__WEBPACK_IMPORTED_MODULE_0___default.a.useState(() => {
-    const newValue = selector(get());
-    lastValueRef.current = newValue;
-    return newValue;
-  });
-  useLayoutEffect(() => {
-    const subscription = state$.subscribe(currentState => {
-      const newValue = selector(currentState);
+var useContainerSelector = function useContainerSelector(container, selector) {
+  var comparator = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : fast_deep_equal__WEBPACK_IMPORTED_MODULE_2___default.a;
+  var state$ = container.state$,
+    get = container.get;
+  var lastValueRef = useRef(get());
+  var _React$useState = react__WEBPACK_IMPORTED_MODULE_0___default.a.useState(function () {
+      var newValue = selector(get());
+      lastValueRef.current = newValue;
+      return newValue;
+    }),
+    _React$useState2 = _slicedToArray(_React$useState, 2),
+    value = _React$useState2[0],
+    setValue = _React$useState2[1];
+  useLayoutEffect(function () {
+    var subscription = state$.subscribe(function (currentState) {
+      var newValue = selector(currentState);
       if (!comparator(lastValueRef.current, newValue)) {
         lastValueRef.current = newValue;
         setValue(newValue);
       }
     });
-    return () => subscription.unsubscribe();
+    return function () {
+      return subscription.unsubscribe();
+    };
   }, [state$, comparator]);
   return value;
 };
@@ -6764,31 +6882,39 @@ const useContainerSelector = (container, selector, comparator = fast_deep_equal_
  * Refer to {@link https://github.com/opensearch-project/OpenSearch-Dashboards/blob/main/src/plugins/opensearch_dashboards_utils/docs/state_containers/react.md | guide} for details
  * @public
  */
-const createStateContainerReactHelpers = () => {
-  const context = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createContext(null);
-  const useContainer = () => useContext(context);
-  const useState = () => {
-    const container = useContainer();
+var createStateContainerReactHelpers = function createStateContainerReactHelpers() {
+  var context = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createContext(null);
+  var useContainer = function useContainer() {
+    return useContext(context);
+  };
+  var useState = function useState() {
+    var container = useContainer();
     return useContainerState(container);
   };
-  const useTransitions = () => useContainer().transitions;
-  const useSelector = (selector, comparator = fast_deep_equal__WEBPACK_IMPORTED_MODULE_2___default.a) => {
-    const container = useContainer();
+  var useTransitions = function useTransitions() {
+    return useContainer().transitions;
+  };
+  var useSelector = function useSelector(selector) {
+    var comparator = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : fast_deep_equal__WEBPACK_IMPORTED_MODULE_2___default.a;
+    var container = useContainer();
     return useContainerSelector(container, selector, comparator);
   };
-  const connect = mapStateToProp => component => props => h(component, {
-    ...useSelector(mapStateToProp),
-    ...props
-  });
+  var connect = function connect(mapStateToProp) {
+    return function (component) {
+      return function (props) {
+        return h(component, _objectSpread(_objectSpread({}, useSelector(mapStateToProp)), props));
+      };
+    };
+  };
   return {
     Provider: context.Provider,
     Consumer: context.Consumer,
-    context,
-    useContainer,
-    useState,
-    useTransitions,
-    useSelector,
-    connect
+    context: context,
+    useContainer: useContainer,
+    useState: useState,
+    useTransitions: useTransitions,
+    useSelector: useSelector,
+    connect: connect
   };
 };
 
@@ -7043,15 +7169,19 @@ __webpack_require__.r(__webpack_exports__);
  *    sub-delims    = "!" / "$" / "&" / "'" / "(" / ")"
  *                     / "*" / "+" / "," / ";" / "="
  */
-function encodeUriQuery(val, pctEncodeSpaces = false) {
+function encodeUriQuery(val) {
+  var pctEncodeSpaces = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
   return encodeURIComponent(val).replace(/%40/gi, '@').replace(/%3A/gi, ':').replace(/%24/g, '$').replace(/%2C/gi, ',').replace(/%3B/gi, ';').replace(/%20/g, pctEncodeSpaces ? '%20' : '+');
 }
-const encodeQuery = (query, encodeFunction = encodeUriQuery) => Object(lodash__WEBPACK_IMPORTED_MODULE_0__["transform"])(query, (result, value, key) => {
-  if (key) {
-    const singleValue = Array.isArray(value) ? value.join(',') : value;
-    result[key] = encodeFunction(singleValue === undefined || singleValue === null ? '' : singleValue, true);
-  }
-});
+var encodeQuery = function encodeQuery(query) {
+  var encodeFunction = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : encodeUriQuery;
+  return Object(lodash__WEBPACK_IMPORTED_MODULE_0__["transform"])(query, function (result, value, key) {
+    if (key) {
+      var singleValue = Array.isArray(value) ? value.join(',') : value;
+      result[key] = encodeFunction(singleValue === undefined || singleValue === null ? '' : singleValue, true);
+    }
+  });
+};
 
 /***/ }),
 
@@ -7097,7 +7227,7 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const url = {
+var url = {
   encodeQuery: _encode_uri_query__WEBPACK_IMPORTED_MODULE_0__["encodeQuery"],
   encodeUriQuery: _encode_uri_query__WEBPACK_IMPORTED_MODULE_0__["encodeUriQuery"]
 };
@@ -7118,6 +7248,18 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "pureSelectors", function() { return pureSelectors; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "result", function() { return result; });
 /* harmony import */ var _common_state_containers__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../common/state_containers */ "./common/state_containers/index.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -7149,52 +7291,88 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const defaultState = {
+var defaultState = {
   todos: [{
     id: 0,
     text: 'Learning state containers',
     completed: false
   }]
 };
-const pureTransitions = {
-  add: state => todo => ({
-    todos: [...state.todos, todo]
-  }),
-  edit: state => todo => ({
-    todos: state.todos.map(item => item.id === todo.id ? {
-      ...item,
-      ...todo
-    } : item)
-  }),
-  delete: state => id => ({
-    todos: state.todos.filter(item => item.id !== id)
-  }),
-  complete: state => id => ({
-    todos: state.todos.map(item => item.id === id ? {
-      ...item,
-      completed: true
-    } : item)
-  }),
-  completeAll: state => () => ({
-    todos: state.todos.map(item => ({
-      ...item,
-      completed: true
-    }))
-  }),
-  clearCompleted: state => () => ({
-    todos: state.todos.filter(({
-      completed
-    }) => !completed)
-  })
-};
-const pureSelectors = {
-  todos: state => () => state.todos,
-  todo: state => id => {
-    var _state$todos$find;
-    return (_state$todos$find = state.todos.find(todo => todo.id === id)) !== null && _state$todos$find !== void 0 ? _state$todos$find : null;
+var pureTransitions = {
+  add: function add(state) {
+    return function (todo) {
+      return {
+        todos: [].concat(_toConsumableArray(state.todos), [todo])
+      };
+    };
+  },
+  edit: function edit(state) {
+    return function (todo) {
+      return {
+        todos: state.todos.map(function (item) {
+          return item.id === todo.id ? _objectSpread(_objectSpread({}, item), todo) : item;
+        })
+      };
+    };
+  },
+  "delete": function _delete(state) {
+    return function (id) {
+      return {
+        todos: state.todos.filter(function (item) {
+          return item.id !== id;
+        })
+      };
+    };
+  },
+  complete: function complete(state) {
+    return function (id) {
+      return {
+        todos: state.todos.map(function (item) {
+          return item.id === id ? _objectSpread(_objectSpread({}, item), {}, {
+            completed: true
+          }) : item;
+        })
+      };
+    };
+  },
+  completeAll: function completeAll(state) {
+    return function () {
+      return {
+        todos: state.todos.map(function (item) {
+          return _objectSpread(_objectSpread({}, item), {}, {
+            completed: true
+          });
+        })
+      };
+    };
+  },
+  clearCompleted: function clearCompleted(state) {
+    return function () {
+      return {
+        todos: state.todos.filter(function (_ref) {
+          var completed = _ref.completed;
+          return !completed;
+        })
+      };
+    };
   }
 };
-const container = Object(_common_state_containers__WEBPACK_IMPORTED_MODULE_0__["createStateContainer"])(defaultState, pureTransitions, pureSelectors);
+var pureSelectors = {
+  todos: function todos(state) {
+    return function () {
+      return state.todos;
+    };
+  },
+  todo: function todo(state) {
+    return function (id) {
+      var _state$todos$find;
+      return (_state$todos$find = state.todos.find(function (todo) {
+        return todo.id === id;
+      })) !== null && _state$todos$find !== void 0 ? _state$todos$find : null;
+    };
+  }
+};
+var container = Object(_common_state_containers__WEBPACK_IMPORTED_MODULE_0__["createStateContainer"])(defaultState, pureTransitions, pureSelectors);
 container.transitions.add({
   id: 1,
   text: 'Learning transitions...',
@@ -7204,7 +7382,7 @@ container.transitions.complete(0);
 container.transitions.complete(1);
 console.log(container.selectors.todos()); // eslint-disable-line
 
-const result = container.selectors.todos();
+var result = container.selectors.todos();
 
 /***/ }),
 
@@ -7218,6 +7396,12 @@ const result = container.selectors.todos();
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "createStartServicesGetter", function() { return createStartServicesGetter; });
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -7290,19 +7474,23 @@ __webpack_require__.r(__webpack_exports__);
  * and plugin contracts. If you call this function before the *start* life-cycle
  * has started it will throw.
  */
-const createStartServicesGetter = accessor => {
-  let services;
-  accessor().then(([core, plugins, self]) => {
+var createStartServicesGetter = function createStartServicesGetter(accessor) {
+  var services;
+  accessor().then(function (_ref) {
+    var _ref2 = _slicedToArray(_ref, 3),
+      core = _ref2[0],
+      plugins = _ref2[1],
+      self = _ref2[2];
     services = {
-      core,
-      plugins,
-      self
+      core: core,
+      plugins: plugins,
+      self: self
     };
-  }, error => {
+  }, function (error) {
     // eslint-disable-next-line no-console
     console.error('Could not access start services.', error);
   });
-  return () => {
+  return function () {
     if (!services) throw new Error('Trying to access start services before start.');
     return services;
   };
@@ -7459,31 +7647,34 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const ReactMarkdown = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.lazy(() => __webpack_require__.e(/*! import() */ 0).then(__webpack_require__.t.bind(null, /*! react-markdown */ "../../../node_modules/react-markdown/lib/react-markdown.js", 7)));
-const ErrorRenderer = props => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Suspense, {
-  fallback: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiLoadingSpinner"], null)
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(ReactMarkdown, _extends({
-  renderers: {
-    root: react__WEBPACK_IMPORTED_MODULE_0__["Fragment"]
-  }
-}, props)));
+var ReactMarkdown = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.lazy(function () {
+  return __webpack_require__.e(/*! import() */ 0).then(__webpack_require__.t.bind(null, /*! react-markdown */ "../../../node_modules/react-markdown/lib/react-markdown.js", 7));
+});
+var ErrorRenderer = function ErrorRenderer(props) {
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Suspense, {
+    fallback: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiLoadingSpinner"], null)
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(ReactMarkdown, _extends({
+    renderers: {
+      root: react__WEBPACK_IMPORTED_MODULE_0__["Fragment"]
+    }
+  }, props)));
+};
 function addNotFoundToPath(path, error) {
-  return path + (path.indexOf('?') >= 0 ? '&' : '?') + `notFound=${error.savedObjectType}&notFoundMessage=${error.message}`;
+  return path + (path.indexOf('?') >= 0 ? '&' : '?') + "notFound=".concat(error.savedObjectType, "&notFoundMessage=").concat(error.message);
 }
 
 /**
  * Creates an error handler that will redirect to a url when a SavedObjectNotFound
  * error is thrown
  */
-function redirectWhenMissing({
-  history,
-  navigateToApp,
-  basePath,
-  mapping,
-  toastNotifications,
-  onBeforeRedirect
-}) {
-  let localMappingObject;
+function redirectWhenMissing(_ref) {
+  var history = _ref.history,
+    navigateToApp = _ref.navigateToApp,
+    basePath = _ref.basePath,
+    mapping = _ref.mapping,
+    toastNotifications = _ref.toastNotifications,
+    onBeforeRedirect = _ref.onBeforeRedirect;
+  var localMappingObject;
   if (typeof mapping === 'string') {
     localMappingObject = {
       '*': mapping
@@ -7491,14 +7682,14 @@ function redirectWhenMissing({
   } else {
     localMappingObject = mapping;
   }
-  return error => {
+  return function (error) {
     // if this error is not "404", rethrow
     // we can't check "error instanceof SavedObjectNotFound" since this class can live in a separate bundle
     // and the error will be an instance of other class with the same interface (actually the copy of SavedObjectNotFound class)
     if (!error.savedObjectType) {
       throw error;
     }
-    let redirectTarget = localMappingObject[error.savedObjectType] || localMappingObject['*'] || '/';
+    var redirectTarget = localMappingObject[error.savedObjectType] || localMappingObject['*'] || '/';
     if (typeof redirectTarget !== 'string') {
       redirectTarget.path = addNotFoundToPath(redirectTarget.path, error);
     } else {
@@ -7508,9 +7699,11 @@ function redirectWhenMissing({
       title: _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('opensearch_dashboards_utils.history.savedObjectIsMissingNotificationMessage', {
         defaultMessage: 'Saved object is missing'
       }),
-      text: element => {
+      text: function text(element) {
         react_dom__WEBPACK_IMPORTED_MODULE_3___default.a.render( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(ErrorRenderer, null, error.message), element);
-        return () => react_dom__WEBPACK_IMPORTED_MODULE_3___default.a.unmountComponentAtNode(element);
+        return function () {
+          return react_dom__WEBPACK_IMPORTED_MODULE_3___default.a.unmountComponentAtNode(element);
+        };
       }
     });
     if (onBeforeRedirect) {
@@ -7519,7 +7712,7 @@ function redirectWhenMissing({
     if (typeof redirectTarget !== 'string') {
       if (redirectTarget.app === 'opensearch-dashboards') {
         // exception for OpenSearch Dashboards app because redirect won't work right otherwise
-        window.location.href = basePath.prepend(`/app/opensearch-dashboards${redirectTarget.path}`);
+        window.location.href = basePath.prepend("/app/opensearch-dashboards".concat(redirectTarget.path));
       } else {
         navigateToApp(redirectTarget.app, {
           path: redirectTarget.path
@@ -7546,6 +7739,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var query_string__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! query-string */ "../../../node_modules/query-string/index.js");
 /* harmony import */ var query_string__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(query_string__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _common__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../../common */ "./common/index.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -7578,21 +7777,21 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function removeQueryParam(history, param, replace = true) {
-  const oldLocation = history.location;
-  const search = (oldLocation.search || '').replace(/^\?/, '');
-  const query = Object(query_string__WEBPACK_IMPORTED_MODULE_0__["parse"])(search, {
+function removeQueryParam(history, param) {
+  var replace = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : true;
+  var oldLocation = history.location;
+  var search = (oldLocation.search || '').replace(/^\?/, '');
+  var query = Object(query_string__WEBPACK_IMPORTED_MODULE_0__["parse"])(search, {
     sort: false
   });
   delete query[param];
-  const newSearch = Object(query_string__WEBPACK_IMPORTED_MODULE_0__["stringify"])(_common__WEBPACK_IMPORTED_MODULE_1__["url"].encodeQuery(query), {
+  var newSearch = Object(query_string__WEBPACK_IMPORTED_MODULE_0__["stringify"])(_common__WEBPACK_IMPORTED_MODULE_1__["url"].encodeQuery(query), {
     sort: false,
     encode: false
   });
-  const newLocation = {
-    ...oldLocation,
+  var newLocation = _objectSpread(_objectSpread({}, oldLocation), {}, {
     search: newSearch
-  };
+  });
   if (replace) {
     history.replace(newLocation);
   } else {
@@ -7805,6 +8004,12 @@ __webpack_require__.r(__webpack_exports__);
 
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "StartServicesGetter", function() { return _core_create_start_service_getter__WEBPACK_IMPORTED_MODULE_14__["StartServicesGetter"]; });
 
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -7853,10 +8058,19 @@ __webpack_require__.r(__webpack_exports__);
 
 /** dummy plugin, we just want opensearchDashboardsUtils to have its own bundle */
 function plugin() {
-  return new class OpenSearchUtilsPlugin {
-    setup() {}
-    start() {}
-  }();
+  return new ( /*#__PURE__*/function () {
+    function OpenSearchUtilsPlugin() {
+      _classCallCheck(this, OpenSearchUtilsPlugin);
+    }
+    _createClass(OpenSearchUtilsPlugin, [{
+      key: "setup",
+      value: function setup() {}
+    }, {
+      key: "start",
+      value: function start() {}
+    }]);
+    return OpenSearchUtilsPlugin;
+  }())();
 }
 
 /***/ }),
@@ -7927,9 +8141,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "dispatchRenderComplete", function() { return dispatchRenderComplete; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "dispatchRenderStart", function() { return dispatchRenderStart; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "RenderCompleteDispatcher", function() { return RenderCompleteDispatcher; });
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -7960,7 +8178,7 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
  * under the License.
  */
 
-const dispatchEvent = (el, eventName) => {
+var dispatchEvent = function dispatchEvent(el, eventName) {
   el.dispatchEvent(new CustomEvent(eventName, {
     bubbles: true
   }));
@@ -7983,41 +8201,54 @@ function dispatchRenderStart(el) {
  * it can take a screenshot. It is also used in functional tests to know that
  * page has stabilized.
  */
-class RenderCompleteDispatcher {
-  constructor(el) {
+var RenderCompleteDispatcher = /*#__PURE__*/function () {
+  function RenderCompleteDispatcher(el) {
+    _classCallCheck(this, RenderCompleteDispatcher);
     _defineProperty(this, "count", 0);
     _defineProperty(this, "el", void 0);
     this.setEl(el);
   }
-  setEl(el) {
-    this.el = el;
-    this.count = 0;
-    if (el) this.dispatchInProgress();
-  }
-  dispatchInProgress() {
-    if (!this.el) return;
-    this.el.setAttribute('data-render-complete', 'false');
-    this.el.setAttribute('data-rendering-count', String(this.count));
-    dispatchRenderStart(this.el);
-  }
-  dispatchComplete() {
-    if (!this.el) return;
-    this.count++;
-    this.el.setAttribute('data-render-complete', 'true');
-    this.el.setAttribute('data-rendering-count', String(this.count));
-    dispatchRenderComplete(this.el);
-  }
-  dispatchError() {
-    if (!this.el) return;
-    this.count++;
-    this.el.setAttribute('data-render-complete', 'false');
-    this.el.setAttribute('data-rendering-count', String(this.count));
-  }
-  setTitle(title) {
-    if (!this.el) return;
-    this.el.setAttribute('data-title', title);
-  }
-}
+  _createClass(RenderCompleteDispatcher, [{
+    key: "setEl",
+    value: function setEl(el) {
+      this.el = el;
+      this.count = 0;
+      if (el) this.dispatchInProgress();
+    }
+  }, {
+    key: "dispatchInProgress",
+    value: function dispatchInProgress() {
+      if (!this.el) return;
+      this.el.setAttribute('data-render-complete', 'false');
+      this.el.setAttribute('data-rendering-count', String(this.count));
+      dispatchRenderStart(this.el);
+    }
+  }, {
+    key: "dispatchComplete",
+    value: function dispatchComplete() {
+      if (!this.el) return;
+      this.count++;
+      this.el.setAttribute('data-render-complete', 'true');
+      this.el.setAttribute('data-rendering-count', String(this.count));
+      dispatchRenderComplete(this.el);
+    }
+  }, {
+    key: "dispatchError",
+    value: function dispatchError() {
+      if (!this.el) return;
+      this.count++;
+      this.el.setAttribute('data-render-complete', 'false');
+      this.el.setAttribute('data-rendering-count', String(this.count));
+    }
+  }, {
+    key: "setTitle",
+    value: function setTitle(title) {
+      if (!this.el) return;
+      this.el.setAttribute('data-title', title);
+    }
+  }]);
+  return RenderCompleteDispatcher;
+}();
 
 /***/ }),
 
@@ -8031,9 +8262,13 @@ class RenderCompleteDispatcher {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "RenderCompleteListener", function() { return RenderCompleteListener; });
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -8064,34 +8299,34 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
  * under the License.
  */
 
-class RenderCompleteListener {
-  constructor(element) {
-    this.element = element;
-    _defineProperty(this, "attributeName", 'data-render-complete');
-    _defineProperty(this, "destroy", () => {
-      this.element.removeEventListener('renderStart', this.start);
-      this.element.removeEventListener('renderComplete', this.complete);
-    });
-    _defineProperty(this, "setup", () => {
-      this.element.setAttribute(this.attributeName, 'false');
-      this.element.addEventListener('renderStart', this.start);
-      this.element.addEventListener('renderComplete', this.complete);
-    });
-    _defineProperty(this, "disable", () => {
-      this.element.setAttribute(this.attributeName, 'disabled');
-      this.destroy();
-    });
-    _defineProperty(this, "start", () => {
-      this.element.setAttribute(this.attributeName, 'false');
-      return true;
-    });
-    _defineProperty(this, "complete", () => {
-      this.element.setAttribute(this.attributeName, 'true');
-      return true;
-    });
-    this.setup();
-  }
-}
+var RenderCompleteListener = /*#__PURE__*/_createClass(function RenderCompleteListener(element) {
+  var _this = this;
+  _classCallCheck(this, RenderCompleteListener);
+  this.element = element;
+  _defineProperty(this, "attributeName", 'data-render-complete');
+  _defineProperty(this, "destroy", function () {
+    _this.element.removeEventListener('renderStart', _this.start);
+    _this.element.removeEventListener('renderComplete', _this.complete);
+  });
+  _defineProperty(this, "setup", function () {
+    _this.element.setAttribute(_this.attributeName, 'false');
+    _this.element.addEventListener('renderStart', _this.start);
+    _this.element.addEventListener('renderComplete', _this.complete);
+  });
+  _defineProperty(this, "disable", function () {
+    _this.element.setAttribute(_this.attributeName, 'disabled');
+    _this.destroy();
+  });
+  _defineProperty(this, "start", function () {
+    _this.element.setAttribute(_this.attributeName, 'false');
+    return true;
+  });
+  _defineProperty(this, "complete", function () {
+    _this.element.setAttribute(_this.attributeName, 'true');
+    return true;
+  });
+  this.setup();
+});
 
 /***/ }),
 
@@ -8157,9 +8392,20 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(lodash__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var resize_observer_polyfill__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! resize-observer-polyfill */ "../../../node_modules/resize-observer-polyfill/dist/ResizeObserver.js");
 /* harmony import */ var resize_observer_polyfill__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(resize_observer_polyfill__WEBPACK_IMPORTED_MODULE_2__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -8200,76 +8446,90 @@ function getSize(el) {
 /**
  *  ResizeChecker receives an element and emits a "resize" event every time it changes size.
  */
-class ResizeChecker extends events__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"] {
-  constructor(el, args = {}) {
-    super();
-    _defineProperty(this, "destroyed", false);
-    _defineProperty(this, "el", void 0);
-    _defineProperty(this, "observer", void 0);
-    _defineProperty(this, "expectedSize", null);
-    this.el = el;
-    this.observer = new resize_observer_polyfill__WEBPACK_IMPORTED_MODULE_2___default.a(() => {
-      if (this.expectedSize) {
-        const sameSize = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["isEqual"])(getSize(el), this.expectedSize);
-        this.expectedSize = null;
+var ResizeChecker = /*#__PURE__*/function (_EventEmitter) {
+  _inherits(ResizeChecker, _EventEmitter);
+  var _super = _createSuper(ResizeChecker);
+  function ResizeChecker(el) {
+    var _this;
+    var args = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
+    _classCallCheck(this, ResizeChecker);
+    _this = _super.call(this);
+    _defineProperty(_assertThisInitialized(_this), "destroyed", false);
+    _defineProperty(_assertThisInitialized(_this), "el", void 0);
+    _defineProperty(_assertThisInitialized(_this), "observer", void 0);
+    _defineProperty(_assertThisInitialized(_this), "expectedSize", null);
+    _this.el = el;
+    _this.observer = new resize_observer_polyfill__WEBPACK_IMPORTED_MODULE_2___default.a(function () {
+      if (_this.expectedSize) {
+        var sameSize = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["isEqual"])(getSize(el), _this.expectedSize);
+        _this.expectedSize = null;
         if (sameSize) {
           // don't trigger resize notification if the size is what we expect
           return;
         }
       }
-      this.emit('resize');
+      _this.emit('resize');
     });
 
     // Only enable the checker immediately if args.disabled wasn't set to true
     if (!args.disabled) {
-      this.enable();
+      _this.enable();
     }
+    return _this;
   }
-  enable() {
-    if (this.destroyed) {
-      // Don't allow enabling an already destroyed resize checker
-      return;
+  _createClass(ResizeChecker, [{
+    key: "enable",
+    value: function enable() {
+      if (this.destroyed) {
+        // Don't allow enabling an already destroyed resize checker
+        return;
+      }
+      // the width and height of the element that we expect to see
+      // on the next resize notification. If it matches the size at
+      // the time of starting observing then it we will be ignored.
+      // We know that observer and el are not null since we are not yet destroyed.
+      this.expectedSize = getSize(this.el);
+      this.observer.observe(this.el);
     }
-    // the width and height of the element that we expect to see
-    // on the next resize notification. If it matches the size at
-    // the time of starting observing then it we will be ignored.
-    // We know that observer and el are not null since we are not yet destroyed.
-    this.expectedSize = getSize(this.el);
-    this.observer.observe(this.el);
-  }
 
-  /**
-   *  Run a function and ignore all resizes that occur
-   *  while it's running.
-   */
-  modifySizeWithoutTriggeringResize(block) {
-    try {
-      block();
-    } finally {
-      if (this.el) {
-        this.expectedSize = getSize(this.el);
+    /**
+     *  Run a function and ignore all resizes that occur
+     *  while it's running.
+     */
+  }, {
+    key: "modifySizeWithoutTriggeringResize",
+    value: function modifySizeWithoutTriggeringResize(block) {
+      try {
+        block();
+      } finally {
+        if (this.el) {
+          this.expectedSize = getSize(this.el);
+        }
       }
     }
-  }
 
-  /**
-   * Tell the ResizeChecker to shutdown, stop listenings, and never
-   * emit another resize event.
-   *
-   * Cleans up it's listeners and timers.
-   */
-  destroy() {
-    if (this.destroyed) {
-      return;
+    /**
+     * Tell the ResizeChecker to shutdown, stop listenings, and never
+     * emit another resize event.
+     *
+     * Cleans up it's listeners and timers.
+     */
+  }, {
+    key: "destroy",
+    value: function destroy() {
+      if (this.destroyed) {
+        return;
+      }
+      this.destroyed = true;
+      this.observer.disconnect();
+      this.observer = null;
+      this.expectedSize = null;
+      this.el = null;
+      this.removeAllListeners();
     }
-    this.destroyed = true;
-    this.observer.disconnect();
-    this.observer = null;
-    this.expectedSize = null;
-    this.el = null;
-    this.removeAllListeners();
-  }
-}
+  }]);
+  return ResizeChecker;
+}(events__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]);
 
 /***/ }),
 
@@ -8517,30 +8777,30 @@ __webpack_require__.r(__webpack_exports__);
 
 
 // This prefix is used to identify hash strings that have been encoded in the URL.
-const HASH_PREFIX = 'h@';
+var HASH_PREFIX = 'h@';
 function createStateHash(json, existingJsonProvider) {
   if (typeof json !== 'string') {
     throw new Error('createHash only accepts strings (JSON).');
   }
-  const hash = new _core_public_utils__WEBPACK_IMPORTED_MODULE_1__["Sha256"]().update(json, 'utf8').digest('hex');
-  let shortenedHash;
+  var hash = new _core_public_utils__WEBPACK_IMPORTED_MODULE_1__["Sha256"]().update(json, 'utf8').digest('hex');
+  var shortenedHash;
 
   // Shorten the hash to at minimum 7 characters. We just need to make sure that it either:
   // a) hasn't been used yet
   // b) or has been used already, but with the JSON we're currently hashing.
-  for (let i = 7; i < hash.length; i++) {
+  for (var i = 7; i < hash.length; i++) {
     shortenedHash = hash.slice(0, i);
-    const existingJson = existingJsonProvider ? existingJsonProvider(shortenedHash) : _storage_hashed_item_store__WEBPACK_IMPORTED_MODULE_2__["hashedItemStore"].getItem(shortenedHash);
+    var existingJson = existingJsonProvider ? existingJsonProvider(shortenedHash) : _storage_hashed_item_store__WEBPACK_IMPORTED_MODULE_2__["hashedItemStore"].getItem(shortenedHash);
     if (existingJson === null || existingJson === json) break;
   }
-  return `${HASH_PREFIX}${shortenedHash}`;
+  return "".concat(HASH_PREFIX).concat(shortenedHash);
 }
 function isStateHash(str) {
   return String(str).indexOf(HASH_PREFIX) === 0;
 }
 function retrieveState(stateHash) {
-  const json = _storage_hashed_item_store__WEBPACK_IMPORTED_MODULE_2__["hashedItemStore"].getItem(stateHash);
-  const throwUnableToRestoreUrlError = () => {
+  var json = _storage_hashed_item_store__WEBPACK_IMPORTED_MODULE_2__["hashedItemStore"].getItem(stateHash);
+  var throwUnableToRestoreUrlError = function throwUnableToRestoreUrlError() {
     throw new Error(_osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('opensearch_dashboards_utils.stateManagement.stateHash.unableToRestoreUrlErrorMessage', {
       defaultMessage: 'Unable to completely restore the URL, be sure to use the share functionality.'
     }));
@@ -8555,14 +8815,14 @@ function retrieveState(stateHash) {
   }
 }
 function persistState(state) {
-  const json = JSON.stringify(state);
-  const hash = createStateHash(json);
-  const isItemSet = _storage_hashed_item_store__WEBPACK_IMPORTED_MODULE_2__["hashedItemStore"].setItem(hash, json);
+  var json = JSON.stringify(state);
+  var hash = createStateHash(json);
+  var isItemSet = _storage_hashed_item_store__WEBPACK_IMPORTED_MODULE_2__["hashedItemStore"].setItem(hash, json);
   if (isItemSet) return hash;
   // If we ran out of space trying to persist the state, notify the user.
   // TODO: Update github url
-  const message = _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('opensearch_dashboards_utils.stateManagement.stateHash.unableToStoreHistoryInSessionErrorMessage', {
-    defaultMessage: 'OpenSearch Dashboards is unable to store history items in your session ' + `because it is full and there don't seem to be items any items safe ` + 'to delete.\n\n' + 'This can usually be fixed by moving to a fresh tab, but could ' + 'be caused by a larger issue. If you are seeing this message regularly, ' + 'please file an issue at {gitHubIssuesUrl}.',
+  var message = _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('opensearch_dashboards_utils.stateManagement.stateHash.unableToStoreHistoryInSessionErrorMessage', {
+    defaultMessage: 'OpenSearch Dashboards is unable to store history items in your session ' + "because it is full and there don't seem to be items any items safe " + 'to delete.\n\n' + 'This can usually be fixed by moving to a fresh tab, but could ' + 'be caused by a larger issue. If you are seeing this message regularly, ' + 'please file an issue at {gitHubIssuesUrl}.',
     values: {
       gitHubIssuesUrl: 'https://github.com/opensearch-project/OpenSearch-Dashboards/issues'
     }
@@ -8617,11 +8877,11 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const restoreUrlErrorTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('opensearch_dashboards_utils.stateManagement.url.restoreUrlErrorTitle', {
-  defaultMessage: `Error restoring state from URL`
+var restoreUrlErrorTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('opensearch_dashboards_utils.stateManagement.url.restoreUrlErrorTitle', {
+  defaultMessage: "Error restoring state from URL"
 });
-const saveStateInUrlErrorTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('opensearch_dashboards_utils.stateManagement.url.saveStateInUrlErrorTitle', {
-  defaultMessage: `Error saving state in URL`
+var saveStateInUrlErrorTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('opensearch_dashboards_utils.stateManagement.url.saveStateInUrlErrorTitle', {
+  defaultMessage: "Error saving state in URL"
 });
 
 /**
@@ -8636,14 +8896,14 @@ const saveStateInUrlErrorTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].
  * ```
  * @param toast - toastApi from core.notifications.toasts
  */
-const withNotifyOnErrors = toasts => {
+var withNotifyOnErrors = function withNotifyOnErrors(toasts) {
   return {
-    onGetError: error => {
+    onGetError: function onGetError(error) {
       toasts.addError(error, {
         title: restoreUrlErrorTitle
       });
     },
-    onSetError: error => {
+    onSetError: function onSetError(error) {
       toasts.addError(error, {
         title: saveStateInUrlErrorTitle
       });
@@ -8670,6 +8930,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var query_string__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(query_string__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _parse__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./parse */ "./public/state_management/url/parse.ts");
 /* harmony import */ var _common__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../../../common */ "./common/index.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -8705,36 +8971,34 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function replaceUrlQuery(rawUrl, queryReplacer) {
-  const url = Object(_parse__WEBPACK_IMPORTED_MODULE_2__["parseUrl"])(rawUrl);
+  var url = Object(_parse__WEBPACK_IMPORTED_MODULE_2__["parseUrl"])(rawUrl);
   // @ts-expect-error
-  const newQuery = queryReplacer(url.query || {});
-  const searchQueryString = Object(query_string__WEBPACK_IMPORTED_MODULE_1__["stringify"])(_common__WEBPACK_IMPORTED_MODULE_3__["url"].encodeQuery(newQuery), {
+  var newQuery = queryReplacer(url.query || {});
+  var searchQueryString = Object(query_string__WEBPACK_IMPORTED_MODULE_1__["stringify"])(_common__WEBPACK_IMPORTED_MODULE_3__["url"].encodeQuery(newQuery), {
     sort: false,
     encode: false
   });
   if (!url.search && !searchQueryString) return rawUrl; // nothing to change. return original url
-  return Object(url__WEBPACK_IMPORTED_MODULE_0__["format"])({
-    ...url,
+  return Object(url__WEBPACK_IMPORTED_MODULE_0__["format"])(_objectSpread(_objectSpread({}, url), {}, {
     search: searchQueryString
-  });
+  }));
 }
 function replaceUrlHashQuery(rawUrl, queryReplacer) {
-  const url = Object(_parse__WEBPACK_IMPORTED_MODULE_2__["parseUrl"])(rawUrl);
-  const hash = Object(_parse__WEBPACK_IMPORTED_MODULE_2__["parseUrlHash"])(rawUrl);
+  var url = Object(_parse__WEBPACK_IMPORTED_MODULE_2__["parseUrl"])(rawUrl);
+  var hash = Object(_parse__WEBPACK_IMPORTED_MODULE_2__["parseUrlHash"])(rawUrl);
   // @ts-expect-error
-  const newQuery = queryReplacer((hash === null || hash === void 0 ? void 0 : hash.query) || {});
-  const searchQueryString = Object(query_string__WEBPACK_IMPORTED_MODULE_1__["stringify"])(_common__WEBPACK_IMPORTED_MODULE_3__["url"].encodeQuery(newQuery), {
+  var newQuery = queryReplacer((hash === null || hash === void 0 ? void 0 : hash.query) || {});
+  var searchQueryString = Object(query_string__WEBPACK_IMPORTED_MODULE_1__["stringify"])(_common__WEBPACK_IMPORTED_MODULE_3__["url"].encodeQuery(newQuery), {
     sort: false,
     encode: false
   });
   if ((!hash || !hash.search) && !searchQueryString) return rawUrl; // nothing to change. return original url
-  return Object(url__WEBPACK_IMPORTED_MODULE_0__["format"])({
-    ...url,
+  return Object(url__WEBPACK_IMPORTED_MODULE_0__["format"])(_objectSpread(_objectSpread({}, url), {}, {
     hash: Object(url__WEBPACK_IMPORTED_MODULE_0__["format"])({
       pathname: (hash === null || hash === void 0 ? void 0 : hash.pathname) || '',
       search: searchQueryString
     })
-  });
+  }));
 }
 
 /***/ }),
@@ -8754,6 +9018,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "hashUrl", function() { return hashUrl; });
 /* harmony import */ var _state_encoder__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../state_encoder */ "./public/state_management/state_encoder/index.ts");
 /* harmony import */ var _format__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./format */ "./public/state_management/url/format.ts");
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -8786,25 +9056,35 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const unhashQuery = createQueryMapper(_state_encoder__WEBPACK_IMPORTED_MODULE_0__["hashedStateToExpandedState"]);
-const hashQuery = createQueryMapper(_state_encoder__WEBPACK_IMPORTED_MODULE_0__["expandedStateToHashedState"]);
-const unhashUrl = createQueryReplacer(unhashQuery);
-const hashUrl = createQueryReplacer(hashQuery);
+var unhashQuery = createQueryMapper(_state_encoder__WEBPACK_IMPORTED_MODULE_0__["hashedStateToExpandedState"]);
+var hashQuery = createQueryMapper(_state_encoder__WEBPACK_IMPORTED_MODULE_0__["expandedStateToHashedState"]);
+var unhashUrl = createQueryReplacer(unhashQuery);
+var hashUrl = createQueryReplacer(hashQuery);
 
 // naive hack, but this allows to decouple these utils from AppState, GlobalState for now
 // when removing AppState, GlobalState and migrating to IState containers,
 // need to make sure that apps explicitly passing this allow-list to hash
-const __HACK_HARDCODED_LEGACY_HASHABLE_PARAMS = ['_g', '_a', '_s'];
+var __HACK_HARDCODED_LEGACY_HASHABLE_PARAMS = ['_g', '_a', '_s'];
 function createQueryMapper(queryParamMapper) {
-  return (query, options = {
-    hashableParams: __HACK_HARDCODED_LEGACY_HASHABLE_PARAMS
-  }) => Object.fromEntries(Object.entries(query || {}).map(([name, value]) => {
-    if (!options.hashableParams.includes(name)) return [name, value];
-    return [name, queryParamMapper(value) || value];
-  }));
+  return function (query) {
+    var options = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {
+      hashableParams: __HACK_HARDCODED_LEGACY_HASHABLE_PARAMS
+    };
+    return Object.fromEntries(Object.entries(query || {}).map(function (_ref) {
+      var _ref2 = _slicedToArray(_ref, 2),
+        name = _ref2[0],
+        value = _ref2[1];
+      if (!options.hashableParams.includes(name)) return [name, value];
+      return [name, queryParamMapper(value) || value];
+    }));
+  };
 }
 function createQueryReplacer(queryMapper, options) {
-  return url => Object(_format__WEBPACK_IMPORTED_MODULE_1__["replaceUrlHashQuery"])(url, query => queryMapper(query, options));
+  return function (url) {
+    return Object(_format__WEBPACK_IMPORTED_MODULE_1__["replaceUrlHashQuery"])(url, function (query) {
+      return queryMapper(query, options);
+    });
+  };
 }
 
 /***/ }),
@@ -8913,6 +9193,18 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _parse__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./parse */ "./public/state_management/url/parse.ts");
 /* harmony import */ var _format__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./format */ "./public/state_management/url/format.ts");
 /* harmony import */ var _common__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../../../common */ "./common/index.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -8961,12 +9253,21 @@ __webpack_require__.r(__webpack_exports__);
  * will return object:
  * {_a: {tab: 'indexedFields'}, _b: {f: 'test', i: '', l: ''}};
  */
-function getStatesFromOsdUrl(url = window.location.href, keys) {
+function getStatesFromOsdUrl() {
   var _parseUrlHash;
-  const query = (_parseUrlHash = Object(_parse__WEBPACK_IMPORTED_MODULE_4__["parseUrlHash"])(url)) === null || _parseUrlHash === void 0 ? void 0 : _parseUrlHash.query;
+  var url = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : window.location.href;
+  var keys = arguments.length > 1 ? arguments[1] : undefined;
+  var query = (_parseUrlHash = Object(_parse__WEBPACK_IMPORTED_MODULE_4__["parseUrlHash"])(url)) === null || _parseUrlHash === void 0 ? void 0 : _parseUrlHash.query;
   if (!query) return {};
-  const decoded = {};
-  Object.entries(query).filter(([key]) => keys ? keys.includes(key) : true).forEach(([q, value]) => {
+  var decoded = {};
+  Object.entries(query).filter(function (_ref) {
+    var _ref2 = _slicedToArray(_ref, 1),
+      key = _ref2[0];
+    return keys ? keys.includes(key) : true;
+  }).forEach(function (_ref3) {
+    var _ref4 = _slicedToArray(_ref3, 2),
+      q = _ref4[0],
+      value = _ref4[1];
     decoded[q] = Object(_state_encoder__WEBPACK_IMPORTED_MODULE_3__["decodeState"])(value);
   });
   return decoded;
@@ -8982,7 +9283,8 @@ function getStatesFromOsdUrl(url = window.location.href, keys) {
  * will return object:
  * {tab: 'indexedFields'}
  */
-function getStateFromOsdUrl(key, url = window.location.href) {
+function getStateFromOsdUrl(key) {
+  var url = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : window.location.href;
   return getStatesFromOsdUrl(url, [key])[key] || null;
 }
 
@@ -8998,20 +9300,20 @@ function getStateFromOsdUrl(key, url = window.location.href) {
  * will return url:
  * http://localhost:5601/oxf/app/opensearch-dashboards#/yourApp?_a=(tab:other)&_b=(f:test,i:'',l:'')
  */
-function setStateToOsdUrl(key, state, {
-  useHash = false,
-  storeInHashQuery = true
-} = {
-  useHash: false,
-  storeInHashQuery: true
-}, rawUrl = window.location.href) {
-  const replacer = storeInHashQuery ? _format__WEBPACK_IMPORTED_MODULE_5__["replaceUrlHashQuery"] : _format__WEBPACK_IMPORTED_MODULE_5__["replaceUrlQuery"];
-  return replacer(rawUrl, query => {
-    const encoded = Object(_state_encoder__WEBPACK_IMPORTED_MODULE_3__["encodeState"])(state, useHash);
-    return {
-      ...query,
-      [key]: encoded
-    };
+function setStateToOsdUrl(key, state) {
+  var _ref5 = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : {
+      useHash: false,
+      storeInHashQuery: true
+    },
+    _ref5$useHash = _ref5.useHash,
+    useHash = _ref5$useHash === void 0 ? false : _ref5$useHash,
+    _ref5$storeInHashQuer = _ref5.storeInHashQuery,
+    storeInHashQuery = _ref5$storeInHashQuer === void 0 ? true : _ref5$storeInHashQuer;
+  var rawUrl = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : window.location.href;
+  var replacer = storeInHashQuery ? _format__WEBPACK_IMPORTED_MODULE_5__["replaceUrlHashQuery"] : _format__WEBPACK_IMPORTED_MODULE_5__["replaceUrlQuery"];
+  return replacer(rawUrl, function (query) {
+    var encoded = Object(_state_encoder__WEBPACK_IMPORTED_MODULE_3__["encodeState"])(state, useHash);
+    return _objectSpread(_objectSpread({}, query), {}, _defineProperty({}, key, encoded));
   });
 }
 
@@ -9020,17 +9322,19 @@ function setStateToOsdUrl(key, state, {
  * History library handles a bunch of cross browser edge cases
  */
 
-const createOsdUrlControls = (history = Object(history__WEBPACK_IMPORTED_MODULE_2__["createBrowserHistory"])()) => {
-  const updateQueue = [];
+var createOsdUrlControls = function createOsdUrlControls() {
+  var history = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : Object(history__WEBPACK_IMPORTED_MODULE_2__["createBrowserHistory"])();
+  var updateQueue = [];
 
   // if we should replace or push with next async update,
   // if any call in a queue asked to push, then we should push
-  let shouldReplace = true;
-  function updateUrl(newUrl, replace = false) {
-    const currentUrl = Object(_parse__WEBPACK_IMPORTED_MODULE_4__["getCurrentUrl"])(history);
+  var shouldReplace = true;
+  function updateUrl(newUrl) {
+    var replace = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
+    var currentUrl = Object(_parse__WEBPACK_IMPORTED_MODULE_4__["getCurrentUrl"])(history);
     if (newUrl === currentUrl) return undefined; // skip update
 
-    const historyPath = getRelativeToHistoryPath(newUrl, history);
+    var historyPath = getRelativeToHistoryPath(newUrl, history);
     if (replace) {
       history.replace(historyPath);
     } else {
@@ -9046,27 +9350,34 @@ const createOsdUrlControls = (history = Object(history__WEBPACK_IMPORTED_MODULE_
   }
 
   // runs scheduled url updates
-  function flush(replace = shouldReplace) {
-    const nextUrl = getPendingUrl();
+  function _flush() {
+    var replace = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : shouldReplace;
+    var nextUrl = _getPendingUrl();
     if (!nextUrl) return;
     cleanUp();
-    const newUrl = updateUrl(nextUrl, replace);
+    var newUrl = updateUrl(nextUrl, replace);
     return newUrl;
   }
-  function getPendingUrl() {
+  function _getPendingUrl() {
     if (updateQueue.length === 0) return undefined;
-    const resultUrl = updateQueue.reduce((url, nextUpdate) => {
+    var resultUrl = updateQueue.reduce(function (url, nextUpdate) {
       var _nextUpdate;
       return (_nextUpdate = nextUpdate(url)) !== null && _nextUpdate !== void 0 ? _nextUpdate : url;
     }, Object(_parse__WEBPACK_IMPORTED_MODULE_4__["getCurrentUrl"])(history));
     return resultUrl;
   }
   return {
-    listen: cb => history.listen(() => {
-      cb();
-    }),
-    update: (newUrl, replace = false) => updateUrl(newUrl, replace),
-    updateAsync: (updater, replace = false) => {
+    listen: function listen(cb) {
+      return history.listen(function () {
+        cb();
+      });
+    },
+    update: function update(newUrl) {
+      var replace = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
+      return updateUrl(newUrl, replace);
+    },
+    updateAsync: function updateAsync(updater) {
+      var replace = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
       updateQueue.push(updater);
       if (shouldReplace) {
         shouldReplace = replace;
@@ -9074,18 +9385,18 @@ const createOsdUrlControls = (history = Object(history__WEBPACK_IMPORTED_MODULE_
 
       // Schedule url update to the next microtask
       // this allows to batch synchronous url changes
-      return Promise.resolve().then(() => {
-        return flush();
+      return Promise.resolve().then(function () {
+        return _flush();
       });
     },
-    flush: replace => {
-      return flush(replace);
+    flush: function flush(replace) {
+      return _flush(replace);
     },
-    cancel: () => {
+    cancel: function cancel() {
       cleanUp();
     },
-    getPendingUrl: () => {
-      return getPendingUrl();
+    getPendingUrl: function getPendingUrl() {
+      return _getPendingUrl();
     }
   };
 };
@@ -9101,14 +9412,18 @@ const createOsdUrlControls = (history = Object(history__WEBPACK_IMPORTED_MODULE_
 function getRelativeToHistoryPath(absoluteUrl, history) {
   function stripBasename(path) {
     if (path === null) path = '';
-    const stripLeadingHash = _ => _.charAt(0) === '#' ? _.substr(1) : _;
-    const stripTrailingSlash = _ => _.charAt(_.length - 1) === '/' ? _.substr(0, _.length - 1) : _;
-    const baseName = stripLeadingHash(stripTrailingSlash(history.createHref({})));
+    var stripLeadingHash = function stripLeadingHash(_) {
+      return _.charAt(0) === '#' ? _.substr(1) : _;
+    };
+    var stripTrailingSlash = function stripTrailingSlash(_) {
+      return _.charAt(_.length - 1) === '/' ? _.substr(0, _.length - 1) : _;
+    };
+    var baseName = stripLeadingHash(stripTrailingSlash(history.createHref({})));
     return path.startsWith(baseName) ? path.substr(baseName.length) : path;
   }
-  const isHashHistory = history.createHref({}).includes('#');
-  const parsedUrl = isHashHistory ? Object(_parse__WEBPACK_IMPORTED_MODULE_4__["parseUrlHash"])(absoluteUrl) : Object(_parse__WEBPACK_IMPORTED_MODULE_4__["parseUrl"])(absoluteUrl);
-  const parsedHash = isHashHistory ? null : Object(_parse__WEBPACK_IMPORTED_MODULE_4__["parseUrlHash"])(absoluteUrl);
+  var isHashHistory = history.createHref({}).includes('#');
+  var parsedUrl = isHashHistory ? Object(_parse__WEBPACK_IMPORTED_MODULE_4__["parseUrlHash"])(absoluteUrl) : Object(_parse__WEBPACK_IMPORTED_MODULE_4__["parseUrl"])(absoluteUrl);
+  var parsedHash = isHashHistory ? null : Object(_parse__WEBPACK_IMPORTED_MODULE_4__["parseUrlHash"])(absoluteUrl);
   return Object(url__WEBPACK_IMPORTED_MODULE_0__["format"])({
     pathname: stripBasename(parsedUrl.pathname),
     // @ts-expect-error
@@ -9186,32 +9501,34 @@ __webpack_require__.r(__webpack_exports__);
  * * When a provided observable emits a new value, the state parameter in the url of the nav link is updated
  * as long as the app is not active.
  */
-function createOsdUrlTracker({
-  baseUrl,
-  defaultSubUrl,
-  storageKey,
-  stateParams,
-  navLinkUpdater$,
-  toastNotifications,
-  history,
-  getHistory,
-  storage,
-  shouldTrackUrlUpdate = () => {
-    return true;
-  }
-}) {
-  const storageInstance = storage || sessionStorage;
+function createOsdUrlTracker(_ref) {
+  var baseUrl = _ref.baseUrl,
+    defaultSubUrl = _ref.defaultSubUrl,
+    storageKey = _ref.storageKey,
+    stateParams = _ref.stateParams,
+    navLinkUpdater$ = _ref.navLinkUpdater$,
+    toastNotifications = _ref.toastNotifications,
+    history = _ref.history,
+    getHistory = _ref.getHistory,
+    storage = _ref.storage,
+    _ref$shouldTrackUrlUp = _ref.shouldTrackUrlUpdate,
+    shouldTrackUrlUpdate = _ref$shouldTrackUrlUp === void 0 ? function () {
+      return true;
+    } : _ref$shouldTrackUrlUp;
+  var storageInstance = storage || sessionStorage;
 
   // local state storing previous active url to make restore possible
-  let previousActiveUrl = '';
+  var previousActiveUrl = '';
   // local state storing current listeners and active url
-  let activeUrl = '';
-  let unsubscribeURLHistory;
-  let unsubscribeGlobalState;
+  var activeUrl = '';
+  var unsubscribeURLHistory;
+  var unsubscribeGlobalState;
   function setNavLink(hash) {
-    navLinkUpdater$.next(() => ({
-      defaultPath: hash
-    }));
+    navLinkUpdater$.next(function () {
+      return {
+        defaultPath: hash
+      };
+    });
   }
   function getActiveSubUrl(url) {
     // remove baseUrl prefix (just storing the sub url part)
@@ -9223,13 +9540,15 @@ function createOsdUrlTracker({
       unsubscribeURLHistory = undefined;
     }
     if (unsubscribeGlobalState) {
-      unsubscribeGlobalState.forEach(sub => sub.unsubscribe());
+      unsubscribeGlobalState.forEach(function (sub) {
+        return sub.unsubscribe();
+      });
       unsubscribeGlobalState = undefined;
     }
   }
   function setActiveUrl(newUrl) {
-    const urlWithHashes = baseUrl + '#' + newUrl;
-    let urlWithStates = '';
+    var urlWithHashes = baseUrl + '#' + newUrl;
+    var urlWithStates = '';
     try {
       urlWithStates = Object(_hash_unhash_url__WEBPACK_IMPORTED_MODULE_2__["unhashUrl"])(urlWithHashes);
     } catch (e) {
@@ -9241,9 +9560,9 @@ function createOsdUrlTracker({
   }
   function onMountApp() {
     unsubscribe();
-    const historyInstance = history || getHistory && getHistory() || Object(history__WEBPACK_IMPORTED_MODULE_0__["createHashHistory"])();
+    var historyInstance = history || getHistory && getHistory() || Object(history__WEBPACK_IMPORTED_MODULE_0__["createHashHistory"])();
     // track current hash when within app
-    unsubscribeURLHistory = historyInstance.listen(location => {
+    unsubscribeURLHistory = historyInstance.listen(function (location) {
       if (shouldTrackUrlUpdate(location.hash)) {
         setActiveUrl(location.hash.substr(1));
       }
@@ -9252,48 +9571,49 @@ function createOsdUrlTracker({
   function onUnmountApp() {
     unsubscribe();
     // propagate state updates when in other apps
-    unsubscribeGlobalState = stateParams.map(({
-      stateUpdate$,
-      osdUrlKey
-    }) => stateUpdate$.subscribe(state => {
-      const updatedUrl = Object(_osd_url_storage__WEBPACK_IMPORTED_MODULE_1__["setStateToOsdUrl"])(osdUrlKey, state, {
-        useHash: false
-      }, baseUrl + (activeUrl || defaultSubUrl));
-      previousActiveUrl = activeUrl;
-      // remove baseUrl prefix (just storing the sub url part)
-      activeUrl = getActiveSubUrl(updatedUrl);
-      storageInstance.setItem(storageKey, activeUrl);
-      setNavLink(activeUrl);
-    }));
+    unsubscribeGlobalState = stateParams.map(function (_ref2) {
+      var stateUpdate$ = _ref2.stateUpdate$,
+        osdUrlKey = _ref2.osdUrlKey;
+      return stateUpdate$.subscribe(function (state) {
+        var updatedUrl = Object(_osd_url_storage__WEBPACK_IMPORTED_MODULE_1__["setStateToOsdUrl"])(osdUrlKey, state, {
+          useHash: false
+        }, baseUrl + (activeUrl || defaultSubUrl));
+        previousActiveUrl = activeUrl;
+        // remove baseUrl prefix (just storing the sub url part)
+        activeUrl = getActiveSubUrl(updatedUrl);
+        storageInstance.setItem(storageKey, activeUrl);
+        setNavLink(activeUrl);
+      });
+    });
   }
 
   // register listeners for unmounted app initially
   onUnmountApp();
 
   // initialize nav link and internal state
-  const storedUrl = storageInstance.getItem(storageKey);
+  var storedUrl = storageInstance.getItem(storageKey);
   if (storedUrl) {
     activeUrl = storedUrl;
     previousActiveUrl = storedUrl;
     setNavLink(storedUrl);
   }
   return {
-    appMounted() {
+    appMounted: function appMounted() {
       onMountApp();
       setNavLink(defaultSubUrl);
     },
-    appUnMounted() {
+    appUnMounted: function appUnMounted() {
       onUnmountApp();
       setNavLink(activeUrl);
     },
-    stop() {
+    stop: function stop() {
       unsubscribe();
     },
-    setActiveUrl,
-    getActiveUrl() {
+    setActiveUrl: setActiveUrl,
+    getActiveUrl: function getActiveUrl() {
       return activeUrl;
     },
-    restorePreviousUrl() {
+    restorePreviousUrl: function restorePreviousUrl() {
       activeUrl = previousActiveUrl;
     }
   };
@@ -9346,12 +9666,16 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const parseUrl = url => Object(url__WEBPACK_IMPORTED_MODULE_0__["parse"])(url, true);
-const parseUrlHash = url => {
-  const hash = parseUrl(url).hash;
+var parseUrl = function parseUrl(url) {
+  return Object(url__WEBPACK_IMPORTED_MODULE_0__["parse"])(url, true);
+};
+var parseUrlHash = function parseUrlHash(url) {
+  var hash = parseUrl(url).hash;
   return hash ? parseUrl(hash.slice(1)) : null;
 };
-const getCurrentUrl = history => history.createHref(history.location);
+var getCurrentUrl = function getCurrentUrl(history) {
+  return history.createHref(history.location);
+};
 
 /***/ }),
 
@@ -9404,20 +9728,22 @@ __webpack_require__.r(__webpack_exports__);
  * Replicates what src/legacy/ui/public/chrome/api/nav.ts did
  * Persists the url in sessionStorage so it could be restored if navigated back to the app
  */
-function createUrlTracker(key, storage = sessionStorage) {
+function createUrlTracker(key) {
+  var storage = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : sessionStorage;
   return {
-    startTrackingUrl(history = Object(history__WEBPACK_IMPORTED_MODULE_0__["createBrowserHistory"])()) {
-      const track = location => {
-        const url = Object(_osd_url_storage__WEBPACK_IMPORTED_MODULE_1__["getRelativeToHistoryPath"])(history.createHref(location), history);
+    startTrackingUrl: function startTrackingUrl() {
+      var history = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : Object(history__WEBPACK_IMPORTED_MODULE_0__["createBrowserHistory"])();
+      var track = function track(location) {
+        var url = Object(_osd_url_storage__WEBPACK_IMPORTED_MODULE_1__["getRelativeToHistoryPath"])(history.createHref(location), history);
         storage.setItem(key, url);
       };
       track(history.location);
       return history.listen(track);
     },
-    getTrackedUrl() {
+    getTrackedUrl: function getTrackedUrl() {
       return storage.getItem(key);
     },
-    trackUrl(url) {
+    trackUrl: function trackUrl(url) {
       storage.setItem(key, url);
     }
   };
@@ -9473,7 +9799,7 @@ __webpack_require__.r(__webpack_exports__);
  * @param {string} key The keys
  * @returns {boolean}
  */
-const filterPrivateAndMethods = function (obj) {
+var filterPrivateAndMethods = function filterPrivateAndMethods(obj) {
   return function (key) {
     if (Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isFunction"])(obj[key])) return false;
     if (key.charAt(0) === '$') return false;
@@ -9481,14 +9807,14 @@ const filterPrivateAndMethods = function (obj) {
   };
 };
 function applyDiff(target, source) {
-  const diff = {
+  var diff = {
     removed: [],
     added: [],
     changed: [],
     keys: []
   };
-  const targetKeys = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["keys"])(target).filter(filterPrivateAndMethods(target));
-  const sourceKeys = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["keys"])(source).filter(filterPrivateAndMethods(source));
+  var targetKeys = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["keys"])(target).filter(filterPrivateAndMethods(target));
+  var sourceKeys = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["keys"])(source).filter(filterPrivateAndMethods(source));
 
   // Find the keys to be removed
   diff.removed = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["difference"])(targetKeys, sourceKeys);
@@ -9497,13 +9823,15 @@ function applyDiff(target, source) {
   diff.added = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["difference"])(sourceKeys, targetKeys);
 
   // Find the keys that will be changed
-  diff.changed = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["filter"])(sourceKeys, key => !Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isEqual"])(target[key], source[key]));
+  diff.changed = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["filter"])(sourceKeys, function (key) {
+    return !Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isEqual"])(target[key], source[key]);
+  });
 
   // Make a list of all the keys that are changing
   diff.keys = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["union"])(diff.changed, diff.removed, diff.added);
 
   // Remove all the keys
-  Object(lodash__WEBPACK_IMPORTED_MODULE_0__["each"])(diff.removed, key => {
+  Object(lodash__WEBPACK_IMPORTED_MODULE_0__["each"])(diff.removed, function (key) {
     delete target[key];
   });
 
@@ -9627,6 +9955,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var fast_deep_equal__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(fast_deep_equal__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _common__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../../common */ "./common/index.ts");
 /* harmony import */ var _state_management_utils_diff_object__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../state_management/utils/diff_object */ "./public/state_management/utils/diff_object.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -9741,23 +10075,20 @@ __webpack_require__.r(__webpack_exports__);
  * @returns - {@link ISyncStateRef}
  * @public
  */
-function syncState({
-  storageKey,
-  stateStorage,
-  stateContainer
-}) {
-  const subscriptions = [];
-  const updateState = () => {
-    const newState = stateStorage.get(storageKey);
-    const oldState = stateContainer.get();
+function syncState(_ref) {
+  var storageKey = _ref.storageKey,
+    stateStorage = _ref.stateStorage,
+    stateContainer = _ref.stateContainer;
+  var subscriptions = [];
+  var updateState = function updateState() {
+    var newState = stateStorage.get(storageKey);
+    var oldState = stateContainer.get();
     if (newState) {
       // apply only real differences to new state
-      const mergedState = {
-        ...oldState
-      };
+      var mergedState = _objectSpread({}, oldState);
       // merges into 'mergedState' all differences from newState,
       // but leaves references if they are deeply the same
-      const diff = Object(_state_management_utils_diff_object__WEBPACK_IMPORTED_MODULE_4__["applyDiff"])(mergedState, newState);
+      var diff = Object(_state_management_utils_diff_object__WEBPACK_IMPORTED_MODULE_4__["applyDiff"])(mergedState, newState);
       if (diff.keys.length > 0) {
         stateContainer.set(mergedState);
       }
@@ -9766,27 +10097,31 @@ function syncState({
       stateContainer.set(newState);
     }
   };
-  const updateStorage = () => {
-    const newStorageState = stateContainer.get();
-    const oldStorageState = stateStorage.get(storageKey);
+  var updateStorage = function updateStorage() {
+    var newStorageState = stateContainer.get();
+    var oldStorageState = stateStorage.get(storageKey);
     if (!fast_deep_equal__WEBPACK_IMPORTED_MODULE_2___default()(newStorageState, oldStorageState)) {
       stateStorage.set(storageKey, newStorageState);
     }
   };
-  const onStateChange$ = stateContainer.state$.pipe(Object(_common__WEBPACK_IMPORTED_MODULE_3__["distinctUntilChangedWithInitialValue"])(stateContainer.get(), fast_deep_equal__WEBPACK_IMPORTED_MODULE_2___default.a), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["tap"])(() => updateStorage()));
-  const onStorageChange$ = stateStorage.change$ ? stateStorage.change$(storageKey).pipe(Object(_common__WEBPACK_IMPORTED_MODULE_3__["distinctUntilChangedWithInitialValue"])(stateStorage.get(storageKey), fast_deep_equal__WEBPACK_IMPORTED_MODULE_2___default.a), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["tap"])(() => {
+  var onStateChange$ = stateContainer.state$.pipe(Object(_common__WEBPACK_IMPORTED_MODULE_3__["distinctUntilChangedWithInitialValue"])(stateContainer.get(), fast_deep_equal__WEBPACK_IMPORTED_MODULE_2___default.a), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["tap"])(function () {
+    return updateStorage();
+  }));
+  var onStorageChange$ = stateStorage.change$ ? stateStorage.change$(storageKey).pipe(Object(_common__WEBPACK_IMPORTED_MODULE_3__["distinctUntilChangedWithInitialValue"])(stateStorage.get(storageKey), fast_deep_equal__WEBPACK_IMPORTED_MODULE_2___default.a), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["tap"])(function () {
     updateState();
   })) : rxjs__WEBPACK_IMPORTED_MODULE_0__["EMPTY"];
   return {
-    stop: () => {
+    stop: function stop() {
       // if stateStorage has any cancellation logic, then run it
       if (stateStorage.cancel) {
         stateStorage.cancel();
       }
-      subscriptions.forEach(s => s.unsubscribe());
+      subscriptions.forEach(function (s) {
+        return s.unsubscribe();
+      });
       subscriptions.splice(0, subscriptions.length);
     },
-    start: () => {
+    start: function start() {
       if (subscriptions.length > 0) {
         throw new Error("syncState: can't start syncing state, when syncing is in progress");
       }
@@ -9815,13 +10150,19 @@ function syncState({
  * @param stateSyncConfigs - Array of {@link IStateSyncConfig} to sync
  */
 function syncStates(stateSyncConfigs) {
-  const syncRefs = stateSyncConfigs.map(config => syncState(config));
+  var syncRefs = stateSyncConfigs.map(function (config) {
+    return syncState(config);
+  });
   return {
-    stop: () => {
-      syncRefs.forEach(s => s.stop());
+    stop: function stop() {
+      syncRefs.forEach(function (s) {
+        return s.stop();
+      });
     },
-    start: () => {
-      syncRefs.forEach(s => s.start());
+    start: function start() {
+      syncRefs.forEach(function (s) {
+        return s.start();
+      });
     }
   };
 }
@@ -9898,33 +10239,35 @@ __webpack_require__.r(__webpack_exports__);
  * @returns - {@link IOsdUrlStateStorage}
  * @public
  */
-const createOsdUrlStateStorage = ({
-  useHash = false,
-  history,
-  onGetError,
-  onSetError
-} = {
-  useHash: false
-}) => {
-  const url = Object(_state_management_url__WEBPACK_IMPORTED_MODULE_2__["createOsdUrlControls"])(history);
+var createOsdUrlStateStorage = function createOsdUrlStateStorage() {
+  var _ref = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {
+      useHash: false
+    },
+    _ref$useHash = _ref.useHash,
+    useHash = _ref$useHash === void 0 ? false : _ref$useHash,
+    history = _ref.history,
+    onGetError = _ref.onGetError,
+    onSetError = _ref.onSetError;
+  var url = Object(_state_management_url__WEBPACK_IMPORTED_MODULE_2__["createOsdUrlControls"])(history);
   return {
-    set: (key, state, {
-      replace = false
-    } = {
-      replace: false
-    }) => {
+    set: function set(key, state) {
+      var _ref2 = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : {
+          replace: false
+        },
+        _ref2$replace = _ref2.replace,
+        replace = _ref2$replace === void 0 ? false : _ref2$replace;
       // syncState() utils doesn't wait for this promise
-      return url.updateAsync(currentUrl => {
+      return url.updateAsync(function (currentUrl) {
         try {
           return Object(_state_management_url__WEBPACK_IMPORTED_MODULE_2__["setStateToOsdUrl"])(key, state, {
-            useHash
+            useHash: useHash
           }, currentUrl);
         } catch (error) {
           if (onSetError) onSetError(error);
         }
       }, replace);
     },
-    get: key => {
+    get: function get(key) {
       // if there is a pending url update, then state will be extracted from that pending url,
       // otherwise current url will be used to retrieve state from
       try {
@@ -9934,23 +10277,28 @@ const createOsdUrlStateStorage = ({
         return null;
       }
     },
-    change$: key => new rxjs__WEBPACK_IMPORTED_MODULE_0__["Observable"](observer => {
-      const unlisten = url.listen(() => {
-        observer.next();
-      });
-      return () => {
-        unlisten();
-      };
-    }).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["map"])(() => Object(_state_management_url__WEBPACK_IMPORTED_MODULE_2__["getStateFromOsdUrl"])(key)), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["catchError"])(error => {
-      if (onGetError) onGetError(error);
-      return Object(rxjs__WEBPACK_IMPORTED_MODULE_0__["of"])(null);
-    }), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["share"])()),
-    flush: ({
-      replace = false
-    } = {}) => {
+    change$: function change$(key) {
+      return new rxjs__WEBPACK_IMPORTED_MODULE_0__["Observable"](function (observer) {
+        var unlisten = url.listen(function () {
+          observer.next();
+        });
+        return function () {
+          unlisten();
+        };
+      }).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["map"])(function () {
+        return Object(_state_management_url__WEBPACK_IMPORTED_MODULE_2__["getStateFromOsdUrl"])(key);
+      }), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["catchError"])(function (error) {
+        if (onGetError) onGetError(error);
+        return Object(rxjs__WEBPACK_IMPORTED_MODULE_0__["of"])(null);
+      }), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["share"])());
+    },
+    flush: function flush() {
+      var _ref3 = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {},
+        _ref3$replace = _ref3.replace,
+        replace = _ref3$replace === void 0 ? false : _ref3$replace;
       return !!url.flush(replace);
     },
-    cancel() {
+    cancel: function cancel() {
       url.cancel();
     }
   };
@@ -10011,10 +10359,15 @@ __webpack_require__.r(__webpack_exports__);
  * @returns - {@link ISessionStorageStateStorage}
  * @public
  */
-const createSessionStorageStateStorage = (storage = window.sessionStorage) => {
+var createSessionStorageStateStorage = function createSessionStorageStateStorage() {
+  var storage = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : window.sessionStorage;
   return {
-    set: (key, state) => storage.setItem(key, JSON.stringify(state)),
-    get: key => JSON.parse(storage.getItem(key))
+    set: function set(key, state) {
+      return storage.setItem(key, JSON.stringify(state));
+    },
+    get: function get(key) {
+      return JSON.parse(storage.getItem(key));
+    }
   };
 };
 
@@ -10116,9 +10469,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "HashedItemStore", function() { return HashedItemStore; });
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! lodash */ "lodash");
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(lodash__WEBPACK_IMPORTED_MODULE_0__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -10203,124 +10560,150 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
  */
 
 
-class HashedItemStore {
+var HashedItemStore = /*#__PURE__*/function () {
   /**
    * HashedItemStore uses objects called indexed items to refer to items that have been persisted
    * in storage. An indexed item is shaped {hash, touched}. The touched date is when the item
    * was last referenced by the browser history.
    */
-  constructor(storage) {
+  function HashedItemStore(storage) {
+    _classCallCheck(this, HashedItemStore);
     _defineProperty(this, "storage", void 0);
     // Store indexed items in descending order by touched (oldest first, newest last). We'll use
     // this to remove older items when we run out of storage space.
     _defineProperty(this, "ensuredSorting", false);
     this.storage = storage;
   }
-  setItem(hash, item) {
-    const isItemPersisted = this.persistItem(hash, item);
-    if (isItemPersisted) {
-      this.touchHash(hash);
-    }
-    return isItemPersisted;
-  }
-  getItem(hash) {
-    const item = this.storage.getItem(hash);
-    if (item !== null) {
-      this.touchHash(hash);
-    }
-    return item;
-  }
-  removeItem(hash) {
-    const indexedItems = this.getIndexedItems();
-    const itemToRemove = this.storage.getItem(hash);
-    const indexedItemToRemove = this.getIndexedItem(hash, indexedItems);
-    if (indexedItemToRemove) {
-      Object(lodash__WEBPACK_IMPORTED_MODULE_0__["pull"])(indexedItems, indexedItemToRemove);
-      this.setIndexedItems(indexedItems);
-    }
-    if (itemToRemove) {
-      this.storage.removeItem(hash);
-    }
-    return itemToRemove || null;
-  }
-  clear() {
-    const indexedItems = this.getIndexedItems();
-    indexedItems.forEach(({
-      hash
-    }) => {
-      this.storage.removeItem(hash);
-    });
-    this.setIndexedItems([]);
-  }
-  getIndexedItems() {
-    // Restore a previously persisted index
-    const persistedItemIndex = this.storage.getItem(HashedItemStore.PERSISTED_INDEX_KEY);
-    let items = persistedItemIndex ? JSON.parse(persistedItemIndex) || [] : [];
-
-    // ensure sorting once, as sorting all indexed items on each get is a performance hit
-    if (!this.ensuredSorting) {
-      items = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["sortBy"])(items, 'touched');
-      this.setIndexedItems(items);
-      this.ensuredSorting = true;
-    }
-    return items;
-  }
-  setIndexedItems(items) {
-    this.storage.setItem(HashedItemStore.PERSISTED_INDEX_KEY, JSON.stringify(items));
-  }
-  getIndexedItem(hash, indexedItems = this.getIndexedItems()) {
-    return indexedItems.find(indexedItem => indexedItem.hash === hash);
-  }
-  persistItem(hash, item) {
-    try {
-      this.storage.setItem(hash, item);
-      return true;
-    } catch (e) {
-      // If there was an error then we need to make some space for the item.
-      if (this.getIndexedItems().length === 0) {
-        // If there's nothing left to remove, then we've run out of space and we're trying to
-        // persist too large an item.
-        return false;
+  _createClass(HashedItemStore, [{
+    key: "setItem",
+    value: function setItem(hash, item) {
+      var isItemPersisted = this.persistItem(hash, item);
+      if (isItemPersisted) {
+        this.touchHash(hash);
       }
-
-      // We need to try to make some space for the item by removing older items (i.e. items that
-      // haven't been accessed recently).
-      this.removeOldestItem();
-
-      // Try to persist again.
-      return this.persistItem(hash, item);
+      return isItemPersisted;
     }
-  }
-  removeOldestItem() {
-    const indexedItems = this.getIndexedItems();
-    const oldestIndexedItem = indexedItems.shift();
-    if (oldestIndexedItem) {
-      // Remove oldest item from storage.
-      this.storage.removeItem(oldestIndexedItem.hash);
+  }, {
+    key: "getItem",
+    value: function getItem(hash) {
+      var item = this.storage.getItem(hash);
+      if (item !== null) {
+        this.touchHash(hash);
+      }
+      return item;
+    }
+  }, {
+    key: "removeItem",
+    value: function removeItem(hash) {
+      var indexedItems = this.getIndexedItems();
+      var itemToRemove = this.storage.getItem(hash);
+      var indexedItemToRemove = this.getIndexedItem(hash, indexedItems);
+      if (indexedItemToRemove) {
+        Object(lodash__WEBPACK_IMPORTED_MODULE_0__["pull"])(indexedItems, indexedItemToRemove);
+        this.setIndexedItems(indexedItems);
+      }
+      if (itemToRemove) {
+        this.storage.removeItem(hash);
+      }
+      return itemToRemove || null;
+    }
+  }, {
+    key: "clear",
+    value: function clear() {
+      var _this = this;
+      var indexedItems = this.getIndexedItems();
+      indexedItems.forEach(function (_ref) {
+        var hash = _ref.hash;
+        _this.storage.removeItem(hash);
+      });
+      this.setIndexedItems([]);
+    }
+  }, {
+    key: "getIndexedItems",
+    value: function getIndexedItems() {
+      // Restore a previously persisted index
+      var persistedItemIndex = this.storage.getItem(HashedItemStore.PERSISTED_INDEX_KEY);
+      var items = persistedItemIndex ? JSON.parse(persistedItemIndex) || [] : [];
+
+      // ensure sorting once, as sorting all indexed items on each get is a performance hit
+      if (!this.ensuredSorting) {
+        items = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["sortBy"])(items, 'touched');
+        this.setIndexedItems(items);
+        this.ensuredSorting = true;
+      }
+      return items;
+    }
+  }, {
+    key: "setIndexedItems",
+    value: function setIndexedItems(items) {
+      this.storage.setItem(HashedItemStore.PERSISTED_INDEX_KEY, JSON.stringify(items));
+    }
+  }, {
+    key: "getIndexedItem",
+    value: function getIndexedItem(hash) {
+      var indexedItems = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : this.getIndexedItems();
+      return indexedItems.find(function (indexedItem) {
+        return indexedItem.hash === hash;
+      });
+    }
+  }, {
+    key: "persistItem",
+    value: function persistItem(hash, item) {
+      try {
+        this.storage.setItem(hash, item);
+        return true;
+      } catch (e) {
+        // If there was an error then we need to make some space for the item.
+        if (this.getIndexedItems().length === 0) {
+          // If there's nothing left to remove, then we've run out of space and we're trying to
+          // persist too large an item.
+          return false;
+        }
+
+        // We need to try to make some space for the item by removing older items (i.e. items that
+        // haven't been accessed recently).
+        this.removeOldestItem();
+
+        // Try to persist again.
+        return this.persistItem(hash, item);
+      }
+    }
+  }, {
+    key: "removeOldestItem",
+    value: function removeOldestItem() {
+      var indexedItems = this.getIndexedItems();
+      var oldestIndexedItem = indexedItems.shift();
+      if (oldestIndexedItem) {
+        // Remove oldest item from storage.
+        this.storage.removeItem(oldestIndexedItem.hash);
+        this.setIndexedItems(indexedItems);
+      }
+    }
+  }, {
+    key: "touchHash",
+    value: function touchHash(hash) {
+      var indexedItems = this.getIndexedItems();
+      // Touching a hash indicates that it's been used recently, so it won't be the first in line
+      // when we remove items to free up storage space.
+
+      // either get or create an indexedItem
+      var indexedItem = this.getIndexedItem(hash, indexedItems) || {
+        hash: hash
+      };
+
+      // set/update the touched time to now so that it's the "newest" item in the index
+      indexedItem.touched = Date.now();
+
+      // ensure that the item is last in the index
+      Object(lodash__WEBPACK_IMPORTED_MODULE_0__["pull"])(indexedItems, indexedItem);
+      indexedItems.push(indexedItem);
+
+      // Regardless of whether this is a new or updated item, we need to persist the index.
       this.setIndexedItems(indexedItems);
     }
-  }
-  touchHash(hash) {
-    const indexedItems = this.getIndexedItems();
-    // Touching a hash indicates that it's been used recently, so it won't be the first in line
-    // when we remove items to free up storage space.
-
-    // either get or create an indexedItem
-    const indexedItem = this.getIndexedItem(hash, indexedItems) || {
-      hash
-    };
-
-    // set/update the touched time to now so that it's the "newest" item in the index
-    indexedItem.touched = Date.now();
-
-    // ensure that the item is last in the index
-    Object(lodash__WEBPACK_IMPORTED_MODULE_0__["pull"])(indexedItems, indexedItem);
-    indexedItems.push(indexedItem);
-
-    // Regardless of whether this is a new or updated item, we need to persist the index.
-    this.setIndexedItems(indexedItems);
-  }
-}
+  }]);
+  return HashedItemStore;
+}();
 _defineProperty(HashedItemStore, "PERSISTED_INDEX_KEY", 'osd.hashedItemsIndex.v1');
 
 /***/ }),
@@ -10370,7 +10753,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const hashedItemStore = new _hashed_item_store__WEBPACK_IMPORTED_MODULE_0__["HashedItemStore"](window.sessionStorage);
+var hashedItemStore = new _hashed_item_store__WEBPACK_IMPORTED_MODULE_0__["HashedItemStore"](window.sessionStorage);
 
 /***/ }),
 
@@ -10436,9 +10819,13 @@ __webpack_require__.r(__webpack_exports__);
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "Storage", function() { return Storage; });
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -10469,39 +10856,39 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
  * under the License.
  */
 
-class Storage {
-  constructor(store) {
-    _defineProperty(this, "store", void 0);
-    _defineProperty(this, "get", key => {
-      if (!this.store) {
-        return null;
-      }
-      const storageItem = this.store.getItem(key);
-      if (storageItem === null) {
-        return null;
-      }
-      try {
-        return JSON.parse(storageItem);
-      } catch (error) {
-        return null;
-      }
-    });
-    _defineProperty(this, "set", (key, value) => {
-      try {
-        return this.store.setItem(key, JSON.stringify(value));
-      } catch (e) {
-        return false;
-      }
-    });
-    _defineProperty(this, "remove", key => {
-      return this.store.removeItem(key);
-    });
-    _defineProperty(this, "clear", () => {
-      return this.store.clear();
-    });
-    this.store = store;
-  }
-}
+var Storage = /*#__PURE__*/_createClass(function Storage(store) {
+  var _this = this;
+  _classCallCheck(this, Storage);
+  _defineProperty(this, "store", void 0);
+  _defineProperty(this, "get", function (key) {
+    if (!_this.store) {
+      return null;
+    }
+    var storageItem = _this.store.getItem(key);
+    if (storageItem === null) {
+      return null;
+    }
+    try {
+      return JSON.parse(storageItem);
+    } catch (error) {
+      return null;
+    }
+  });
+  _defineProperty(this, "set", function (key, value) {
+    try {
+      return _this.store.setItem(key, JSON.stringify(value));
+    } catch (e) {
+      return false;
+    }
+  });
+  _defineProperty(this, "remove", function (key) {
+    return _this.store.removeItem(key);
+  });
+  _defineProperty(this, "clear", function () {
+    return _this.store.clear();
+  });
+  this.store = store;
+});
 
 /***/ }),
 

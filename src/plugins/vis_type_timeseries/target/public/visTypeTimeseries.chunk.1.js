@@ -1,9 +1,9 @@
 (window["visTypeTimeseries_bundle_jsonpfunction"] = window["visTypeTimeseries_bundle_jsonpfunction"] || []).push([[1],{
 
 /***/ "../../../packages/opensearch-safer-lodash-set/index.js":
-/*!**********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/opensearch-safer-lodash-set/index.js ***!
-  \**********************************************************************************************************/
+/*!****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/opensearch-safer-lodash-set/index.js ***!
+  \****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -43,9 +43,9 @@ exports.setWith = __webpack_require__(/*! ./lodash/setWith */ "../../../packages
 /***/ }),
 
 /***/ "../../../packages/opensearch-safer-lodash-set/lodash/_baseSet.js":
-/*!********************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/opensearch-safer-lodash-set/lodash/_baseSet.js ***!
-  \********************************************************************************************************************/
+/*!**************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/opensearch-safer-lodash-set/lodash/_baseSet.js ***!
+  \**************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -130,9 +130,9 @@ module.exports = baseSet;
 /***/ }),
 
 /***/ "../../../packages/opensearch-safer-lodash-set/lodash/set.js":
-/*!***************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/opensearch-safer-lodash-set/lodash/set.js ***!
-  \***************************************************************************************************************/
+/*!*********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/opensearch-safer-lodash-set/lodash/set.js ***!
+  \*********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -206,9 +206,9 @@ module.exports = set;
 /***/ }),
 
 /***/ "../../../packages/opensearch-safer-lodash-set/lodash/setWith.js":
-/*!*******************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/opensearch-safer-lodash-set/lodash/setWith.js ***!
-  \*******************************************************************************************************************/
+/*!*************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/opensearch-safer-lodash-set/lodash/setWith.js ***!
+  \*************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -325,7 +325,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const lookup = {
+var lookup = {
   count: _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeTimeseries.aggLookup.countLabel', {
     defaultMessage: 'Count'
   }),
@@ -410,7 +410,7 @@ const lookup = {
   positive_only: _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeTimeseries.aggLookup.positiveOnlyLabel', {
     defaultMessage: 'Positive Only'
   }),
-  static: _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeTimeseries.aggLookup.staticValueLabel', {
+  "static": _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeTimeseries.aggLookup.staticValueLabel', {
     defaultMessage: 'Static Value'
   }),
   top_hit: _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeTimeseries.aggLookup.topHitLabel', {
@@ -420,8 +420,8 @@ const lookup = {
     defaultMessage: 'Positive Rate'
   })
 };
-const pipeline = ['calculation', 'derivative', 'cumulative_sum', 'moving_average', 'avg_bucket', 'min_bucket', 'max_bucket', 'sum_bucket', 'variance_bucket', 'sum_of_squares_bucket', 'std_deviation_bucket', 'series_agg', 'math', 'serial_diff', 'positive_only'];
-const byType = {
+var pipeline = ['calculation', 'derivative', 'cumulative_sum', 'moving_average', 'avg_bucket', 'min_bucket', 'max_bucket', 'sum_bucket', 'variance_bucket', 'sum_of_squares_bucket', 'std_deviation_bucket', 'series_agg', 'math', 'serial_diff', 'positive_only'];
+var byType = {
   _all: lookup,
   pipeline: pipeline,
   basic: lodash__WEBPACK_IMPORTED_MODULE_0___default.a.omit(lookup, pipeline),
@@ -473,7 +473,7 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const basicAggs = ['count', 'avg', 'max', 'min', 'sum', 'std_deviation', 'variance', 'sum_of_squares', 'value_count', 'cardinality'];
+var basicAggs = ['count', 'avg', 'max', 'min', 'sum', 'std_deviation', 'variance', 'sum_of_squares', 'value_count', 'cardinality'];
 
 /***/ }),
 
@@ -525,7 +525,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const paths = ['cumulative_sum', 'derivative', 'moving_average', 'avg_bucket', 'sum_bucket', 'min_bucket', 'max_bucket', 'std_deviation_bucket', 'variance_bucket', 'sum_of_squares_bucket', 'serial_diff', 'positive_only'];
+var paths = ['cumulative_sum', 'derivative', 'moving_average', 'avg_bucket', 'sum_bucket', 'min_bucket', 'max_bucket', 'std_deviation_bucket', 'variance_bucket', 'sum_of_squares_bucket', 'serial_diff', 'positive_only'];
 function calculateLabel(metric, metrics) {
   if (!metric) {
     return _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visTypeTimeseries.calculateLabel.unknownLabel', {
@@ -554,7 +554,7 @@ function calculateLabel(metric, metrics) {
     return _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visTypeTimeseries.calculateLabel.seriesAggLabel', {
       defaultMessage: 'Series Agg ({metricFunction})',
       values: {
-        metricFunction: metric.function
+        metricFunction: metric["function"]
       }
     });
   }
@@ -580,21 +580,23 @@ function calculateLabel(metric, metrics) {
     });
   }
   if (Object(lodash__WEBPACK_IMPORTED_MODULE_0__["includes"])(paths, metric.type)) {
-    const targetMetric = metrics.find(m => Object(lodash__WEBPACK_IMPORTED_MODULE_0__["startsWith"])(metric.field, m.id));
-    const targetLabel = calculateLabel(targetMetric, metrics);
+    var targetMetric = metrics.find(function (m) {
+      return Object(lodash__WEBPACK_IMPORTED_MODULE_0__["startsWith"])(metric.field, m.id);
+    });
+    var targetLabel = calculateLabel(targetMetric, metrics);
 
     // For percentiles we need to parse the field id to extract the percentile
     // the user configured in the percentile aggregation and specified in the
     // submetric they selected. This applies only to pipeline aggs.
     if (targetMetric && targetMetric.type === 'percentile') {
-      const percentileValueMatch = /\[([0-9\.]+)\]$/;
-      const matches = metric.field.match(percentileValueMatch);
+      var percentileValueMatch = /\[([0-9\.]+)\]$/;
+      var matches = metric.field.match(percentileValueMatch);
       if (matches) {
         return _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visTypeTimeseries.calculateLabel.lookupMetricTypeOfTargetWithAdditionalLabel', {
           defaultMessage: '{lookupMetricType} of {targetLabel} ({additionalLabel})',
           values: {
             lookupMetricType: _agg_lookup__WEBPACK_IMPORTED_MODULE_1__["lookup"][metric.type],
-            targetLabel,
+            targetLabel: targetLabel,
             additionalLabel: matches[1]
           }
         });
@@ -604,7 +606,7 @@ function calculateLabel(metric, metrics) {
       defaultMessage: '{lookupMetricType} of {targetLabel}',
       values: {
         lookupMetricType: _agg_lookup__WEBPACK_IMPORTED_MODULE_1__["lookup"][metric.type],
-        targetLabel
+        targetLabel: targetLabel
       }
     });
   }
@@ -659,7 +661,7 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const FIELD_TYPES = {
+var FIELD_TYPES = {
   BOOLEAN: 'boolean',
   DATE: 'date',
   GEO: 'geo_point',
@@ -712,9 +714,12 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const DEFAULT_VALUE = 0;
-const extractValue = data => data && data[1] || null;
-const getLastValue = (data, defaultValue = DEFAULT_VALUE) => {
+var DEFAULT_VALUE = 0;
+var extractValue = function extractValue(data) {
+  return data && data[1] || null;
+};
+var getLastValue = function getLastValue(data) {
+  var defaultValue = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : DEFAULT_VALUE;
   if (!Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isArray"])(data)) {
     return data || defaultValue;
   }
@@ -764,7 +769,7 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const METRIC_TYPES = {
+var METRIC_TYPES = {
   PERCENTILE: 'percentile',
   PERCENTILE_RANK: 'percentile_rank',
   TOP_HIT: 'top_hit',
@@ -778,7 +783,7 @@ const METRIC_TYPES = {
   AVERAGE: 'avg',
   SUM: 'sum'
 };
-const EXTENDED_STATS_TYPES = [METRIC_TYPES.STD_DEVIATION, METRIC_TYPES.VARIANCE, METRIC_TYPES.SUM_OF_SQUARES];
+var EXTENDED_STATS_TYPES = [METRIC_TYPES.STD_DEVIATION, METRIC_TYPES.VARIANCE, METRIC_TYPES.SUM_OF_SQUARES];
 
 /***/ }),
 
@@ -822,7 +827,7 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const MODEL_TYPES = {
+var MODEL_TYPES = {
   UNWEIGHTED: 'simple',
   WEIGHTED_EXPONENTIAL: 'ewma',
   WEIGHTED_EXPONENTIAL_DOUBLE: 'holt',
@@ -878,7 +883,7 @@ __webpack_require__.r(__webpack_exports__);
  * @constant
  * @public
  */
-const TIME_RANGE_DATA_MODES = {
+var TIME_RANGE_DATA_MODES = {
   /**
    * Entire timerange mode will match all the documents selected in the
    * timerange timepicker
@@ -896,7 +901,7 @@ const TIME_RANGE_DATA_MODES = {
  * @constant
  * @public
  */
-const TIME_RANGE_MODE_KEY = 'time_range_mode';
+var TIME_RANGE_MODE_KEY = 'time_range_mode';
 
 /***/ }),
 
@@ -940,8 +945,10 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const percentileNumberTest = /\d+\.\d+/;
-const toPercentileNumber = value => percentileNumberTest.test(`${value}`) ? value : `${value}.0`;
+var percentileNumberTest = /\d+\.\d+/;
+var toPercentileNumber = function toPercentileNumber(value) {
+  return percentileNumberTest.test("".concat(value)) ? value : "".concat(value, ".0");
+};
 
 /***/ }),
 
@@ -958,6 +965,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "DEFAULT_UI_RESTRICTION", function() { return DEFAULT_UI_RESTRICTION; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "limitOfSeries", function() { return limitOfSeries; });
 /* harmony import */ var _panel_types__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./panel_types */ "./common/panel_types.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -995,7 +1006,7 @@ __webpack_require__.r(__webpack_exports__);
  * @constant
  * @public
  */
-let RESTRICTIONS_KEYS = /*#__PURE__*/function (RESTRICTIONS_KEYS) {
+var RESTRICTIONS_KEYS = /*#__PURE__*/function (RESTRICTIONS_KEYS) {
   RESTRICTIONS_KEYS["WHITE_LISTED_GROUP_BY_FIELDS"] = "whiteListedGroupByFields";
   RESTRICTIONS_KEYS["ALLOW_LISTED_GROUP_BY_FIELDS"] = "allowListedGroupByFields";
   RESTRICTIONS_KEYS["WHITE_LISTED_METRICS"] = "whiteListedMetrics";
@@ -1009,7 +1020,7 @@ let RESTRICTIONS_KEYS = /*#__PURE__*/function (RESTRICTIONS_KEYS) {
  * @constant
  * @public
  */
-const DEFAULT_UI_RESTRICTION = {
+var DEFAULT_UI_RESTRICTION = {
   '*': true
 };
 
@@ -1017,10 +1028,7 @@ const DEFAULT_UI_RESTRICTION = {
  * @constant
  * @public
  */
-const limitOfSeries = {
-  [_panel_types__WEBPACK_IMPORTED_MODULE_0__["PANEL_TYPES"].GAUGE]: 1,
-  [_panel_types__WEBPACK_IMPORTED_MODULE_0__["PANEL_TYPES"].METRIC]: 2
-};
+var limitOfSeries = _defineProperty(_defineProperty({}, _panel_types__WEBPACK_IMPORTED_MODULE_0__["PANEL_TYPES"].GAUGE, 1), _panel_types__WEBPACK_IMPORTED_MODULE_0__["PANEL_TYPES"].METRIC, 2);
 
 /***/ }),
 
@@ -1077,10 +1085,8 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function AddDeleteButtons(props) {
-  const {
-    testSubj
-  } = props;
-  const createDelete = () => {
+  var testSubj = props.testSubj;
+  var createDelete = function createDelete() {
     if (props.disableDelete) {
       return null;
     }
@@ -1089,14 +1095,14 @@ function AddDeleteButtons(props) {
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiToolTip"], {
       content: props.deleteTooltip
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButtonIcon"], {
-      "data-test-subj": `${testSubj}DeleteBtn`,
+      "data-test-subj": "".concat(testSubj, "DeleteBtn"),
       "aria-label": props.deleteTooltip,
       color: "danger",
       iconType: "trash",
       onClick: props.onDelete
     })));
   };
-  const createAdd = () => {
+  var createAdd = function createAdd() {
     if (props.disableAdd) {
       return null;
     }
@@ -1105,21 +1111,21 @@ function AddDeleteButtons(props) {
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiToolTip"], {
       content: props.addTooltip
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButtonIcon"], {
-      "data-test-subj": `${testSubj}AddBtn`,
+      "data-test-subj": "".concat(testSubj, "AddBtn"),
       "aria-label": props.addTooltip,
       iconType: "plusInCircle",
       onClick: props.onAdd
     })));
   };
-  const createClone = () => {
-    let cloneBtn = null;
+  var createClone = function createClone() {
+    var cloneBtn = null;
     if (props.onClone && !props.disableAdd) {
       cloneBtn = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], {
         grow: false
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiToolTip"], {
         content: props.cloneTooltip
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButtonIcon"], {
-        "data-test-subj": `${testSubj}CloneBtn`,
+        "data-test-subj": "".concat(testSubj, "CloneBtn"),
         "aria-label": props.cloneTooltip,
         iconType: "copy",
         onClick: props.onClone
@@ -1127,17 +1133,17 @@ function AddDeleteButtons(props) {
     }
     return cloneBtn;
   };
-  const createActivatePanel = () => {
-    let activatePanelBtn = null;
+  var createActivatePanel = function createActivatePanel() {
+    var activatePanelBtn = null;
     if (Object(lodash__WEBPACK_IMPORTED_MODULE_3__["isBoolean"])(props.isPanelActive)) {
-      const tooltip = props.isPanelActive ? props.deactivatePanelTooltip : props.activatePanelTooltip;
-      const iconType = props.isPanelActive ? 'eye' : 'eyeClosed';
+      var tooltip = props.isPanelActive ? props.deactivatePanelTooltip : props.activatePanelTooltip;
+      var iconType = props.isPanelActive ? 'eye' : 'eyeClosed';
       activatePanelBtn = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], {
         grow: false
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiToolTip"], {
         content: tooltip
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButtonIcon"], {
-        "data-test-subj": `${testSubj}ActivatePanelBtn`,
+        "data-test-subj": "".concat(testSubj, "ActivatePanelBtn"),
         "aria-label": tooltip,
         iconType: iconType,
         onClick: props.togglePanelActivation
@@ -1145,10 +1151,10 @@ function AddDeleteButtons(props) {
     }
     return activatePanelBtn;
   };
-  const deleteBtn = createDelete();
-  const addBtn = createAdd();
-  const cloneBtn = createClone();
-  const activatePanelBtn = createActivatePanel();
+  var deleteBtn = createDelete();
+  var addBtn = createAdd();
+  var cloneBtn = createClone();
+  var activatePanelBtn = createActivatePanel();
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexGroup"], {
     gutterSize: "s",
     responsive: props.responsive,
@@ -1195,6 +1201,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _lib_check_ui_restrictions__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../lib/check_ui_restrictions */ "./public/application/lib/check_ui_restrictions.js");
 /* harmony import */ var _unsupported_agg__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./unsupported_agg */ "./public/application/components/aggs/unsupported_agg.tsx");
 /* harmony import */ var _temporary_unsupported_agg__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./temporary_unsupported_agg */ "./public/application/components/aggs/temporary_unsupported_agg.tsx");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -1233,20 +1245,17 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function Agg(props) {
-  const {
-    model,
-    uiRestrictions
-  } = props;
-  let Component = _lib_agg_to_component__WEBPACK_IMPORTED_MODULE_1__["aggToComponent"][model.type];
+  var model = props.model,
+    uiRestrictions = props.uiRestrictions;
+  var Component = _lib_agg_to_component__WEBPACK_IMPORTED_MODULE_1__["aggToComponent"][model.type];
   if (!Component) {
     Component = _unsupported_agg__WEBPACK_IMPORTED_MODULE_3__["UnsupportedAgg"];
   } else if (!Object(_lib_check_ui_restrictions__WEBPACK_IMPORTED_MODULE_2__["isMetricEnabled"])(model.type, uiRestrictions)) {
     Component = _temporary_unsupported_agg__WEBPACK_IMPORTED_MODULE_4__["TemporaryUnsupportedAgg"];
   }
-  const style = {
-    cursor: 'default',
-    ...props.style
-  };
+  var style = _objectSpread({
+    cursor: 'default'
+  }, props.style);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
     className: props.className,
     style: style
@@ -1324,9 +1333,9 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function AggRow(props) {
-  let iconType = 'eyeClosed';
-  let iconColor = 'subdued';
-  const lastSibling = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["last"])(props.siblings);
+  var iconType = 'eyeClosed';
+  var iconColor = 'subdued';
+  var lastSibling = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["last"])(props.siblings);
   if (lastSibling.id === props.model.id) {
     iconType = 'eye';
     iconColor = 'text';
@@ -1384,7 +1393,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _lib_check_ui_restrictions__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../../lib/check_ui_restrictions */ "./public/application/lib/check_ui_restrictions.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+var _excluded = ["siblings", "panelType", "value", "onChange", "uiRestrictions"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -1420,7 +1438,7 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 // @ts-ignore
 
-const metricAggs = [{
+var metricAggs = [{
   label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visTypeTimeseries.aggSelect.metricsAggs.averageLabel', {
     defaultMessage: 'Average'
   }),
@@ -1501,7 +1519,7 @@ const metricAggs = [{
   }),
   value: 'variance'
 }];
-const pipelineAggs = [{
+var pipelineAggs = [{
   label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visTypeTimeseries.aggSelect.pipelineAggs.bucketScriptLabel', {
     defaultMessage: 'Bucket Script'
   }),
@@ -1532,7 +1550,7 @@ const pipelineAggs = [{
   }),
   value: 'serial_diff'
 }];
-const siblingAggs = [{
+var siblingAggs = [{
   label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visTypeTimeseries.aggSelect.siblingAggs.overallAverageLabel', {
     defaultMessage: 'Overall Average'
   }),
@@ -1568,7 +1586,7 @@ const siblingAggs = [{
   }),
   value: 'variance_bucket'
 }];
-const specialAggs = [{
+var specialAggs = [{
   label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visTypeTimeseries.aggSelect.specialAggs.seriesAggLabel', {
     defaultMessage: 'Series Agg'
   }),
@@ -1579,49 +1597,57 @@ const specialAggs = [{
   }),
   value: 'math'
 }];
-const FILTER_RATIO_AGGS = ['avg', 'cardinality', 'count', 'positive_rate', 'max', 'min', 'sum', 'value_count'];
-const HISTOGRAM_AGGS = ['avg', 'count', 'sum', 'value_count'];
-const allAggOptions = [...metricAggs, ...pipelineAggs, ...siblingAggs, ...specialAggs];
+var FILTER_RATIO_AGGS = ['avg', 'cardinality', 'count', 'positive_rate', 'max', 'min', 'sum', 'value_count'];
+var HISTOGRAM_AGGS = ['avg', 'count', 'sum', 'value_count'];
+var allAggOptions = [].concat(metricAggs, pipelineAggs, siblingAggs, specialAggs);
 function filterByPanelType(panelType) {
-  return agg => {
+  return function (agg) {
     if (panelType === 'table') return agg.value !== 'series_agg';
     return true;
   };
 }
 function AggSelect(props) {
-  const {
-    siblings,
-    panelType,
-    value,
-    onChange,
-    uiRestrictions,
-    ...rest
-  } = props;
-  const selectedOptions = allAggOptions.filter(option => {
+  var siblings = props.siblings,
+    panelType = props.panelType,
+    value = props.value,
+    onChange = props.onChange,
+    uiRestrictions = props.uiRestrictions,
+    rest = _objectWithoutProperties(props, _excluded);
+  var selectedOptions = allAggOptions.filter(function (option) {
     return value === option.value && Object(_lib_check_ui_restrictions__WEBPACK_IMPORTED_MODULE_3__["isMetricEnabled"])(option.value, uiRestrictions);
   });
-  let enablePipelines = siblings.some(s => !!metricAggs.find(m => m.value === s.type));
+  var enablePipelines = siblings.some(function (s) {
+    return !!metricAggs.find(function (m) {
+      return m.value === s.type;
+    });
+  });
   if (siblings.length <= 1) enablePipelines = false;
-  let options;
+  var options;
   if (panelType === 'metrics') {
     options = metricAggs;
   } else if (panelType === 'filter_ratio') {
-    options = metricAggs.filter(m => FILTER_RATIO_AGGS.includes(`${m.value}`));
-  } else if (panelType === 'histogram') {
-    options = metricAggs.filter(m => HISTOGRAM_AGGS.includes(`${m.value}`));
-  } else {
-    const disableSiblingAggs = agg => ({
-      ...agg,
-      disabled: !enablePipelines || !Object(_lib_check_ui_restrictions__WEBPACK_IMPORTED_MODULE_3__["isMetricEnabled"])(agg.value, uiRestrictions)
+    options = metricAggs.filter(function (m) {
+      return FILTER_RATIO_AGGS.includes("".concat(m.value));
     });
+  } else if (panelType === 'histogram') {
+    options = metricAggs.filter(function (m) {
+      return HISTOGRAM_AGGS.includes("".concat(m.value));
+    });
+  } else {
+    var disableSiblingAggs = function disableSiblingAggs(agg) {
+      return _objectSpread(_objectSpread({}, agg), {}, {
+        disabled: !enablePipelines || !Object(_lib_check_ui_restrictions__WEBPACK_IMPORTED_MODULE_3__["isMetricEnabled"])(agg.value, uiRestrictions)
+      });
+    };
     options = [{
       label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visTypeTimeseries.aggSelect.aggGroups.metricAggLabel', {
         defaultMessage: 'Metric Aggregations'
       }),
-      options: metricAggs.map(agg => ({
-        ...agg,
-        disabled: !Object(_lib_check_ui_restrictions__WEBPACK_IMPORTED_MODULE_3__["isMetricEnabled"])(agg.value, uiRestrictions)
-      }))
+      options: metricAggs.map(function (agg) {
+        return _objectSpread(_objectSpread({}, agg), {}, {
+          disabled: !Object(_lib_check_ui_restrictions__WEBPACK_IMPORTED_MODULE_3__["isMetricEnabled"])(agg.value, uiRestrictions)
+        });
+      })
     }, {
       label: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visTypeTimeseries.aggSelect.aggGroups.parentPipelineAggLabel', {
         defaultMessage: 'Parent Pipeline Aggregations'
@@ -1639,7 +1665,7 @@ function AggSelect(props) {
       options: specialAggs.map(disableSiblingAggs)
     }];
   }
-  const handleChange = currentlySelectedOptions => {
+  var handleChange = function handleChange(currentlySelectedOptions) {
     if (!currentlySelectedOptions || currentlySelectedOptions.length <= 0) return;
     onChange(currentlySelectedOptions);
   };
@@ -1679,6 +1705,19 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _lib_series_change_handler__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../lib/series_change_handler */ "./public/application/components/lib/series_change_handler.js");
 /* harmony import */ var _lib_collection_actions__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../lib/collection_actions */ "./public/application/components/lib/collection_actions.js");
 /* harmony import */ var _lib_new_metric_agg_fn__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../lib/new_metric_agg_fn */ "./public/application/components/lib/new_metric_agg_fn.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -1717,43 +1756,61 @@ __webpack_require__.r(__webpack_exports__);
 // @ts-ignore
 
 
-const DROPPABLE_ID = 'aggs_dnd';
-class Aggs extends react__WEBPACK_IMPORTED_MODULE_0__["PureComponent"] {
-  render() {
-    const {
-      panel,
-      model,
-      fields,
-      uiRestrictions
-    } = this.props;
-    const list = model.metrics;
-    const onChange = Object(_lib_series_change_handler__WEBPACK_IMPORTED_MODULE_3__["seriesChangeHandler"])(this.props, list);
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiDroppable"], {
-      droppableId: `${DROPPABLE_ID}:${model.id}`,
-      type: "MICRO",
-      spacing: "s"
-    }, list.map((row, idx) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiDraggable"], {
-      spacing: "s",
-      key: row.id,
-      index: idx,
-      customDragHandle: true,
-      draggableId: `${DROPPABLE_ID}:${model.id}:${row.id}`
-    }, provided => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_agg__WEBPACK_IMPORTED_MODULE_2__["Agg"], {
-      key: row.id,
-      disableDelete: list.length < 2,
-      fields: fields,
-      model: row,
-      onAdd: () => Object(_lib_collection_actions__WEBPACK_IMPORTED_MODULE_4__["handleAdd"])(this.props, _lib_new_metric_agg_fn__WEBPACK_IMPORTED_MODULE_5__["newMetricAggFn"]),
-      onChange: onChange,
-      onDelete: () => Object(_lib_collection_actions__WEBPACK_IMPORTED_MODULE_4__["handleDelete"])(this.props, row),
-      panel: panel,
-      series: model,
-      siblings: list,
-      uiRestrictions: uiRestrictions,
-      dragHandleProps: provided.dragHandleProps
-    }))));
+var DROPPABLE_ID = 'aggs_dnd';
+var Aggs = /*#__PURE__*/function (_PureComponent) {
+  _inherits(Aggs, _PureComponent);
+  var _super = _createSuper(Aggs);
+  function Aggs() {
+    _classCallCheck(this, Aggs);
+    return _super.apply(this, arguments);
   }
-}
+  _createClass(Aggs, [{
+    key: "render",
+    value: function render() {
+      var _this = this;
+      var _this$props = this.props,
+        panel = _this$props.panel,
+        model = _this$props.model,
+        fields = _this$props.fields,
+        uiRestrictions = _this$props.uiRestrictions;
+      var list = model.metrics;
+      var onChange = Object(_lib_series_change_handler__WEBPACK_IMPORTED_MODULE_3__["seriesChangeHandler"])(this.props, list);
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiDroppable"], {
+        droppableId: "".concat(DROPPABLE_ID, ":").concat(model.id),
+        type: "MICRO",
+        spacing: "s"
+      }, list.map(function (row, idx) {
+        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiDraggable"], {
+          spacing: "s",
+          key: row.id,
+          index: idx,
+          customDragHandle: true,
+          draggableId: "".concat(DROPPABLE_ID, ":").concat(model.id, ":").concat(row.id)
+        }, function (provided) {
+          return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_agg__WEBPACK_IMPORTED_MODULE_2__["Agg"], {
+            key: row.id,
+            disableDelete: list.length < 2,
+            fields: fields,
+            model: row,
+            onAdd: function onAdd() {
+              return Object(_lib_collection_actions__WEBPACK_IMPORTED_MODULE_4__["handleAdd"])(_this.props, _lib_new_metric_agg_fn__WEBPACK_IMPORTED_MODULE_5__["newMetricAggFn"]);
+            },
+            onChange: onChange,
+            onDelete: function onDelete() {
+              return Object(_lib_collection_actions__WEBPACK_IMPORTED_MODULE_4__["handleDelete"])(_this.props, row);
+            },
+            panel: panel,
+            series: model,
+            siblings: list,
+            uiRestrictions: uiRestrictions,
+            dragHandleProps: provided.dragHandleProps
+          });
+        });
+      }));
+    }
+  }]);
+  return Aggs;
+}(react__WEBPACK_IMPORTED_MODULE_0__["PureComponent"]);
 
 /***/ }),
 
@@ -1821,17 +1878,17 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const checkModel = model => Array.isArray(model.variables) && model.script !== undefined;
+var checkModel = function checkModel(model) {
+  return Array.isArray(model.variables) && model.script !== undefined;
+};
 function CalculationAgg(props) {
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["htmlIdGenerator"])();
-  const {
-    siblings,
-    model
-  } = props;
-  const handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_4__["createChangeHandler"])(props.onChange, model);
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_5__["createSelectHandler"])(handleChange);
-  const handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_6__["createTextHandler"])(handleChange);
-  Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(() => {
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["htmlIdGenerator"])();
+  var siblings = props.siblings,
+    model = props.model;
+  var handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_4__["createChangeHandler"])(props.onChange, model);
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_5__["createSelectHandler"])(handleChange);
+  var handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_6__["createTextHandler"])(handleChange);
+  Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(function () {
     if (!checkModel(model)) {
       handleChange({
         variables: [Object(_vars__WEBPACK_IMPORTED_MODULE_7__["newVariable"])()],
@@ -1974,13 +2031,11 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function CumulativeSumAgg(props) {
-  const {
-    model,
-    siblings
-  } = props;
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["htmlIdGenerator"])();
-  const handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, model);
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
+  var model = props.model,
+    siblings = props.siblings;
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["htmlIdGenerator"])();
+  var handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, model);
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_agg_row__WEBPACK_IMPORTED_MODULE_2__["AggRow"], {
     disableDelete: props.disableDelete,
     model: props.model,
@@ -2054,6 +2109,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! @osd/i18n/react */ "@osd/i18n/react");
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -2094,21 +2155,16 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const DerivativeAgg = props => {
-  const {
-    siblings
-  } = props;
-  const defaults = {
+var DerivativeAgg = function DerivativeAgg(props) {
+  var siblings = props.siblings;
+  var defaults = {
     unit: ''
   };
-  const model = {
-    ...defaults,
-    ...props.model
-  };
-  const handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, model);
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
-  const handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_7__["createTextHandler"])(handleChange);
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["htmlIdGenerator"])();
+  var model = _objectSpread(_objectSpread({}, defaults), props.model);
+  var handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, model);
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
+  var handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_7__["createTextHandler"])(handleChange);
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["htmlIdGenerator"])();
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_agg_row__WEBPACK_IMPORTED_MODULE_4__["AggRow"], {
     disableDelete: props.disableDelete,
     model: props.model,
@@ -2194,7 +2250,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _lib_check_ui_restrictions__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../lib/check_ui_restrictions */ "./public/application/lib/check_ui_restrictions.js");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_5__);
+var _excluded = ["type", "fields", "indexPattern", "value", "onChange", "disabled", "restrict", "placeholder", "uiRestrictions"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -2231,26 +2290,27 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const isFieldTypeEnabled = (fieldRestrictions, fieldType) => fieldRestrictions.length ? fieldRestrictions.includes(fieldType) : true;
-function FieldSelectUi({
-  type,
-  fields,
-  indexPattern,
-  value,
-  onChange,
-  disabled,
-  restrict,
-  placeholder,
-  uiRestrictions,
-  ...rest
-}) {
+var isFieldTypeEnabled = function isFieldTypeEnabled(fieldRestrictions, fieldType) {
+  return fieldRestrictions.length ? fieldRestrictions.includes(fieldType) : true;
+};
+function FieldSelectUi(_ref) {
+  var type = _ref.type,
+    fields = _ref.fields,
+    indexPattern = _ref.indexPattern,
+    value = _ref.value,
+    onChange = _ref.onChange,
+    disabled = _ref.disabled,
+    restrict = _ref.restrict,
+    placeholder = _ref.placeholder,
+    uiRestrictions = _ref.uiRestrictions,
+    rest = _objectWithoutProperties(_ref, _excluded);
   if (type === 'count') {
     return null;
   }
-  const selectedOptions = [];
-  const options = Object.values((fields[indexPattern] || []).reduce((acc, field) => {
+  var selectedOptions = [];
+  var options = Object.values((fields[indexPattern] || []).reduce(function (acc, field) {
     if (isFieldTypeEnabled(restrict, field.type) && Object(_lib_check_ui_restrictions__WEBPACK_IMPORTED_MODULE_4__["isFieldEnabled"])(field.name, type, uiRestrictions)) {
-      const item = {
+      var item = {
         label: field.name,
         value: field.name
       };
@@ -2302,7 +2362,7 @@ FieldSelectUi.propTypes = {
   uiRestrictions: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
   placeholder: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.string
 };
-const FieldSelect = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["injectI18n"])(FieldSelectUi);
+var FieldSelect = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["injectI18n"])(FieldSelectUi);
 
 /***/ }),
 
@@ -2334,6 +2394,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _lib_get_supported_fields_by_metric_type__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../lib/get_supported_fields_by_metric_type */ "./public/application/components/lib/get_supported_fields_by_metric_type.js");
 /* harmony import */ var _services__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ../../../services */ "./public/services.ts");
 /* harmony import */ var _query_bar_wrapper__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ../query_bar_wrapper */ "./public/application/components/query_bar_wrapper.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -2377,38 +2443,41 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const isFieldHistogram = (fields, indexPattern, field) => {
-  const indexFields = fields[indexPattern];
+var isFieldHistogram = function isFieldHistogram(fields, indexPattern, field) {
+  var indexFields = fields[indexPattern];
   if (!indexFields) return false;
-  const fieldObject = indexFields.find(f => f.name === field);
+  var fieldObject = indexFields.find(function (f) {
+    return f.name === field;
+  });
   if (!fieldObject) return false;
   return fieldObject.type === _plugins_data_public__WEBPACK_IMPORTED_MODULE_9__["OSD_FIELD_TYPES"].HISTOGRAM;
 };
-const FilterRatioAgg = props => {
-  const {
-    series,
-    fields,
-    panel
-  } = props;
-  const handleChange = Object(react__WEBPACK_IMPORTED_MODULE_1__["useMemo"])(() => Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, props.model), [props.model, props.onChange]);
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
-  const handleNumeratorQueryChange = Object(react__WEBPACK_IMPORTED_MODULE_1__["useCallback"])(query => handleChange({
-    numerator: query
-  }), [handleChange]);
-  const handleDenominatorQueryChange = Object(react__WEBPACK_IMPORTED_MODULE_1__["useCallback"])(query => handleChange({
-    denominator: query
-  }), [handleChange]);
-  const indexPattern = series.override_index_pattern && series.series_index_pattern || panel.index_pattern;
-  const defaults = {
+var FilterRatioAgg = function FilterRatioAgg(props) {
+  var series = props.series,
+    fields = props.fields,
+    panel = props.panel;
+  var handleChange = Object(react__WEBPACK_IMPORTED_MODULE_1__["useMemo"])(function () {
+    return Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, props.model);
+  }, [props.model, props.onChange]);
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
+  var handleNumeratorQueryChange = Object(react__WEBPACK_IMPORTED_MODULE_1__["useCallback"])(function (query) {
+    return handleChange({
+      numerator: query
+    });
+  }, [handleChange]);
+  var handleDenominatorQueryChange = Object(react__WEBPACK_IMPORTED_MODULE_1__["useCallback"])(function (query) {
+    return handleChange({
+      denominator: query
+    });
+  }, [handleChange]);
+  var indexPattern = series.override_index_pattern && series.series_index_pattern || panel.index_pattern;
+  var defaults = {
     numerator: Object(_services__WEBPACK_IMPORTED_MODULE_11__["getDataStart"])().query.queryString.getDefaultQuery(),
     denominator: Object(_services__WEBPACK_IMPORTED_MODULE_11__["getDataStart"])().query.queryString.getDefaultQuery(),
     metric_agg: 'count'
   };
-  const model = {
-    ...defaults,
-    ...props.model
-  };
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["htmlIdGenerator"])();
+  var model = _objectSpread(_objectSpread({}, defaults), props.model);
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["htmlIdGenerator"])();
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_agg_row__WEBPACK_IMPORTED_MODULE_4__["AggRow"], {
     disableDelete: props.disableDelete,
     model: props.model,
@@ -2561,17 +2630,17 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const checkModel = model => Array.isArray(model.variables) && model.script !== undefined;
+var checkModel = function checkModel(model) {
+  return Array.isArray(model.variables) && model.script !== undefined;
+};
 function MathAgg(props) {
-  const {
-    siblings,
-    model
-  } = props;
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["htmlIdGenerator"])();
-  const handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_4__["createChangeHandler"])(props.onChange, model);
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_5__["createSelectHandler"])(handleChange);
-  const handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_6__["createTextHandler"])(handleChange);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  var siblings = props.siblings,
+    model = props.model;
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["htmlIdGenerator"])();
+  var handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_4__["createChangeHandler"])(props.onChange, model);
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_5__["createSelectHandler"])(handleChange);
+  var handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_6__["createTextHandler"])(handleChange);
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     if (!checkModel(model)) {
       handleChange({
         variables: [Object(_vars__WEBPACK_IMPORTED_MODULE_7__["newVariable"])()],
@@ -2689,7 +2758,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _common_basic_aggs__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../../../../common/basic_aggs */ "./common/basic_aggs.js");
 /* harmony import */ var _common_to_percentile_number__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../../../../common/to_percentile_number */ "./common/to_percentile_number.js");
 /* harmony import */ var _common_metric_types__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../../../../common/metric_types */ "./common/metric_types.js");
+var _excluded = ["additionalOptions", "restrict", "metric", "metrics", "onChange", "value", "exclude", "includeSiblings", "clearable", "intl"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -2731,7 +2809,7 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 function createTypeFilter(restrict, exclude) {
-  return metric => {
+  return function (metric) {
     if (Object(lodash__WEBPACK_IMPORTED_MODULE_2__["includes"])(exclude, metric.type)) return false;
     switch (restrict) {
       case 'basic':
@@ -2744,7 +2822,7 @@ function createTypeFilter(restrict, exclude) {
 
 // This filters out sibling aggs, percentiles, and special aggs (like Series Agg)
 function filterRows(includeSiblings) {
-  return row => {
+  return function (row) {
     if (includeSiblings) {
       return !/^series/.test(row.type) && !/^percentile/.test(row.type) && row.type !== 'math';
     }
@@ -2752,61 +2830,61 @@ function filterRows(includeSiblings) {
   };
 }
 function MetricSelectUi(props) {
-  const {
-    additionalOptions,
-    restrict,
-    metric,
-    metrics,
-    onChange,
-    value,
-    exclude,
-    includeSiblings,
-    clearable,
-    intl,
-    ...rest
-  } = props;
-  const calculatedMetrics = metrics.filter(createTypeFilter(restrict, exclude));
-  const siblings = Object(_lib_calculate_siblings__WEBPACK_IMPORTED_MODULE_5__["calculateSiblings"])(calculatedMetrics, metric);
+  var additionalOptions = props.additionalOptions,
+    restrict = props.restrict,
+    metric = props.metric,
+    metrics = props.metrics,
+    onChange = props.onChange,
+    value = props.value,
+    exclude = props.exclude,
+    includeSiblings = props.includeSiblings,
+    clearable = props.clearable,
+    intl = props.intl,
+    rest = _objectWithoutProperties(props, _excluded);
+  var calculatedMetrics = metrics.filter(createTypeFilter(restrict, exclude));
+  var siblings = Object(_lib_calculate_siblings__WEBPACK_IMPORTED_MODULE_5__["calculateSiblings"])(calculatedMetrics, metric);
 
   // Percentiles need to be handled differently because one percentile aggregation
   // could have multiple percentiles associated with it. So the user needs a way
   // to specify which percentile the want to use.
-  const percentileOptions = siblings.filter(row => /^percentile/.test(row.type)).reduce((acc, row) => {
-    const label = Object(_common_calculate_label__WEBPACK_IMPORTED_MODULE_6__["calculateLabel"])(row, calculatedMetrics);
+  var percentileOptions = siblings.filter(function (row) {
+    return /^percentile/.test(row.type);
+  }).reduce(function (acc, row) {
+    var label = Object(_common_calculate_label__WEBPACK_IMPORTED_MODULE_6__["calculateLabel"])(row, calculatedMetrics);
     switch (row.type) {
       case _common_metric_types__WEBPACK_IMPORTED_MODULE_9__["METRIC_TYPES"].PERCENTILE_RANK:
-        (row.values || []).forEach(p => {
-          const value = Object(_common_to_percentile_number__WEBPACK_IMPORTED_MODULE_8__["toPercentileNumber"])(p);
+        (row.values || []).forEach(function (p) {
+          var value = Object(_common_to_percentile_number__WEBPACK_IMPORTED_MODULE_8__["toPercentileNumber"])(p);
           acc.push({
-            value: `${row.id}[${value}]`,
-            label: `${label} (${value})`
+            value: "".concat(row.id, "[").concat(value, "]"),
+            label: "".concat(label, " (").concat(value, ")")
           });
         });
       case _common_metric_types__WEBPACK_IMPORTED_MODULE_9__["METRIC_TYPES"].PERCENTILE:
-        (row.percentiles || []).forEach(p => {
+        (row.percentiles || []).forEach(function (p) {
           if (p.value) {
-            const value = Object(_common_to_percentile_number__WEBPACK_IMPORTED_MODULE_8__["toPercentileNumber"])(p.value);
+            var _value = Object(_common_to_percentile_number__WEBPACK_IMPORTED_MODULE_8__["toPercentileNumber"])(p.value);
             acc.push({
-              value: `${row.id}[${value}]`,
-              label: `${label} (${value})`
+              value: "".concat(row.id, "[").concat(_value, "]"),
+              label: "".concat(label, " (").concat(_value, ")")
             });
           }
         });
     }
     return acc;
   }, []);
-  const options = siblings.filter(filterRows(includeSiblings)).map(row => {
-    const label = Object(_common_calculate_label__WEBPACK_IMPORTED_MODULE_6__["calculateLabel"])(row, calculatedMetrics);
+  var options = siblings.filter(filterRows(includeSiblings)).map(function (row) {
+    var label = Object(_common_calculate_label__WEBPACK_IMPORTED_MODULE_6__["calculateLabel"])(row, calculatedMetrics);
     return {
       value: row.id,
-      label
+      label: label
     };
   });
-  const allOptions = [...options, ...additionalOptions, ...percentileOptions];
-  const selectedOption = allOptions.find(option => {
+  var allOptions = [].concat(_toConsumableArray(options), _toConsumableArray(additionalOptions), _toConsumableArray(percentileOptions));
+  var selectedOption = allOptions.find(function (option) {
     return value === option.value;
   });
-  const selectedOptions = selectedOption ? [selectedOption] : [];
+  var selectedOptions = selectedOption ? [selectedOption] : [];
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiComboBox"], _extends({
     placeholder: intl.formatMessage({
       id: 'visTypeTimeseries.metricSelect.selectMetricPlaceholder',
@@ -2837,7 +2915,7 @@ MetricSelectUi.propTypes = {
   value: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.string,
   includeSiblings: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.bool
 };
-const MetricSelect = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["injectI18n"])(MetricSelectUi);
+var MetricSelect = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["injectI18n"])(MetricSelectUi);
 
 /***/ }),
 
@@ -2866,6 +2944,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_9__);
 /* harmony import */ var _common_model_options__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../../../../common/model_options */ "./common/model_options.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -2907,7 +2991,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const DEFAULTS = {
+var DEFAULTS = {
   model_type: _common_model_options__WEBPACK_IMPORTED_MODULE_10__["MODEL_TYPES"].UNWEIGHTED,
   alpha: 0.3,
   beta: 0.1,
@@ -2916,20 +3000,16 @@ const DEFAULTS = {
   multiplicative: true,
   window: 5
 };
-const shouldShowHint = ({
-  model_type: type,
-  window,
-  period
-}) => type === _common_model_options__WEBPACK_IMPORTED_MODULE_10__["MODEL_TYPES"].WEIGHTED_EXPONENTIAL_TRIPLE && period * 2 > window;
-const MovingAverageAgg = props => {
-  const {
-    siblings
-  } = props;
-  const model = {
-    ...DEFAULTS,
-    ...props.model
-  };
-  const modelOptions = [{
+var shouldShowHint = function shouldShowHint(_ref) {
+  var type = _ref.model_type,
+    window = _ref.window,
+    period = _ref.period;
+  return type === _common_model_options__WEBPACK_IMPORTED_MODULE_10__["MODEL_TYPES"].WEIGHTED_EXPONENTIAL_TRIPLE && period * 2 > window;
+};
+var MovingAverageAgg = function MovingAverageAgg(props) {
+  var siblings = props.siblings;
+  var model = _objectSpread(_objectSpread({}, DEFAULTS), props.model);
+  var modelOptions = [{
     label: _osd_i18n__WEBPACK_IMPORTED_MODULE_9__["i18n"].translate('visTypeTimeseries.movingAverage.modelOptions.simpleLabel', {
       defaultMessage: 'Simple'
     }),
@@ -2955,14 +3035,15 @@ const MovingAverageAgg = props => {
     }),
     value: _common_model_options__WEBPACK_IMPORTED_MODULE_10__["MODEL_TYPES"].WEIGHTED_EXPONENTIAL_TRIPLE
   }];
-  const handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, model);
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
-  const handleNumberChange = Object(_lib_create_number_handler__WEBPACK_IMPORTED_MODULE_7__["createNumberHandler"])(handleChange);
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["htmlIdGenerator"])();
-  const selectedModelOption = modelOptions.find(({
-    value
-  }) => model.model_type === value);
-  const multiplicativeOptions = [{
+  var handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, model);
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
+  var handleNumberChange = Object(_lib_create_number_handler__WEBPACK_IMPORTED_MODULE_7__["createNumberHandler"])(handleChange);
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["htmlIdGenerator"])();
+  var selectedModelOption = modelOptions.find(function (_ref2) {
+    var value = _ref2.value;
+    return model.model_type === value;
+  });
+  var multiplicativeOptions = [{
     label: _osd_i18n__WEBPACK_IMPORTED_MODULE_9__["i18n"].translate('visTypeTimeseries.movingAverage.multiplicativeOptions.true', {
       defaultMessage: 'True'
     }),
@@ -2973,9 +3054,10 @@ const MovingAverageAgg = props => {
     }),
     value: false
   }];
-  const selectedMultiplicative = multiplicativeOptions.find(({
-    value
-  }) => model.multiplicative === value);
+  var selectedMultiplicative = multiplicativeOptions.find(function (_ref3) {
+    var value = _ref3.value;
+    return model.multiplicative === value;
+  });
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_agg_row__WEBPACK_IMPORTED_MODULE_2__["AggRow"], {
     disableDelete: props.disableDelete,
     model: props.model,
@@ -3178,20 +3260,20 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const RESTRICT_FIELDS = [_plugins_data_public__WEBPACK_IMPORTED_MODULE_9__["OSD_FIELD_TYPES"].NUMBER, _plugins_data_public__WEBPACK_IMPORTED_MODULE_9__["OSD_FIELD_TYPES"].HISTOGRAM];
-const checkModel = model => Array.isArray(model.percentiles);
+var RESTRICT_FIELDS = [_plugins_data_public__WEBPACK_IMPORTED_MODULE_9__["OSD_FIELD_TYPES"].NUMBER, _plugins_data_public__WEBPACK_IMPORTED_MODULE_9__["OSD_FIELD_TYPES"].HISTOGRAM];
+var checkModel = function checkModel(model) {
+  return Array.isArray(model.percentiles);
+};
 function PercentileAgg(props) {
-  const {
-    series,
-    model,
-    panel,
-    fields
-  } = props;
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["htmlIdGenerator"])();
-  const handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, model);
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
-  const indexPattern = series.override_index_pattern && series.series_index_pattern || panel.index_pattern;
-  Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(() => {
+  var series = props.series,
+    model = props.model,
+    panel = props.panel,
+    fields = props.fields;
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["htmlIdGenerator"])();
+  var handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, model);
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
+  var indexPattern = series.override_index_pattern && series.series_index_pattern || panel.index_pattern;
+  Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(function () {
     if (!checkModel(model)) {
       handleChange({
         percentiles: [Object(_percentile_ui__WEBPACK_IMPORTED_MODULE_10__["newPercentile"])({
@@ -3323,6 +3405,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__);
 /* harmony import */ var _add_delete_buttons__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../add_delete_buttons */ "./public/application/components/add_delete_buttons.tsx");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -3358,19 +3446,19 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const MultiValueRow = ({
-  model,
-  onChange,
-  onDelete,
-  onAdd,
-  disableAdd,
-  disableDelete
-}) => {
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["htmlIdGenerator"])();
-  const onFieldNumberChange = event => onChange({
-    ...model,
-    value: Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(event, 'target.value')
-  });
+var MultiValueRow = function MultiValueRow(_ref) {
+  var model = _ref.model,
+    onChange = _ref.onChange,
+    _onDelete = _ref.onDelete,
+    onAdd = _ref.onAdd,
+    disableAdd = _ref.disableAdd,
+    disableDelete = _ref.disableDelete;
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["htmlIdGenerator"])();
+  var onFieldNumberChange = function onFieldNumberChange(event) {
+    return onChange(_objectSpread(_objectSpread({}, model), {}, {
+      value: Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(event, 'target.value')
+    }));
+  };
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
     className: "tvbAggRow__multiValueRow"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexGroup"], {
@@ -3393,7 +3481,9 @@ const MultiValueRow = ({
     grow: false
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_add_delete_buttons__WEBPACK_IMPORTED_MODULE_4__["AddDeleteButtons"], {
     onAdd: onAdd,
-    onDelete: () => onDelete(model),
+    onDelete: function onDelete() {
+      return _onDelete(model);
+    },
     disableDelete: disableDelete,
     disableAdd: disableAdd
   }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiSpacer"], null));
@@ -3431,6 +3521,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _percentile_rank_values__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./percentile_rank_values */ "./public/application/components/aggs/percentile_rank/percentile_rank_values.tsx");
 /* harmony import */ var _plugins_data_public__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../../../../../../../plugins/data/public */ "plugin/data/public");
 /* harmony import */ var _plugins_data_public__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(_plugins_data_public__WEBPACK_IMPORTED_MODULE_9__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -3474,30 +3570,24 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const RESTRICT_FIELDS = [_plugins_data_public__WEBPACK_IMPORTED_MODULE_9__["OSD_FIELD_TYPES"].NUMBER, _plugins_data_public__WEBPACK_IMPORTED_MODULE_9__["OSD_FIELD_TYPES"].HISTOGRAM];
-const PercentileRankAgg = props => {
-  const {
-    series,
-    panel,
-    fields
-  } = props;
-  const defaults = {
+var RESTRICT_FIELDS = [_plugins_data_public__WEBPACK_IMPORTED_MODULE_9__["OSD_FIELD_TYPES"].NUMBER, _plugins_data_public__WEBPACK_IMPORTED_MODULE_9__["OSD_FIELD_TYPES"].HISTOGRAM];
+var PercentileRankAgg = function PercentileRankAgg(props) {
+  var series = props.series,
+    panel = props.panel,
+    fields = props.fields;
+  var defaults = {
     values: ['']
   };
-  const model = {
-    ...defaults,
-    ...props.model
-  };
-  const indexPattern = series.override_index_pattern && series.series_index_pattern || panel.index_pattern;
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["htmlIdGenerator"])();
-  const isTablePanel = panel.type === 'table';
-  const handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, model);
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
-  const handlePercentileRankValuesChange = values => {
-    handleChange({
-      ...model,
-      values
-    });
+  var model = _objectSpread(_objectSpread({}, defaults), props.model);
+  var indexPattern = series.override_index_pattern && series.series_index_pattern || panel.index_pattern;
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["htmlIdGenerator"])();
+  var isTablePanel = panel.type === 'table';
+  var handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, model);
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
+  var handlePercentileRankValuesChange = function handlePercentileRankValuesChange(values) {
+    handleChange(_objectSpread(_objectSpread({}, model), {}, {
+      values: values
+    }));
   };
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_agg_row__WEBPACK_IMPORTED_MODULE_7__["AggRow"], {
     disableDelete: props.disableDelete,
@@ -3562,6 +3652,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _multi_value_row__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./multi_value_row */ "./public/application/components/aggs/percentile_rank/multi_value_row.tsx");
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -3596,38 +3692,41 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const PercentileRankValues = props => {
-  const model = props.model || [];
-  const {
-    onChange,
-    disableAdd,
-    disableDelete,
-    showOnlyLastRow
-  } = props;
-  const onChangeValue = ({
-    value,
-    id
-  }) => {
+var PercentileRankValues = function PercentileRankValues(props) {
+  var model = props.model || [];
+  var onChange = props.onChange,
+    disableAdd = props.disableAdd,
+    disableDelete = props.disableDelete,
+    showOnlyLastRow = props.showOnlyLastRow;
+  var onChangeValue = function onChangeValue(_ref) {
+    var value = _ref.value,
+      id = _ref.id;
     model[id] = value;
     onChange(model);
   };
-  const onDeleteValue = ({
-    id
-  }) => onChange(model.filter((item, currentIndex) => id !== currentIndex));
-  const onAddValue = () => onChange([...model, '']);
-  const renderRow = ({
-    rowModel,
-    disableDeleteRow,
-    disableAddRow
-  }) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_multi_value_row__WEBPACK_IMPORTED_MODULE_3__["MultiValueRow"], {
-    key: `percentileRankValue__item${rowModel.id}`,
-    onAdd: onAddValue,
-    onChange: onChangeValue,
-    onDelete: onDeleteValue,
-    disableDelete: disableDeleteRow,
-    disableAdd: disableAddRow,
-    model: rowModel
-  });
+  var onDeleteValue = function onDeleteValue(_ref2) {
+    var id = _ref2.id;
+    return onChange(model.filter(function (item, currentIndex) {
+      return id !== currentIndex;
+    }));
+  };
+  var onAddValue = function onAddValue() {
+    return onChange([].concat(_toConsumableArray(model), ['']));
+  };
+  var renderRow = function renderRow(_ref3) {
+    var rowModel = _ref3.rowModel,
+      disableDeleteRow = _ref3.disableDeleteRow,
+      disableAddRow = _ref3.disableAddRow;
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_multi_value_row__WEBPACK_IMPORTED_MODULE_3__["MultiValueRow"], {
+      key: "percentileRankValue__item".concat(rowModel.id),
+      onAdd: onAddValue,
+      onChange: onChangeValue,
+      onDelete: onDeleteValue,
+      disableDelete: disableDeleteRow,
+      disableAdd: disableAddRow,
+      model: rowModel
+    });
+  };
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexGroup"], {
     direction: "column",
     responsive: false,
@@ -3639,14 +3738,16 @@ const PercentileRankValues = props => {
     },
     disableAddRow: true,
     disableDeleteRow: true
-  }), !showOnlyLastRow && model.map((value, id, array) => renderRow({
-    rowModel: {
-      id,
-      value: value || ''
-    },
-    disableAddRow: disableAdd,
-    disableDeleteRow: disableDelete || array.length < 2
-  })));
+  }), !showOnlyLastRow && model.map(function (value, id, array) {
+    return renderRow({
+      rowModel: {
+        id: id,
+        value: value || ''
+      },
+      disableAddRow: disableAdd,
+      disableDeleteRow: disableDelete || array.length < 2
+    });
+  }));
 };
 
 /***/ }),
@@ -3676,9 +3777,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! @osd/i18n/react */ "@osd/i18n/react");
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_7__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -3717,31 +3831,34 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-const newPercentile = opts => {
+var newPercentile = function newPercentile(opts) {
   return lodash__WEBPACK_IMPORTED_MODULE_2___default.a.assign({
     id: uuid__WEBPACK_IMPORTED_MODULE_5___default.a.v1(),
     mode: 'line',
     shade: 0.2
   }, opts);
 };
-class PercentilesUi extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  constructor(...args) {
-    super(...args);
-    _defineProperty(this, "renderRow", (row, i, items) => {
-      const defaults = {
+var PercentilesUi = /*#__PURE__*/function (_Component) {
+  _inherits(PercentilesUi, _Component);
+  var _super = _createSuper(PercentilesUi);
+  function PercentilesUi() {
+    var _this;
+    _classCallCheck(this, PercentilesUi);
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    _this = _super.call.apply(_super, [this].concat(args));
+    _defineProperty(_assertThisInitialized(_this), "renderRow", function (row, i, items) {
+      var defaults = {
         value: '',
         percentile: '',
         shade: ''
       };
-      const model = {
-        ...defaults,
-        ...row
-      };
-      const {
-        intl,
-        panel
-      } = this.props;
-      const percentileFieldNumber = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], {
+      var model = _objectSpread(_objectSpread({}, defaults), row);
+      var _this$props = _this.props,
+        intl = _this$props.intl,
+        panel = _this$props.panel;
+      var percentileFieldNumber = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], {
         grow: false
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFieldNumber"], {
         "aria-label": intl.formatMessage({
@@ -3752,15 +3869,15 @@ class PercentilesUi extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
         max: 100,
         min: 0,
         step: 1,
-        onChange: this.handleTextChange(model, 'value'),
+        onChange: _this.handleTextChange(model, 'value'),
         value: model.value === '' ? '' : Number(model.value)
       }));
       if (panel.type === 'table') {
         return percentileFieldNumber;
       }
-      const handleAdd = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleAdd.bind(null, this.props, newPercentile);
-      const handleDelete = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleDelete.bind(null, this.props, model);
-      const modeOptions = [{
+      var handleAdd = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleAdd.bind(null, _this.props, newPercentile);
+      var handleDelete = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleDelete.bind(null, _this.props, model);
+      var modeOptions = [{
         label: intl.formatMessage({
           id: 'visTypeTimeseries.percentile.modeOptions.lineLabel',
           defaultMessage: 'Line'
@@ -3773,15 +3890,15 @@ class PercentilesUi extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
         }),
         value: 'band'
       }];
-      const optionsStyle = {};
+      var optionsStyle = {};
       if (model.mode === 'line') {
         optionsStyle.display = 'none';
       }
-      const labelStyle = {
+      var labelStyle = {
         marginBottom: 0
       };
-      const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["htmlIdGenerator"])(model.id);
-      const selectedModeOption = modeOptions.find(option => {
+      var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["htmlIdGenerator"])(model.id);
+      var selectedModeOption = modeOptions.find(function (option) {
         return model.mode === option.value;
       });
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], {
@@ -3805,7 +3922,7 @@ class PercentilesUi extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
         id: htmlId('mode'),
         options: modeOptions,
         selectedOptions: selectedModeOption ? [selectedModeOption] : [],
-        onChange: this.handleTextChange(model, 'mode'),
+        onChange: _this.handleTextChange(model, 'mode'),
         singleSelection: {
           asPlainText: true
         }
@@ -3826,7 +3943,7 @@ class PercentilesUi extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
         min: 0,
         max: 100,
         step: 1,
-        onChange: this.handleTextChange(model, 'percentile'),
+        onChange: _this.handleTextChange(model, 'percentile'),
         value: Number(model.percentile)
       })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], {
         style: optionsStyle,
@@ -3844,7 +3961,7 @@ class PercentilesUi extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
         id: htmlId('shade'),
         style: optionsStyle,
         step: 0.1,
-        onChange: this.handleTextChange(model, 'shade'),
+        onChange: _this.handleTextChange(model, 'shade'),
         value: Number(model.shade)
       })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_add_delete_buttons__WEBPACK_IMPORTED_MODULE_4__["AddDeleteButtons"], {
         onAdd: handleAdd,
@@ -3853,34 +3970,41 @@ class PercentilesUi extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
         responsive: false
       }))));
     });
+    return _this;
   }
-  handleTextChange(item, name) {
-    return e => {
-      const handleChange = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleChange.bind(null, this.props);
-      const part = {};
-      part[name] = lodash__WEBPACK_IMPORTED_MODULE_2___default.a.get(e, '[0].value', lodash__WEBPACK_IMPORTED_MODULE_2___default.a.get(e, 'target.value'));
-      handleChange(lodash__WEBPACK_IMPORTED_MODULE_2___default.a.assign({}, item, part));
-    };
-  }
-  render() {
-    const {
-      model,
-      name,
-      panel
-    } = this.props;
-    if (!model[name]) return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null);
-    let rows;
-    if (panel.type === 'table') {
-      rows = this.renderRow(lodash__WEBPACK_IMPORTED_MODULE_2___default.a.last(model[name]));
-    } else {
-      rows = model[name].map(this.renderRow);
+  _createClass(PercentilesUi, [{
+    key: "handleTextChange",
+    value: function handleTextChange(item, name) {
+      var _this2 = this;
+      return function (e) {
+        var handleChange = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleChange.bind(null, _this2.props);
+        var part = {};
+        part[name] = lodash__WEBPACK_IMPORTED_MODULE_2___default.a.get(e, '[0].value', lodash__WEBPACK_IMPORTED_MODULE_2___default.a.get(e, 'target.value'));
+        handleChange(lodash__WEBPACK_IMPORTED_MODULE_2___default.a.assign({}, item, part));
+      };
     }
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexGroup"], {
-      direction: "column",
-      gutterSize: "s"
-    }, rows);
-  }
-}
+  }, {
+    key: "render",
+    value: function render() {
+      var _this$props2 = this.props,
+        model = _this$props2.model,
+        name = _this$props2.name,
+        panel = _this$props2.panel;
+      if (!model[name]) return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null);
+      var rows;
+      if (panel.type === 'table') {
+        rows = this.renderRow(lodash__WEBPACK_IMPORTED_MODULE_2___default.a.last(model[name]));
+      } else {
+        rows = model[name].map(this.renderRow);
+      }
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexGroup"], {
+        direction: "column",
+        gutterSize: "s"
+      }, rows);
+    }
+  }]);
+  return PercentilesUi;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
 PercentilesUi.defaultProps = {
   name: 'percentile'
 };
@@ -3890,7 +4014,7 @@ PercentilesUi.propTypes = {
   panel: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
   onChange: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.func
 };
-const Percentiles = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_7__["injectI18n"])(PercentilesUi);
+var Percentiles = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_7__["injectI18n"])(PercentilesUi);
 
 /***/ }),
 
@@ -3917,6 +4041,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! @osd/i18n/react */ "@osd/i18n/react");
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -3956,20 +4086,15 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const PositiveOnlyAgg = props => {
-  const {
-    siblings
-  } = props;
-  const defaults = {
+var PositiveOnlyAgg = function PositiveOnlyAgg(props) {
+  var siblings = props.siblings;
+  var defaults = {
     unit: ''
   };
-  const model = {
-    ...defaults,
-    ...props.model
-  };
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["htmlIdGenerator"])();
-  const handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, model);
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
+  var model = _objectSpread(_objectSpread({}, defaults), props.model);
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["htmlIdGenerator"])();
+  var handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, model);
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_agg_row__WEBPACK_IMPORTED_MODULE_4__["AggRow"], {
     disableDelete: props.disableDelete,
     model: props.model,
@@ -4046,6 +4171,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_9__);
 /* harmony import */ var _plugins_data_public__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../../../../../../plugins/data/public */ "plugin/data/public");
 /* harmony import */ var _plugins_data_public__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(_plugins_data_public__WEBPACK_IMPORTED_MODULE_10__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -4087,7 +4218,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const UNIT_OPTIONS = [{
+var UNIT_OPTIONS = [{
   label: _osd_i18n__WEBPACK_IMPORTED_MODULE_9__["i18n"].translate('visTypeTimeseries.units.auto', {
     defaultMessage: 'auto'
   }),
@@ -4118,19 +4249,18 @@ const UNIT_OPTIONS = [{
   }),
   value: '1d'
 }];
-const PositiveRateAgg = props => {
-  const defaults = {
+var PositiveRateAgg = function PositiveRateAgg(props) {
+  var defaults = {
     unit: ''
   };
-  const model = {
-    ...defaults,
-    ...props.model
-  };
-  const handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, model);
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["htmlIdGenerator"])();
-  const indexPattern = props.series.override_index_pattern && props.series.series_index_pattern || props.panel.index_pattern;
-  const selectedUnitOptions = UNIT_OPTIONS.filter(o => o.value === model.unit);
+  var model = _objectSpread(_objectSpread({}, defaults), props.model);
+  var handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, model);
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["htmlIdGenerator"])();
+  var indexPattern = props.series.override_index_pattern && props.series.series_index_pattern || props.panel.index_pattern;
+  var selectedUnitOptions = UNIT_OPTIONS.filter(function (o) {
+    return o.value === model.unit;
+  });
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_agg_row__WEBPACK_IMPORTED_MODULE_4__["AggRow"], {
     disableDelete: props.disableDelete,
     model: props.model,
@@ -4246,6 +4376,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__);
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../../../../../opensearch_dashboards_react/public */ "plugin/opensearchDashboardsReact/public");
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_10__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -4287,23 +4423,18 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const SerialDiffAgg = props => {
+var SerialDiffAgg = function SerialDiffAgg(props) {
   var _useOpenSearchDashboa;
-  const {
-    siblings
-  } = props;
-  const defaults = {
+  var siblings = props.siblings;
+  var defaults = {
     lag: ''
   };
-  const model = {
-    ...defaults,
-    ...props.model
-  };
-  const handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, model);
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
-  const handleNumberChange = Object(_lib_create_number_handler__WEBPACK_IMPORTED_MODULE_7__["createNumberHandler"])(handleChange);
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["htmlIdGenerator"])();
-  const serialDiffDoc = (_useOpenSearchDashboa = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_10__["useOpenSearchDashboards"])().services.docLinks) === null || _useOpenSearchDashboa === void 0 ? void 0 : _useOpenSearchDashboa.links.opensearch.aggregations.pipeline.serial_diff;
+  var model = _objectSpread(_objectSpread({}, defaults), props.model);
+  var handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, model);
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
+  var handleNumberChange = Object(_lib_create_number_handler__WEBPACK_IMPORTED_MODULE_7__["createNumberHandler"])(handleChange);
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["htmlIdGenerator"])();
+  var serialDiffDoc = (_useOpenSearchDashboa = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_10__["useOpenSearchDashboards"])().services.docLinks) === null || _useOpenSearchDashboa === void 0 ? void 0 : _useOpenSearchDashboa.links.opensearch.aggregations.pipeline.serial_diff;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_agg_row__WEBPACK_IMPORTED_MODULE_4__["AggRow"], {
     disableDelete: props.disableDelete,
     model: props.model,
@@ -4342,9 +4473,7 @@ const SerialDiffAgg = props => {
     label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["FormattedMessage"], {
       id: "visTypeTimeseries.serialDiff.lagLabel",
       defaultMessage: "Lag",
-      description: `'Lag' refers to the parameter name of the serial diff translation
-                ${serialDiffDoc}.
-                This should only be translated if there is a reasaonable word explaining what that parameter does.`
+      description: "'Lag' refers to the parameter name of the serial diff translation\n                ".concat(serialDiffDoc, ".\n                This should only be translated if there is a reasaonable word explaining what that parameter does.")
     })
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("input", {
     className: "tvbAgg__input",
@@ -4428,15 +4557,13 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function SeriesAggUi(props) {
-  const {
-    panel,
-    model,
-    intl
-  } = props;
-  const handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_4__["createChangeHandler"])(props.onChange, model);
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_5__["createSelectHandler"])(handleChange);
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["htmlIdGenerator"])();
-  const functionOptions = [{
+  var panel = props.panel,
+    model = props.model,
+    intl = props.intl;
+  var handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_4__["createChangeHandler"])(props.onChange, model);
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_5__["createSelectHandler"])(handleChange);
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["htmlIdGenerator"])();
+  var functionOptions = [{
     label: intl.formatMessage({
       id: 'visTypeTimeseries.seriesAgg.functionOptions.sumLabel',
       defaultMessage: 'Sum'
@@ -4491,8 +4618,8 @@ function SeriesAggUi(props) {
     }),
     value: 'cumulative_sum'
   }];
-  const selectedFunctionOption = functionOptions.find(option => {
-    return model.function === option.value;
+  var selectedFunctionOption = functionOptions.find(function (option) {
+    return model["function"] === option.value;
   });
   if (panel.type === 'table') {
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_agg_row__WEBPACK_IMPORTED_MODULE_3__["AggRow"], {
@@ -4558,7 +4685,7 @@ SeriesAggUi.propTypes = {
   series: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
   siblings: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.array
 };
-const SeriesAgg = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_7__["injectI18n"])(SeriesAggUi);
+var SeriesAgg = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_7__["injectI18n"])(SeriesAggUi);
 
 /***/ }),
 
@@ -4585,6 +4712,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! @osd/i18n/react */ "@osd/i18n/react");
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -4624,21 +4757,18 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const Static = props => {
-  const handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_4__["createChangeHandler"])(props.onChange, props.model);
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_5__["createSelectHandler"])(handleChange);
-  const handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_6__["createTextHandler"])(handleChange);
-  const defaults = {
+var Static = function Static(props) {
+  var handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_4__["createChangeHandler"])(props.onChange, props.model);
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_5__["createSelectHandler"])(handleChange);
+  var handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_6__["createTextHandler"])(handleChange);
+  var defaults = {
     numerator: '*',
     denominator: '*',
     metric_agg: 'count',
     value: ''
   };
-  const model = {
-    ...defaults,
-    ...props.model
-  };
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["htmlIdGenerator"])();
+  var model = _objectSpread(_objectSpread({}, defaults), props.model);
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["htmlIdGenerator"])();
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_agg_row__WEBPACK_IMPORTED_MODULE_3__["AggRow"], {
     disableDelete: props.disableDelete,
     model: props.model,
@@ -4752,18 +4882,16 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function StandardAgg(props) {
-  const {
-    model,
-    panel,
-    series,
-    fields,
-    uiRestrictions
-  } = props;
-  const handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, model);
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
-  const restrictFields = Object(_lib_get_supported_fields_by_metric_type__WEBPACK_IMPORTED_MODULE_9__["getSupportedFieldsByMetricType"])(model.type);
-  const indexPattern = series.override_index_pattern && series.series_index_pattern || panel.index_pattern;
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["htmlIdGenerator"])();
+  var model = props.model,
+    panel = props.panel,
+    series = props.series,
+    fields = props.fields,
+    uiRestrictions = props.uiRestrictions;
+  var handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, model);
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
+  var restrictFields = Object(_lib_get_supported_fields_by_metric_type__WEBPACK_IMPORTED_MODULE_9__["getSupportedFieldsByMetricType"])(model.type);
+  var indexPattern = series.override_index_pattern && series.series_index_pattern || panel.index_pattern;
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["htmlIdGenerator"])();
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_agg_row__WEBPACK_IMPORTED_MODULE_4__["AggRow"], {
     disableDelete: props.disableDelete,
     model: props.model,
@@ -4847,6 +4975,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__);
 /* harmony import */ var _plugins_data_public__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../../../../../../plugins/data/public */ "plugin/data/public");
 /* harmony import */ var _plugins_data_public__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(_plugins_data_public__WEBPACK_IMPORTED_MODULE_10__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -4888,22 +5022,17 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const RESTRICT_FIELDS = [_plugins_data_public__WEBPACK_IMPORTED_MODULE_10__["OSD_FIELD_TYPES"].NUMBER];
-const StandardDeviationAggUi = props => {
-  const {
-    series,
-    panel,
-    fields,
-    intl
-  } = props;
-  const defaults = {
+var RESTRICT_FIELDS = [_plugins_data_public__WEBPACK_IMPORTED_MODULE_10__["OSD_FIELD_TYPES"].NUMBER];
+var StandardDeviationAggUi = function StandardDeviationAggUi(props) {
+  var series = props.series,
+    panel = props.panel,
+    fields = props.fields,
+    intl = props.intl;
+  var defaults = {
     sigma: ''
   };
-  const model = {
-    ...defaults,
-    ...props.model
-  };
-  const modeOptions = [{
+  var model = _objectSpread(_objectSpread({}, defaults), props.model);
+  var modeOptions = [{
     label: intl.formatMessage({
       id: 'visTypeTimeseries.stdDeviation.modeOptions.rawLabel',
       defaultMessage: 'Raw'
@@ -4931,12 +5060,12 @@ const StandardDeviationAggUi = props => {
       value: 'band'
     });
   }
-  const handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, model);
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
-  const handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_7__["createTextHandler"])(handleChange);
-  const indexPattern = series.override_index_pattern && series.series_index_pattern || panel.index_pattern;
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["htmlIdGenerator"])();
-  const selectedModeOption = modeOptions.find(option => {
+  var handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, model);
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
+  var handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_7__["createTextHandler"])(handleChange);
+  var indexPattern = series.override_index_pattern && series.series_index_pattern || panel.index_pattern;
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["htmlIdGenerator"])();
+  var selectedModeOption = modeOptions.find(function (option) {
     return model.mode === option.value;
   });
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_agg_row__WEBPACK_IMPORTED_MODULE_4__["AggRow"], {
@@ -5011,7 +5140,7 @@ StandardDeviationAggUi.propTypes = {
   series: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
   siblings: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.array
 };
-const StandardDeviationAgg = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["injectI18n"])(StandardDeviationAggUi);
+var StandardDeviationAgg = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["injectI18n"])(StandardDeviationAggUi);
 
 /***/ }),
 
@@ -5039,6 +5168,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! @osd/i18n/react */ "@osd/i18n/react");
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -5079,23 +5214,18 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const StandardSiblingAggUi = props => {
-  const {
-    siblings,
-    intl
-  } = props;
-  const defaults = {
+var StandardSiblingAggUi = function StandardSiblingAggUi(props) {
+  var siblings = props.siblings,
+    intl = props.intl;
+  var defaults = {
     sigma: ''
   };
-  const model = {
-    ...defaults,
-    ...props.model
-  };
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["htmlIdGenerator"])();
-  const handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, model);
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
-  const handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_7__["createTextHandler"])(handleChange);
-  const stdDev = {};
+  var model = _objectSpread(_objectSpread({}, defaults), props.model);
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["htmlIdGenerator"])();
+  var handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, model);
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
+  var handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_7__["createTextHandler"])(handleChange);
+  var stdDev = {};
   if (model.type === 'std_deviation_bucket') {
     stdDev.sigma = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["EuiFlexItem"], {
       grow: false
@@ -5109,7 +5239,7 @@ const StandardSiblingAggUi = props => {
       value: model.sigma,
       onChange: handleTextChange('sigma')
     })));
-    const modeOptions = [{
+    var modeOptions = [{
       label: intl.formatMessage({
         id: 'visTypeTimeseries.stdSibling.modeOptions.rawLabel',
         defaultMessage: 'Raw'
@@ -5134,7 +5264,7 @@ const StandardSiblingAggUi = props => {
       }),
       value: 'band'
     }];
-    const selectedModeOption = modeOptions.find(option => {
+    var selectedModeOption = modeOptions.find(function (option) {
       return model.mode === option.value;
     });
     stdDev.mode = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["EuiFormRow"], {
@@ -5201,7 +5331,7 @@ StandardSiblingAggUi.propTypes = {
   siblings: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.array,
   uiRestrictions: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object
 };
-const StandardSiblingAgg = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["injectI18n"])(StandardSiblingAggUi);
+var StandardSiblingAgg = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["injectI18n"])(StandardSiblingAggUi);
 
 /***/ }),
 
@@ -5305,6 +5435,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _plugins_data_public__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../../../../../../plugins/data/public */ "plugin/data/public");
 /* harmony import */ var _plugins_data_public__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(_plugins_data_public__WEBPACK_IMPORTED_MODULE_10__);
 /* harmony import */ var _common_panel_types__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ../../../../common/panel_types */ "./common/panel_types.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -5347,8 +5483,12 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const isFieldTypeEnabled = (fieldRestrictions, fieldType) => fieldRestrictions.length ? fieldRestrictions.includes(fieldType) : true;
-const getAggWithOptions = (field = {}, fieldTypesRestriction) => {
+var isFieldTypeEnabled = function isFieldTypeEnabled(fieldRestrictions, fieldType) {
+  return fieldRestrictions.length ? fieldRestrictions.includes(fieldType) : true;
+};
+var getAggWithOptions = function getAggWithOptions() {
+  var field = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
+  var fieldTypesRestriction = arguments.length > 1 ? arguments[1] : undefined;
   if (isFieldTypeEnabled(fieldTypesRestriction, field.type)) {
     switch (field.type) {
       case _plugins_data_public__WEBPACK_IMPORTED_MODULE_10__["OSD_FIELD_TYPES"].NUMBER:
@@ -5384,46 +5524,45 @@ const getAggWithOptions = (field = {}, fieldTypesRestriction) => {
   }
   return [];
 };
-const getOrderOptions = () => [{
-  label: _osd_i18n__WEBPACK_IMPORTED_MODULE_4__["i18n"].translate('visTypeTimeseries.topHit.orderOptions.ascLabel', {
-    defaultMessage: 'Asc'
-  }),
-  value: 'asc'
-}, {
-  label: _osd_i18n__WEBPACK_IMPORTED_MODULE_4__["i18n"].translate('visTypeTimeseries.topHit.orderOptions.descLabel', {
-    defaultMessage: 'Desc'
-  }),
-  value: 'desc'
-}];
-const ORDER_DATE_RESTRICT_FIELDS = [_plugins_data_public__WEBPACK_IMPORTED_MODULE_10__["OSD_FIELD_TYPES"].DATE];
-const TopHitAggUi = props => {
-  const {
-    fields,
-    series,
-    panel
-  } = props;
-  const defaults = {
+var getOrderOptions = function getOrderOptions() {
+  return [{
+    label: _osd_i18n__WEBPACK_IMPORTED_MODULE_4__["i18n"].translate('visTypeTimeseries.topHit.orderOptions.ascLabel', {
+      defaultMessage: 'Asc'
+    }),
+    value: 'asc'
+  }, {
+    label: _osd_i18n__WEBPACK_IMPORTED_MODULE_4__["i18n"].translate('visTypeTimeseries.topHit.orderOptions.descLabel', {
+      defaultMessage: 'Desc'
+    }),
+    value: 'desc'
+  }];
+};
+var ORDER_DATE_RESTRICT_FIELDS = [_plugins_data_public__WEBPACK_IMPORTED_MODULE_10__["OSD_FIELD_TYPES"].DATE];
+var TopHitAggUi = function TopHitAggUi(props) {
+  var fields = props.fields,
+    series = props.series,
+    panel = props.panel;
+  var defaults = {
     size: 1,
     agg_with: 'noop',
     order: 'desc'
   };
-  const model = {
-    ...defaults,
-    ...props.model
-  };
-  const indexPattern = series.override_index_pattern && series.series_index_pattern || panel.index_pattern;
-  const aggWithOptionsRestrictFields = [_common_panel_types__WEBPACK_IMPORTED_MODULE_11__["PANEL_TYPES"].TABLE, _common_panel_types__WEBPACK_IMPORTED_MODULE_11__["PANEL_TYPES"].METRIC, _common_panel_types__WEBPACK_IMPORTED_MODULE_11__["PANEL_TYPES"].MARKDOWN].includes(panel.type) ? [_plugins_data_public__WEBPACK_IMPORTED_MODULE_10__["OSD_FIELD_TYPES"].NUMBER, _plugins_data_public__WEBPACK_IMPORTED_MODULE_10__["OSD_FIELD_TYPES"].STRING] : [_plugins_data_public__WEBPACK_IMPORTED_MODULE_10__["OSD_FIELD_TYPES"].NUMBER];
-  const handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, model);
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
-  const handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_7__["createTextHandler"])(handleChange);
-  const field = fields[indexPattern].find(f => f.name === model.field);
-  const aggWithOptions = getAggWithOptions(field, aggWithOptionsRestrictFields);
-  const orderOptions = getOrderOptions();
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["htmlIdGenerator"])();
-  const selectedAggWithOption = aggWithOptions.find(option => {
+  var model = _objectSpread(_objectSpread({}, defaults), props.model);
+  var indexPattern = series.override_index_pattern && series.series_index_pattern || panel.index_pattern;
+  var aggWithOptionsRestrictFields = [_common_panel_types__WEBPACK_IMPORTED_MODULE_11__["PANEL_TYPES"].TABLE, _common_panel_types__WEBPACK_IMPORTED_MODULE_11__["PANEL_TYPES"].METRIC, _common_panel_types__WEBPACK_IMPORTED_MODULE_11__["PANEL_TYPES"].MARKDOWN].includes(panel.type) ? [_plugins_data_public__WEBPACK_IMPORTED_MODULE_10__["OSD_FIELD_TYPES"].NUMBER, _plugins_data_public__WEBPACK_IMPORTED_MODULE_10__["OSD_FIELD_TYPES"].STRING] : [_plugins_data_public__WEBPACK_IMPORTED_MODULE_10__["OSD_FIELD_TYPES"].NUMBER];
+  var handleChange = Object(_lib_create_change_handler__WEBPACK_IMPORTED_MODULE_5__["createChangeHandler"])(props.onChange, model);
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_6__["createSelectHandler"])(handleChange);
+  var handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_7__["createTextHandler"])(handleChange);
+  var field = fields[indexPattern].find(function (f) {
+    return f.name === model.field;
+  });
+  var aggWithOptions = getAggWithOptions(field, aggWithOptionsRestrictFields);
+  var orderOptions = getOrderOptions();
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["htmlIdGenerator"])();
+  var selectedAggWithOption = aggWithOptions.find(function (option) {
     return model.agg_with === option.value;
   });
-  const selectedOrderOption = orderOptions.find(option => {
+  var selectedOrderOption = orderOptions.find(function (option) {
     return model.order === option.value;
   });
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_agg_row__WEBPACK_IMPORTED_MODULE_1__["AggRow"], {
@@ -5525,7 +5664,7 @@ const TopHitAggUi = props => {
     }
   })))));
 };
-const TopHitAgg = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["injectI18n"])(TopHitAggUi);
+var TopHitAgg = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["injectI18n"])(TopHitAggUi);
 
 /***/ }),
 
@@ -5628,6 +5767,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _metric_select__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./metric_select */ "./public/application/components/aggs/metric_select.js");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -5667,73 +5822,87 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const newVariable = opts => ({
-  id: uuid__WEBPACK_IMPORTED_MODULE_2___default.a.v1(),
-  name: '',
-  field: '',
-  ...opts
-});
-class CalculationVars extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  constructor(props) {
-    super(props);
-    this.renderRow = this.renderRow.bind(this);
+var newVariable = function newVariable(opts) {
+  return _objectSpread({
+    id: uuid__WEBPACK_IMPORTED_MODULE_2___default.a.v1(),
+    name: '',
+    field: ''
+  }, opts);
+};
+var CalculationVars = /*#__PURE__*/function (_Component) {
+  _inherits(CalculationVars, _Component);
+  var _super = _createSuper(CalculationVars);
+  function CalculationVars(props) {
+    var _this;
+    _classCallCheck(this, CalculationVars);
+    _this = _super.call(this, props);
+    _this.renderRow = _this.renderRow.bind(_assertThisInitialized(_this));
+    return _this;
   }
-  handleChange(item, name) {
-    return e => {
-      const handleChange = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_6__["collectionActions"].handleChange.bind(null, this.props);
-      const part = {};
-      part[name] = lodash__WEBPACK_IMPORTED_MODULE_4___default.a.get(e, '[0].value', lodash__WEBPACK_IMPORTED_MODULE_4___default.a.get(e, 'target.value'));
-      handleChange(lodash__WEBPACK_IMPORTED_MODULE_4___default.a.assign({}, item, part));
-    };
-  }
-  renderRow(row, i, items) {
-    const handleAdd = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_6__["collectionActions"].handleAdd.bind(null, this.props, newVariable);
-    const handleDelete = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_6__["collectionActions"].handleDelete.bind(null, this.props, row);
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["EuiFlexItem"], {
-      key: row.id,
-      "data-test-subj": "varRow"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["EuiFlexGroup"], {
-      alignItems: "center",
-      responsive: false,
-      gutterSize: "s"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["EuiFieldText"], {
-      className: "tvbAggs__varName",
-      "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visTypeTimeseries.vars.variableNameAriaLabel', {
-        defaultMessage: 'Variable name'
-      }),
-      placeholder: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visTypeTimeseries.vars.variableNamePlaceholder', {
-        defaultMessage: 'Variable name'
-      }),
-      onChange: this.handleChange(row, 'name'),
-      value: row.name
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["EuiFlexItem"], {
-      className: "tvbAggs__varMetricWrapper"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_metric_select__WEBPACK_IMPORTED_MODULE_7__["MetricSelect"], {
-      onChange: this.handleChange(row, 'field'),
-      metrics: this.props.metrics,
-      metric: this.props.model,
-      value: row.field,
-      includeSiblings: this.props.includeSiblings
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_add_delete_buttons__WEBPACK_IMPORTED_MODULE_5__["AddDeleteButtons"], {
-      onAdd: handleAdd,
-      onDelete: handleDelete,
-      disableDelete: items.length < 2,
-      responsive: false
-    }))));
-  }
-  render() {
-    const {
-      model,
-      name
-    } = this.props;
-    if (!model[name]) return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null);
-    const rows = model[name].map(this.renderRow);
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["EuiFlexGroup"], {
-      direction: "column",
-      gutterSize: "s"
-    }, rows);
-  }
-}
+  _createClass(CalculationVars, [{
+    key: "handleChange",
+    value: function handleChange(item, name) {
+      var _this2 = this;
+      return function (e) {
+        var handleChange = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_6__["collectionActions"].handleChange.bind(null, _this2.props);
+        var part = {};
+        part[name] = lodash__WEBPACK_IMPORTED_MODULE_4___default.a.get(e, '[0].value', lodash__WEBPACK_IMPORTED_MODULE_4___default.a.get(e, 'target.value'));
+        handleChange(lodash__WEBPACK_IMPORTED_MODULE_4___default.a.assign({}, item, part));
+      };
+    }
+  }, {
+    key: "renderRow",
+    value: function renderRow(row, i, items) {
+      var handleAdd = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_6__["collectionActions"].handleAdd.bind(null, this.props, newVariable);
+      var handleDelete = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_6__["collectionActions"].handleDelete.bind(null, this.props, row);
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["EuiFlexItem"], {
+        key: row.id,
+        "data-test-subj": "varRow"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["EuiFlexGroup"], {
+        alignItems: "center",
+        responsive: false,
+        gutterSize: "s"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["EuiFieldText"], {
+        className: "tvbAggs__varName",
+        "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visTypeTimeseries.vars.variableNameAriaLabel', {
+          defaultMessage: 'Variable name'
+        }),
+        placeholder: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visTypeTimeseries.vars.variableNamePlaceholder', {
+          defaultMessage: 'Variable name'
+        }),
+        onChange: this.handleChange(row, 'name'),
+        value: row.name
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["EuiFlexItem"], {
+        className: "tvbAggs__varMetricWrapper"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_metric_select__WEBPACK_IMPORTED_MODULE_7__["MetricSelect"], {
+        onChange: this.handleChange(row, 'field'),
+        metrics: this.props.metrics,
+        metric: this.props.model,
+        value: row.field,
+        includeSiblings: this.props.includeSiblings
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_add_delete_buttons__WEBPACK_IMPORTED_MODULE_5__["AddDeleteButtons"], {
+        onAdd: handleAdd,
+        onDelete: handleDelete,
+        disableDelete: items.length < 2,
+        responsive: false
+      }))));
+    }
+  }, {
+    key: "render",
+    value: function render() {
+      var _this$props = this.props,
+        model = _this$props.model,
+        name = _this$props.name;
+      if (!model[name]) return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null);
+      var rows = model[name].map(this.renderRow);
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_8__["EuiFlexGroup"], {
+        direction: "column",
+        gutterSize: "s"
+      }, rows);
+    }
+  }]);
+  return CalculationVars;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
 CalculationVars.defaultProps = {
   name: 'variables',
   includeSiblings: false
@@ -5780,9 +5949,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_13___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! @osd/i18n/react */ "@osd/i18n/react");
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_14___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -5839,228 +6021,237 @@ function newAnnotation() {
     ignore_panel_filters: 1
   };
 }
-const RESTRICT_FIELDS = [_plugins_data_public__WEBPACK_IMPORTED_MODULE_4__["OSD_FIELD_TYPES"].DATE];
-class AnnotationsEditor extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  constructor(props) {
-    super(props);
-    _defineProperty(this, "handleQueryChange", (model, filter) => {
-      const part = {
+var RESTRICT_FIELDS = [_plugins_data_public__WEBPACK_IMPORTED_MODULE_4__["OSD_FIELD_TYPES"].DATE];
+var AnnotationsEditor = /*#__PURE__*/function (_Component) {
+  _inherits(AnnotationsEditor, _Component);
+  var _super = _createSuper(AnnotationsEditor);
+  function AnnotationsEditor(props) {
+    var _this;
+    _classCallCheck(this, AnnotationsEditor);
+    _this = _super.call(this, props);
+    _defineProperty(_assertThisInitialized(_this), "handleQueryChange", function (model, filter) {
+      var part = {
         query_string: filter
       };
-      _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleChange(this.props, {
-        ...model,
-        ...part
-      });
+      _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleChange(_this.props, _objectSpread(_objectSpread({}, model), part));
     });
-    this.renderRow = this.renderRow.bind(this);
+    _this.renderRow = _this.renderRow.bind(_assertThisInitialized(_this));
+    return _this;
   }
-  handleChange(item, name) {
-    return e => {
-      const handleChange = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleChange.bind(null, this.props);
-      const part = {};
-      part[name] = lodash__WEBPACK_IMPORTED_MODULE_2___default.a.get(e, '[0].value', lodash__WEBPACK_IMPORTED_MODULE_2___default.a.get(e, 'target.value'));
-      handleChange(lodash__WEBPACK_IMPORTED_MODULE_2___default.a.assign({}, item, part));
-    };
-  }
-  renderRow(row) {
-    const defaults = {
-      fields: '',
-      template: '',
-      index_pattern: '*',
-      query_string: {
-        query: '',
-        language: Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_12__["getDefaultQueryLanguage"])()
-      }
-    };
-    const model = {
-      ...defaults,
-      ...row
-    };
-    const handleChange = part => {
-      const fn = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleChange.bind(null, this.props);
-      fn(lodash__WEBPACK_IMPORTED_MODULE_2___default.a.assign({}, model, part));
-    };
-    const togglePanelActivation = () => {
-      handleChange({
-        hidden: !model.hidden
-      });
-    };
-    const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["htmlIdGenerator"])(model.id);
-    const handleAdd = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleAdd.bind(null, this.props, newAnnotation);
-    const handleDelete = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleDelete.bind(null, this.props, model);
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-      className: "tvbAnnotationsEditor",
-      key: model.id
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexGroup"], {
-      responsive: false
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexItem"], {
-      grow: false
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_picker__WEBPACK_IMPORTED_MODULE_6__["ColorPicker"], {
-      disableTrash: true,
-      onChange: handleChange,
-      name: "color",
-      value: model.color
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexItem"], {
-      className: "tvbAggRow__children"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexGroup"], {
-      responsive: false,
-      wrap: true,
-      gutterSize: "m"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFormRow"], {
-      id: htmlId('indexPattern'),
-      label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__["FormattedMessage"], {
-        id: "visTypeTimeseries.annotationsEditor.indexPatternLabel",
-        defaultMessage: "Index pattern (required)"
-      }),
-      fullWidth: true
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFieldText"], {
-      onChange: this.handleChange(model, 'index_pattern'),
-      value: model.index_pattern,
-      fullWidth: true
-    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFormRow"], {
-      id: htmlId('timeField'),
-      label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__["FormattedMessage"], {
-        id: "visTypeTimeseries.annotationsEditor.timeFieldLabel",
-        defaultMessage: "Time field (required)"
-      }),
-      fullWidth: true
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_aggs_field_select__WEBPACK_IMPORTED_MODULE_7__["FieldSelect"], {
-      restrict: RESTRICT_FIELDS,
-      value: model.time_field,
-      onChange: this.handleChange(model, 'time_field'),
-      indexPattern: model.index_pattern,
-      fields: this.props.fields,
-      fullWidth: true
-    })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiSpacer"], {
-      size: "m"
-    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexGroup"], {
-      responsive: false,
-      wrap: true,
-      gutterSize: "m"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFormRow"], {
-      id: htmlId('queryString'),
-      label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__["FormattedMessage"], {
-        id: "visTypeTimeseries.annotationsEditor.queryStringLabel",
-        defaultMessage: "Query string"
-      }),
-      fullWidth: true
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_query_bar_wrapper__WEBPACK_IMPORTED_MODULE_11__["QueryBarWrapper"], {
-      query: {
-        language: model.query_string.language || Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_12__["getDefaultQueryLanguage"])(),
-        query: model.query_string.query || ''
-      },
-      onChange: query => this.handleQueryChange(model, query),
-      indexPatterns: [model.index_pattern]
-    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexItem"], {
-      grow: false
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__["FormattedMessage"], {
-      id: "visTypeTimeseries.annotationsEditor.ignoreGlobalFiltersLabel",
-      defaultMessage: "Ignore global filters?"
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiSpacer"], {
-      size: "m"
-    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_10__["YesNo"], {
-      value: model.ignore_global_filters,
-      name: "ignore_global_filters",
-      onChange: handleChange
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexItem"], {
-      grow: false
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__["FormattedMessage"], {
-      id: "visTypeTimeseries.annotationsEditor.ignorePanelFiltersLabel",
-      defaultMessage: "Ignore panel filters?"
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiSpacer"], {
-      size: "xs"
-    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_10__["YesNo"], {
-      value: model.ignore_panel_filters,
-      name: "ignore_panel_filters",
-      onChange: handleChange
-    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiSpacer"], {
-      size: "m"
-    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexGroup"], {
-      responsive: false,
-      wrap: true,
-      gutterSize: "m"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFormRow"], {
-      id: htmlId('icon'),
-      label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__["FormattedMessage"], {
-        id: "visTypeTimeseries.annotationsEditor.iconLabel",
-        defaultMessage: "Icon (required)"
-      })
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_icon_select_icon_select__WEBPACK_IMPORTED_MODULE_9__["IconSelect"], {
-      value: model.icon,
-      onChange: this.handleChange(model, 'icon')
-    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFormRow"], {
-      id: htmlId('fields'),
-      label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__["FormattedMessage"], {
-        id: "visTypeTimeseries.annotationsEditor.fieldsLabel",
-        defaultMessage: "Fields (required - comma separated paths)"
-      }),
-      fullWidth: true
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFieldText"], {
-      onChange: this.handleChange(model, 'fields'),
-      value: model.fields,
-      fullWidth: true
-    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFormRow"], {
-      id: htmlId('rowTemplate'),
-      label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__["FormattedMessage"], {
-        id: "visTypeTimeseries.annotationsEditor.rowTemplateLabel",
-        defaultMessage: "Row template (required)"
-      }),
-      helpText: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__["FormattedMessage"], {
-        id: "visTypeTimeseries.annotationsEditor.rowTemplateHelpText",
-        defaultMessage: "eg.{rowTemplateExample}",
-        values: {
-          rowTemplateExample: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiCode"], null, '{{field}}')
+  _createClass(AnnotationsEditor, [{
+    key: "handleChange",
+    value: function handleChange(item, name) {
+      var _this2 = this;
+      return function (e) {
+        var handleChange = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleChange.bind(null, _this2.props);
+        var part = {};
+        part[name] = lodash__WEBPACK_IMPORTED_MODULE_2___default.a.get(e, '[0].value', lodash__WEBPACK_IMPORTED_MODULE_2___default.a.get(e, 'target.value'));
+        handleChange(lodash__WEBPACK_IMPORTED_MODULE_2___default.a.assign({}, item, part));
+      };
+    }
+  }, {
+    key: "renderRow",
+    value: function renderRow(row) {
+      var _this3 = this;
+      var defaults = {
+        fields: '',
+        template: '',
+        index_pattern: '*',
+        query_string: {
+          query: '',
+          language: Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_12__["getDefaultQueryLanguage"])()
         }
-      })),
-      fullWidth: true
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFieldText"], {
-      onChange: this.handleChange(model, 'template'),
-      value: model.template,
-      fullWidth: true
-    }))))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexItem"], {
-      grow: false
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_add_delete_buttons__WEBPACK_IMPORTED_MODULE_5__["AddDeleteButtons"], {
-      onAdd: handleAdd,
-      onDelete: handleDelete,
-      togglePanelActivation: togglePanelActivation,
-      isPanelActive: !model.hidden
-    }))));
-  }
-  render() {
-    const {
-      model
-    } = this.props;
-    let content;
-    if (!model.annotations || !model.annotations.length) {
-      const handleAdd = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleAdd.bind(null, this.props, newAnnotation);
-      content = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiText"], {
-        textAlign: "center"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__["FormattedMessage"], {
-        id: "visTypeTimeseries.annotationsEditor.howToCreateAnnotationDataSourceDescription",
-        defaultMessage: "Click the button below to create an annotation data source."
-      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiButton"], {
-        fill: true,
-        onClick: handleAdd
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__["FormattedMessage"], {
-        id: "visTypeTimeseries.annotationsEditor.addDataSourceButtonLabel",
-        defaultMessage: "Add data source"
-      })));
-    } else {
-      const annotations = model.annotations.map(this.renderRow);
-      content = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiTitle"], {
-        size: "s"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__["FormattedMessage"], {
-        id: "visTypeTimeseries.annotationsEditor.dataSourcesLabel",
-        defaultMessage: "Data sources"
+      };
+      var model = _objectSpread(_objectSpread({}, defaults), row);
+      var handleChange = function handleChange(part) {
+        var fn = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleChange.bind(null, _this3.props);
+        fn(lodash__WEBPACK_IMPORTED_MODULE_2___default.a.assign({}, model, part));
+      };
+      var togglePanelActivation = function togglePanelActivation() {
+        handleChange({
+          hidden: !model.hidden
+        });
+      };
+      var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["htmlIdGenerator"])(model.id);
+      var handleAdd = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleAdd.bind(null, this.props, newAnnotation);
+      var handleDelete = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleDelete.bind(null, this.props, model);
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+        className: "tvbAnnotationsEditor",
+        key: model.id
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexGroup"], {
+        responsive: false
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexItem"], {
+        grow: false
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_picker__WEBPACK_IMPORTED_MODULE_6__["ColorPicker"], {
+        disableTrash: true,
+        onChange: handleChange,
+        name: "color",
+        value: model.color
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexItem"], {
+        className: "tvbAggRow__children"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexGroup"], {
+        responsive: false,
+        wrap: true,
+        gutterSize: "m"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFormRow"], {
+        id: htmlId('indexPattern'),
+        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__["FormattedMessage"], {
+          id: "visTypeTimeseries.annotationsEditor.indexPatternLabel",
+          defaultMessage: "Index pattern (required)"
+        }),
+        fullWidth: true
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFieldText"], {
+        onChange: this.handleChange(model, 'index_pattern'),
+        value: model.index_pattern,
+        fullWidth: true
+      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFormRow"], {
+        id: htmlId('timeField'),
+        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__["FormattedMessage"], {
+          id: "visTypeTimeseries.annotationsEditor.timeFieldLabel",
+          defaultMessage: "Time field (required)"
+        }),
+        fullWidth: true
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_aggs_field_select__WEBPACK_IMPORTED_MODULE_7__["FieldSelect"], {
+        restrict: RESTRICT_FIELDS,
+        value: model.time_field,
+        onChange: this.handleChange(model, 'time_field'),
+        indexPattern: model.index_pattern,
+        fields: this.props.fields,
+        fullWidth: true
+      })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiSpacer"], {
+        size: "m"
+      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexGroup"], {
+        responsive: false,
+        wrap: true,
+        gutterSize: "m"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFormRow"], {
+        id: htmlId('queryString'),
+        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__["FormattedMessage"], {
+          id: "visTypeTimeseries.annotationsEditor.queryStringLabel",
+          defaultMessage: "Query string"
+        }),
+        fullWidth: true
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_query_bar_wrapper__WEBPACK_IMPORTED_MODULE_11__["QueryBarWrapper"], {
+        query: {
+          language: model.query_string.language || Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_12__["getDefaultQueryLanguage"])(),
+          query: model.query_string.query || ''
+        },
+        onChange: function onChange(query) {
+          return _this3.handleQueryChange(model, query);
+        },
+        indexPatterns: [model.index_pattern]
+      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexItem"], {
+        grow: false
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__["FormattedMessage"], {
+        id: "visTypeTimeseries.annotationsEditor.ignoreGlobalFiltersLabel",
+        defaultMessage: "Ignore global filters?"
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiSpacer"], {
+        size: "m"
+      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_10__["YesNo"], {
+        value: model.ignore_global_filters,
+        name: "ignore_global_filters",
+        onChange: handleChange
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexItem"], {
+        grow: false
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__["FormattedMessage"], {
+        id: "visTypeTimeseries.annotationsEditor.ignorePanelFiltersLabel",
+        defaultMessage: "Ignore panel filters?"
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiSpacer"], {
+        size: "xs"
+      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_10__["YesNo"], {
+        value: model.ignore_panel_filters,
+        name: "ignore_panel_filters",
+        onChange: handleChange
       }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiSpacer"], {
         size: "m"
-      }), annotations);
+      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexGroup"], {
+        responsive: false,
+        wrap: true,
+        gutterSize: "m"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFormRow"], {
+        id: htmlId('icon'),
+        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__["FormattedMessage"], {
+          id: "visTypeTimeseries.annotationsEditor.iconLabel",
+          defaultMessage: "Icon (required)"
+        })
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_icon_select_icon_select__WEBPACK_IMPORTED_MODULE_9__["IconSelect"], {
+        value: model.icon,
+        onChange: this.handleChange(model, 'icon')
+      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFormRow"], {
+        id: htmlId('fields'),
+        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__["FormattedMessage"], {
+          id: "visTypeTimeseries.annotationsEditor.fieldsLabel",
+          defaultMessage: "Fields (required - comma separated paths)"
+        }),
+        fullWidth: true
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFieldText"], {
+        onChange: this.handleChange(model, 'fields'),
+        value: model.fields,
+        fullWidth: true
+      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFormRow"], {
+        id: htmlId('rowTemplate'),
+        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__["FormattedMessage"], {
+          id: "visTypeTimeseries.annotationsEditor.rowTemplateLabel",
+          defaultMessage: "Row template (required)"
+        }),
+        helpText: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__["FormattedMessage"], {
+          id: "visTypeTimeseries.annotationsEditor.rowTemplateHelpText",
+          defaultMessage: "eg.{rowTemplateExample}",
+          values: {
+            rowTemplateExample: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiCode"], null, '{{field}}')
+          }
+        })),
+        fullWidth: true
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFieldText"], {
+        onChange: this.handleChange(model, 'template'),
+        value: model.template,
+        fullWidth: true
+      }))))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiFlexItem"], {
+        grow: false
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_add_delete_buttons__WEBPACK_IMPORTED_MODULE_5__["AddDeleteButtons"], {
+        onAdd: handleAdd,
+        onDelete: handleDelete,
+        togglePanelActivation: togglePanelActivation,
+        isPanelActive: !model.hidden
+      }))));
     }
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-      className: "tvbAnnotationsEditor__container"
-    }, content);
-  }
-}
+  }, {
+    key: "render",
+    value: function render() {
+      var model = this.props.model;
+      var content;
+      if (!model.annotations || !model.annotations.length) {
+        var handleAdd = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleAdd.bind(null, this.props, newAnnotation);
+        content = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiText"], {
+          textAlign: "center"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__["FormattedMessage"], {
+          id: "visTypeTimeseries.annotationsEditor.howToCreateAnnotationDataSourceDescription",
+          defaultMessage: "Click the button below to create an annotation data source."
+        })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiButton"], {
+          fill: true,
+          onClick: handleAdd
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__["FormattedMessage"], {
+          id: "visTypeTimeseries.annotationsEditor.addDataSourceButtonLabel",
+          defaultMessage: "Add data source"
+        })));
+      } else {
+        var annotations = model.annotations.map(this.renderRow);
+        content = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiTitle"], {
+          size: "s"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_14__["FormattedMessage"], {
+          id: "visTypeTimeseries.annotationsEditor.dataSourcesLabel",
+          defaultMessage: "Data sources"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_13__["EuiSpacer"], {
+          size: "m"
+        }), annotations);
+      }
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+        className: "tvbAnnotationsEditor__container"
+      }, content);
+    }
+  }]);
+  return AnnotationsEditor;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
 AnnotationsEditor.defaultProps = {
   name: 'annotations'
 };
@@ -6090,6 +6281,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_2__);
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -6126,34 +6323,36 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const COMMAS_NUMS_ONLY_RE = /[^0-9,]/g;
-function ColorPicker({
-  name,
-  value,
-  disableTrash = false,
-  onChange
-}) {
-  const initialColorValue = value !== null && value !== void 0 && value.includes('rgba') ? value.replace(COMMAS_NUMS_ONLY_RE, '') : value;
-  const [color, setColor] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(initialColorValue || '');
-  const handleColorChange = (text, {
-    rgba,
-    hex
-  }) => {
+var COMMAS_NUMS_ONLY_RE = /[^0-9,]/g;
+function ColorPicker(_ref) {
+  var name = _ref.name,
+    value = _ref.value,
+    _ref$disableTrash = _ref.disableTrash,
+    disableTrash = _ref$disableTrash === void 0 ? false : _ref$disableTrash,
+    onChange = _ref.onChange;
+  var initialColorValue = value !== null && value !== void 0 && value.includes('rgba') ? value.replace(COMMAS_NUMS_ONLY_RE, '') : value;
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(initialColorValue || ''),
+    _useState2 = _slicedToArray(_useState, 2),
+    color = _useState2[0],
+    setColor = _useState2[1];
+  var handleColorChange = function handleColorChange(text, _ref2) {
+    var rgba = _ref2.rgba,
+      hex = _ref2.hex;
     setColor(text);
-    const part = {};
-    part[name] = hex ? `rgba(${rgba.join(',')})` : '';
+    var part = {};
+    part[name] = hex ? "rgba(".concat(rgba.join(','), ")") : '';
     onChange(part);
   };
-  const handleClear = () => {
+  var handleClear = function handleClear() {
     setColor('');
-    const part = {};
+    var part = {};
     part[name] = null;
     onChange(part);
   };
-  const label = value ? _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visTypeTimeseries.colorPicker.notAccessibleWithValueAriaLabel', {
+  var label = value ? _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visTypeTimeseries.colorPicker.notAccessibleWithValueAriaLabel', {
     defaultMessage: 'Color picker ({value}), not accessible',
     values: {
-      value
+      value: value
     }
   }) : _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visTypeTimeseries.colorPicker.notAccessibleAriaLabel', {
     defaultMessage: 'Color picker, not accessible'
@@ -6210,6 +6409,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_7__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_8__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -6249,162 +6464,174 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-class ColorRulesUI extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  constructor(props) {
-    super(props);
-    this.renderRow = this.renderRow.bind(this);
+var ColorRulesUI = /*#__PURE__*/function (_Component) {
+  _inherits(ColorRulesUI, _Component);
+  var _super = _createSuper(ColorRulesUI);
+  function ColorRulesUI(props) {
+    var _this;
+    _classCallCheck(this, ColorRulesUI);
+    _this = _super.call(this, props);
+    _this.renderRow = _this.renderRow.bind(_assertThisInitialized(_this));
+    return _this;
   }
-  handleChange(item, name, cast = String) {
-    return e => {
-      const handleChange = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_4__["collectionActions"].handleChange.bind(null, this.props);
-      const part = {};
-      part[name] = cast(lodash__WEBPACK_IMPORTED_MODULE_2___default.a.get(e, '[0].value', lodash__WEBPACK_IMPORTED_MODULE_2___default.a.get(e, 'target.value')));
-      if (part[name] === 'undefined') part[name] = undefined;
-      if (cast === Number && isNaN(part[name])) part[name] = undefined;
-      handleChange(lodash__WEBPACK_IMPORTED_MODULE_2___default.a.assign({}, item, part));
-    };
-  }
-  renderRow(row, i, items) {
-    const defaults = {
-      value: 0
-    };
-    const model = {
-      ...defaults,
-      ...row
-    };
-    const handleAdd = () => _lib_collection_actions__WEBPACK_IMPORTED_MODULE_4__["collectionActions"].handleAdd(this.props);
-    const handleDelete = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_4__["collectionActions"].handleDelete.bind(null, this.props, model);
-    const {
-      intl
-    } = this.props;
-    const operatorOptions = [{
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.colorRules.greaterThanLabel',
-        defaultMessage: '> greater than'
-      }),
-      value: 'gt'
-    }, {
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.colorRules.greaterThanOrEqualLabel',
-        defaultMessage: '>= greater than or equal'
-      }),
-      value: 'gte'
-    }, {
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.colorRules.lessThanLabel',
-        defaultMessage: '< less than'
-      }),
-      value: 'lt'
-    }, {
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.colorRules.lessThanOrEqualLabel',
-        defaultMessage: '<= less than or equal'
-      }),
-      value: 'lte'
-    }];
-    const handleColorChange = part => {
-      const handleChange = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_4__["collectionActions"].handleChange.bind(null, this.props);
-      handleChange(lodash__WEBPACK_IMPORTED_MODULE_2___default.a.assign({}, model, part));
-    };
-    const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["htmlIdGenerator"])(model.id);
-    const selectedOperatorOption = operatorOptions.find(option => {
-      return model.operator === option.value;
-    });
-    const labelStyle = {
-      marginBottom: 0
-    };
-    let secondary;
-    if (!this.props.hideSecondary) {
-      secondary = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1__["Fragment"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], {
+  _createClass(ColorRulesUI, [{
+    key: "handleChange",
+    value: function handleChange(item, name) {
+      var _this2 = this;
+      var cast = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : String;
+      return function (e) {
+        var handleChange = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_4__["collectionActions"].handleChange.bind(null, _this2.props);
+        var part = {};
+        part[name] = cast(lodash__WEBPACK_IMPORTED_MODULE_2___default.a.get(e, '[0].value', lodash__WEBPACK_IMPORTED_MODULE_2___default.a.get(e, 'target.value')));
+        if (part[name] === 'undefined') part[name] = undefined;
+        if (cast === Number && isNaN(part[name])) part[name] = undefined;
+        handleChange(lodash__WEBPACK_IMPORTED_MODULE_2___default.a.assign({}, item, part));
+      };
+    }
+  }, {
+    key: "renderRow",
+    value: function renderRow(row, i, items) {
+      var _this3 = this;
+      var defaults = {
+        value: 0
+      };
+      var model = _objectSpread(_objectSpread({}, defaults), row);
+      var handleAdd = function handleAdd() {
+        return _lib_collection_actions__WEBPACK_IMPORTED_MODULE_4__["collectionActions"].handleAdd(_this3.props);
+      };
+      var handleDelete = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_4__["collectionActions"].handleDelete.bind(null, this.props, model);
+      var intl = this.props.intl;
+      var operatorOptions = [{
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.colorRules.greaterThanLabel',
+          defaultMessage: '> greater than'
+        }),
+        value: 'gt'
+      }, {
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.colorRules.greaterThanOrEqualLabel',
+          defaultMessage: '>= greater than or equal'
+        }),
+        value: 'gte'
+      }, {
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.colorRules.lessThanLabel',
+          defaultMessage: '< less than'
+        }),
+        value: 'lt'
+      }, {
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.colorRules.lessThanOrEqualLabel',
+          defaultMessage: '<= less than or equal'
+        }),
+        value: 'lte'
+      }];
+      var handleColorChange = function handleColorChange(part) {
+        var handleChange = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_4__["collectionActions"].handleChange.bind(null, _this3.props);
+        handleChange(lodash__WEBPACK_IMPORTED_MODULE_2___default.a.assign({}, model, part));
+      };
+      var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["htmlIdGenerator"])(model.id);
+      var selectedOperatorOption = operatorOptions.find(function (option) {
+        return model.operator === option.value;
+      });
+      var labelStyle = {
+        marginBottom: 0
+      };
+      var secondary;
+      if (!this.props.hideSecondary) {
+        secondary = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1__["Fragment"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFormLabel"], {
+          style: labelStyle
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_7__["FormattedMessage"], {
+          id: "visTypeTimeseries.colorRules.setSecondaryColorLabel",
+          defaultMessage: "and {secondaryName} to",
+          values: {
+            secondaryName: this.props.secondaryName
+          },
+          description: "Part of a larger string: Set {primaryName} to {color} and {secondaryName} to {color} if metric is {greaterOrLessThan} {value}."
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_picker__WEBPACK_IMPORTED_MODULE_5__["ColorPicker"], {
+          onChange: handleColorChange,
+          name: this.props.secondaryVarName,
+          value: model[this.props.secondaryVarName]
+        })));
+      }
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexGroup"], {
+        wrap: true,
+        responsive: false,
+        gutterSize: "s",
+        key: model.id,
+        alignItems: "center",
+        className: "tvbColorRules__rule"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], {
         grow: false
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFormLabel"], {
         style: labelStyle
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_7__["FormattedMessage"], {
-        id: "visTypeTimeseries.colorRules.setSecondaryColorLabel",
-        defaultMessage: "and {secondaryName} to",
+        id: "visTypeTimeseries.colorRules.setPrimaryColorLabel",
+        defaultMessage: "Set {primaryName} to",
         values: {
-          secondaryName: this.props.secondaryName
+          primaryName: this.props.primaryName
         },
         description: "Part of a larger string: Set {primaryName} to {color} and {secondaryName} to {color} if metric is {greaterOrLessThan} {value}."
       }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], {
         grow: false
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_picker__WEBPACK_IMPORTED_MODULE_5__["ColorPicker"], {
         onChange: handleColorChange,
-        name: this.props.secondaryVarName,
-        value: model[this.props.secondaryVarName]
+        name: this.props.primaryVarName,
+        value: model[this.props.primaryVarName]
+      })), secondary, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], {
+        grow: false
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFormLabel"], {
+        style: labelStyle,
+        htmlFor: htmlId('ifMetricIs')
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_7__["FormattedMessage"], {
+        id: "visTypeTimeseries.colorRules.ifMetricIsLabel",
+        defaultMessage: "if metric is",
+        description: "Part of a larger string: Set {primaryName} to {color} and {secondaryName} to {color} if metric is {greaterOrLessThan} {value}."
+      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiComboBox"], {
+        id: htmlId('ifMetricIs'),
+        options: operatorOptions,
+        selectedOptions: selectedOperatorOption ? [selectedOperatorOption] : [],
+        onChange: this.handleChange(model, 'operator'),
+        singleSelection: {
+          asPlainText: true
+        },
+        "data-test-subj": "colorRuleOperator",
+        fullWidth: true
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFieldNumber"], {
+        "aria-label": intl.formatMessage({
+          id: 'visTypeTimeseries.colorRules.valueAriaLabel',
+          defaultMessage: 'Value'
+        }),
+        value: model.value,
+        onChange: this.handleChange(model, 'value', Number),
+        "data-test-subj": "colorRuleValue",
+        fullWidth: true
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], {
+        grow: false
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_add_delete_buttons__WEBPACK_IMPORTED_MODULE_3__["AddDeleteButtons"], {
+        onAdd: handleAdd,
+        onDelete: handleDelete,
+        disableDelete: items.length < 2,
+        responsive: false
       })));
     }
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexGroup"], {
-      wrap: true,
-      responsive: false,
-      gutterSize: "s",
-      key: model.id,
-      alignItems: "center",
-      className: "tvbColorRules__rule"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], {
-      grow: false
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFormLabel"], {
-      style: labelStyle
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_7__["FormattedMessage"], {
-      id: "visTypeTimeseries.colorRules.setPrimaryColorLabel",
-      defaultMessage: "Set {primaryName} to",
-      values: {
-        primaryName: this.props.primaryName
-      },
-      description: "Part of a larger string: Set {primaryName} to {color} and {secondaryName} to {color} if metric is {greaterOrLessThan} {value}."
-    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], {
-      grow: false
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_picker__WEBPACK_IMPORTED_MODULE_5__["ColorPicker"], {
-      onChange: handleColorChange,
-      name: this.props.primaryVarName,
-      value: model[this.props.primaryVarName]
-    })), secondary, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], {
-      grow: false
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFormLabel"], {
-      style: labelStyle,
-      htmlFor: htmlId('ifMetricIs')
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_7__["FormattedMessage"], {
-      id: "visTypeTimeseries.colorRules.ifMetricIsLabel",
-      defaultMessage: "if metric is",
-      description: "Part of a larger string: Set {primaryName} to {color} and {secondaryName} to {color} if metric is {greaterOrLessThan} {value}."
-    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiComboBox"], {
-      id: htmlId('ifMetricIs'),
-      options: operatorOptions,
-      selectedOptions: selectedOperatorOption ? [selectedOperatorOption] : [],
-      onChange: this.handleChange(model, 'operator'),
-      singleSelection: {
-        asPlainText: true
-      },
-      "data-test-subj": "colorRuleOperator",
-      fullWidth: true
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFieldNumber"], {
-      "aria-label": intl.formatMessage({
-        id: 'visTypeTimeseries.colorRules.valueAriaLabel',
-        defaultMessage: 'Value'
-      }),
-      value: model.value,
-      onChange: this.handleChange(model, 'value', Number),
-      "data-test-subj": "colorRuleValue",
-      fullWidth: true
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], {
-      grow: false
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_add_delete_buttons__WEBPACK_IMPORTED_MODULE_3__["AddDeleteButtons"], {
-      onAdd: handleAdd,
-      onDelete: handleDelete,
-      disableDelete: items.length < 2,
-      responsive: false
-    })));
-  }
-  render() {
-    const {
-      model,
-      name
-    } = this.props;
-    if (!model[name]) return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null);
-    const rows = model[name].map(this.renderRow);
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, rows);
-  }
-}
+  }, {
+    key: "render",
+    value: function render() {
+      var _this$props = this.props,
+        model = _this$props.model,
+        name = _this$props.name;
+      if (!model[name]) return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null);
+      var rows = model[name].map(this.renderRow);
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, rows);
+    }
+  }]);
+  return ColorRulesUI;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
 ColorRulesUI.defaultProps = {
   name: 'color_rules',
   primaryName: _osd_i18n__WEBPACK_IMPORTED_MODULE_8__["i18n"].translate('visTypeTimeseries.colorRules.defaultPrimaryNameLabel', {
@@ -6427,7 +6654,7 @@ ColorRulesUI.propTypes = {
   secondaryVarName: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.string,
   hideSecondary: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.bool
 };
-const ColorRules = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_7__["injectI18n"])(ColorRulesUI);
+var ColorRules = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_7__["injectI18n"])(ColorRulesUI);
 
 /***/ }),
 
@@ -6454,9 +6681,26 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_5__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! @osd/i18n/react */ "@osd/i18n/react");
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_6__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -6494,130 +6738,237 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-const DEFAULT_OUTPUT_PRECISION = '2';
-class DataFormatPickerUI extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  constructor(props) {
-    super(props);
-    _defineProperty(this, "handleCustomChange", () => {
-      this.props.onChange([{
-        value: this.custom && this.custom.value || ''
+var DEFAULT_OUTPUT_PRECISION = '2';
+var DataFormatPickerUI = /*#__PURE__*/function (_Component) {
+  _inherits(DataFormatPickerUI, _Component);
+  var _super = _createSuper(DataFormatPickerUI);
+  function DataFormatPickerUI(props) {
+    var _this;
+    _classCallCheck(this, DataFormatPickerUI);
+    _this = _super.call(this, props);
+    _defineProperty(_assertThisInitialized(_this), "handleCustomChange", function () {
+      _this.props.onChange([{
+        value: _this.custom && _this.custom.value || ''
       }]);
     });
-    _defineProperty(this, "handleChange", selectedOptions => {
+    _defineProperty(_assertThisInitialized(_this), "handleChange", function (selectedOptions) {
       if (selectedOptions.length < 1) {
         return;
       }
       if (selectedOptions[0].value === 'custom') {
-        this.handleCustomChange();
+        _this.handleCustomChange();
       } else if (selectedOptions[0].value === 'duration') {
-        const {
-          from,
-          to,
-          decimals
-        } = this.state;
-        this.props.onChange([{
-          value: `${from},${to},${decimals}`
+        var _this$state = _this.state,
+          from = _this$state.from,
+          to = _this$state.to,
+          decimals = _this$state.decimals;
+        _this.props.onChange([{
+          value: "".concat(from, ",").concat(to, ",").concat(decimals)
         }]);
       } else {
-        this.props.onChange(selectedOptions);
+        _this.props.onChange(selectedOptions);
       }
     });
-    let _from;
-    let _to;
-    let _decimals;
+    var _from;
+    var _to;
+    var _decimals;
     if (Object(_lib_durations__WEBPACK_IMPORTED_MODULE_4__["isDuration"])(props.value)) {
-      [_from, _to, _decimals] = props.value.split(',');
+      var _props$value$split = props.value.split(',');
+      var _props$value$split2 = _slicedToArray(_props$value$split, 3);
+      _from = _props$value$split2[0];
+      _to = _props$value$split2[1];
+      _decimals = _props$value$split2[2];
     }
-    this.state = {
+    _this.state = {
       from: _from || 'ms',
       to: _to || 'ms',
       decimals: _decimals || ''
     };
+    return _this;
   }
-  handleDurationChange(name) {
-    return selectedOptions => {
-      if (selectedOptions.length < 1) {
-        return;
+  _createClass(DataFormatPickerUI, [{
+    key: "handleDurationChange",
+    value: function handleDurationChange(name) {
+      var _this2 = this;
+      return function (selectedOptions) {
+        if (selectedOptions.length < 1) {
+          return;
+        }
+        var newValue;
+        if (name === 'decimals') {
+          newValue = _this2.decimals.value;
+        } else {
+          newValue = selectedOptions[0].value;
+        }
+        _this2.setState(_defineProperty({}, name, newValue), function () {
+          var _this2$state = _this2.state,
+            from = _this2$state.from,
+            to = _this2$state.to,
+            decimals = _this2$state.decimals;
+          _this2.props.onChange([{
+            value: "".concat(from, ",").concat(to, ",").concat(decimals)
+          }]);
+        });
+      };
+    }
+  }, {
+    key: "render",
+    value: function render() {
+      var _this3 = this;
+      var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["htmlIdGenerator"])();
+      var value = this.props.value || '';
+      var defaultValue = value;
+      if (!lodash__WEBPACK_IMPORTED_MODULE_2___default.a.includes(['bytes', 'number', 'percent'], value)) {
+        defaultValue = 'custom';
       }
-      let newValue;
-      if (name === 'decimals') {
-        newValue = this.decimals.value;
-      } else {
-        newValue = selectedOptions[0].value;
+      if (Object(_lib_durations__WEBPACK_IMPORTED_MODULE_4__["isDuration"])(value)) {
+        defaultValue = 'duration';
       }
-      this.setState({
-        [name]: newValue
-      }, () => {
-        const {
-          from,
-          to,
-          decimals
-        } = this.state;
-        this.props.onChange([{
-          value: `${from},${to},${decimals}`
-        }]);
+      var intl = this.props.intl;
+      var options = [{
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.dataFormatPicker.bytesLabel',
+          defaultMessage: 'Bytes'
+        }),
+        value: 'bytes'
+      }, {
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.dataFormatPicker.numberLabel',
+          defaultMessage: 'Number'
+        }),
+        value: 'number'
+      }, {
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.dataFormatPicker.percentLabel',
+          defaultMessage: 'Percent'
+        }),
+        value: 'percent'
+      }, {
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.dataFormatPicker.durationLabel',
+          defaultMessage: 'Duration'
+        }),
+        value: 'duration'
+      }, {
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.dataFormatPicker.customLabel',
+          defaultMessage: 'Custom'
+        }),
+        value: 'custom'
+      }];
+      var selectedOption = options.find(function (option) {
+        return defaultValue === option.value;
       });
-    };
-  }
-  render() {
-    const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["htmlIdGenerator"])();
-    const value = this.props.value || '';
-    let defaultValue = value;
-    if (!lodash__WEBPACK_IMPORTED_MODULE_2___default.a.includes(['bytes', 'number', 'percent'], value)) {
-      defaultValue = 'custom';
-    }
-    if (Object(_lib_durations__WEBPACK_IMPORTED_MODULE_4__["isDuration"])(value)) {
-      defaultValue = 'duration';
-    }
-    const {
-      intl
-    } = this.props;
-    const options = [{
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.dataFormatPicker.bytesLabel',
-        defaultMessage: 'Bytes'
-      }),
-      value: 'bytes'
-    }, {
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.dataFormatPicker.numberLabel',
-        defaultMessage: 'Number'
-      }),
-      value: 'number'
-    }, {
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.dataFormatPicker.percentLabel',
-        defaultMessage: 'Percent'
-      }),
-      value: 'percent'
-    }, {
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.dataFormatPicker.durationLabel',
-        defaultMessage: 'Duration'
-      }),
-      value: 'duration'
-    }, {
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.dataFormatPicker.customLabel',
-        defaultMessage: 'Custom'
-      }),
-      value: 'custom'
-    }];
-    const selectedOption = options.find(option => {
-      return defaultValue === option.value;
-    });
-    let custom;
-    if (defaultValue === 'duration') {
-      const [from, to, decimals] = value.split(',');
-      const selectedFrom = _lib_durations__WEBPACK_IMPORTED_MODULE_4__["durationInputOptions"].find(option => from === option.value);
-      const selectedTo = _lib_durations__WEBPACK_IMPORTED_MODULE_4__["durationOutputOptions"].find(option => to === option.value);
+      var custom;
+      if (defaultValue === 'duration') {
+        var _value$split = value.split(','),
+          _value$split2 = _slicedToArray(_value$split, 3),
+          from = _value$split2[0],
+          to = _value$split2[1],
+          decimals = _value$split2[2];
+        var selectedFrom = _lib_durations__WEBPACK_IMPORTED_MODULE_4__["durationInputOptions"].find(function (option) {
+          return from === option.value;
+        });
+        var selectedTo = _lib_durations__WEBPACK_IMPORTED_MODULE_4__["durationOutputOptions"].find(function (option) {
+          return to === option.value;
+        });
+        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexGroup"], {
+          responsive: false,
+          gutterSize: "s"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFormRow"], {
+          id: htmlId('date'),
+          label: this.props.label
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiComboBox"], {
+          isClearable: false,
+          options: options,
+          selectedOptions: selectedOption ? [selectedOption] : [],
+          onChange: this.handleChange,
+          singleSelection: {
+            asPlainText: true
+          }
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFormRow"], {
+          id: htmlId('from'),
+          label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_6__["FormattedMessage"], {
+            id: "visTypeTimeseries.dataFormatPicker.fromLabel",
+            defaultMessage: "From"
+          })
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiComboBox"], {
+          isClearable: false,
+          options: _lib_durations__WEBPACK_IMPORTED_MODULE_4__["durationInputOptions"],
+          selectedOptions: selectedFrom ? [selectedFrom] : [],
+          onChange: this.handleDurationChange('from'),
+          singleSelection: {
+            asPlainText: true
+          }
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFormRow"], {
+          id: htmlId('to'),
+          label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_6__["FormattedMessage"], {
+            id: "visTypeTimeseries.dataFormatPicker.toLabel",
+            defaultMessage: "To"
+          })
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiComboBox"], {
+          isClearable: false,
+          options: _lib_durations__WEBPACK_IMPORTED_MODULE_4__["durationOutputOptions"],
+          selectedOptions: selectedTo ? [selectedTo] : [],
+          onChange: this.handleDurationChange('to'),
+          singleSelection: {
+            asPlainText: true
+          }
+        }))), selectedTo && selectedTo.value !== 'humanize' && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFormRow"], {
+          id: htmlId('decimal'),
+          label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_6__["FormattedMessage"], {
+            id: "visTypeTimeseries.dataFormatPicker.decimalPlacesLabel",
+            defaultMessage: "Decimal places"
+          })
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFieldText"], {
+          defaultValue: decimals,
+          inputRef: function inputRef(el) {
+            return _this3.decimals = el;
+          },
+          placeholder: DEFAULT_OUTPUT_PRECISION,
+          onChange: this.handleDurationChange('decimals')
+        }))));
+      }
+      if (defaultValue === 'custom') {
+        custom = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFormRow"], {
+          label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_6__["FormattedMessage"], {
+            id: "visTypeTimeseries.dataFormatPicker.formatStringLabel",
+            defaultMessage: "Format string"
+          }),
+          helpText: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_6__["FormattedMessage"], {
+            id: "visTypeTimeseries.dataFormatPicker.formatStringHelpText",
+            defaultMessage: "See {numeralJsLink}",
+            values: {
+              numeralJsLink: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiLink"], {
+                href: "http://numeraljs.com/#format",
+                target: "_BLANK"
+              }, "Numeral.js")
+            }
+          }))
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFieldText"], {
+          defaultValue: value,
+          inputRef: function inputRef(el) {
+            return _this3.custom = el;
+          },
+          onChange: this.handleCustomChange
+        })));
+      }
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexGroup"], {
         responsive: false,
         gutterSize: "s"
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
         grow: false
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFormRow"], {
-        id: htmlId('date'),
         label: this.props.label
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiComboBox"], {
         isClearable: false,
@@ -6626,97 +6977,13 @@ class DataFormatPickerUI extends react__WEBPACK_IMPORTED_MODULE_1__["Component"]
         onChange: this.handleChange,
         singleSelection: {
           asPlainText: true
-        }
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFormRow"], {
-        id: htmlId('from'),
-        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_6__["FormattedMessage"], {
-          id: "visTypeTimeseries.dataFormatPicker.fromLabel",
-          defaultMessage: "From"
-        })
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiComboBox"], {
-        isClearable: false,
-        options: _lib_durations__WEBPACK_IMPORTED_MODULE_4__["durationInputOptions"],
-        selectedOptions: selectedFrom ? [selectedFrom] : [],
-        onChange: this.handleDurationChange('from'),
-        singleSelection: {
-          asPlainText: true
-        }
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFormRow"], {
-        id: htmlId('to'),
-        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_6__["FormattedMessage"], {
-          id: "visTypeTimeseries.dataFormatPicker.toLabel",
-          defaultMessage: "To"
-        })
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiComboBox"], {
-        isClearable: false,
-        options: _lib_durations__WEBPACK_IMPORTED_MODULE_4__["durationOutputOptions"],
-        selectedOptions: selectedTo ? [selectedTo] : [],
-        onChange: this.handleDurationChange('to'),
-        singleSelection: {
-          asPlainText: true
-        }
-      }))), selectedTo && selectedTo.value !== 'humanize' && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFormRow"], {
-        id: htmlId('decimal'),
-        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_6__["FormattedMessage"], {
-          id: "visTypeTimeseries.dataFormatPicker.decimalPlacesLabel",
-          defaultMessage: "Decimal places"
-        })
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFieldText"], {
-        defaultValue: decimals,
-        inputRef: el => this.decimals = el,
-        placeholder: DEFAULT_OUTPUT_PRECISION,
-        onChange: this.handleDurationChange('decimals')
-      }))));
+        },
+        "data-test-subj": "tsvbDataFormatPicker"
+      }))), custom);
     }
-    if (defaultValue === 'custom') {
-      custom = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFormRow"], {
-        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_6__["FormattedMessage"], {
-          id: "visTypeTimeseries.dataFormatPicker.formatStringLabel",
-          defaultMessage: "Format string"
-        }),
-        helpText: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_6__["FormattedMessage"], {
-          id: "visTypeTimeseries.dataFormatPicker.formatStringHelpText",
-          defaultMessage: "See {numeralJsLink}",
-          values: {
-            numeralJsLink: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiLink"], {
-              href: "http://numeraljs.com/#format",
-              target: "_BLANK"
-            }, "Numeral.js")
-          }
-        }))
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFieldText"], {
-        defaultValue: value,
-        inputRef: el => this.custom = el,
-        onChange: this.handleCustomChange
-      })));
-    }
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexGroup"], {
-      responsive: false,
-      gutterSize: "s"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
-      grow: false
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFormRow"], {
-      label: this.props.label
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiComboBox"], {
-      isClearable: false,
-      options: options,
-      selectedOptions: selectedOption ? [selectedOption] : [],
-      onChange: this.handleChange,
-      singleSelection: {
-        asPlainText: true
-      },
-      "data-test-subj": "tsvbDataFormatPicker"
-    }))), custom);
-  }
-}
+  }]);
+  return DataFormatPickerUI;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
 DataFormatPickerUI.defaultProps = {
   label: _osd_i18n__WEBPACK_IMPORTED_MODULE_5__["i18n"].translate('visTypeTimeseries.defaultDataFormatterLabel', {
     defaultMessage: 'Data Formatter'
@@ -6727,7 +6994,7 @@ DataFormatPickerUI.propTypes = {
   label: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.string,
   onChange: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.func
 };
-const DataFormatPicker = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_6__["injectI18n"])(DataFormatPickerUI);
+var DataFormatPicker = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_6__["injectI18n"])(DataFormatPickerUI);
 
 /***/ }),
 
@@ -6786,23 +7053,21 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const guidPattern = /\[[[a-f\d-\\]{36}\]/g;
+var guidPattern = /\[[[a-f\d-\\]{36}\]/g;
 function ErrorComponent(props) {
-  const {
-    error
-  } = props;
-  let additionalInfo;
-  const type = lodash__WEBPACK_IMPORTED_MODULE_3___default.a.get(error, 'error.caused_by.type') || lodash__WEBPACK_IMPORTED_MODULE_3___default.a.get(error, 'error.type');
-  let reason = lodash__WEBPACK_IMPORTED_MODULE_3___default.a.get(error, 'error.caused_by.reason');
-  const title = lodash__WEBPACK_IMPORTED_MODULE_3___default.a.get(error, 'error.caused_by.title');
+  var error = props.error;
+  var additionalInfo;
+  var type = lodash__WEBPACK_IMPORTED_MODULE_3___default.a.get(error, 'error.caused_by.type') || lodash__WEBPACK_IMPORTED_MODULE_3___default.a.get(error, 'error.type');
+  var reason = lodash__WEBPACK_IMPORTED_MODULE_3___default.a.get(error, 'error.caused_by.reason');
+  var title = lodash__WEBPACK_IMPORTED_MODULE_3___default.a.get(error, 'error.caused_by.title');
   if (!reason) {
     reason = lodash__WEBPACK_IMPORTED_MODULE_3___default.a.get(error, 'message');
   }
   if (['runtime_exception', 'illegal_argument_exception'].includes(type)) {
-    reason = lodash__WEBPACK_IMPORTED_MODULE_3___default.a.get(error, 'error.reason').replace(guidPattern, ``);
+    reason = lodash__WEBPACK_IMPORTED_MODULE_3___default.a.get(error, 'error.reason').replace(guidPattern, "");
   }
   if (type === 'script_exception') {
-    const scriptStack = lodash__WEBPACK_IMPORTED_MODULE_3___default.a.get(error, 'error.caused_by.script_stack');
+    var scriptStack = lodash__WEBPACK_IMPORTED_MODULE_3___default.a.get(error, 'error.caused_by.script_stack');
     reason = lodash__WEBPACK_IMPORTED_MODULE_3___default.a.get(error, 'error.caused_by.caused_by.reason');
     additionalInfo = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
       className: "tvbError__additional"
@@ -6893,7 +7158,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const ICONS = [{
+var ICONS = [{
   value: 'fa-asterisk',
   label: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('visTypeTimeseries.iconSelect.asteriskLabel', {
     defaultMessage: 'Asterisk'
@@ -6969,19 +7234,19 @@ const ICONS = [{
     defaultMessage: 'Heart'
   })
 }];
-function IconView({
-  value: icon,
-  label
-}) {
+function IconView(_ref) {
+  var icon = _ref.value,
+    label = _ref.label;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiIcon"], {
     type: _visualizations_constants_icons__WEBPACK_IMPORTED_MODULE_4__["ICON_TYPES_MAP"][icon]
-  }), ` ${label}`);
+  }), " ".concat(label));
 }
-function IconSelect({
-  value,
-  onChange
-}) {
-  const selectedIcon = ICONS.find(option => value === option.value) || ICONS[0];
+function IconSelect(_ref2) {
+  var value = _ref2.value,
+    onChange = _ref2.onChange;
+  var selectedIcon = ICONS.find(function (option) {
+    return value === option.value;
+  }) || ICONS[0];
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiComboBox"], {
     isClearable: false,
     options: ICONS,
@@ -7032,6 +7297,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _common_panel_types__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ../../../common/panel_types */ "./common/panel_types.ts");
 /* harmony import */ var _lib_check_ui_restrictions__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ../lib/check_ui_restrictions */ "./public/application/lib/check_ui_restrictions.js");
 /* harmony import */ var _contexts_vis_data_context__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ../contexts/vis_data_context */ "./public/application/contexts/vis_data_context.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -7078,9 +7349,9 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const RESTRICT_FIELDS = [_plugins_data_public__WEBPACK_IMPORTED_MODULE_8__["OSD_FIELD_TYPES"].DATE];
-const validateIntervalValue = intervalValue => {
-  const isAutoOrGteInterval = Object(_lib_get_interval__WEBPACK_IMPORTED_MODULE_10__["isGteInterval"])(intervalValue) || Object(_lib_get_interval__WEBPACK_IMPORTED_MODULE_10__["isAutoInterval"])(intervalValue);
+var RESTRICT_FIELDS = [_plugins_data_public__WEBPACK_IMPORTED_MODULE_8__["OSD_FIELD_TYPES"].DATE];
+var validateIntervalValue = function validateIntervalValue(intervalValue) {
+  var isAutoOrGteInterval = Object(_lib_get_interval__WEBPACK_IMPORTED_MODULE_10__["isGteInterval"])(intervalValue) || Object(_lib_get_interval__WEBPACK_IMPORTED_MODULE_10__["isAutoInterval"])(intervalValue);
   if (isAutoOrGteInterval) {
     return {
       isValid: true
@@ -7088,24 +7359,25 @@ const validateIntervalValue = intervalValue => {
   }
   return Object(_lib_get_interval__WEBPACK_IMPORTED_MODULE_10__["validateReInterval"])(intervalValue);
 };
-const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["htmlIdGenerator"])();
-const isEntireTimeRangeActive = (model, isTimeSeries) => !isTimeSeries && model[_common_timerange_data_modes__WEBPACK_IMPORTED_MODULE_12__["TIME_RANGE_MODE_KEY"]] === _common_timerange_data_modes__WEBPACK_IMPORTED_MODULE_12__["TIME_RANGE_DATA_MODES"].ENTIRE_TIME_RANGE;
-const IndexPattern = ({
-  fields,
-  prefix,
-  onChange,
-  disabled,
-  model: _model
-}) => {
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_5__["createSelectHandler"])(onChange);
-  const handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_6__["createTextHandler"])(onChange);
-  const timeFieldName = `${prefix}time_field`;
-  const indexPatternName = `${prefix}index_pattern`;
-  const intervalName = `${prefix}interval`;
-  const dropBucketName = `${prefix}drop_last_bucket`;
-  const updateControlValidity = Object(react__WEBPACK_IMPORTED_MODULE_2__["useContext"])(_contexts_form_validation_context__WEBPACK_IMPORTED_MODULE_9__["FormValidationContext"]);
-  const uiRestrictions = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(Object(react__WEBPACK_IMPORTED_MODULE_2__["useContext"])(_contexts_vis_data_context__WEBPACK_IMPORTED_MODULE_15__["VisDataContext"]), 'uiRestrictions');
-  const timeRangeOptions = [{
+var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["htmlIdGenerator"])();
+var isEntireTimeRangeActive = function isEntireTimeRangeActive(model, isTimeSeries) {
+  return !isTimeSeries && model[_common_timerange_data_modes__WEBPACK_IMPORTED_MODULE_12__["TIME_RANGE_MODE_KEY"]] === _common_timerange_data_modes__WEBPACK_IMPORTED_MODULE_12__["TIME_RANGE_DATA_MODES"].ENTIRE_TIME_RANGE;
+};
+var IndexPattern = function IndexPattern(_ref) {
+  var fields = _ref.fields,
+    prefix = _ref.prefix,
+    onChange = _ref.onChange,
+    disabled = _ref.disabled,
+    _model = _ref.model;
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_5__["createSelectHandler"])(onChange);
+  var handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_6__["createTextHandler"])(onChange);
+  var timeFieldName = "".concat(prefix, "time_field");
+  var indexPatternName = "".concat(prefix, "index_pattern");
+  var intervalName = "".concat(prefix, "interval");
+  var dropBucketName = "".concat(prefix, "drop_last_bucket");
+  var updateControlValidity = Object(react__WEBPACK_IMPORTED_MODULE_2__["useContext"])(_contexts_form_validation_context__WEBPACK_IMPORTED_MODULE_9__["FormValidationContext"]);
+  var uiRestrictions = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(Object(react__WEBPACK_IMPORTED_MODULE_2__["useContext"])(_contexts_vis_data_context__WEBPACK_IMPORTED_MODULE_15__["VisDataContext"]), 'uiRestrictions');
+  var timeRangeOptions = [{
     label: _osd_i18n__WEBPACK_IMPORTED_MODULE_11__["i18n"].translate('visTypeTimeseries.indexPattern.timeRange.lastValue', {
       defaultMessage: 'Last value'
     }),
@@ -7118,23 +7390,17 @@ const IndexPattern = ({
     value: _common_timerange_data_modes__WEBPACK_IMPORTED_MODULE_12__["TIME_RANGE_DATA_MODES"].ENTIRE_TIME_RANGE,
     disabled: !Object(_lib_check_ui_restrictions__WEBPACK_IMPORTED_MODULE_14__["isTimerangeModeEnabled"])(_common_timerange_data_modes__WEBPACK_IMPORTED_MODULE_12__["TIME_RANGE_DATA_MODES"].ENTIRE_TIME_RANGE, uiRestrictions)
   }];
-  const defaults = {
-    default_index_pattern: '',
-    [indexPatternName]: '*',
-    [intervalName]: _lib_get_interval__WEBPACK_IMPORTED_MODULE_10__["AUTO_INTERVAL"],
-    [dropBucketName]: 1,
-    [_common_timerange_data_modes__WEBPACK_IMPORTED_MODULE_12__["TIME_RANGE_MODE_KEY"]]: timeRangeOptions[0].value
-  };
-  const model = {
-    ...defaults,
-    ..._model
-  };
-  const isDefaultIndexPatternUsed = model.default_index_pattern && !model[indexPatternName];
-  const intervalValidation = validateIntervalValue(model[intervalName]);
-  const selectedTimeRangeOption = timeRangeOptions.find(({
-    value
-  }) => model[_common_timerange_data_modes__WEBPACK_IMPORTED_MODULE_12__["TIME_RANGE_MODE_KEY"]] === value);
-  const isTimeSeries = model.type === _common_panel_types__WEBPACK_IMPORTED_MODULE_13__["PANEL_TYPES"].TIMESERIES;
+  var defaults = _defineProperty(_defineProperty(_defineProperty(_defineProperty({
+    default_index_pattern: ''
+  }, indexPatternName, '*'), intervalName, _lib_get_interval__WEBPACK_IMPORTED_MODULE_10__["AUTO_INTERVAL"]), dropBucketName, 1), _common_timerange_data_modes__WEBPACK_IMPORTED_MODULE_12__["TIME_RANGE_MODE_KEY"], timeRangeOptions[0].value);
+  var model = _objectSpread(_objectSpread({}, defaults), _model);
+  var isDefaultIndexPatternUsed = model.default_index_pattern && !model[indexPatternName];
+  var intervalValidation = validateIntervalValue(model[intervalName]);
+  var selectedTimeRangeOption = timeRangeOptions.find(function (_ref2) {
+    var value = _ref2.value;
+    return model[_common_timerange_data_modes__WEBPACK_IMPORTED_MODULE_12__["TIME_RANGE_MODE_KEY"]] === value;
+  });
+  var isTimeSeries = model.type === _common_panel_types__WEBPACK_IMPORTED_MODULE_13__["PANEL_TYPES"].TIMESERIES;
   updateControlValidity(intervalName, intervalValidation.isValid);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
     className: "index-pattern"
@@ -7161,9 +7427,7 @@ const IndexPattern = ({
       margin: 0
     }
   }, _osd_i18n__WEBPACK_IMPORTED_MODULE_11__["i18n"].translate('visTypeTimeseries.indexPattern.timeRange.hint', {
-    defaultMessage: `This setting controls the timespan used for matching documents.
-                "Entire timerange" will match all the documents selected in the timepicker.
-                "Last value" will match only the documents for the specified interval from the end of the timerange.`
+    defaultMessage: "This setting controls the timespan used for matching documents.\n                \"Entire timerange\" will match all the documents selected in the timepicker.\n                \"Last value\" will match only the documents for the specified interval from the end of the timerange."
   })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexGroup"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFormRow"], {
     id: htmlId('indexPattern'),
     label: _osd_i18n__WEBPACK_IMPORTED_MODULE_11__["i18n"].translate('visTypeTimeseries.indexPatternLabel', {
@@ -7316,7 +7580,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const aggToComponent = {
+var aggToComponent = {
   count: _aggs_std_agg__WEBPACK_IMPORTED_MODULE_3__["StandardAgg"],
   avg: _aggs_std_agg__WEBPACK_IMPORTED_MODULE_3__["StandardAgg"],
   max: _aggs_std_agg__WEBPACK_IMPORTED_MODULE_3__["StandardAgg"],
@@ -7344,7 +7608,7 @@ const aggToComponent = {
   serial_diff: _aggs_serial_diff__WEBPACK_IMPORTED_MODULE_9__["SerialDiffAgg"],
   filter_ratio: _aggs_filter_ratio__WEBPACK_IMPORTED_MODULE_11__["FilterRatioAgg"],
   positive_only: _aggs_positive_only__WEBPACK_IMPORTED_MODULE_10__["PositiveOnlyAgg"],
-  static: _aggs_static__WEBPACK_IMPORTED_MODULE_13__["Static"],
+  "static": _aggs_static__WEBPACK_IMPORTED_MODULE_13__["Static"],
   math: _aggs_math__WEBPACK_IMPORTED_MODULE_14__["MathAgg"],
   top_hit: _aggs_top_hit__WEBPACK_IMPORTED_MODULE_15__["TopHitAgg"],
   positive_rate: _aggs_positive_rate__WEBPACK_IMPORTED_MODULE_16__["PositiveRateAgg"]
@@ -7396,17 +7660,19 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function getAncestors(siblings, item) {
-  const ancestors = item.id && [item.id] || [];
-  siblings.forEach(sib => {
+  var ancestors = item.id && [item.id] || [];
+  siblings.forEach(function (sib) {
     if (lodash__WEBPACK_IMPORTED_MODULE_0___default.a.includes(ancestors, sib.field)) {
       ancestors.push(sib.id);
     }
   });
   return ancestors;
 }
-const calculateSiblings = (siblings, model) => {
-  const ancestors = getAncestors(siblings, model);
-  return siblings.filter(row => !lodash__WEBPACK_IMPORTED_MODULE_0___default.a.includes(ancestors, row.id));
+var calculateSiblings = function calculateSiblings(siblings, model) {
+  var ancestors = getAncestors(siblings, model);
+  return siblings.filter(function (row) {
+    return !lodash__WEBPACK_IMPORTED_MODULE_0___default.a.includes(ancestors, row.id);
+  });
 };
 
 /***/ }),
@@ -7426,6 +7692,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "collectionActions", function() { return collectionActions; });
 /* harmony import */ var uuid__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! uuid */ "../../../node_modules/uuid/index.js");
 /* harmony import */ var uuid__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(uuid__WEBPACK_IMPORTED_MODULE_0__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -7457,58 +7729,48 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const newFn = () => ({
-  id: uuid__WEBPACK_IMPORTED_MODULE_0___default.a.v1()
-});
+var newFn = function newFn() {
+  return {
+    id: uuid__WEBPACK_IMPORTED_MODULE_0___default.a.v1()
+  };
+};
 function handleChange(props, doc) {
   var _props$onChange;
-  const {
-    model,
-    name
-  } = props;
-  const collection = model[name] || [];
-  const part = {};
-  part[name] = collection.map(row => {
+  var model = props.model,
+    name = props.name;
+  var collection = model[name] || [];
+  var part = {};
+  part[name] = collection.map(function (row) {
     if (row.id === doc.id) return doc;
     return row;
   });
-  (_props$onChange = props.onChange) === null || _props$onChange === void 0 || _props$onChange.call(props, {
-    ...model,
-    ...part
-  });
+  (_props$onChange = props.onChange) === null || _props$onChange === void 0 || _props$onChange.call(props, _objectSpread(_objectSpread({}, model), part));
 }
 function handleDelete(props, doc) {
   var _props$onChange2;
-  const {
-    model,
-    name
-  } = props;
-  const collection = model[name] || [];
-  const part = {};
-  part[name] = collection.filter(row => row.id !== doc.id);
-  (_props$onChange2 = props.onChange) === null || _props$onChange2 === void 0 || _props$onChange2.call(props, {
-    ...model,
-    ...part
+  var model = props.model,
+    name = props.name;
+  var collection = model[name] || [];
+  var part = {};
+  part[name] = collection.filter(function (row) {
+    return row.id !== doc.id;
   });
+  (_props$onChange2 = props.onChange) === null || _props$onChange2 === void 0 || _props$onChange2.call(props, _objectSpread(_objectSpread({}, model), part));
 }
-function handleAdd(props, fn = newFn) {
+function handleAdd(props) {
   var _props$onChange3;
-  const {
-    model,
-    name
-  } = props;
-  const collection = model[name] || [];
-  const part = {};
+  var fn = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : newFn;
+  var model = props.model,
+    name = props.name;
+  var collection = model[name] || [];
+  var part = {};
   part[name] = collection.concat([fn()]);
-  (_props$onChange3 = props.onChange) === null || _props$onChange3 === void 0 || _props$onChange3.call(props, {
-    ...model,
-    ...part
-  });
+  (_props$onChange3 = props.onChange) === null || _props$onChange3 === void 0 || _props$onChange3.call(props, _objectSpread(_objectSpread({}, model), part));
 }
-const collectionActions = {
-  handleAdd,
-  handleDelete,
-  handleChange
+var collectionActions = {
+  handleAdd: handleAdd,
+  handleDelete: handleDelete,
+  handleChange: handleChange
 };
 
 /***/ }),
@@ -7566,27 +7828,33 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const convertSeriesToVars = (series, model, dateFormat = 'lll', getConfig = null) => {
-  const variables = {};
-  model.series.forEach(seriesModel => {
-    series.filter(row => lodash__WEBPACK_IMPORTED_MODULE_1___default.a.startsWith(row.id, seriesModel.id)).forEach(row => {
-      const varName = [lodash__WEBPACK_IMPORTED_MODULE_1___default.a.snakeCase(row.label), lodash__WEBPACK_IMPORTED_MODULE_1___default.a.snakeCase(seriesModel.var_name)].filter(v => v).join('.');
-      const formatter = Object(_tick_formatter__WEBPACK_IMPORTED_MODULE_3__["createTickFormatter"])(seriesModel.formatter, seriesModel.value_template, getConfig);
-      const lastValue = Object(_common_get_last_value__WEBPACK_IMPORTED_MODULE_2__["getLastValue"])(row.data);
-      const data = {
+var convertSeriesToVars = function convertSeriesToVars(series, model) {
+  var dateFormat = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 'lll';
+  var getConfig = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : null;
+  var variables = {};
+  model.series.forEach(function (seriesModel) {
+    series.filter(function (row) {
+      return lodash__WEBPACK_IMPORTED_MODULE_1___default.a.startsWith(row.id, seriesModel.id);
+    }).forEach(function (row) {
+      var varName = [lodash__WEBPACK_IMPORTED_MODULE_1___default.a.snakeCase(row.label), lodash__WEBPACK_IMPORTED_MODULE_1___default.a.snakeCase(seriesModel.var_name)].filter(function (v) {
+        return v;
+      }).join('.');
+      var formatter = Object(_tick_formatter__WEBPACK_IMPORTED_MODULE_3__["createTickFormatter"])(seriesModel.formatter, seriesModel.value_template, getConfig);
+      var lastValue = Object(_common_get_last_value__WEBPACK_IMPORTED_MODULE_2__["getLastValue"])(row.data);
+      var data = {
         last: {
           raw: lastValue,
           formatted: formatter(lastValue)
         },
         data: {
           raw: row.data,
-          formatted: row.data.map(point => {
+          formatted: row.data.map(function (point) {
             return [moment__WEBPACK_IMPORTED_MODULE_4___default()(point[0]).format(dateFormat), formatter(point[1])];
           })
         }
       };
       Object(_elastic_safer_lodash_set__WEBPACK_IMPORTED_MODULE_0__["set"])(variables, varName, data);
-      Object(_elastic_safer_lodash_set__WEBPACK_IMPORTED_MODULE_0__["set"])(variables, `${lodash__WEBPACK_IMPORTED_MODULE_1___default.a.snakeCase(row.label)}.label`, row.label);
+      Object(_elastic_safer_lodash_set__WEBPACK_IMPORTED_MODULE_0__["set"])(variables, "".concat(lodash__WEBPACK_IMPORTED_MODULE_1___default.a.snakeCase(row.label), ".label"), row.label);
 
       /**
        * Handle the case when a field has "key_as_string" value.
@@ -7596,14 +7864,14 @@ const convertSeriesToVars = (series, model, dateFormat = 'lll', getConfig = null
        * If not, return a formatted value from opensearch
        */
       if (row.labelFormatted) {
-        const momemntObj = moment__WEBPACK_IMPORTED_MODULE_4___default()(row.labelFormatted);
-        let val;
+        var momemntObj = moment__WEBPACK_IMPORTED_MODULE_4___default()(row.labelFormatted);
+        var val;
         if (momemntObj.isValid()) {
           val = momemntObj.format(dateFormat);
         } else {
           val = row.labelFormatted;
         }
-        Object(_elastic_safer_lodash_set__WEBPACK_IMPORTED_MODULE_0__["set"])(variables, `${lodash__WEBPACK_IMPORTED_MODULE_1___default.a.snakeCase(row.label)}.formatted`, val);
+        Object(_elastic_safer_lodash_set__WEBPACK_IMPORTED_MODULE_0__["set"])(variables, "".concat(lodash__WEBPACK_IMPORTED_MODULE_1___default.a.snakeCase(row.label), ".formatted"), val);
       }
     });
   });
@@ -7655,9 +7923,11 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const createChangeHandler = (handleChange, model) => part => {
-  const doc = lodash__WEBPACK_IMPORTED_MODULE_0___default.a.assign({}, model, part);
-  handleChange(doc);
+var createChangeHandler = function createChangeHandler(handleChange, model) {
+  return function (part) {
+    var doc = lodash__WEBPACK_IMPORTED_MODULE_0___default.a.assign({}, model, part);
+    handleChange(doc);
+  };
 };
 
 /***/ }),
@@ -7675,6 +7945,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! lodash */ "lodash");
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(lodash__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _detect_ie__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./detect_ie */ "./public/application/components/lib/detect_ie.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -7707,13 +7981,13 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const createNumberHandler = handleChange => {
-  return (name, defaultValue) => e => {
-    if (!Object(_detect_ie__WEBPACK_IMPORTED_MODULE_1__["detectIE"])() || e.keyCode === 13) e.preventDefault();
-    const value = Number(lodash__WEBPACK_IMPORTED_MODULE_0___default.a.get(e, 'target.value', defaultValue));
-    return handleChange === null || handleChange === void 0 ? void 0 : handleChange({
-      [name]: value
-    });
+var createNumberHandler = function createNumberHandler(handleChange) {
+  return function (name, defaultValue) {
+    return function (e) {
+      if (!Object(_detect_ie__WEBPACK_IMPORTED_MODULE_1__["detectIE"])() || e.keyCode === 13) e.preventDefault();
+      var value = Number(lodash__WEBPACK_IMPORTED_MODULE_0___default.a.get(e, 'target.value', defaultValue));
+      return handleChange === null || handleChange === void 0 ? void 0 : handleChange(_defineProperty({}, name, value));
+    };
   };
 };
 
@@ -7731,6 +8005,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "createSelectHandler", function() { return createSelectHandler; });
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! lodash */ "lodash");
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(lodash__WEBPACK_IMPORTED_MODULE_0__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -7762,11 +8040,11 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const createSelectHandler = handleChange => {
-  return name => selectedOptions => {
-    return handleChange === null || handleChange === void 0 ? void 0 : handleChange({
-      [name]: lodash__WEBPACK_IMPORTED_MODULE_0___default.a.get(selectedOptions, '[0].value', null)
-    });
+var createSelectHandler = function createSelectHandler(handleChange) {
+  return function (name) {
+    return function (selectedOptions) {
+      return handleChange === null || handleChange === void 0 ? void 0 : handleChange(_defineProperty({}, name, lodash__WEBPACK_IMPORTED_MODULE_0___default.a.get(selectedOptions, '[0].value', null)));
+    };
   };
 };
 
@@ -7785,6 +8063,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! lodash */ "lodash");
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(lodash__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _detect_ie__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./detect_ie */ "./public/application/components/lib/detect_ie.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -7817,14 +8099,14 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const createTextHandler = handleChange => {
-  return (name, defaultValue) => e => {
-    // IE preventDefault breaks input, but we still need top prevent enter from being pressed
-    if (!Object(_detect_ie__WEBPACK_IMPORTED_MODULE_1__["detectIE"])() || e.keyCode === 13) e.preventDefault();
-    const value = lodash__WEBPACK_IMPORTED_MODULE_0___default.a.get(e, 'target.value', defaultValue);
-    return handleChange === null || handleChange === void 0 ? void 0 : handleChange({
-      [name]: value
-    });
+var createTextHandler = function createTextHandler(handleChange) {
+  return function (name, defaultValue) {
+    return function (e) {
+      // IE preventDefault breaks input, but we still need top prevent enter from being pressed
+      if (!Object(_detect_ie__WEBPACK_IMPORTED_MODULE_1__["detectIE"])() || e.keyCode === 13) e.preventDefault();
+      var value = lodash__WEBPACK_IMPORTED_MODULE_0___default.a.get(e, 'target.value', defaultValue);
+      return handleChange === null || handleChange === void 0 ? void 0 : handleChange(_defineProperty({}, name, value));
+    };
   };
 };
 
@@ -7873,16 +8155,17 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-function getFormat(interval, rules = []) {
-  for (let i = rules.length - 1; i >= 0; i--) {
-    const rule = rules[i];
+function getFormat(interval) {
+  var rules = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : [];
+  for (var i = rules.length - 1; i >= 0; i--) {
+    var rule = rules[i];
     if (!rule[0] || interval >= moment__WEBPACK_IMPORTED_MODULE_0___default.a.duration(rule[0])) {
       return rule[1];
     }
   }
 }
 function createXaxisFormatter(interval, rules, dateFormat) {
-  return val => {
+  return function (val) {
     var _getFormat;
     return moment__WEBPACK_IMPORTED_MODULE_0___default()(val).format((_getFormat = getFormat(interval, rules)) !== null && _getFormat !== void 0 ? _getFormat : dateFormat);
   };
@@ -7931,19 +8214,19 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 function detectIE() {
-  const ua = window.navigator.userAgent;
-  const msie = ua.indexOf('MSIE ');
+  var ua = window.navigator.userAgent;
+  var msie = ua.indexOf('MSIE ');
   if (msie > 0) {
     // IE 10 or older => return version number
     return parseInt(ua.substring(msie + 5, ua.indexOf('.', msie)), 10);
   }
-  const trident = ua.indexOf('Trident/');
+  var trident = ua.indexOf('Trident/');
   if (trident > 0) {
     // IE 11 => return version number
-    const rv = ua.indexOf('rv:');
+    var rv = ua.indexOf('rv:');
     return parseInt(ua.substring(rv + 3, ua.indexOf('.', rv)), 10);
   }
-  const edge = ua.indexOf('Edge/');
+  var edge = ua.indexOf('Edge/');
   if (edge > 0) {
     // Edge (IE 12+) => return version number
     return parseInt(ua.substring(edge + 5, ua.indexOf('.', edge)), 10);
@@ -7971,6 +8254,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "isDuration", function() { return isDuration; });
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_0__);
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -8002,7 +8291,7 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const durationBaseOptions = [{
+var durationBaseOptions = [{
   label: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeTimeseries.durationOptions.millisecondsLabel', {
     defaultMessage: 'Milliseconds'
   }),
@@ -8043,13 +8332,13 @@ const durationBaseOptions = [{
   }),
   value: 'Y'
 }];
-const durationOutputOptions = [{
+var durationOutputOptions = [{
   label: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeTimeseries.durationOptions.humanize', {
     defaultMessage: 'Human readable'
   }),
   value: 'humanize'
-}, ...durationBaseOptions];
-const durationInputOptions = [{
+}].concat(durationBaseOptions);
+var durationInputOptions = [{
   label: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeTimeseries.durationOptions.picosecondsLabel', {
     defaultMessage: 'Picoseconds'
   }),
@@ -8064,8 +8353,8 @@ const durationInputOptions = [{
     defaultMessage: 'Microseconds'
   }),
   value: 'us'
-}, ...durationBaseOptions];
-const inputFormats = {
+}].concat(durationBaseOptions);
+var inputFormats = {
   ps: 'picoseconds',
   ns: 'nanoseconds',
   us: 'microseconds',
@@ -8078,7 +8367,7 @@ const inputFormats = {
   M: 'months',
   Y: 'years'
 };
-const outputFormats = {
+var outputFormats = {
   humanize: 'humanize',
   ms: 'asMilliseconds',
   s: 'asSeconds',
@@ -8089,9 +8378,11 @@ const outputFormats = {
   M: 'asMonths',
   Y: 'asYears'
 };
-const isDuration = format => {
-  const splittedFormat = format.split(',');
-  const [input, output] = splittedFormat;
+var isDuration = function isDuration(format) {
+  var splittedFormat = format.split(',');
+  var _splittedFormat = _slicedToArray(splittedFormat, 2),
+    input = _splittedFormat[0],
+    output = _splittedFormat[1];
   return Boolean(inputFormats[input] && outputFormats[output]) && splittedFormat.length === 3;
 };
 
@@ -8146,7 +8437,7 @@ function getAxisLabelString(interval) {
   if (!interval) {
     return '';
   }
-  const convertedValue = Object(_get_interval__WEBPACK_IMPORTED_MODULE_0__["convertIntervalIntoUnit"])(interval);
+  var convertedValue = Object(_get_interval__WEBPACK_IMPORTED_MODULE_0__["convertIntervalIntoUnit"])(interval);
   if (convertedValue) {
     return _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeTimeseries.axisLabelOptions.axisLabel', {
       defaultMessage: 'per {unitValue} {unitString}',
@@ -8316,12 +8607,10 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const {
-  parseOpenSearchInterval
-} = _data_public__WEBPACK_IMPORTED_MODULE_3__["search"].aggs;
+var parseOpenSearchInterval = _data_public__WEBPACK_IMPORTED_MODULE_3__["search"].aggs.parseOpenSearchInterval;
 
-const AUTO_INTERVAL = 'auto';
-const unitLookup = {
+var AUTO_INTERVAL = 'auto';
+var unitLookup = {
   s: _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('visTypeTimeseries.getInterval.secondsLabel', {
     defaultMessage: 'seconds'
   }),
@@ -8344,12 +8633,13 @@ const unitLookup = {
     defaultMessage: 'years'
   })
 };
-const convertIntervalIntoUnit = (interval, hasTranslateUnitString = true) => {
+var convertIntervalIntoUnit = function convertIntervalIntoUnit(interval) {
+  var hasTranslateUnitString = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : true;
   // Iterate units from biggest to smallest
-  const units = Object.keys(unitLookup).reverse();
-  const duration = moment__WEBPACK_IMPORTED_MODULE_0___default.a.duration(interval, 'ms');
-  for (let i = 0; i < units.length; i++) {
-    const as = duration.as(units[i]);
+  var units = Object.keys(unitLookup).reverse();
+  var duration = moment__WEBPACK_IMPORTED_MODULE_0___default.a.duration(interval, 'ms');
+  for (var i = 0; i < units.length; i++) {
+    var as = duration.as(units[i]);
     if (Math.abs(as) > 1) {
       return {
         unitValue: Math.round(Math.abs(as)),
@@ -8358,31 +8648,34 @@ const convertIntervalIntoUnit = (interval, hasTranslateUnitString = true) => {
     }
   }
 };
-const isGteInterval = interval => _common_interval_regexp__WEBPACK_IMPORTED_MODULE_4__["GTE_INTERVAL_RE"].test(interval);
-const isAutoInterval = interval => !interval || interval === AUTO_INTERVAL;
-const validateReInterval = intervalValue => {
-  const validationResult = {};
+var isGteInterval = function isGteInterval(interval) {
+  return _common_interval_regexp__WEBPACK_IMPORTED_MODULE_4__["GTE_INTERVAL_RE"].test(interval);
+};
+var isAutoInterval = function isAutoInterval(interval) {
+  return !interval || interval === AUTO_INTERVAL;
+};
+var validateReInterval = function validateReInterval(intervalValue) {
+  var validationResult = {};
   try {
     parseOpenSearchInterval(intervalValue);
-  } catch ({
-    message
-  }) {
+  } catch (_ref) {
+    var message = _ref.message;
     validationResult.errorMessage = message;
   } finally {
     validationResult.isValid = !validationResult.errorMessage;
   }
   return validationResult;
 };
-const getInterval = (visData, model) => {
-  let series;
+var getInterval = function getInterval(visData, model) {
+  var series;
   if (model && model.type === 'table') {
-    series = Object(lodash__WEBPACK_IMPORTED_MODULE_2__["get"])(visData, `series[0].series`, []);
+    series = Object(lodash__WEBPACK_IMPORTED_MODULE_2__["get"])(visData, "series[0].series", []);
   } else {
-    series = Object(lodash__WEBPACK_IMPORTED_MODULE_2__["get"])(visData, `${model.id}.series`, []);
+    series = Object(lodash__WEBPACK_IMPORTED_MODULE_2__["get"])(visData, "".concat(model.id, ".series"), []);
   }
-  return series.reduce((currentInterval, item) => {
+  return series.reduce(function (currentInterval, item) {
     if (item.data.length > 1) {
-      const seriesInterval = item.data[1][0] - item.data[0][0];
+      var seriesInterval = item.data[1][0] - item.data[0][0];
       if (!currentInterval || seriesInterval < currentInterval) return seriesInterval;
     }
     return currentInterval;
@@ -8439,7 +8732,9 @@ __webpack_require__.r(__webpack_exports__);
 function getSupportedFieldsByMetricType(type) {
   switch (type) {
     case _common_metric_types__WEBPACK_IMPORTED_MODULE_1__["METRIC_TYPES"].CARDINALITY:
-      return Object.values(_plugins_data_public__WEBPACK_IMPORTED_MODULE_0__["OSD_FIELD_TYPES"]).filter(t => t !== _plugins_data_public__WEBPACK_IMPORTED_MODULE_0__["OSD_FIELD_TYPES"].HISTOGRAM);
+      return Object.values(_plugins_data_public__WEBPACK_IMPORTED_MODULE_0__["OSD_FIELD_TYPES"]).filter(function (t) {
+        return t !== _plugins_data_public__WEBPACK_IMPORTED_MODULE_0__["OSD_FIELD_TYPES"].HISTOGRAM;
+      });
     case _common_metric_types__WEBPACK_IMPORTED_MODULE_1__["METRIC_TYPES"].VALUE_COUNT:
       return Object.values(_plugins_data_public__WEBPACK_IMPORTED_MODULE_0__["OSD_FIELD_TYPES"]);
     case _common_metric_types__WEBPACK_IMPORTED_MODULE_1__["METRIC_TYPES"].AVERAGE:
@@ -8495,7 +8790,7 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const newMetricAggFn = () => {
+var newMetricAggFn = function newMetricAggFn() {
   return {
     id: uuid__WEBPACK_IMPORTED_MODULE_0___default.a.v1(),
     type: 'count'
@@ -8554,7 +8849,8 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const newSeriesFn = (obj = {}) => {
+var newSeriesFn = function newSeriesFn() {
+  var obj = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
   return lodash__WEBPACK_IMPORTED_MODULE_1___default.a.assign({
     id: uuid__WEBPACK_IMPORTED_MODULE_0___default.a.v1(),
     color: '#68BC00',
@@ -8619,17 +8915,27 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const reIdSeries = source => {
-  const series = lodash__WEBPACK_IMPORTED_MODULE_1___default.a.cloneDeep(source);
+var reIdSeries = function reIdSeries(source) {
+  var series = lodash__WEBPACK_IMPORTED_MODULE_1___default.a.cloneDeep(source);
   series.id = uuid__WEBPACK_IMPORTED_MODULE_0___default.a.v1();
-  series.metrics.forEach(metric => {
-    const id = uuid__WEBPACK_IMPORTED_MODULE_0___default.a.v1();
-    const metricId = metric.id;
+  series.metrics.forEach(function (metric) {
+    var id = uuid__WEBPACK_IMPORTED_MODULE_0___default.a.v1();
+    var metricId = metric.id;
     metric.id = id;
     if (series.terms_order_by === metricId) series.terms_order_by = id;
-    series.metrics.filter(r => r.field === metricId).forEach(r => r.field = id);
-    series.metrics.filter(r => r.type === 'calculation' && r.variables.some(v => v.field === metricId)).forEach(r => {
-      r.variables.filter(v => v.field === metricId).forEach(v => {
+    series.metrics.filter(function (r) {
+      return r.field === metricId;
+    }).forEach(function (r) {
+      return r.field = id;
+    });
+    series.metrics.filter(function (r) {
+      return r.type === 'calculation' && r.variables.some(function (v) {
+        return v.field === metricId;
+      });
+    }).forEach(function (r) {
+      r.variables.filter(function (v) {
+        return v.field === metricId;
+      }).forEach(function (v) {
         v.id = uuid__WEBPACK_IMPORTED_MODULE_0___default.a.v1();
         v.field = id;
       });
@@ -8650,6 +8956,12 @@ const reIdSeries = source => {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "reorder", function() { return reorder; });
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -8680,9 +8992,11 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const reorder = (list, startIndex, endIndex) => {
-  const result = Array.from(list);
-  const [removed] = result.splice(startIndex, 1);
+var reorder = function reorder(list, startIndex, endIndex) {
+  var result = Array.from(list);
+  var _result$splice = result.splice(startIndex, 1),
+    _result$splice2 = _slicedToArray(_result$splice, 1),
+    removed = _result$splice2[0];
   result.splice(endIndex, 0, removed);
   return result;
 };
@@ -8738,14 +9052,16 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function replaceVars(str, args = {}, vars = {}) {
+function replaceVars(str) {
+  var args = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
+  var vars = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : {};
   try {
-    const template = handlebars_dist_handlebars__WEBPACK_IMPORTED_MODULE_1___default.a.compile(str, {
+    var template = handlebars_dist_handlebars__WEBPACK_IMPORTED_MODULE_1___default.a.compile(str, {
       strict: true,
       knownHelpersOnly: true
     });
-    const string = template(lodash__WEBPACK_IMPORTED_MODULE_0___default.a.assign({}, vars, {
-      args
+    var string = template(lodash__WEBPACK_IMPORTED_MODULE_0___default.a.assign({}, vars, {
+      args: args
     }));
     return string;
   } catch (e) {
@@ -8755,7 +9071,7 @@ function replaceVars(str, args = {}, vars = {}) {
 
       // Unknown variable
     } else if (e.message.indexOf('not defined in') !== -1) {
-      const badVar = e.message.split(/"/)[1];
+      var badVar = e.message.split(/"/)[1];
       e.error = {
         caused_by: {
           reason: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visTypeTimeseries.replaceVars.errors.unknownVarDescription', {
@@ -8836,21 +9152,23 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const seriesChangeHandler = (props, items) => doc => {
-  // If we only have one sibling and the user changes to a pipeline
-  // agg we are going to add the pipeline instead of changing the
-  // current item.
-  if (items.length === 1 && !Object(_common_agg_lookup__WEBPACK_IMPORTED_MODULE_2__["isBasicAgg"])(doc)) {
-    _collection_actions__WEBPACK_IMPORTED_MODULE_3__["handleAdd"].call(null, props, () => {
-      const metric = Object(_new_metric_agg_fn__WEBPACK_IMPORTED_MODULE_1__["newMetricAggFn"])();
-      metric.type = doc.type;
-      const incompatPipelines = ['calculation', 'series_agg'];
-      if (!lodash__WEBPACK_IMPORTED_MODULE_0___default.a.includes(incompatPipelines, doc.type)) metric.field = doc.id;
-      return metric;
-    });
-  } else {
-    _collection_actions__WEBPACK_IMPORTED_MODULE_3__["handleChange"].call(null, props, doc);
-  }
+var seriesChangeHandler = function seriesChangeHandler(props, items) {
+  return function (doc) {
+    // If we only have one sibling and the user changes to a pipeline
+    // agg we are going to add the pipeline instead of changing the
+    // current item.
+    if (items.length === 1 && !Object(_common_agg_lookup__WEBPACK_IMPORTED_MODULE_2__["isBasicAgg"])(doc)) {
+      _collection_actions__WEBPACK_IMPORTED_MODULE_3__["handleAdd"].call(null, props, function () {
+        var metric = Object(_new_metric_agg_fn__WEBPACK_IMPORTED_MODULE_1__["newMetricAggFn"])();
+        metric.type = doc.type;
+        var incompatPipelines = ['calculation', 'series_agg'];
+        if (!lodash__WEBPACK_IMPORTED_MODULE_0___default.a.includes(incompatPipelines, doc.type)) metric.field = doc.id;
+        return metric;
+      });
+    } else {
+      _collection_actions__WEBPACK_IMPORTED_MODULE_3__["handleChange"].call(null, props, doc);
+    }
+  };
 };
 
 /***/ }),
@@ -8895,7 +9213,9 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const isPercentDisabled = seriesQuantity => seriesQuantity < 2;
+var isPercentDisabled = function isPercentDisabled(seriesQuantity) {
+  return seriesQuantity < 2;
+};
 
 /***/ }),
 
@@ -8915,6 +9235,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(lodash__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _lib_durations__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../lib/durations */ "./public/application/components/lib/durations.js");
 /* harmony import */ var _services__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../../../services */ "./public/services.ts");
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -8949,23 +9275,30 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const createTickFormatter = (format = '0,0.[00]', template, getConfig = null) => {
-  const fieldFormats = Object(_services__WEBPACK_IMPORTED_MODULE_3__["getFieldFormats"])();
+var createTickFormatter = function createTickFormatter() {
+  var format = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : '0,0.[00]';
+  var template = arguments.length > 1 ? arguments[1] : undefined;
+  var getConfig = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : null;
+  var fieldFormats = Object(_services__WEBPACK_IMPORTED_MODULE_3__["getFieldFormats"])();
   if (!template) template = '{{value}}';
-  const render = handlebars_dist_handlebars__WEBPACK_IMPORTED_MODULE_0___default.a.compile(template, {
+  var render = handlebars_dist_handlebars__WEBPACK_IMPORTED_MODULE_0___default.a.compile(template, {
     knownHelpersOnly: true
   });
-  let formatter;
+  var formatter;
   if (Object(_lib_durations__WEBPACK_IMPORTED_MODULE_2__["isDuration"])(format)) {
-    const [from, to, decimals] = format.split(',');
-    const DurationFormat = fieldFormats.getType('duration');
+    var _format$split = format.split(','),
+      _format$split2 = _slicedToArray(_format$split, 3),
+      from = _format$split2[0],
+      to = _format$split2[1],
+      decimals = _format$split2[2];
+    var DurationFormat = fieldFormats.getType('duration');
     formatter = new DurationFormat({
       inputFormat: _lib_durations__WEBPACK_IMPORTED_MODULE_2__["inputFormats"][from],
       outputFormat: _lib_durations__WEBPACK_IMPORTED_MODULE_2__["outputFormats"][to],
       outputPrecision: decimals
     });
   } else {
-    let FieldFormat = fieldFormats.getType(format);
+    var FieldFormat = fieldFormats.getType(format);
     if (FieldFormat) {
       formatter = new FieldFormat(null, getConfig);
     } else {
@@ -8975,8 +9308,8 @@ const createTickFormatter = (format = '0,0.[00]', template, getConfig = null) =>
       }, getConfig);
     }
   }
-  return val => {
-    let value;
+  return function (val) {
+    var value;
     if (!Object(lodash__WEBPACK_IMPORTED_MODULE_1__["isNumber"])(val)) {
       value = val;
     } else {
@@ -8988,7 +9321,7 @@ const createTickFormatter = (format = '0,0.[00]', template, getConfig = null) =>
     }
     try {
       return render({
-        value
+        value: value
       });
     } catch (e) {
       return String(value);
@@ -9024,9 +9357,20 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! @osd/i18n/react */ "@osd/i18n/react");
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -9069,134 +9413,146 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-class MarkdownEditor extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  constructor(...args) {
-    super(...args);
-    _defineProperty(this, "handleChange", value => {
-      this.props.onChange({
+var MarkdownEditor = /*#__PURE__*/function (_Component) {
+  _inherits(MarkdownEditor, _Component);
+  var _super = _createSuper(MarkdownEditor);
+  function MarkdownEditor() {
+    var _this;
+    _classCallCheck(this, MarkdownEditor);
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    _this = _super.call.apply(_super, [this].concat(args));
+    _defineProperty(_assertThisInitialized(_this), "handleChange", function (value) {
+      _this.props.onChange({
         markdown: value
       });
     });
-    _defineProperty(this, "handleOnLoad", ace => {
-      this.ace = ace;
+    _defineProperty(_assertThisInitialized(_this), "handleOnLoad", function (ace) {
+      _this.ace = ace;
     });
+    return _this;
   }
-  handleVarClick(snippet) {
-    return () => {
-      if (this.ace) this.ace.insert(snippet);
-    };
-  }
-  render() {
-    const {
-      visData,
-      model,
-      dateFormat
-    } = this.props;
-    if (!visData) {
-      return null;
+  _createClass(MarkdownEditor, [{
+    key: "handleVarClick",
+    value: function handleVarClick(snippet) {
+      var _this2 = this;
+      return function () {
+        if (_this2.ace) _this2.ace.insert(snippet);
+      };
     }
-    const series = lodash__WEBPACK_IMPORTED_MODULE_4___default.a.get(visData, `${model.id}.series`, []);
-    const variables = Object(_lib_convert_series_to_vars__WEBPACK_IMPORTED_MODULE_3__["convertSeriesToVars"])(series, model, dateFormat, this.props.getConfig);
-    const rows = [];
-    const rawFormatter = Object(_lib_tick_formatter__WEBPACK_IMPORTED_MODULE_2__["createTickFormatter"])('0.[0000]', null, this.props.getConfig);
-    const createPrimitiveRow = key => {
-      const snippet = `{{ ${key} }}`;
-      let value = lodash__WEBPACK_IMPORTED_MODULE_4___default.a.get(variables, key);
-      if (/raw$/.test(key)) value = rawFormatter(value);
-      rows.push( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("tr", {
-        key: key
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("td", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
-        onClick: this.handleVarClick(snippet)
-      }, snippet)), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("td", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("code", null, "\u201C", value, "\u201D"))));
-    };
-    const createArrayRow = key => {
-      const snippet = `{{# ${key} }}{{/ ${key} }}`;
-      const date = lodash__WEBPACK_IMPORTED_MODULE_4___default.a.get(variables, `${key}[0][0]`);
-      let value = lodash__WEBPACK_IMPORTED_MODULE_4___default.a.get(variables, `${key}[0][1]`);
-      if (/raw$/.test(key)) value = rawFormatter(value);
-      rows.push( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("tr", {
-        key: key
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("td", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
-        onClick: this.handleVarClick(snippet)
-      }, `{{ ${key} }}`)), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("td", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("code", null, "[ [ \u201C", date, "\u201D, \u201C", value, "\u201D ], ... ]"))));
-    };
-    function walk(obj, path = []) {
-      for (const name in obj) {
-        if (Array.isArray(obj[name])) {
-          createArrayRow(path.concat(name).join('.'));
-        } else if (lodash__WEBPACK_IMPORTED_MODULE_4___default.a.isObject(obj[name])) {
-          walk(obj[name], path.concat(name));
-        } else {
-          createPrimitiveRow(path.concat(name).join('.'));
+  }, {
+    key: "render",
+    value: function render() {
+      var _this3 = this;
+      var _this$props = this.props,
+        visData = _this$props.visData,
+        model = _this$props.model,
+        dateFormat = _this$props.dateFormat;
+      if (!visData) {
+        return null;
+      }
+      var series = lodash__WEBPACK_IMPORTED_MODULE_4___default.a.get(visData, "".concat(model.id, ".series"), []);
+      var variables = Object(_lib_convert_series_to_vars__WEBPACK_IMPORTED_MODULE_3__["convertSeriesToVars"])(series, model, dateFormat, this.props.getConfig);
+      var rows = [];
+      var rawFormatter = Object(_lib_tick_formatter__WEBPACK_IMPORTED_MODULE_2__["createTickFormatter"])('0.[0000]', null, this.props.getConfig);
+      var createPrimitiveRow = function createPrimitiveRow(key) {
+        var snippet = "{{ ".concat(key, " }}");
+        var value = lodash__WEBPACK_IMPORTED_MODULE_4___default.a.get(variables, key);
+        if (/raw$/.test(key)) value = rawFormatter(value);
+        rows.push( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("tr", {
+          key: key
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("td", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
+          onClick: _this3.handleVarClick(snippet)
+        }, snippet)), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("td", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("code", null, "\u201C", value, "\u201D"))));
+      };
+      var createArrayRow = function createArrayRow(key) {
+        var snippet = "{{# ".concat(key, " }}{{/ ").concat(key, " }}");
+        var date = lodash__WEBPACK_IMPORTED_MODULE_4___default.a.get(variables, "".concat(key, "[0][0]"));
+        var value = lodash__WEBPACK_IMPORTED_MODULE_4___default.a.get(variables, "".concat(key, "[0][1]"));
+        if (/raw$/.test(key)) value = rawFormatter(value);
+        rows.push( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("tr", {
+          key: key
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("td", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
+          onClick: _this3.handleVarClick(snippet)
+        }, "{{ ".concat(key, " }}"))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("td", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("code", null, "[ [ \u201C", date, "\u201D, \u201C", value, "\u201D ], ... ]"))));
+      };
+      function walk(obj) {
+        var path = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : [];
+        for (var name in obj) {
+          if (Array.isArray(obj[name])) {
+            createArrayRow(path.concat(name).join('.'));
+          } else if (lodash__WEBPACK_IMPORTED_MODULE_4___default.a.isObject(obj[name])) {
+            walk(obj[name], path.concat(name));
+          } else {
+            createPrimitiveRow(path.concat(name).join('.'));
+          }
         }
       }
+      walk(variables);
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+        className: "tvbMarkdownEditor"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+        className: "tvbMarkdownEditor__editor"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiCodeEditor"], {
+        onLoad: this.handleOnLoad,
+        mode: "markdown",
+        theme: "textmate",
+        width: "100%",
+        height: "100%",
+        name: "ace-".concat(model.id),
+        setOptions: {
+          wrap: true,
+          fontSize: '14px'
+        },
+        value: model.markdown,
+        onChange: this.handleChange
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+        className: "tvbMarkdownEditor__variables"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiText"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
+        id: "visTypeTimeseries.markdownEditor.howToUseVariablesInMarkdownDescription",
+        defaultMessage: "The following variables can be used in the Markdown by using the Handlebar (mustache) syntax. {handlebarLink} on the available expressions.",
+        values: {
+          handlebarLink: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
+            href: "https://handlebarsjs.com/guide/expressions.html",
+            target: "_BLANK",
+            rel: "noreferrer noopener"
+          }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
+            id: "visTypeTimeseries.markdownEditor.howUseVariablesInMarkdownDescription.documentationLinkText",
+            defaultMessage: "Click here for documentation"
+          }))
+        }
+      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("table", {
+        className: "table",
+        "data-test-subj": "tsvbMarkdownVariablesTable"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("thead", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("tr", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("th", {
+        scope: "col"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
+        id: "visTypeTimeseries.markdownEditor.nameLabel",
+        defaultMessage: "Name"
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("th", {
+        scope: "col"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
+        id: "visTypeTimeseries.markdownEditor.valueLabel",
+        defaultMessage: "Value"
+      })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("tbody", null, rows)), rows.length === 0 && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiTitle"], {
+        size: "xxs",
+        className: "tsvbMarkdownVariablesTable__noVariables",
+        "data-test-subj": "tvbMarkdownEditor__noVariables"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
+        id: "visTypeTimeseries.markdownEditor.noVariablesAvailableDescription",
+        defaultMessage: "No variables available for the selected data metrics."
+      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiSpacer"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiText"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
+        id: "visTypeTimeseries.markdownEditor.howToAccessEntireTreeDescription",
+        defaultMessage: "There is also a special variable named {all} which you can use to access the entire tree. This is useful for creating lists with data from a group by:",
+        values: {
+          all: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("code", null, "_all")
+        }
+      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiSpacer"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiCodeBlock"], null, "# All servers:\n\n    {{#each _all}}\n    - {{ label }} {{ last.formatted }}\n    {{/each}}")));
     }
-    walk(variables);
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-      className: "tvbMarkdownEditor"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-      className: "tvbMarkdownEditor__editor"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiCodeEditor"], {
-      onLoad: this.handleOnLoad,
-      mode: "markdown",
-      theme: "textmate",
-      width: "100%",
-      height: "100%",
-      name: `ace-${model.id}`,
-      setOptions: {
-        wrap: true,
-        fontSize: '14px'
-      },
-      value: model.markdown,
-      onChange: this.handleChange
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-      className: "tvbMarkdownEditor__variables"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiText"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
-      id: "visTypeTimeseries.markdownEditor.howToUseVariablesInMarkdownDescription",
-      defaultMessage: "The following variables can be used in the Markdown by using the Handlebar (mustache) syntax. {handlebarLink} on the available expressions.",
-      values: {
-        handlebarLink: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
-          href: "https://handlebarsjs.com/guide/expressions.html",
-          target: "_BLANK",
-          rel: "noreferrer noopener"
-        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
-          id: "visTypeTimeseries.markdownEditor.howUseVariablesInMarkdownDescription.documentationLinkText",
-          defaultMessage: "Click here for documentation"
-        }))
-      }
-    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("table", {
-      className: "table",
-      "data-test-subj": "tsvbMarkdownVariablesTable"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("thead", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("tr", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("th", {
-      scope: "col"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
-      id: "visTypeTimeseries.markdownEditor.nameLabel",
-      defaultMessage: "Name"
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("th", {
-      scope: "col"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
-      id: "visTypeTimeseries.markdownEditor.valueLabel",
-      defaultMessage: "Value"
-    })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("tbody", null, rows)), rows.length === 0 && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiTitle"], {
-      size: "xxs",
-      className: "tsvbMarkdownVariablesTable__noVariables",
-      "data-test-subj": "tvbMarkdownEditor__noVariables"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
-      id: "visTypeTimeseries.markdownEditor.noVariablesAvailableDescription",
-      defaultMessage: "No variables available for the selected data metrics."
-    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiSpacer"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiText"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
-      id: "visTypeTimeseries.markdownEditor.howToAccessEntireTreeDescription",
-      defaultMessage: "There is also a special variable named {all} which you can use to access the entire tree. This is useful for creating lists with data from a group by:",
-      values: {
-        all: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("code", null, "_all")
-      }
-    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiSpacer"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiCodeBlock"], null, `# All servers:
-
-    {{#each _all}}
-    - {{ label }} {{ last.formatted }}
-    {{/each}}`)));
-  }
-}
+  }]);
+  return MarkdownEditor;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
 MarkdownEditor.propTypes = {
   onChange: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.func,
   model: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
@@ -9301,6 +9657,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__);
 /* harmony import */ var _contexts_form_validation_context__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../contexts/form_validation_context */ "./public/application/contexts/form_validation_context.js");
 /* harmony import */ var _contexts_vis_data_context__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../contexts/vis_data_context */ "./public/application/contexts/vis_data_context.js");
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -9342,7 +9704,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const types = {
+var types = {
   timeseries: _panel_config_timeseries__WEBPACK_IMPORTED_MODULE_2__["TimeseriesPanelConfig"],
   table: _panel_config_table__WEBPACK_IMPORTED_MODULE_5__["TablePanelConfig"],
   metric: _panel_config_metric__WEBPACK_IMPORTED_MODULE_3__["MetricPanelConfig"],
@@ -9350,24 +9712,34 @@ const types = {
   gauge: _panel_config_gauge__WEBPACK_IMPORTED_MODULE_6__["GaugePanelConfig"],
   markdown: _panel_config_markdown__WEBPACK_IMPORTED_MODULE_7__["MarkdownPanelConfig"]
 };
-const checkModelValidity = validationResults => Boolean(Object.values(validationResults).every(isValid => isValid));
+var checkModelValidity = function checkModelValidity(validationResults) {
+  return Boolean(Object.values(validationResults).every(function (isValid) {
+    return isValid;
+  }));
+};
 function PanelConfig(props) {
-  const {
-    model
-  } = props;
-  const Component = types[model.type];
-  const [formValidationResults] = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])({});
-  const [visData, setVisData] = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])({});
-  Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(() => {
+  var model = props.model;
+  var Component = types[model.type];
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])({}),
+    _useState2 = _slicedToArray(_useState, 1),
+    formValidationResults = _useState2[0];
+  var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])({}),
+    _useState4 = _slicedToArray(_useState3, 2),
+    visData = _useState4[0],
+    setVisData = _useState4[1];
+  Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(function () {
     model.isModelInvalid = !checkModelValidity(formValidationResults);
   });
-  Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(() => {
-    const visDataSubscription = props.visData$.subscribe((visData = {}) => setVisData(visData));
+  Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(function () {
+    var visDataSubscription = props.visData$.subscribe(function () {
+      var visData = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
+      return setVisData(visData);
+    });
     return function cleanup() {
       visDataSubscription.unsubscribe();
     };
   }, [model.id, props.visData$]);
-  const updateControlValidity = (controlKey, isControlValid) => {
+  var updateControlValidity = function updateControlValidity(controlKey, isControlValid) {
     formValidationResults[controlKey] = isControlValid;
   };
   if (Component) {
@@ -9376,7 +9748,7 @@ function PanelConfig(props) {
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_contexts_vis_data_context__WEBPACK_IMPORTED_MODULE_10__["VisDataContext"].Provider, {
       value: visData
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-      "data-test-subj": `tvbPanelConfig__${model.type}`
+      "data-test-subj": "tvbPanelConfig__".concat(model.type)
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(Component, props))));
   }
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
@@ -9428,6 +9800,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ../lib/get_default_query_language */ "./public/application/components/lib/get_default_query_language.js");
 /* harmony import */ var _common_ui_restrictions__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ../../../../common/ui_restrictions */ "./common/ui_restrictions.ts");
 /* harmony import */ var _common_panel_types__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ../../../../common/panel_types */ "./common/panel_types.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -9474,247 +9862,258 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-class GaugePanelConfigUi extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  constructor(props) {
-    super(props);
-    this.state = {
+var GaugePanelConfigUi = /*#__PURE__*/function (_Component) {
+  _inherits(GaugePanelConfigUi, _Component);
+  var _super = _createSuper(GaugePanelConfigUi);
+  function GaugePanelConfigUi(props) {
+    var _this;
+    _classCallCheck(this, GaugePanelConfigUi);
+    _this = _super.call(this, props);
+    _this.state = {
       selectedTab: 'data'
     };
+    return _this;
   }
-  UNSAFE_componentWillMount() {
-    const {
-      model
-    } = this.props;
-    const parts = {};
-    if (!model.gauge_color_rules || model.gauge_color_rules && model.gauge_color_rules.length === 0) {
-      parts.gauge_color_rules = [{
-        id: uuid__WEBPACK_IMPORTED_MODULE_8___default.a.v1()
-      }];
+  _createClass(GaugePanelConfigUi, [{
+    key: "UNSAFE_componentWillMount",
+    value: function UNSAFE_componentWillMount() {
+      var model = this.props.model;
+      var parts = {};
+      if (!model.gauge_color_rules || model.gauge_color_rules && model.gauge_color_rules.length === 0) {
+        parts.gauge_color_rules = [{
+          id: uuid__WEBPACK_IMPORTED_MODULE_8___default.a.v1()
+        }];
+      }
+      if (model.gauge_width == null) parts.gauge_width = 10;
+      if (model.gauge_inner_width == null) parts.gauge_inner_width = 10;
+      if (model.gauge_style == null) parts.gauge_style = 'half';
+      this.props.onChange(parts);
     }
-    if (model.gauge_width == null) parts.gauge_width = 10;
-    if (model.gauge_inner_width == null) parts.gauge_inner_width = 10;
-    if (model.gauge_style == null) parts.gauge_style = 'half';
-    this.props.onChange(parts);
-  }
-  switchTab(selectedTab) {
-    this.setState({
-      selectedTab
-    });
-  }
-  render() {
-    const {
-      selectedTab
-    } = this.state;
-    const {
-      intl
-    } = this.props;
-    const defaults = {
-      gauge_max: '',
-      filter: {
-        query: '',
-        language: Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_13__["getDefaultQueryLanguage"])()
-      },
-      gauge_style: 'circle',
-      gauge_inner_width: '',
-      gauge_width: ''
-    };
-    const model = {
-      ...defaults,
-      ...this.props.model
-    };
-    const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_4__["createSelectHandler"])(this.props.onChange);
-    const handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_5__["createTextHandler"])(this.props.onChange);
-    const styleOptions = [{
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.gauge.styleOptions.circleLabel',
-        defaultMessage: 'Circle'
-      }),
-      value: 'circle'
-    }, {
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.gauge.styleOptions.halfCircleLabel',
-        defaultMessage: 'Half Circle'
-      }),
-      value: 'half'
-    }];
-    const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["htmlIdGenerator"])();
-    const selectedGaugeStyleOption = styleOptions.find(option => {
-      return model.gauge_style === option.value;
-    });
-    let view;
-    if (selectedTab === 'data') {
-      view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_series_editor__WEBPACK_IMPORTED_MODULE_2__["SeriesEditor"], {
-        colorPicker: true,
-        fields: this.props.fields,
-        limit: _common_ui_restrictions__WEBPACK_IMPORTED_MODULE_14__["limitOfSeries"][_common_panel_types__WEBPACK_IMPORTED_MODULE_15__["PANEL_TYPES"].GAUGE],
-        model: this.props.model,
-        name: this.props.name,
-        onChange: this.props.onChange
+  }, {
+    key: "switchTab",
+    value: function switchTab(selectedTab) {
+      this.setState({
+        selectedTab: selectedTab
       });
-    } else {
-      view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-        className: "tvbPanelConfig__container"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiPanel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTitle"], {
-        size: "s"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
-        id: "visTypeTimeseries.gauge.optionsTab.dataLabel",
-        defaultMessage: "Data"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiSpacer"], {
-        size: "m"
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_index_pattern__WEBPACK_IMPORTED_MODULE_3__["IndexPattern"], {
-        fields: this.props.fields,
-        model: this.props.model,
-        onChange: this.props.onChange
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexGroup"], {
-        responsive: false,
-        wrap: true
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormRow"], {
-        id: htmlId('panelFilter'),
-        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
-          id: "visTypeTimeseries.gauge.optionsTab.panelFilterLabel",
-          defaultMessage: "Panel filter"
-        }),
-        fullWidth: true
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_query_bar_wrapper__WEBPACK_IMPORTED_MODULE_12__["QueryBarWrapper"], {
-        query: {
-          language: model.filter.language || Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_13__["getDefaultQueryLanguage"])(),
-          query: model.filter.query || ''
-        },
-        onChange: filter => this.props.onChange({
-          filter
-        }),
-        indexPatterns: [model.index_pattern || model.default_index_pattern]
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
-        id: "visTypeTimeseries.gauge.optionsTab.ignoreGlobalFilterLabel",
-        defaultMessage: "Ignore global filter?"
-      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiSpacer"], {
-        size: "m"
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_9__["YesNo"], {
-        value: model.ignore_global_filter,
-        name: "ignore_global_filter",
-        onChange: this.props.onChange
-      })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiSpacer"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiPanel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTitle"], {
-        size: "s"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
-        id: "visTypeTimeseries.gauge.optionsTab.styleLabel",
-        defaultMessage: "Style"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiSpacer"], {
-        size: "m"
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexGroup"], {
-        responsive: false,
-        wrap: true
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormRow"], {
-        id: htmlId('gaugeMax'),
-        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
-          id: "visTypeTimeseries.gauge.optionsTab.gaugeMaxLabel",
-          defaultMessage: "Gauge max (empty for auto)"
-        })
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("input", {
-        id: htmlId('gaugeMax'),
-        className: "tvbAgg__input",
-        type: "number",
-        onChange: handleTextChange('gauge_max'),
-        value: model.gauge_max
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormRow"], {
-        id: htmlId('gaugeStyle'),
-        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
-          id: "visTypeTimeseries.gauge.optionsTab.gaugeStyleLabel",
-          defaultMessage: "Gauge style"
-        })
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiComboBox"], {
-        isClearable: false,
-        options: styleOptions,
-        selectedOptions: selectedGaugeStyleOption ? [selectedGaugeStyleOption] : [],
-        onChange: handleSelectChange('gauge_style'),
-        singleSelection: {
-          asPlainText: true
-        }
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormRow"], {
-        id: htmlId('innerLine'),
-        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
-          id: "visTypeTimeseries.gauge.optionsTab.innerLineWidthLabel",
-          defaultMessage: "Inner line width"
-        })
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFieldNumber"], {
-        onChange: handleTextChange('gauge_inner_width'),
-        value: Number(model.gauge_inner_width)
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormRow"], {
-        id: htmlId('gaugeLine'),
-        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
-          id: "visTypeTimeseries.gauge.optionsTab.gaugeLineWidthLabel",
-          defaultMessage: "Gauge line width"
-        })
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFieldNumber"], {
-        onChange: handleTextChange('gauge_width'),
-        value: Number(model.gauge_width)
-      })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexGroup"], {
-        responsive: false,
-        wrap: true,
-        alignItems: "center"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
-        id: "visTypeTimeseries.gauge.optionsTab.backgroundColorLabel",
-        defaultMessage: "Background color:"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_picker__WEBPACK_IMPORTED_MODULE_7__["ColorPicker"], {
-        onChange: this.props.onChange,
-        name: "background_color",
-        value: model.background_color
-      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
-        id: "visTypeTimeseries.gauge.optionsTab.innerColorLabel",
-        defaultMessage: "Inner color:"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_picker__WEBPACK_IMPORTED_MODULE_7__["ColorPicker"], {
-        onChange: this.props.onChange,
-        name: "gauge_inner_color",
-        value: model.gauge_inner_color
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTitle"], {
-        size: "xxs"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
-        id: "visTypeTimeseries.gauge.optionsTab.colorRulesLabel",
-        defaultMessage: "Color rules"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiSpacer"], {
-        size: "s"
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_rules__WEBPACK_IMPORTED_MODULE_6__["ColorRules"], {
-        primaryName: "gauge color",
-        primaryVarName: "gauge",
-        secondaryName: "text color",
-        secondaryVarName: "text",
-        model: model,
-        onChange: this.props.onChange,
-        name: "gauge_color_rules"
-      })));
     }
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTabs"], {
-      size: "s"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTab"], {
-      isSelected: selectedTab === 'data',
-      onClick: () => this.switchTab('data')
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
-      id: "visTypeTimeseries.gauge.dataTab.dataButtonLabel",
-      defaultMessage: "Data"
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTab"], {
-      isSelected: selectedTab === 'options',
-      onClick: () => this.switchTab('options')
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
-      id: "visTypeTimeseries.gauge.optionsTab.panelOptionsButtonLabel",
-      defaultMessage: "Panel options"
-    }))), view);
-  }
-}
+  }, {
+    key: "render",
+    value: function render() {
+      var _this2 = this;
+      var selectedTab = this.state.selectedTab;
+      var intl = this.props.intl;
+      var defaults = {
+        gauge_max: '',
+        filter: {
+          query: '',
+          language: Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_13__["getDefaultQueryLanguage"])()
+        },
+        gauge_style: 'circle',
+        gauge_inner_width: '',
+        gauge_width: ''
+      };
+      var model = _objectSpread(_objectSpread({}, defaults), this.props.model);
+      var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_4__["createSelectHandler"])(this.props.onChange);
+      var handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_5__["createTextHandler"])(this.props.onChange);
+      var styleOptions = [{
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.gauge.styleOptions.circleLabel',
+          defaultMessage: 'Circle'
+        }),
+        value: 'circle'
+      }, {
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.gauge.styleOptions.halfCircleLabel',
+          defaultMessage: 'Half Circle'
+        }),
+        value: 'half'
+      }];
+      var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["htmlIdGenerator"])();
+      var selectedGaugeStyleOption = styleOptions.find(function (option) {
+        return model.gauge_style === option.value;
+      });
+      var view;
+      if (selectedTab === 'data') {
+        view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_series_editor__WEBPACK_IMPORTED_MODULE_2__["SeriesEditor"], {
+          colorPicker: true,
+          fields: this.props.fields,
+          limit: _common_ui_restrictions__WEBPACK_IMPORTED_MODULE_14__["limitOfSeries"][_common_panel_types__WEBPACK_IMPORTED_MODULE_15__["PANEL_TYPES"].GAUGE],
+          model: this.props.model,
+          name: this.props.name,
+          onChange: this.props.onChange
+        });
+      } else {
+        view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+          className: "tvbPanelConfig__container"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiPanel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTitle"], {
+          size: "s"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
+          id: "visTypeTimeseries.gauge.optionsTab.dataLabel",
+          defaultMessage: "Data"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiSpacer"], {
+          size: "m"
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_index_pattern__WEBPACK_IMPORTED_MODULE_3__["IndexPattern"], {
+          fields: this.props.fields,
+          model: this.props.model,
+          onChange: this.props.onChange
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexGroup"], {
+          responsive: false,
+          wrap: true
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormRow"], {
+          id: htmlId('panelFilter'),
+          label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
+            id: "visTypeTimeseries.gauge.optionsTab.panelFilterLabel",
+            defaultMessage: "Panel filter"
+          }),
+          fullWidth: true
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_query_bar_wrapper__WEBPACK_IMPORTED_MODULE_12__["QueryBarWrapper"], {
+          query: {
+            language: model.filter.language || Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_13__["getDefaultQueryLanguage"])(),
+            query: model.filter.query || ''
+          },
+          onChange: function onChange(filter) {
+            return _this2.props.onChange({
+              filter: filter
+            });
+          },
+          indexPatterns: [model.index_pattern || model.default_index_pattern]
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
+          id: "visTypeTimeseries.gauge.optionsTab.ignoreGlobalFilterLabel",
+          defaultMessage: "Ignore global filter?"
+        })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiSpacer"], {
+          size: "m"
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_9__["YesNo"], {
+          value: model.ignore_global_filter,
+          name: "ignore_global_filter",
+          onChange: this.props.onChange
+        })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiSpacer"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiPanel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTitle"], {
+          size: "s"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
+          id: "visTypeTimeseries.gauge.optionsTab.styleLabel",
+          defaultMessage: "Style"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiSpacer"], {
+          size: "m"
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexGroup"], {
+          responsive: false,
+          wrap: true
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormRow"], {
+          id: htmlId('gaugeMax'),
+          label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
+            id: "visTypeTimeseries.gauge.optionsTab.gaugeMaxLabel",
+            defaultMessage: "Gauge max (empty for auto)"
+          })
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("input", {
+          id: htmlId('gaugeMax'),
+          className: "tvbAgg__input",
+          type: "number",
+          onChange: handleTextChange('gauge_max'),
+          value: model.gauge_max
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormRow"], {
+          id: htmlId('gaugeStyle'),
+          label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
+            id: "visTypeTimeseries.gauge.optionsTab.gaugeStyleLabel",
+            defaultMessage: "Gauge style"
+          })
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiComboBox"], {
+          isClearable: false,
+          options: styleOptions,
+          selectedOptions: selectedGaugeStyleOption ? [selectedGaugeStyleOption] : [],
+          onChange: handleSelectChange('gauge_style'),
+          singleSelection: {
+            asPlainText: true
+          }
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormRow"], {
+          id: htmlId('innerLine'),
+          label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
+            id: "visTypeTimeseries.gauge.optionsTab.innerLineWidthLabel",
+            defaultMessage: "Inner line width"
+          })
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFieldNumber"], {
+          onChange: handleTextChange('gauge_inner_width'),
+          value: Number(model.gauge_inner_width)
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormRow"], {
+          id: htmlId('gaugeLine'),
+          label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
+            id: "visTypeTimeseries.gauge.optionsTab.gaugeLineWidthLabel",
+            defaultMessage: "Gauge line width"
+          })
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFieldNumber"], {
+          onChange: handleTextChange('gauge_width'),
+          value: Number(model.gauge_width)
+        })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexGroup"], {
+          responsive: false,
+          wrap: true,
+          alignItems: "center"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
+          id: "visTypeTimeseries.gauge.optionsTab.backgroundColorLabel",
+          defaultMessage: "Background color:"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_picker__WEBPACK_IMPORTED_MODULE_7__["ColorPicker"], {
+          onChange: this.props.onChange,
+          name: "background_color",
+          value: model.background_color
+        })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
+          id: "visTypeTimeseries.gauge.optionsTab.innerColorLabel",
+          defaultMessage: "Inner color:"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_picker__WEBPACK_IMPORTED_MODULE_7__["ColorPicker"], {
+          onChange: this.props.onChange,
+          name: "gauge_inner_color",
+          value: model.gauge_inner_color
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTitle"], {
+          size: "xxs"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
+          id: "visTypeTimeseries.gauge.optionsTab.colorRulesLabel",
+          defaultMessage: "Color rules"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiSpacer"], {
+          size: "s"
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_rules__WEBPACK_IMPORTED_MODULE_6__["ColorRules"], {
+          primaryName: "gauge color",
+          primaryVarName: "gauge",
+          secondaryName: "text color",
+          secondaryVarName: "text",
+          model: model,
+          onChange: this.props.onChange,
+          name: "gauge_color_rules"
+        })));
+      }
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTabs"], {
+        size: "s"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTab"], {
+        isSelected: selectedTab === 'data',
+        onClick: function onClick() {
+          return _this2.switchTab('data');
+        }
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
+        id: "visTypeTimeseries.gauge.dataTab.dataButtonLabel",
+        defaultMessage: "Data"
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTab"], {
+        isSelected: selectedTab === 'options',
+        onClick: function onClick() {
+          return _this2.switchTab('options');
+        }
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
+        id: "visTypeTimeseries.gauge.optionsTab.panelOptionsButtonLabel",
+        defaultMessage: "Panel options"
+      }))), view);
+    }
+  }]);
+  return GaugePanelConfigUi;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
 GaugePanelConfigUi.propTypes = {
   fields: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
   model: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
   onChange: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.func
 };
-const GaugePanelConfig = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["injectI18n"])(GaugePanelConfigUi);
+var GaugePanelConfig = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["injectI18n"])(GaugePanelConfigUi);
 
 /***/ }),
 
@@ -9749,7 +10148,23 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _query_bar_wrapper__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ../query_bar_wrapper */ "./public/application/components/query_bar_wrapper.js");
 /* harmony import */ var _lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ../lib/get_default_query_language */ "./public/application/components/lib/get_default_query_language.js");
 /* harmony import */ var _contexts_vis_data_context__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ./../../contexts/vis_data_context */ "./public/application/contexts/vis_data_context.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -9791,248 +10206,262 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const lessC = less_lib_less_browser__WEBPACK_IMPORTED_MODULE_9___default()(window, {
+var lessC = less_lib_less_browser__WEBPACK_IMPORTED_MODULE_9___default()(window, {
   env: 'production'
 });
 
 
 
 
-class MarkdownPanelConfigUi extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  constructor(props) {
-    super(props);
-    this.state = {
+var MarkdownPanelConfigUi = /*#__PURE__*/function (_Component) {
+  _inherits(MarkdownPanelConfigUi, _Component);
+  var _super = _createSuper(MarkdownPanelConfigUi);
+  function MarkdownPanelConfigUi(props) {
+    var _this;
+    _classCallCheck(this, MarkdownPanelConfigUi);
+    _this = _super.call(this, props);
+    _this.state = {
       selectedTab: 'markdown'
     };
-    this.handleCSSChange = this.handleCSSChange.bind(this);
+    _this.handleCSSChange = _this.handleCSSChange.bind(_assertThisInitialized(_this));
+    return _this;
   }
-  switchTab(selectedTab) {
-    this.setState({
-      selectedTab
-    });
-  }
-  handleCSSChange(value) {
-    const {
-      model
-    } = this.props;
-    const lessSrc = `#markdown-${model.id} {
-  ${value}
-}`;
-    lessC.render(lessSrc, {
-      compress: true,
-      javascriptEnabled: false
-    }, (e, output) => {
-      const parts = {
-        markdown_less: value
-      };
-      if (output) {
-        parts.markdown_css = output.css;
-      }
-      this.props.onChange(parts);
-    });
-  }
-  render() {
-    const defaults = {
-      filter: {
-        query: '',
-        language: Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_13__["getDefaultQueryLanguage"])()
-      }
-    };
-    const model = {
-      ...defaults,
-      ...this.props.model
-    };
-    const {
-      selectedTab
-    } = this.state;
-    const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_5__["createSelectHandler"])(this.props.onChange);
-    const {
-      intl
-    } = this.props;
-    const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["htmlIdGenerator"])();
-    const alignOptions = [{
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.markdown.alignOptions.topLabel',
-        defaultMessage: 'Top'
-      }),
-      value: 'top'
-    }, {
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.markdown.alignOptions.middleLabel',
-        defaultMessage: 'Middle'
-      }),
-      value: 'middle'
-    }, {
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.markdown.alignOptions.bottomLabel',
-        defaultMessage: 'Bottom'
-      }),
-      value: 'bottom'
-    }];
-    const selectedAlignOption = alignOptions.find(option => {
-      return model.markdown_vertical_align === option.value;
-    });
-    let view;
-    if (selectedTab === 'markdown') {
-      view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_contexts_vis_data_context__WEBPACK_IMPORTED_MODULE_14__["VisDataContext"].Consumer, null, visData => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_markdown_editor__WEBPACK_IMPORTED_MODULE_8__["MarkdownEditor"], _extends({
-        visData: visData
-      }, this.props)));
-    } else if (selectedTab === 'data') {
-      view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_series_editor__WEBPACK_IMPORTED_MODULE_2__["SeriesEditor"], {
-        colorPicker: false,
-        fields: this.props.fields,
-        model: this.props.model,
-        name: this.props.name,
-        onChange: this.props.onChange
+  _createClass(MarkdownPanelConfigUi, [{
+    key: "switchTab",
+    value: function switchTab(selectedTab) {
+      this.setState({
+        selectedTab: selectedTab
       });
-    } else {
-      view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-        className: "tvbPanelConfig__container"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiPanel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTitle"], {
-        size: "s"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
-        id: "visTypeTimeseries.markdown.optionsTab.dataLabel",
-        defaultMessage: "Data"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiSpacer"], {
-        size: "m"
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_index_pattern__WEBPACK_IMPORTED_MODULE_3__["IndexPattern"], {
-        fields: this.props.fields,
-        model: this.props.model,
-        onChange: this.props.onChange
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexGroup"], {
-        responsive: false,
-        wrap: true
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormRow"], {
-        id: htmlId('panelFilter'),
-        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
-          id: "visTypeTimeseries.markdown.optionsTab.panelFilterLabel",
-          defaultMessage: "Panel filter"
-        }),
-        fullWidth: true
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_query_bar_wrapper__WEBPACK_IMPORTED_MODULE_12__["QueryBarWrapper"], {
-        query: {
-          language: model.filter.language ? model.filter.language : Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_13__["getDefaultQueryLanguage"])(),
-          query: model.filter.query || ''
-        },
-        onChange: filter => this.props.onChange({
-          filter
-        }),
-        indexPatterns: [model.index_pattern || model.default_index_pattern]
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
-        id: "visTypeTimeseries.markdown.optionsTab.ignoreGlobalFilterLabel",
-        defaultMessage: "Ignore global filter?"
-      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiSpacer"], {
-        size: "m"
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_7__["YesNo"], {
-        value: model.ignore_global_filter,
-        name: "ignore_global_filter",
-        onChange: this.props.onChange
-      })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiSpacer"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiPanel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTitle"], {
-        size: "s"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
-        id: "visTypeTimeseries.markdown.optionsTab.styleLabel",
-        defaultMessage: "Style"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiSpacer"], {
-        size: "m"
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexGroup"], {
-        responsive: false,
-        wrap: true,
-        alignItems: "center"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
-        id: "visTypeTimeseries.markdown.optionsTab.backgroundColorLabel",
-        defaultMessage: "Background color:"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_picker__WEBPACK_IMPORTED_MODULE_6__["ColorPicker"], {
-        onChange: this.props.onChange,
-        name: "background_color",
-        value: model.background_color
-      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
-        id: "visTypeTimeseries.markdown.optionsTab.showScrollbarsLabel",
-        defaultMessage: "Show scrollbars?"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_7__["YesNo"], {
-        value: model.markdown_scrollbars,
-        name: "markdown_scrollbars",
-        onChange: this.props.onChange
-      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
-        id: "visTypeTimeseries.markdown.optionsTab.openLinksInNewTab",
-        defaultMessage: "Open links in new tab?"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_7__["YesNo"], {
-        value: model.markdown_openLinksInNewTab,
-        name: "markdown_openLinksInNewTab",
-        onChange: this.props.onChange
-      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormLabel"], {
-        htmlFor: htmlId('valign')
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
-        id: "visTypeTimeseries.markdown.optionsTab.verticalAlignmentLabel",
-        defaultMessage: "Vertical alignment:"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiComboBox"], {
-        id: htmlId('valign'),
-        isClearable: false,
-        options: alignOptions,
-        selectedOptions: selectedAlignOption ? [selectedAlignOption] : [],
-        onChange: handleSelectChange('markdown_vertical_align'),
-        singleSelection: {
-          asPlainText: true
-        }
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTitle"], {
-        size: "xxs"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
-        id: "visTypeTimeseries.markdown.optionsTab.customCSSLabel",
-        defaultMessage: "Custom CSS (supports Less)",
-        description: "CSS and Less are names of technologies and should not be translated."
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiSpacer"], {
-        size: "s"
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiCodeEditor"], {
-        mode: "less",
-        theme: "textmate",
-        width: "100%",
-        name: `ace-css-${model.id}`,
-        setOptions: {
-          fontSize: '14px'
-        },
-        value: model.markdown_less,
-        onChange: this.handleCSSChange
-      })));
     }
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTabs"], {
-      size: "s"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTab"], {
-      isSelected: selectedTab === 'markdown',
-      onClick: () => this.switchTab('markdown'),
-      "data-test-subj": "markdown-subtab"
-    }, "Markdown"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTab"], {
-      "data-test-subj": "data-subtab",
-      isSelected: selectedTab === 'data',
-      onClick: () => this.switchTab('data')
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
-      id: "visTypeTimeseries.markdown.dataTab.dataButtonLabel",
-      defaultMessage: "Data"
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTab"], {
-      isSelected: selectedTab === 'options',
-      onClick: () => this.switchTab('options'),
-      "data-test-subj": "options-subtab"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
-      id: "visTypeTimeseries.markdown.optionsTab.panelOptionsButtonLabel",
-      defaultMessage: "Panel options"
-    }))), view);
-  }
-}
+  }, {
+    key: "handleCSSChange",
+    value: function handleCSSChange(value) {
+      var _this2 = this;
+      var model = this.props.model;
+      var lessSrc = "#markdown-".concat(model.id, " {\n  ").concat(value, "\n}");
+      lessC.render(lessSrc, {
+        compress: true,
+        javascriptEnabled: false
+      }, function (e, output) {
+        var parts = {
+          markdown_less: value
+        };
+        if (output) {
+          parts.markdown_css = output.css;
+        }
+        _this2.props.onChange(parts);
+      });
+    }
+  }, {
+    key: "render",
+    value: function render() {
+      var _this3 = this;
+      var defaults = {
+        filter: {
+          query: '',
+          language: Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_13__["getDefaultQueryLanguage"])()
+        }
+      };
+      var model = _objectSpread(_objectSpread({}, defaults), this.props.model);
+      var selectedTab = this.state.selectedTab;
+      var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_5__["createSelectHandler"])(this.props.onChange);
+      var intl = this.props.intl;
+      var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["htmlIdGenerator"])();
+      var alignOptions = [{
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.markdown.alignOptions.topLabel',
+          defaultMessage: 'Top'
+        }),
+        value: 'top'
+      }, {
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.markdown.alignOptions.middleLabel',
+          defaultMessage: 'Middle'
+        }),
+        value: 'middle'
+      }, {
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.markdown.alignOptions.bottomLabel',
+          defaultMessage: 'Bottom'
+        }),
+        value: 'bottom'
+      }];
+      var selectedAlignOption = alignOptions.find(function (option) {
+        return model.markdown_vertical_align === option.value;
+      });
+      var view;
+      if (selectedTab === 'markdown') {
+        view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_contexts_vis_data_context__WEBPACK_IMPORTED_MODULE_14__["VisDataContext"].Consumer, null, function (visData) {
+          return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_markdown_editor__WEBPACK_IMPORTED_MODULE_8__["MarkdownEditor"], _extends({
+            visData: visData
+          }, _this3.props));
+        });
+      } else if (selectedTab === 'data') {
+        view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_series_editor__WEBPACK_IMPORTED_MODULE_2__["SeriesEditor"], {
+          colorPicker: false,
+          fields: this.props.fields,
+          model: this.props.model,
+          name: this.props.name,
+          onChange: this.props.onChange
+        });
+      } else {
+        view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+          className: "tvbPanelConfig__container"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiPanel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTitle"], {
+          size: "s"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
+          id: "visTypeTimeseries.markdown.optionsTab.dataLabel",
+          defaultMessage: "Data"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiSpacer"], {
+          size: "m"
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_index_pattern__WEBPACK_IMPORTED_MODULE_3__["IndexPattern"], {
+          fields: this.props.fields,
+          model: this.props.model,
+          onChange: this.props.onChange
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexGroup"], {
+          responsive: false,
+          wrap: true
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormRow"], {
+          id: htmlId('panelFilter'),
+          label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
+            id: "visTypeTimeseries.markdown.optionsTab.panelFilterLabel",
+            defaultMessage: "Panel filter"
+          }),
+          fullWidth: true
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_query_bar_wrapper__WEBPACK_IMPORTED_MODULE_12__["QueryBarWrapper"], {
+          query: {
+            language: model.filter.language ? model.filter.language : Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_13__["getDefaultQueryLanguage"])(),
+            query: model.filter.query || ''
+          },
+          onChange: function onChange(filter) {
+            return _this3.props.onChange({
+              filter: filter
+            });
+          },
+          indexPatterns: [model.index_pattern || model.default_index_pattern]
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
+          id: "visTypeTimeseries.markdown.optionsTab.ignoreGlobalFilterLabel",
+          defaultMessage: "Ignore global filter?"
+        })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiSpacer"], {
+          size: "m"
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_7__["YesNo"], {
+          value: model.ignore_global_filter,
+          name: "ignore_global_filter",
+          onChange: this.props.onChange
+        })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiSpacer"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiPanel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTitle"], {
+          size: "s"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
+          id: "visTypeTimeseries.markdown.optionsTab.styleLabel",
+          defaultMessage: "Style"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiSpacer"], {
+          size: "m"
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexGroup"], {
+          responsive: false,
+          wrap: true,
+          alignItems: "center"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
+          id: "visTypeTimeseries.markdown.optionsTab.backgroundColorLabel",
+          defaultMessage: "Background color:"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_picker__WEBPACK_IMPORTED_MODULE_6__["ColorPicker"], {
+          onChange: this.props.onChange,
+          name: "background_color",
+          value: model.background_color
+        })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
+          id: "visTypeTimeseries.markdown.optionsTab.showScrollbarsLabel",
+          defaultMessage: "Show scrollbars?"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_7__["YesNo"], {
+          value: model.markdown_scrollbars,
+          name: "markdown_scrollbars",
+          onChange: this.props.onChange
+        })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
+          id: "visTypeTimeseries.markdown.optionsTab.openLinksInNewTab",
+          defaultMessage: "Open links in new tab?"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_7__["YesNo"], {
+          value: model.markdown_openLinksInNewTab,
+          name: "markdown_openLinksInNewTab",
+          onChange: this.props.onChange
+        })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFormLabel"], {
+          htmlFor: htmlId('valign')
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
+          id: "visTypeTimeseries.markdown.optionsTab.verticalAlignmentLabel",
+          defaultMessage: "Vertical alignment:"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiComboBox"], {
+          id: htmlId('valign'),
+          isClearable: false,
+          options: alignOptions,
+          selectedOptions: selectedAlignOption ? [selectedAlignOption] : [],
+          onChange: handleSelectChange('markdown_vertical_align'),
+          singleSelection: {
+            asPlainText: true
+          }
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTitle"], {
+          size: "xxs"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
+          id: "visTypeTimeseries.markdown.optionsTab.customCSSLabel",
+          defaultMessage: "Custom CSS (supports Less)",
+          description: "CSS and Less are names of technologies and should not be translated."
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiSpacer"], {
+          size: "s"
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiCodeEditor"], {
+          mode: "less",
+          theme: "textmate",
+          width: "100%",
+          name: "ace-css-".concat(model.id),
+          setOptions: {
+            fontSize: '14px'
+          },
+          value: model.markdown_less,
+          onChange: this.handleCSSChange
+        })));
+      }
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTabs"], {
+        size: "s"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTab"], {
+        isSelected: selectedTab === 'markdown',
+        onClick: function onClick() {
+          return _this3.switchTab('markdown');
+        },
+        "data-test-subj": "markdown-subtab"
+      }, "Markdown"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTab"], {
+        "data-test-subj": "data-subtab",
+        isSelected: selectedTab === 'data',
+        onClick: function onClick() {
+          return _this3.switchTab('data');
+        }
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
+        id: "visTypeTimeseries.markdown.dataTab.dataButtonLabel",
+        defaultMessage: "Data"
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_10__["EuiTab"], {
+        isSelected: selectedTab === 'options',
+        onClick: function onClick() {
+          return _this3.switchTab('options');
+        },
+        "data-test-subj": "options-subtab"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["FormattedMessage"], {
+        id: "visTypeTimeseries.markdown.optionsTab.panelOptionsButtonLabel",
+        defaultMessage: "Panel options"
+      }))), view);
+    }
+  }]);
+  return MarkdownPanelConfigUi;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
 MarkdownPanelConfigUi.propTypes = {
   fields: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
   model: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
   onChange: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.func,
   dateFormat: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.string
 };
-const MarkdownPanelConfig = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["injectI18n"])(MarkdownPanelConfigUi);
+var MarkdownPanelConfig = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_11__["injectI18n"])(MarkdownPanelConfigUi);
 
 /***/ }),
 
@@ -10064,6 +10493,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../lib/get_default_query_language */ "./public/application/components/lib/get_default_query_language.js");
 /* harmony import */ var _common_ui_restrictions__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ../../../../common/ui_restrictions */ "./common/ui_restrictions.ts");
 /* harmony import */ var _common_panel_types__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ../../../../common/panel_types */ "./common/panel_types.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -10107,130 +10552,143 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-class MetricPanelConfig extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  constructor(props) {
-    super(props);
-    this.state = {
+var MetricPanelConfig = /*#__PURE__*/function (_Component) {
+  _inherits(MetricPanelConfig, _Component);
+  var _super = _createSuper(MetricPanelConfig);
+  function MetricPanelConfig(props) {
+    var _this;
+    _classCallCheck(this, MetricPanelConfig);
+    _this = _super.call(this, props);
+    _this.state = {
       selectedTab: 'data'
     };
+    return _this;
   }
-  UNSAFE_componentWillMount() {
-    const {
-      model
-    } = this.props;
-    if (!model.background_color_rules || model.background_color_rules && model.background_color_rules.length === 0) {
-      this.props.onChange({
-        background_color_rules: [{
-          id: uuid__WEBPACK_IMPORTED_MODULE_6___default.a.v1()
-        }]
-      });
-    }
-  }
-  switchTab(selectedTab) {
-    this.setState({
-      selectedTab
-    });
-  }
-  render() {
-    const {
-      selectedTab
-    } = this.state;
-    const defaults = {
-      filter: {
-        query: '',
-        language: Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_10__["getDefaultQueryLanguage"])()
+  _createClass(MetricPanelConfig, [{
+    key: "UNSAFE_componentWillMount",
+    value: function UNSAFE_componentWillMount() {
+      var model = this.props.model;
+      if (!model.background_color_rules || model.background_color_rules && model.background_color_rules.length === 0) {
+        this.props.onChange({
+          background_color_rules: [{
+            id: uuid__WEBPACK_IMPORTED_MODULE_6___default.a.v1()
+          }]
+        });
       }
-    };
-    const model = {
-      ...defaults,
-      ...this.props.model
-    };
-    const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["htmlIdGenerator"])();
-    let view;
-    if (selectedTab === 'data') {
-      view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_series_editor__WEBPACK_IMPORTED_MODULE_2__["SeriesEditor"], {
-        colorPicker: false,
-        fields: this.props.fields,
-        limit: _common_ui_restrictions__WEBPACK_IMPORTED_MODULE_11__["limitOfSeries"][_common_panel_types__WEBPACK_IMPORTED_MODULE_12__["PANEL_TYPES"].METRIC],
-        model: this.props.model,
-        name: this.props.name,
-        onChange: this.props.onChange
-      });
-    } else {
-      view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-        className: "tvbPanelConfig__container"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiPanel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiTitle"], {
-        size: "s"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
-        id: "visTypeTimeseries.metric.optionsTab.dataLabel",
-        defaultMessage: "Data"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiSpacer"], {
-        size: "m"
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_index_pattern__WEBPACK_IMPORTED_MODULE_3__["IndexPattern"], {
-        fields: this.props.fields,
-        model: this.props.model,
-        onChange: this.props.onChange
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexGroup"], {
-        responsive: false,
-        wrap: true
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFormRow"], {
-        id: htmlId('panelFilter'),
-        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
-          id: "visTypeTimeseries.metric.optionsTab.panelFilterLabel",
-          defaultMessage: "Panel filter"
-        }),
-        fullWidth: true
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_query_bar_wrapper__WEBPACK_IMPORTED_MODULE_9__["QueryBarWrapper"], {
-        query: {
-          language: model.filter.language || Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_10__["getDefaultQueryLanguage"])(),
-          query: model.filter.query || ''
-        },
-        onChange: filter => this.props.onChange({
-          filter
-        }),
-        indexPatterns: [model.index_pattern || model.default_index_pattern]
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
-        id: "visTypeTimeseries.metric.optionsTab.ignoreGlobalFilterLabel",
-        defaultMessage: "Ignore global filter?"
-      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiSpacer"], {
-        size: "m"
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_5__["YesNo"], {
-        value: model.ignore_global_filter,
-        name: "ignore_global_filter",
-        onChange: this.props.onChange
-      })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiSpacer"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiPanel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiTitle"], {
-        size: "s"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
-        id: "visTypeTimeseries.metric.optionsTab.colorRulesLabel",
-        defaultMessage: "Color rules"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiSpacer"], {
-        size: "m"
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_rules__WEBPACK_IMPORTED_MODULE_4__["ColorRules"], {
-        model: model,
-        onChange: this.props.onChange,
-        name: "background_color_rules"
-      })));
     }
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiTabs"], {
-      size: "s"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiTab"], {
-      isSelected: selectedTab === 'data',
-      onClick: () => this.switchTab('data')
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
-      id: "visTypeTimeseries.metric.dataTab.dataButtonLabel",
-      defaultMessage: "Data"
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiTab"], {
-      isSelected: selectedTab === 'options',
-      onClick: () => this.switchTab('options'),
-      "data-test-subj": "metricEditorPanelOptionsBtn"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
-      id: "visTypeTimeseries.metric.optionsTab.panelOptionsButtonLabel",
-      defaultMessage: "Panel options"
-    }))), view);
-  }
-}
+  }, {
+    key: "switchTab",
+    value: function switchTab(selectedTab) {
+      this.setState({
+        selectedTab: selectedTab
+      });
+    }
+  }, {
+    key: "render",
+    value: function render() {
+      var _this2 = this;
+      var selectedTab = this.state.selectedTab;
+      var defaults = {
+        filter: {
+          query: '',
+          language: Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_10__["getDefaultQueryLanguage"])()
+        }
+      };
+      var model = _objectSpread(_objectSpread({}, defaults), this.props.model);
+      var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["htmlIdGenerator"])();
+      var view;
+      if (selectedTab === 'data') {
+        view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_series_editor__WEBPACK_IMPORTED_MODULE_2__["SeriesEditor"], {
+          colorPicker: false,
+          fields: this.props.fields,
+          limit: _common_ui_restrictions__WEBPACK_IMPORTED_MODULE_11__["limitOfSeries"][_common_panel_types__WEBPACK_IMPORTED_MODULE_12__["PANEL_TYPES"].METRIC],
+          model: this.props.model,
+          name: this.props.name,
+          onChange: this.props.onChange
+        });
+      } else {
+        view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+          className: "tvbPanelConfig__container"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiPanel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiTitle"], {
+          size: "s"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
+          id: "visTypeTimeseries.metric.optionsTab.dataLabel",
+          defaultMessage: "Data"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiSpacer"], {
+          size: "m"
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_index_pattern__WEBPACK_IMPORTED_MODULE_3__["IndexPattern"], {
+          fields: this.props.fields,
+          model: this.props.model,
+          onChange: this.props.onChange
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexGroup"], {
+          responsive: false,
+          wrap: true
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFormRow"], {
+          id: htmlId('panelFilter'),
+          label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
+            id: "visTypeTimeseries.metric.optionsTab.panelFilterLabel",
+            defaultMessage: "Panel filter"
+          }),
+          fullWidth: true
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_query_bar_wrapper__WEBPACK_IMPORTED_MODULE_9__["QueryBarWrapper"], {
+          query: {
+            language: model.filter.language || Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_10__["getDefaultQueryLanguage"])(),
+            query: model.filter.query || ''
+          },
+          onChange: function onChange(filter) {
+            return _this2.props.onChange({
+              filter: filter
+            });
+          },
+          indexPatterns: [model.index_pattern || model.default_index_pattern]
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
+          id: "visTypeTimeseries.metric.optionsTab.ignoreGlobalFilterLabel",
+          defaultMessage: "Ignore global filter?"
+        })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiSpacer"], {
+          size: "m"
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_5__["YesNo"], {
+          value: model.ignore_global_filter,
+          name: "ignore_global_filter",
+          onChange: this.props.onChange
+        })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiSpacer"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiPanel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiTitle"], {
+          size: "s"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
+          id: "visTypeTimeseries.metric.optionsTab.colorRulesLabel",
+          defaultMessage: "Color rules"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiSpacer"], {
+          size: "m"
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_rules__WEBPACK_IMPORTED_MODULE_4__["ColorRules"], {
+          model: model,
+          onChange: this.props.onChange,
+          name: "background_color_rules"
+        })));
+      }
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiTabs"], {
+        size: "s"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiTab"], {
+        isSelected: selectedTab === 'data',
+        onClick: function onClick() {
+          return _this2.switchTab('data');
+        }
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
+        id: "visTypeTimeseries.metric.dataTab.dataButtonLabel",
+        defaultMessage: "Data"
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiTab"], {
+        isSelected: selectedTab === 'options',
+        onClick: function onClick() {
+          return _this2.switchTab('options');
+        },
+        "data-test-subj": "metricEditorPanelOptionsBtn"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
+        id: "visTypeTimeseries.metric.optionsTab.panelOptionsButtonLabel",
+        defaultMessage: "Panel options"
+      }))), view);
+    }
+  }]);
+  return MetricPanelConfig;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
 MetricPanelConfig.propTypes = {
   fields: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
   model: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
@@ -10268,9 +10726,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__);
 /* harmony import */ var _query_bar_wrapper__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ../query_bar_wrapper */ "./public/application/components/query_bar_wrapper.js");
 /* harmony import */ var _lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ../lib/get_default_query_language */ "./public/application/components/lib/get_default_query_language.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -10314,202 +10785,216 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-class TablePanelConfig extends react__WEBPACK_IMPORTED_MODULE_0__["Component"] {
-  constructor(props) {
-    super(props);
-    _defineProperty(this, "handlePivotChange", selectedOption => {
-      const {
-        fields,
-        model
-      } = this.props;
-      const pivotId = Object(lodash__WEBPACK_IMPORTED_MODULE_6__["get"])(selectedOption, '[0].value', null);
-      const field = fields[model.index_pattern].find(field => field.name === pivotId);
-      const pivotType = Object(lodash__WEBPACK_IMPORTED_MODULE_6__["get"])(field, 'type', model.pivot_type);
-      this.props.onChange({
+var TablePanelConfig = /*#__PURE__*/function (_Component) {
+  _inherits(TablePanelConfig, _Component);
+  var _super = _createSuper(TablePanelConfig);
+  function TablePanelConfig(props) {
+    var _this;
+    _classCallCheck(this, TablePanelConfig);
+    _this = _super.call(this, props);
+    _defineProperty(_assertThisInitialized(_this), "handlePivotChange", function (selectedOption) {
+      var _this$props = _this.props,
+        fields = _this$props.fields,
+        model = _this$props.model;
+      var pivotId = Object(lodash__WEBPACK_IMPORTED_MODULE_6__["get"])(selectedOption, '[0].value', null);
+      var field = fields[model.index_pattern].find(function (field) {
+        return field.name === pivotId;
+      });
+      var pivotType = Object(lodash__WEBPACK_IMPORTED_MODULE_6__["get"])(field, 'type', model.pivot_type);
+      _this.props.onChange({
         pivot_id: pivotId,
         pivot_type: pivotType
       });
     });
-    this.state = {
+    _this.state = {
       selectedTab: 'data'
     };
+    return _this;
   }
-  UNSAFE_componentWillMount() {
-    const {
-      model
-    } = this.props;
-    const parts = {};
-    if (!model.bar_color_rules || model.bar_color_rules && model.bar_color_rules.length === 0) {
-      parts.bar_color_rules = [{
-        id: uuid__WEBPACK_IMPORTED_MODULE_7___default.a.v1()
-      }];
+  _createClass(TablePanelConfig, [{
+    key: "UNSAFE_componentWillMount",
+    value: function UNSAFE_componentWillMount() {
+      var model = this.props.model;
+      var parts = {};
+      if (!model.bar_color_rules || model.bar_color_rules && model.bar_color_rules.length === 0) {
+        parts.bar_color_rules = [{
+          id: uuid__WEBPACK_IMPORTED_MODULE_7___default.a.v1()
+        }];
+      }
+      this.props.onChange(parts);
     }
-    this.props.onChange(parts);
-  }
-  switchTab(selectedTab) {
-    this.setState({
-      selectedTab
-    });
-  }
-  render() {
-    const {
-      selectedTab
-    } = this.state;
-    const defaults = {
-      drilldown_url: '',
-      filter: {
-        query: '',
-        language: Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_12__["getDefaultQueryLanguage"])()
-      },
-      pivot_label: '',
-      pivot_rows: 10,
-      pivot_type: ''
-    };
-    const model = {
-      ...defaults,
-      ...this.props.model
-    };
-    const handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_5__["createTextHandler"])(this.props.onChange);
-    const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["htmlIdGenerator"])();
-    let view;
-    if (selectedTab === 'data') {
-      view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
-        className: "tvbPanelConfig__container"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiPanel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiText"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-        id: "visTypeTimeseries.table.dataTab.defineFieldDescription",
-        defaultMessage: "For the table visualization you need to define a field to group by using a terms aggregation."
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], {
-        size: "m"
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexGroup"], {
-        responsive: false,
-        wrap: true
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
-        "data-test-subj": "groupByField"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
-        id: htmlId('field'),
-        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-          id: "visTypeTimeseries.table.dataTab.groupByFieldLabel",
-          defaultMessage: "Group by field"
-        })
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_aggs_field_select__WEBPACK_IMPORTED_MODULE_2__["FieldSelect"], {
-        fields: this.props.fields,
-        value: model.pivot_id,
-        indexPattern: model.index_pattern,
-        onChange: this.handlePivotChange,
-        fullWidth: true
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
-        id: htmlId('pivotLabelInput'),
-        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-          id: "visTypeTimeseries.table.dataTab.columnLabel",
-          defaultMessage: "Column label"
-        }),
-        fullWidth: true
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFieldText"], {
-        "data-test-subj": "columnLabelName",
-        onChange: handleTextChange('pivot_label'),
-        value: model.pivot_label,
-        fullWidth: true
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
-        id: htmlId('pivotRowsInput'),
-        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-          id: "visTypeTimeseries.table.dataTab.rowsLabel",
-          defaultMessage: "Rows"
-        })
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("input", {
-        className: "tvbAgg__input",
-        type: "number",
-        onChange: handleTextChange('pivot_rows'),
-        value: model.pivot_rows
-      })))))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_series_editor__WEBPACK_IMPORTED_MODULE_3__["SeriesEditor"], {
-        fields: this.props.fields,
-        model: this.props.model,
-        name: this.props.name,
-        onChange: this.props.onChange
-      }));
-    } else {
-      view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
-        className: "tvbPanelConfig__container"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiPanel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTitle"], {
-        size: "s"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-        id: "visTypeTimeseries.table.optionsTab.dataLabel",
-        defaultMessage: "Data"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], {
-        size: "m"
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
-        id: htmlId('drilldownInput'),
-        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-          id: "visTypeTimeseries.table.optionsTab.itemUrlLabel",
-          defaultMessage: "Item url"
-        }),
-        helpText: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-          id: "visTypeTimeseries.table.optionsTab.itemUrlHelpText",
-          defaultMessage: "This supports mustache templating. {key} is set to the term.",
-          values: {
-            key: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiCode"], null, '{{key}}')
-          }
-        }))
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFieldText"], {
-        onChange: handleTextChange('drilldown_url'),
-        value: model.drilldown_url
-      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_index_pattern__WEBPACK_IMPORTED_MODULE_4__["IndexPattern"], {
-        fields: this.props.fields,
-        model: this.props.model,
-        onChange: this.props.onChange
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexGroup"], {
-        responsive: false,
-        wrap: true
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
-        id: htmlId('panelFilterInput'),
-        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-          id: "visTypeTimeseries.table.optionsTab.panelFilterLabel",
-          defaultMessage: "Panel filter"
-        }),
-        fullWidth: true
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_query_bar_wrapper__WEBPACK_IMPORTED_MODULE_11__["QueryBarWrapper"], {
-        query: {
-          language: model.filter.language ? model.filter.language : Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_12__["getDefaultQueryLanguage"])(),
-          query: model.filter.query || ''
+  }, {
+    key: "switchTab",
+    value: function switchTab(selectedTab) {
+      this.setState({
+        selectedTab: selectedTab
+      });
+    }
+  }, {
+    key: "render",
+    value: function render() {
+      var _this2 = this;
+      var selectedTab = this.state.selectedTab;
+      var defaults = {
+        drilldown_url: '',
+        filter: {
+          query: '',
+          language: Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_12__["getDefaultQueryLanguage"])()
         },
-        onChange: filter => this.props.onChange({
-          filter
-        }),
-        indexPatterns: [model.index_pattern || model.default_index_pattern]
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormLabel"], {
-        htmlFor: htmlId('globalFilterOption')
+        pivot_label: '',
+        pivot_rows: 10,
+        pivot_type: ''
+      };
+      var model = _objectSpread(_objectSpread({}, defaults), this.props.model);
+      var handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_5__["createTextHandler"])(this.props.onChange);
+      var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["htmlIdGenerator"])();
+      var view;
+      if (selectedTab === 'data') {
+        view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+          className: "tvbPanelConfig__container"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiPanel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiText"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+          id: "visTypeTimeseries.table.dataTab.defineFieldDescription",
+          defaultMessage: "For the table visualization you need to define a field to group by using a terms aggregation."
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], {
+          size: "m"
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexGroup"], {
+          responsive: false,
+          wrap: true
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
+          "data-test-subj": "groupByField"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
+          id: htmlId('field'),
+          label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+            id: "visTypeTimeseries.table.dataTab.groupByFieldLabel",
+            defaultMessage: "Group by field"
+          })
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_aggs_field_select__WEBPACK_IMPORTED_MODULE_2__["FieldSelect"], {
+          fields: this.props.fields,
+          value: model.pivot_id,
+          indexPattern: model.index_pattern,
+          onChange: this.handlePivotChange,
+          fullWidth: true
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
+          id: htmlId('pivotLabelInput'),
+          label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+            id: "visTypeTimeseries.table.dataTab.columnLabel",
+            defaultMessage: "Column label"
+          }),
+          fullWidth: true
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFieldText"], {
+          "data-test-subj": "columnLabelName",
+          onChange: handleTextChange('pivot_label'),
+          value: model.pivot_label,
+          fullWidth: true
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
+          id: htmlId('pivotRowsInput'),
+          label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+            id: "visTypeTimeseries.table.dataTab.rowsLabel",
+            defaultMessage: "Rows"
+          })
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("input", {
+          className: "tvbAgg__input",
+          type: "number",
+          onChange: handleTextChange('pivot_rows'),
+          value: model.pivot_rows
+        })))))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_series_editor__WEBPACK_IMPORTED_MODULE_3__["SeriesEditor"], {
+          fields: this.props.fields,
+          model: this.props.model,
+          name: this.props.name,
+          onChange: this.props.onChange
+        }));
+      } else {
+        view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+          className: "tvbPanelConfig__container"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiPanel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTitle"], {
+          size: "s"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+          id: "visTypeTimeseries.table.optionsTab.dataLabel",
+          defaultMessage: "Data"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], {
+          size: "m"
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
+          id: htmlId('drilldownInput'),
+          label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+            id: "visTypeTimeseries.table.optionsTab.itemUrlLabel",
+            defaultMessage: "Item url"
+          }),
+          helpText: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+            id: "visTypeTimeseries.table.optionsTab.itemUrlHelpText",
+            defaultMessage: "This supports mustache templating. {key} is set to the term.",
+            values: {
+              key: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiCode"], null, '{{key}}')
+            }
+          }))
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFieldText"], {
+          onChange: handleTextChange('drilldown_url'),
+          value: model.drilldown_url
+        })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_index_pattern__WEBPACK_IMPORTED_MODULE_4__["IndexPattern"], {
+          fields: this.props.fields,
+          model: this.props.model,
+          onChange: this.props.onChange
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexGroup"], {
+          responsive: false,
+          wrap: true
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
+          id: htmlId('panelFilterInput'),
+          label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+            id: "visTypeTimeseries.table.optionsTab.panelFilterLabel",
+            defaultMessage: "Panel filter"
+          }),
+          fullWidth: true
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_query_bar_wrapper__WEBPACK_IMPORTED_MODULE_11__["QueryBarWrapper"], {
+          query: {
+            language: model.filter.language ? model.filter.language : Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_12__["getDefaultQueryLanguage"])(),
+            query: model.filter.query || ''
+          },
+          onChange: function onChange(filter) {
+            return _this2.props.onChange({
+              filter: filter
+            });
+          },
+          indexPatterns: [model.index_pattern || model.default_index_pattern]
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormLabel"], {
+          htmlFor: htmlId('globalFilterOption')
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+          id: "visTypeTimeseries.table.optionsTab.ignoreGlobalFilterLabel",
+          defaultMessage: "Ignore global filter?"
+        })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], {
+          size: "m"
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_8__["YesNo"], {
+          id: htmlId('globalFilterOption'),
+          value: model.ignore_global_filter,
+          name: "ignore_global_filter",
+          onChange: this.props.onChange
+        })))));
+      }
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTabs"], {
+        size: "s"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTab"], {
+        isSelected: selectedTab === 'data',
+        onClick: function onClick() {
+          return _this2.switchTab('data');
+        }
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-        id: "visTypeTimeseries.table.optionsTab.ignoreGlobalFilterLabel",
-        defaultMessage: "Ignore global filter?"
-      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], {
-        size: "m"
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_8__["YesNo"], {
-        id: htmlId('globalFilterOption'),
-        value: model.ignore_global_filter,
-        name: "ignore_global_filter",
-        onChange: this.props.onChange
-      })))));
+        id: "visTypeTimeseries.table.dataTab.columnsButtonLabel",
+        defaultMessage: "Columns"
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTab"], {
+        isSelected: selectedTab === 'options',
+        onClick: function onClick() {
+          return _this2.switchTab('options');
+        }
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+        id: "visTypeTimeseries.table.optionsTab.panelOptionsButtonLabel",
+        defaultMessage: "Panel options"
+      }))), view);
     }
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTabs"], {
-      size: "s"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTab"], {
-      isSelected: selectedTab === 'data',
-      onClick: () => this.switchTab('data')
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-      id: "visTypeTimeseries.table.dataTab.columnsButtonLabel",
-      defaultMessage: "Columns"
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTab"], {
-      isSelected: selectedTab === 'options',
-      onClick: () => this.switchTab('options')
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-      id: "visTypeTimeseries.table.optionsTab.panelOptionsButtonLabel",
-      defaultMessage: "Panel options"
-    }))), view);
-  }
-}
+  }]);
+  return TablePanelConfig;
+}(react__WEBPACK_IMPORTED_MODULE_0__["Component"]);
 TablePanelConfig.propTypes = {
   fields: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.object,
   model: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.object,
@@ -10545,6 +11030,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__);
 /* harmony import */ var _lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ../lib/get_default_query_language */ "./public/application/components/lib/get_default_query_language.js");
 /* harmony import */ var _query_bar_wrapper__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ../query_bar_wrapper */ "./public/application/components/query_bar_wrapper.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -10588,322 +11089,335 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-class TimeseriesPanelConfigUi extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  constructor(props) {
-    super(props);
-    this.state = {
+var TimeseriesPanelConfigUi = /*#__PURE__*/function (_Component) {
+  _inherits(TimeseriesPanelConfigUi, _Component);
+  var _super = _createSuper(TimeseriesPanelConfigUi);
+  function TimeseriesPanelConfigUi(props) {
+    var _this;
+    _classCallCheck(this, TimeseriesPanelConfigUi);
+    _this = _super.call(this, props);
+    _this.state = {
       selectedTab: 'data'
     };
+    return _this;
   }
-  switchTab(selectedTab) {
-    this.setState({
-      selectedTab
-    });
-  }
-  render() {
-    const defaults = {
-      filter: {
-        query: '',
-        language: Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_11__["getDefaultQueryLanguage"])()
-      },
-      axis_max: '',
-      axis_min: '',
-      legend_position: 'right',
-      show_grid: 1,
-      tooltip_mode: 'show_all'
-    };
-    const model = {
-      ...defaults,
-      ...this.props.model
-    };
-    const {
-      selectedTab
-    } = this.state;
-    const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_5__["createSelectHandler"])(this.props.onChange);
-    const handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_6__["createTextHandler"])(this.props.onChange);
-    const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["htmlIdGenerator"])();
-    const {
-      intl
-    } = this.props;
-    const positionOptions = [{
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.timeseries.positionOptions.rightLabel',
-        defaultMessage: 'Right'
-      }),
-      value: 'right'
-    }, {
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.timeseries.positionOptions.leftLabel',
-        defaultMessage: 'Left'
-      }),
-      value: 'left'
-    }];
-    const tooltipModeOptions = [{
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.timeseries.tooltipOptions.showAll',
-        defaultMessage: 'Show all values'
-      }),
-      value: 'show_all'
-    }, {
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.timeseries.tooltipOptions.showFocused',
-        defaultMessage: 'Show focused values'
-      }),
-      value: 'show_focused'
-    }];
-    const selectedPositionOption = positionOptions.find(option => {
-      return model.axis_position === option.value;
-    });
-    const scaleOptions = [{
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.timeseries.scaleOptions.normalLabel',
-        defaultMessage: 'Normal'
-      }),
-      value: 'normal'
-    }, {
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.timeseries.scaleOptions.logLabel',
-        defaultMessage: 'Log'
-      }),
-      value: 'log'
-    }];
-    const selectedAxisScaleOption = scaleOptions.find(option => {
-      return model.axis_scale === option.value;
-    });
-    const legendPositionOptions = [{
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.timeseries.legendPositionOptions.rightLabel',
-        defaultMessage: 'Right'
-      }),
-      value: 'right'
-    }, {
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.timeseries.legendPositionOptions.leftLabel',
-        defaultMessage: 'Left'
-      }),
-      value: 'left'
-    }, {
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.timeseries.legendPositionOptions.bottomLabel',
-        defaultMessage: 'Bottom'
-      }),
-      value: 'bottom'
-    }];
-    const selectedLegendPosOption = legendPositionOptions.find(option => {
-      return model.legend_position === option.value;
-    });
-    const selectedTooltipMode = tooltipModeOptions.find(option => {
-      return model.tooltip_mode === option.value;
-    });
-    let view;
-    if (selectedTab === 'data') {
-      view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_series_editor__WEBPACK_IMPORTED_MODULE_2__["SeriesEditor"], {
-        fields: this.props.fields,
-        model: this.props.model,
-        name: this.props.name,
-        onChange: this.props.onChange
+  _createClass(TimeseriesPanelConfigUi, [{
+    key: "switchTab",
+    value: function switchTab(selectedTab) {
+      this.setState({
+        selectedTab: selectedTab
       });
-    } else if (selectedTab === 'annotations') {
-      view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_annotations_editor__WEBPACK_IMPORTED_MODULE_3__["AnnotationsEditor"], {
-        fields: this.props.fields,
-        model: this.props.model,
-        name: "annotations",
-        onChange: this.props.onChange
-      });
-    } else {
-      view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-        className: "tvbPanelConfig__container"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiPanel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTitle"], {
-        size: "s"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-        id: "visTypeTimeseries.timeseries.optionsTab.dataLabel",
-        defaultMessage: "Data"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], {
-        size: "m"
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_index_pattern__WEBPACK_IMPORTED_MODULE_4__["IndexPattern"], {
-        fields: this.props.fields,
-        model: this.props.model,
-        onChange: this.props.onChange
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexGroup"], {
-        responsive: false,
-        wrap: true
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
-        id: htmlId('panelFilter'),
-        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-          id: "visTypeTimeseries.timeseries.optionsTab.panelFilterLabel",
-          defaultMessage: "Panel filter"
-        }),
-        fullWidth: true
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_query_bar_wrapper__WEBPACK_IMPORTED_MODULE_12__["QueryBarWrapper"], {
-        query: {
-          language: model.filter.language || Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_11__["getDefaultQueryLanguage"])(),
-          query: model.filter.query || ''
-        },
-        onChange: filter => this.props.onChange({
-          filter
-        }),
-        indexPatterns: [model.index_pattern || model.default_index_pattern]
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-        id: "visTypeTimeseries.timeseries.optionsTab.ignoreGlobalFilterLabel",
-        defaultMessage: "Ignore global filter?"
-      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], {
-        size: "m"
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_8__["YesNo"], {
-        value: model.ignore_global_filter,
-        name: "ignore_global_filter",
-        onChange: this.props.onChange
-      })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiPanel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTitle"], {
-        size: "s"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-        id: "visTypeTimeseries.timeseries.optionsTab.styleLabel",
-        defaultMessage: "Style"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], {
-        size: "m"
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexGroup"], {
-        responsive: false,
-        wrap: true,
-        alignItems: "center"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
-        id: htmlId('axisMin'),
-        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-          id: "visTypeTimeseries.timeseries.optionsTab.axisMinLabel",
-          defaultMessage: "Axis min"
-        })
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFieldText"], {
-        onChange: handleTextChange('axis_min'),
-        value: model.axis_min
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
-        id: htmlId('axisMax'),
-        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-          id: "visTypeTimeseries.timeseries.optionsTab.axisMaxLabel",
-          defaultMessage: "Axis max"
-        })
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFieldText"], {
-        onChange: handleTextChange('axis_max'),
-        value: model.axis_max
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
-        id: htmlId('axisPos'),
-        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-          id: "visTypeTimeseries.timeseries.optionsTab.axisPositionLabel",
-          defaultMessage: "Axis position"
-        })
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiComboBox"], {
-        isClearable: false,
-        options: positionOptions,
-        selectedOptions: selectedPositionOption ? [selectedPositionOption] : [],
-        onChange: handleSelectChange('axis_position'),
-        singleSelection: {
-          asPlainText: true
-        }
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
-        id: htmlId('axisScale'),
-        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-          id: "visTypeTimeseries.timeseries.optionsTab.axisScaleLabel",
-          defaultMessage: "Axis scale"
-        })
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiComboBox"], {
-        isClearable: false,
-        options: scaleOptions,
-        selectedOptions: selectedAxisScaleOption ? [selectedAxisScaleOption] : [],
-        onChange: handleSelectChange('axis_scale'),
-        singleSelection: {
-          asPlainText: true
-        }
-      })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexGroup"], {
-        responsive: false,
-        wrap: true,
-        alignItems: "center"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-        id: "visTypeTimeseries.timeseries.optionsTab.backgroundColorLabel",
-        defaultMessage: "Background color:"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_picker__WEBPACK_IMPORTED_MODULE_7__["ColorPicker"], {
-        onChange: this.props.onChange,
-        name: "background_color",
-        value: model.background_color
-      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-        id: "visTypeTimeseries.timeseries.optionsTab.showLegendLabel",
-        defaultMessage: "Show legend?"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_8__["YesNo"], {
-        value: model.show_legend,
-        name: "show_legend",
-        onChange: this.props.onChange
-      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormLabel"], {
-        htmlFor: htmlId('legendPos')
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-        id: "visTypeTimeseries.timeseries.optionsTab.legendPositionLabel",
-        defaultMessage: "Legend position"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiComboBox"], {
-        isClearable: false,
-        id: htmlId('legendPos'),
-        options: legendPositionOptions,
-        selectedOptions: selectedLegendPosOption ? [selectedLegendPosOption] : [],
-        onChange: handleSelectChange('legend_position'),
-        singleSelection: {
-          asPlainText: true
-        }
-      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-        id: "visTypeTimeseries.timeseries.optionsTab.displayGridLabel",
-        defaultMessage: "Display grid"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_8__["YesNo"], {
-        value: model.show_grid,
-        name: "show_grid",
-        onChange: this.props.onChange
-      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-        id: "visTypeTimeseries.timeseries.optionsTab.tooltipMode",
-        defaultMessage: "Tooltip"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiComboBox"], {
-        isClearable: false,
-        id: htmlId('tooltipMode'),
-        options: tooltipModeOptions,
-        selectedOptions: selectedTooltipMode ? [selectedTooltipMode] : [],
-        onChange: handleSelectChange('tooltip_mode'),
-        singleSelection: {
-          asPlainText: true
-        }
-      })))));
     }
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTabs"], {
-      size: "s"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTab"], {
-      isSelected: selectedTab === 'data',
-      onClick: () => this.switchTab('data')
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-      id: "visTypeTimeseries.timeseries.dataTab.dataButtonLabel",
-      defaultMessage: "Data"
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTab"], {
-      isSelected: selectedTab === 'options',
-      onClick: () => this.switchTab('options'),
-      "data-test-subj": "timeSeriesEditorPanelOptionsBtn"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-      id: "visTypeTimeseries.timeseries.optionsTab.panelOptionsButtonLabel",
-      defaultMessage: "Panel options"
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTab"], {
-      isSelected: selectedTab === 'annotations',
-      onClick: () => this.switchTab('annotations')
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-      id: "visTypeTimeseries.timeseries.annotationsTab.annotationsButtonLabel",
-      defaultMessage: "Annotations"
-    }))), view);
-  }
-}
+  }, {
+    key: "render",
+    value: function render() {
+      var _this2 = this;
+      var defaults = {
+        filter: {
+          query: '',
+          language: Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_11__["getDefaultQueryLanguage"])()
+        },
+        axis_max: '',
+        axis_min: '',
+        legend_position: 'right',
+        show_grid: 1,
+        tooltip_mode: 'show_all'
+      };
+      var model = _objectSpread(_objectSpread({}, defaults), this.props.model);
+      var selectedTab = this.state.selectedTab;
+      var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_5__["createSelectHandler"])(this.props.onChange);
+      var handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_6__["createTextHandler"])(this.props.onChange);
+      var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["htmlIdGenerator"])();
+      var intl = this.props.intl;
+      var positionOptions = [{
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.timeseries.positionOptions.rightLabel',
+          defaultMessage: 'Right'
+        }),
+        value: 'right'
+      }, {
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.timeseries.positionOptions.leftLabel',
+          defaultMessage: 'Left'
+        }),
+        value: 'left'
+      }];
+      var tooltipModeOptions = [{
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.timeseries.tooltipOptions.showAll',
+          defaultMessage: 'Show all values'
+        }),
+        value: 'show_all'
+      }, {
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.timeseries.tooltipOptions.showFocused',
+          defaultMessage: 'Show focused values'
+        }),
+        value: 'show_focused'
+      }];
+      var selectedPositionOption = positionOptions.find(function (option) {
+        return model.axis_position === option.value;
+      });
+      var scaleOptions = [{
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.timeseries.scaleOptions.normalLabel',
+          defaultMessage: 'Normal'
+        }),
+        value: 'normal'
+      }, {
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.timeseries.scaleOptions.logLabel',
+          defaultMessage: 'Log'
+        }),
+        value: 'log'
+      }];
+      var selectedAxisScaleOption = scaleOptions.find(function (option) {
+        return model.axis_scale === option.value;
+      });
+      var legendPositionOptions = [{
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.timeseries.legendPositionOptions.rightLabel',
+          defaultMessage: 'Right'
+        }),
+        value: 'right'
+      }, {
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.timeseries.legendPositionOptions.leftLabel',
+          defaultMessage: 'Left'
+        }),
+        value: 'left'
+      }, {
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.timeseries.legendPositionOptions.bottomLabel',
+          defaultMessage: 'Bottom'
+        }),
+        value: 'bottom'
+      }];
+      var selectedLegendPosOption = legendPositionOptions.find(function (option) {
+        return model.legend_position === option.value;
+      });
+      var selectedTooltipMode = tooltipModeOptions.find(function (option) {
+        return model.tooltip_mode === option.value;
+      });
+      var view;
+      if (selectedTab === 'data') {
+        view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_series_editor__WEBPACK_IMPORTED_MODULE_2__["SeriesEditor"], {
+          fields: this.props.fields,
+          model: this.props.model,
+          name: this.props.name,
+          onChange: this.props.onChange
+        });
+      } else if (selectedTab === 'annotations') {
+        view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_annotations_editor__WEBPACK_IMPORTED_MODULE_3__["AnnotationsEditor"], {
+          fields: this.props.fields,
+          model: this.props.model,
+          name: "annotations",
+          onChange: this.props.onChange
+        });
+      } else {
+        view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+          className: "tvbPanelConfig__container"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiPanel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTitle"], {
+          size: "s"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+          id: "visTypeTimeseries.timeseries.optionsTab.dataLabel",
+          defaultMessage: "Data"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], {
+          size: "m"
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_index_pattern__WEBPACK_IMPORTED_MODULE_4__["IndexPattern"], {
+          fields: this.props.fields,
+          model: this.props.model,
+          onChange: this.props.onChange
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexGroup"], {
+          responsive: false,
+          wrap: true
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
+          id: htmlId('panelFilter'),
+          label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+            id: "visTypeTimeseries.timeseries.optionsTab.panelFilterLabel",
+            defaultMessage: "Panel filter"
+          }),
+          fullWidth: true
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_query_bar_wrapper__WEBPACK_IMPORTED_MODULE_12__["QueryBarWrapper"], {
+          query: {
+            language: model.filter.language || Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_11__["getDefaultQueryLanguage"])(),
+            query: model.filter.query || ''
+          },
+          onChange: function onChange(filter) {
+            return _this2.props.onChange({
+              filter: filter
+            });
+          },
+          indexPatterns: [model.index_pattern || model.default_index_pattern]
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+          id: "visTypeTimeseries.timeseries.optionsTab.ignoreGlobalFilterLabel",
+          defaultMessage: "Ignore global filter?"
+        })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], {
+          size: "m"
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_8__["YesNo"], {
+          value: model.ignore_global_filter,
+          name: "ignore_global_filter",
+          onChange: this.props.onChange
+        })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiPanel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTitle"], {
+          size: "s"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+          id: "visTypeTimeseries.timeseries.optionsTab.styleLabel",
+          defaultMessage: "Style"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], {
+          size: "m"
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexGroup"], {
+          responsive: false,
+          wrap: true,
+          alignItems: "center"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
+          id: htmlId('axisMin'),
+          label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+            id: "visTypeTimeseries.timeseries.optionsTab.axisMinLabel",
+            defaultMessage: "Axis min"
+          })
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFieldText"], {
+          onChange: handleTextChange('axis_min'),
+          value: model.axis_min
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
+          id: htmlId('axisMax'),
+          label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+            id: "visTypeTimeseries.timeseries.optionsTab.axisMaxLabel",
+            defaultMessage: "Axis max"
+          })
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFieldText"], {
+          onChange: handleTextChange('axis_max'),
+          value: model.axis_max
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
+          id: htmlId('axisPos'),
+          label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+            id: "visTypeTimeseries.timeseries.optionsTab.axisPositionLabel",
+            defaultMessage: "Axis position"
+          })
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiComboBox"], {
+          isClearable: false,
+          options: positionOptions,
+          selectedOptions: selectedPositionOption ? [selectedPositionOption] : [],
+          onChange: handleSelectChange('axis_position'),
+          singleSelection: {
+            asPlainText: true
+          }
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
+          id: htmlId('axisScale'),
+          label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+            id: "visTypeTimeseries.timeseries.optionsTab.axisScaleLabel",
+            defaultMessage: "Axis scale"
+          })
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiComboBox"], {
+          isClearable: false,
+          options: scaleOptions,
+          selectedOptions: selectedAxisScaleOption ? [selectedAxisScaleOption] : [],
+          onChange: handleSelectChange('axis_scale'),
+          singleSelection: {
+            asPlainText: true
+          }
+        })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexGroup"], {
+          responsive: false,
+          wrap: true,
+          alignItems: "center"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+          id: "visTypeTimeseries.timeseries.optionsTab.backgroundColorLabel",
+          defaultMessage: "Background color:"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_picker__WEBPACK_IMPORTED_MODULE_7__["ColorPicker"], {
+          onChange: this.props.onChange,
+          name: "background_color",
+          value: model.background_color
+        })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+          id: "visTypeTimeseries.timeseries.optionsTab.showLegendLabel",
+          defaultMessage: "Show legend?"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_8__["YesNo"], {
+          value: model.show_legend,
+          name: "show_legend",
+          onChange: this.props.onChange
+        })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormLabel"], {
+          htmlFor: htmlId('legendPos')
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+          id: "visTypeTimeseries.timeseries.optionsTab.legendPositionLabel",
+          defaultMessage: "Legend position"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiComboBox"], {
+          isClearable: false,
+          id: htmlId('legendPos'),
+          options: legendPositionOptions,
+          selectedOptions: selectedLegendPosOption ? [selectedLegendPosOption] : [],
+          onChange: handleSelectChange('legend_position'),
+          singleSelection: {
+            asPlainText: true
+          }
+        })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+          id: "visTypeTimeseries.timeseries.optionsTab.displayGridLabel",
+          defaultMessage: "Display grid"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_8__["YesNo"], {
+          value: model.show_grid,
+          name: "show_grid",
+          onChange: this.props.onChange
+        })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+          id: "visTypeTimeseries.timeseries.optionsTab.tooltipMode",
+          defaultMessage: "Tooltip"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiComboBox"], {
+          isClearable: false,
+          id: htmlId('tooltipMode'),
+          options: tooltipModeOptions,
+          selectedOptions: selectedTooltipMode ? [selectedTooltipMode] : [],
+          onChange: handleSelectChange('tooltip_mode'),
+          singleSelection: {
+            asPlainText: true
+          }
+        })))));
+      }
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTabs"], {
+        size: "s"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTab"], {
+        isSelected: selectedTab === 'data',
+        onClick: function onClick() {
+          return _this2.switchTab('data');
+        }
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+        id: "visTypeTimeseries.timeseries.dataTab.dataButtonLabel",
+        defaultMessage: "Data"
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTab"], {
+        isSelected: selectedTab === 'options',
+        onClick: function onClick() {
+          return _this2.switchTab('options');
+        },
+        "data-test-subj": "timeSeriesEditorPanelOptionsBtn"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+        id: "visTypeTimeseries.timeseries.optionsTab.panelOptionsButtonLabel",
+        defaultMessage: "Panel options"
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTab"], {
+        isSelected: selectedTab === 'annotations',
+        onClick: function onClick() {
+          return _this2.switchTab('annotations');
+        }
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+        id: "visTypeTimeseries.timeseries.annotationsTab.annotationsButtonLabel",
+        defaultMessage: "Annotations"
+      }))), view);
+    }
+  }]);
+  return TimeseriesPanelConfigUi;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
 TimeseriesPanelConfigUi.propTypes = {
   fields: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
   model: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
   onChange: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.func
 };
-const TimeseriesPanelConfig = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["injectI18n"])(TimeseriesPanelConfigUi);
+var TimeseriesPanelConfig = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["injectI18n"])(TimeseriesPanelConfigUi);
 
 /***/ }),
 
@@ -10935,6 +11449,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__);
 /* harmony import */ var _lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ../lib/get_default_query_language */ "./public/application/components/lib/get_default_query_language.js");
 /* harmony import */ var _query_bar_wrapper__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ../query_bar_wrapper */ "./public/application/components/query_bar_wrapper.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -10978,171 +11508,184 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-class TopNPanelConfig extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  constructor(props) {
-    super(props);
-    this.state = {
+var TopNPanelConfig = /*#__PURE__*/function (_Component) {
+  _inherits(TopNPanelConfig, _Component);
+  var _super = _createSuper(TopNPanelConfig);
+  function TopNPanelConfig(props) {
+    var _this;
+    _classCallCheck(this, TopNPanelConfig);
+    _this = _super.call(this, props);
+    _this.state = {
       selectedTab: 'data'
     };
+    return _this;
   }
-  UNSAFE_componentWillMount() {
-    const {
-      model
-    } = this.props;
-    const parts = {};
-    if (!model.bar_color_rules || model.bar_color_rules && model.bar_color_rules.length === 0) {
-      parts.bar_color_rules = [{
-        id: uuid__WEBPACK_IMPORTED_MODULE_7___default.a.v1()
-      }];
-    }
-    this.props.onChange(parts);
-  }
-  switchTab(selectedTab) {
-    this.setState({
-      selectedTab
-    });
-  }
-  render() {
-    const {
-      selectedTab
-    } = this.state;
-    const defaults = {
-      drilldown_url: '',
-      filter: {
-        query: '',
-        language: Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_11__["getDefaultQueryLanguage"])()
+  _createClass(TopNPanelConfig, [{
+    key: "UNSAFE_componentWillMount",
+    value: function UNSAFE_componentWillMount() {
+      var model = this.props.model;
+      var parts = {};
+      if (!model.bar_color_rules || model.bar_color_rules && model.bar_color_rules.length === 0) {
+        parts.bar_color_rules = [{
+          id: uuid__WEBPACK_IMPORTED_MODULE_7___default.a.v1()
+        }];
       }
-    };
-    const model = {
-      ...defaults,
-      ...this.props.model
-    };
-    const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["htmlIdGenerator"])();
-    const handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_4__["createTextHandler"])(this.props.onChange);
-    let view;
-    if (selectedTab === 'data') {
-      view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_series_editor__WEBPACK_IMPORTED_MODULE_2__["SeriesEditor"], {
-        colorPicker: false,
-        fields: this.props.fields,
-        model: this.props.model,
-        name: this.props.name,
-        onChange: this.props.onChange
-      });
-    } else {
-      view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-        className: "tvbPanelConfig__container"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiPanel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTitle"], {
-        size: "s"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-        id: "visTypeTimeseries.topN.optionsTab.dataLabel",
-        defaultMessage: "Data"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], {
-        size: "m"
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
-        id: htmlId('itemUrl'),
-        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-          id: "visTypeTimeseries.topN.optionsTab.itemUrlLabel",
-          defaultMessage: "Item url"
-        }),
-        helpText: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-          id: "visTypeTimeseries.topN.optionsTab.itemUrlDescription",
-          defaultMessage: "This supports mustache templating. {key} is set to the term.",
-          values: {
-            key: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiCode"], null, '{{key}}')
-          }
-        }))
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFieldText"], {
-        onChange: handleTextChange('drilldown_url'),
-        value: model.drilldown_url
-      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_index_pattern__WEBPACK_IMPORTED_MODULE_3__["IndexPattern"], {
-        fields: this.props.fields,
-        model: this.props.model,
-        onChange: this.props.onChange
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexGroup"], {
-        responsive: false,
-        wrap: true
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
-        id: htmlId('panelFilter'),
-        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-          id: "visTypeTimeseries.topN.optionsTab.panelFilterLabel",
-          defaultMessage: "Panel filter"
-        }),
-        fullWidth: true
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_query_bar_wrapper__WEBPACK_IMPORTED_MODULE_12__["QueryBarWrapper"], {
-        query: {
-          language: model.filter.language ? model.filter.language : Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_11__["getDefaultQueryLanguage"])(),
-          query: model.filter.query || ''
-        },
-        onChange: filter => this.props.onChange({
-          filter
-        }),
-        indexPatterns: [model.index_pattern || model.default_index_pattern]
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-        id: "visTypeTimeseries.topN.optionsTab.ignoreGlobalFilterLabel",
-        defaultMessage: "Ignore global filter?"
-      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], {
-        size: "m"
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_8__["YesNo"], {
-        value: model.ignore_global_filter,
-        name: "ignore_global_filter",
-        onChange: this.props.onChange
-      })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiPanel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTitle"], {
-        size: "s"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-        id: "visTypeTimeseries.topN.optionsTab.styleLabel",
-        defaultMessage: "Style"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], {
-        size: "m"
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexGroup"], {
-        responsive: false,
-        wrap: true,
-        alignItems: "center"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-        id: "visTypeTimeseries.topN.optionsTab.backgroundColorLabel",
-        defaultMessage: "Background color:"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
-        grow: false
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_picker__WEBPACK_IMPORTED_MODULE_6__["ColorPicker"], {
-        onChange: this.props.onChange,
-        name: "background_color",
-        value: model.background_color
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTitle"], {
-        size: "xxs"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-        id: "visTypeTimeseries.topN.optionsTab.colorRulesLabel",
-        defaultMessage: "Color rules"
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], {
-        size: "s"
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_rules__WEBPACK_IMPORTED_MODULE_5__["ColorRules"], {
-        model: model,
-        primaryVarName: "bar_color",
-        primaryName: "bar",
-        hideSecondary: true,
-        onChange: this.props.onChange,
-        name: "bar_color_rules"
-      })));
+      this.props.onChange(parts);
     }
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTabs"], {
-      size: "s"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTab"], {
-      isSelected: selectedTab === 'data',
-      onClick: () => this.switchTab('data')
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-      id: "visTypeTimeseries.topN.dataTab.dataButtonLabel",
-      defaultMessage: "Data"
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTab"], {
-      isSelected: selectedTab === 'options',
-      onClick: () => this.switchTab('options')
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-      id: "visTypeTimeseries.topN.optionsTab.panelOptionsButtonLabel",
-      defaultMessage: "Panel options"
-    }))), view);
-  }
-}
+  }, {
+    key: "switchTab",
+    value: function switchTab(selectedTab) {
+      this.setState({
+        selectedTab: selectedTab
+      });
+    }
+  }, {
+    key: "render",
+    value: function render() {
+      var _this2 = this;
+      var selectedTab = this.state.selectedTab;
+      var defaults = {
+        drilldown_url: '',
+        filter: {
+          query: '',
+          language: Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_11__["getDefaultQueryLanguage"])()
+        }
+      };
+      var model = _objectSpread(_objectSpread({}, defaults), this.props.model);
+      var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["htmlIdGenerator"])();
+      var handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_4__["createTextHandler"])(this.props.onChange);
+      var view;
+      if (selectedTab === 'data') {
+        view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_series_editor__WEBPACK_IMPORTED_MODULE_2__["SeriesEditor"], {
+          colorPicker: false,
+          fields: this.props.fields,
+          model: this.props.model,
+          name: this.props.name,
+          onChange: this.props.onChange
+        });
+      } else {
+        view = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+          className: "tvbPanelConfig__container"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiPanel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTitle"], {
+          size: "s"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+          id: "visTypeTimeseries.topN.optionsTab.dataLabel",
+          defaultMessage: "Data"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], {
+          size: "m"
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
+          id: htmlId('itemUrl'),
+          label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+            id: "visTypeTimeseries.topN.optionsTab.itemUrlLabel",
+            defaultMessage: "Item url"
+          }),
+          helpText: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+            id: "visTypeTimeseries.topN.optionsTab.itemUrlDescription",
+            defaultMessage: "This supports mustache templating. {key} is set to the term.",
+            values: {
+              key: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiCode"], null, '{{key}}')
+            }
+          }))
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFieldText"], {
+          onChange: handleTextChange('drilldown_url'),
+          value: model.drilldown_url
+        })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_index_pattern__WEBPACK_IMPORTED_MODULE_3__["IndexPattern"], {
+          fields: this.props.fields,
+          model: this.props.model,
+          onChange: this.props.onChange
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexGroup"], {
+          responsive: false,
+          wrap: true
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
+          id: htmlId('panelFilter'),
+          label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+            id: "visTypeTimeseries.topN.optionsTab.panelFilterLabel",
+            defaultMessage: "Panel filter"
+          }),
+          fullWidth: true
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_query_bar_wrapper__WEBPACK_IMPORTED_MODULE_12__["QueryBarWrapper"], {
+          query: {
+            language: model.filter.language ? model.filter.language : Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_11__["getDefaultQueryLanguage"])(),
+            query: model.filter.query || ''
+          },
+          onChange: function onChange(filter) {
+            return _this2.props.onChange({
+              filter: filter
+            });
+          },
+          indexPatterns: [model.index_pattern || model.default_index_pattern]
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+          id: "visTypeTimeseries.topN.optionsTab.ignoreGlobalFilterLabel",
+          defaultMessage: "Ignore global filter?"
+        })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], {
+          size: "m"
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_8__["YesNo"], {
+          value: model.ignore_global_filter,
+          name: "ignore_global_filter",
+          onChange: this.props.onChange
+        })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiPanel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTitle"], {
+          size: "s"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+          id: "visTypeTimeseries.topN.optionsTab.styleLabel",
+          defaultMessage: "Style"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], {
+          size: "m"
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexGroup"], {
+          responsive: false,
+          wrap: true,
+          alignItems: "center"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+          id: "visTypeTimeseries.topN.optionsTab.backgroundColorLabel",
+          defaultMessage: "Background color:"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
+          grow: false
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_picker__WEBPACK_IMPORTED_MODULE_6__["ColorPicker"], {
+          onChange: this.props.onChange,
+          name: "background_color",
+          value: model.background_color
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTitle"], {
+          size: "xxs"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+          id: "visTypeTimeseries.topN.optionsTab.colorRulesLabel",
+          defaultMessage: "Color rules"
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], {
+          size: "s"
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_rules__WEBPACK_IMPORTED_MODULE_5__["ColorRules"], {
+          model: model,
+          primaryVarName: "bar_color",
+          primaryName: "bar",
+          hideSecondary: true,
+          onChange: this.props.onChange,
+          name: "bar_color_rules"
+        })));
+      }
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTabs"], {
+        size: "s"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTab"], {
+        isSelected: selectedTab === 'data',
+        onClick: function onClick() {
+          return _this2.switchTab('data');
+        }
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+        id: "visTypeTimeseries.topN.dataTab.dataButtonLabel",
+        defaultMessage: "Data"
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTab"], {
+        isSelected: selectedTab === 'options',
+        onClick: function onClick() {
+          return _this2.switchTab('options');
+        }
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+        id: "visTypeTimeseries.topN.optionsTab.panelOptionsButtonLabel",
+        defaultMessage: "Panel options"
+      }))), view);
+    }
+  }]);
+  return TopNPanelConfig;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
 TopNPanelConfig.propTypes = {
   fields: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
   model: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
@@ -11201,7 +11744,7 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 function QueryBarWrapper(props) {
-  const coreStartContext = Object(react__WEBPACK_IMPORTED_MODULE_0__["useContext"])(_contexts_query_input_bar_context__WEBPACK_IMPORTED_MODULE_1__["CoreStartContext"]);
+  var coreStartContext = Object(react__WEBPACK_IMPORTED_MODULE_0__["useContext"])(_contexts_query_input_bar_context__WEBPACK_IMPORTED_MODULE_1__["CoreStartContext"]);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_plugins_data_public__WEBPACK_IMPORTED_MODULE_2__["QueryStringInput"], _extends({}, props, coreStartContext));
 }
 
@@ -11232,9 +11775,20 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! @osd/i18n/react */ "@osd/i18n/react");
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__);
 /* harmony import */ var _contexts_vis_data_context__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../contexts/vis_data_context */ "./public/application/contexts/vis_data_context.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -11276,7 +11830,7 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-const lookup = {
+var lookup = {
   top_n: _vis_types_top_n_series__WEBPACK_IMPORTED_MODULE_5__["TopNSeries"],
   table: _vis_types_table_series__WEBPACK_IMPORTED_MODULE_6__["TableSeries"],
   metric: _vis_types_metric_series__WEBPACK_IMPORTED_MODULE_4__["MetricSeries"],
@@ -11284,87 +11838,94 @@ const lookup = {
   gauge: _vis_types_gauge_series__WEBPACK_IMPORTED_MODULE_7__["GaugeSeries"],
   markdown: _vis_types_markdown_series__WEBPACK_IMPORTED_MODULE_8__["MarkdownSeries"]
 };
-class Series extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  constructor(...args) {
-    super(...args);
-    _defineProperty(this, "state", {
+var Series = /*#__PURE__*/function (_Component) {
+  _inherits(Series, _Component);
+  var _super = _createSuper(Series);
+  function Series() {
+    var _this;
+    _classCallCheck(this, Series);
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    _this = _super.call.apply(_super, [this].concat(args));
+    _defineProperty(_assertThisInitialized(_this), "state", {
       visible: true,
       selectedTab: 'metrics'
     });
-    _defineProperty(this, "switchTab", selectedTab => {
-      this.setState({
-        selectedTab
+    _defineProperty(_assertThisInitialized(_this), "switchTab", function (selectedTab) {
+      _this.setState({
+        selectedTab: selectedTab
       });
     });
-    _defineProperty(this, "handleChange", part => {
-      if (this.props.onChange) {
-        const {
-          model
-        } = this.props;
-        const doc = Object(lodash__WEBPACK_IMPORTED_MODULE_2__["assign"])({}, model, part);
-        this.props.onChange(doc);
+    _defineProperty(_assertThisInitialized(_this), "handleChange", function (part) {
+      if (_this.props.onChange) {
+        var model = _this.props.model;
+        var doc = Object(lodash__WEBPACK_IMPORTED_MODULE_2__["assign"])({}, model, part);
+        _this.props.onChange(doc);
       }
     });
-    _defineProperty(this, "togglePanelActivation", () => {
-      const {
-        model
-      } = this.props;
-      this.handleChange({
+    _defineProperty(_assertThisInitialized(_this), "togglePanelActivation", function () {
+      var model = _this.props.model;
+      _this.handleChange({
         hidden: !model.hidden
       });
     });
-    _defineProperty(this, "toggleVisible", e => {
+    _defineProperty(_assertThisInitialized(_this), "toggleVisible", function (e) {
       e.preventDefault();
-      this.setState({
-        visible: !this.state.visible
+      _this.setState({
+        visible: !_this.state.visible
       });
     });
+    return _this;
   }
-  render() {
-    const {
-      panel
-    } = this.props;
-    const Component = lookup[panel.type];
-    return Boolean(Component) ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_contexts_vis_data_context__WEBPACK_IMPORTED_MODULE_10__["VisDataContext"].Consumer, null, visData => {
-      const series = Object(lodash__WEBPACK_IMPORTED_MODULE_2__["get"])(visData, `${panel.id}.series`, []);
-      const counter = {};
-      const seriesQuantity = series.reduce((acc, value) => {
-        counter[value.seriesId] = counter[value.seriesId] + 1 || 1;
-        acc[value.seriesId] = counter[value.seriesId];
-        return acc;
-      }, {});
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(Component, {
-        className: this.props.className,
-        disableAdd: this.props.disableAdd,
-        uiRestrictions: visData.uiRestrictions,
-        seriesQuantity: seriesQuantity,
-        disableDelete: this.props.disableDelete,
-        fields: this.props.fields,
-        name: this.props.name,
-        onAdd: this.props.onAdd,
-        onChange: this.handleChange,
-        onClone: this.props.onClone,
-        onDelete: this.props.onDelete,
-        model: this.props.model,
-        panel: this.props.panel,
-        selectedTab: this.state.selectedTab,
-        style: this.props.style,
-        switchTab: this.switchTab,
-        toggleVisible: this.toggleVisible,
-        togglePanelActivation: this.togglePanelActivation,
-        visible: this.state.visible,
-        dragHandleProps: this.props.dragHandleProps,
-        indexPatternForQuery: panel.index_pattern || panel.default_index_pattern
+  _createClass(Series, [{
+    key: "render",
+    value: function render() {
+      var _this2 = this;
+      var panel = this.props.panel;
+      var Component = lookup[panel.type];
+      return Boolean(Component) ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_contexts_vis_data_context__WEBPACK_IMPORTED_MODULE_10__["VisDataContext"].Consumer, null, function (visData) {
+        var series = Object(lodash__WEBPACK_IMPORTED_MODULE_2__["get"])(visData, "".concat(panel.id, ".series"), []);
+        var counter = {};
+        var seriesQuantity = series.reduce(function (acc, value) {
+          counter[value.seriesId] = counter[value.seriesId] + 1 || 1;
+          acc[value.seriesId] = counter[value.seriesId];
+          return acc;
+        }, {});
+        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(Component, {
+          className: _this2.props.className,
+          disableAdd: _this2.props.disableAdd,
+          uiRestrictions: visData.uiRestrictions,
+          seriesQuantity: seriesQuantity,
+          disableDelete: _this2.props.disableDelete,
+          fields: _this2.props.fields,
+          name: _this2.props.name,
+          onAdd: _this2.props.onAdd,
+          onChange: _this2.handleChange,
+          onClone: _this2.props.onClone,
+          onDelete: _this2.props.onDelete,
+          model: _this2.props.model,
+          panel: _this2.props.panel,
+          selectedTab: _this2.state.selectedTab,
+          style: _this2.props.style,
+          switchTab: _this2.switchTab,
+          toggleVisible: _this2.toggleVisible,
+          togglePanelActivation: _this2.togglePanelActivation,
+          visible: _this2.state.visible,
+          dragHandleProps: _this2.props.dragHandleProps,
+          indexPatternForQuery: panel.index_pattern || panel.default_index_pattern
+        });
+      }) : /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["FormattedMessage"], {
+        id: "visTypeTimeseries.seriesConfig.missingSeriesComponentDescription",
+        defaultMessage: "Missing Series component for panel type: {panelType}",
+        values: {
+          panelType: panel.type
+        }
       });
-    }) : /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["FormattedMessage"], {
-      id: "visTypeTimeseries.seriesConfig.missingSeriesComponentDescription",
-      defaultMessage: "Missing Series component for panel type: {panelType}",
-      values: {
-        panelType: panel.type
-      }
-    });
-  }
-}
+    }
+  }]);
+  return Series;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
 Series.defaultProps = {
   name: 'metrics'
 };
@@ -11410,6 +11971,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__);
 /* harmony import */ var _lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./lib/get_default_query_language */ "./public/application/components/lib/get_default_query_language.js");
 /* harmony import */ var _query_bar_wrapper__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./query_bar_wrapper */ "./public/application/components/query_bar_wrapper.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -11451,19 +12018,16 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const SeriesConfig = props => {
-  const defaults = {
+var SeriesConfig = function SeriesConfig(props) {
+  var defaults = {
     offset_time: '',
     value_template: ''
   };
-  const model = {
-    ...defaults,
-    ...props.model
-  };
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_3__["createSelectHandler"])(props.onChange);
-  const handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_4__["createTextHandler"])(props.onChange);
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["htmlIdGenerator"])();
-  const seriesIndexPattern = props.model.override_index_pattern && props.model.series_index_pattern ? props.model.series_index_pattern : props.indexPatternForQuery;
+  var model = _objectSpread(_objectSpread({}, defaults), props.model);
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_3__["createSelectHandler"])(props.onChange);
+  var handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_4__["createTextHandler"])(props.onChange);
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["htmlIdGenerator"])();
+  var seriesIndexPattern = props.model.override_index_pattern && props.model.series_index_pattern ? props.model.series_index_pattern : props.indexPatternForQuery;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
     className: "tvbAggRow"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_data_format_picker__WEBPACK_IMPORTED_MODULE_2__["DataFormatPicker"], {
@@ -11483,9 +12047,11 @@ const SeriesConfig = props => {
       language: model.filter && model.filter.language ? model.filter.language : Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_9__["getDefaultQueryLanguage"])(),
       query: model.filter && model.filter.query ? model.filter.query : ''
     },
-    onChange: filter => props.onChange({
-      filter
-    }),
+    onChange: function onChange(filter) {
+      return props.onChange({
+        filter: filter
+      });
+    },
     indexPatterns: [seriesIndexPattern]
   })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiHorizontalRule"], {
     margin: "s"
@@ -11570,9 +12136,20 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_2__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -11606,27 +12183,36 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-class SeriesDragHandler extends react__WEBPACK_IMPORTED_MODULE_0__["PureComponent"] {
-  render() {
-    const {
-      dragHandleProps,
-      hideDragHandler
-    } = this.props;
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], {
-      grow: false
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", dragHandleProps, !hideDragHandler && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiToolTip"], {
-      content: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visTypeTimeseries.sort.dragToSortTooltip', {
-        defaultMessage: 'Drag to sort'
-      })
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiIcon"], {
-      className: "tvbSeries__sortHandle",
-      "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visTypeTimeseries.sort.dragToSortAriaLabel', {
-        defaultMessage: 'Drag to sort'
-      }),
-      type: "grab"
-    }))));
+var SeriesDragHandler = /*#__PURE__*/function (_PureComponent) {
+  _inherits(SeriesDragHandler, _PureComponent);
+  var _super = _createSuper(SeriesDragHandler);
+  function SeriesDragHandler() {
+    _classCallCheck(this, SeriesDragHandler);
+    return _super.apply(this, arguments);
   }
-}
+  _createClass(SeriesDragHandler, [{
+    key: "render",
+    value: function render() {
+      var _this$props = this.props,
+        dragHandleProps = _this$props.dragHandleProps,
+        hideDragHandler = _this$props.hideDragHandler;
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], {
+        grow: false
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", dragHandleProps, !hideDragHandler && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiToolTip"], {
+        content: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visTypeTimeseries.sort.dragToSortTooltip', {
+          defaultMessage: 'Drag to sort'
+        })
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiIcon"], {
+        className: "tvbSeries__sortHandle",
+        "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('visTypeTimeseries.sort.dragToSortAriaLabel', {
+          defaultMessage: 'Drag to sort'
+        }),
+        type: "grab"
+      }))));
+    }
+  }]);
+  return SeriesDragHandler;
+}(react__WEBPACK_IMPORTED_MODULE_0__["PureComponent"]);
 _defineProperty(SeriesDragHandler, "defaultProps", {
   hideDragHandler: true
 });
@@ -11656,9 +12242,26 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__);
 /* harmony import */ var _lib_reorder__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./lib/reorder */ "./public/application/components/lib/reorder.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -11698,101 +12301,128 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-const DROPPABLE_ID = 'series_editor_dnd';
-class SeriesEditor extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  constructor(...args) {
-    super(...args);
-    _defineProperty(this, "handleClone", series => {
-      const newSeries = Object(_lib_re_id_series__WEBPACK_IMPORTED_MODULE_3__["reIdSeries"])(series);
-      _lib_collection_actions__WEBPACK_IMPORTED_MODULE_5__["handleAdd"].call(null, this.props, () => newSeries);
+var DROPPABLE_ID = 'series_editor_dnd';
+var SeriesEditor = /*#__PURE__*/function (_Component) {
+  _inherits(SeriesEditor, _Component);
+  var _super = _createSuper(SeriesEditor);
+  function SeriesEditor() {
+    var _this;
+    _classCallCheck(this, SeriesEditor);
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    _this = _super.call.apply(_super, [this].concat(args));
+    _defineProperty(_assertThisInitialized(_this), "handleClone", function (series) {
+      var newSeries = Object(_lib_re_id_series__WEBPACK_IMPORTED_MODULE_3__["reIdSeries"])(series);
+      _lib_collection_actions__WEBPACK_IMPORTED_MODULE_5__["handleAdd"].call(null, _this.props, function () {
+        return newSeries;
+      });
     });
-    _defineProperty(this, "sortHandler", ({
-      destination,
-      source
-    }) => {
-      const canSort = destination && source;
+    _defineProperty(_assertThisInitialized(_this), "sortHandler", function (_ref) {
+      var destination = _ref.destination,
+        source = _ref.source;
+      var canSort = destination && source;
       if (canSort) {
-        const sortFunction = this.getSortFunction({
-          destination,
-          source
+        var sortFunction = _this.getSortFunction({
+          destination: destination,
+          source: source
         });
         sortFunction({
-          destination,
-          source
+          destination: destination,
+          source: source
         });
       }
     });
-    _defineProperty(this, "getSortFunction", ({
-      destination,
-      source
-    }) => destination.droppableId === source.droppableId && source.droppableId === DROPPABLE_ID ? this.sortSeries : this.sortAggregations);
-    _defineProperty(this, "sortSeries", ({
-      destination,
-      source
-    }) => {
-      this.props.onChange({
-        series: Object(_lib_reorder__WEBPACK_IMPORTED_MODULE_8__["reorder"])([...this.props.model.series], source.index, destination.index)
+    _defineProperty(_assertThisInitialized(_this), "getSortFunction", function (_ref2) {
+      var destination = _ref2.destination,
+        source = _ref2.source;
+      return destination.droppableId === source.droppableId && source.droppableId === DROPPABLE_ID ? _this.sortSeries : _this.sortAggregations;
+    });
+    _defineProperty(_assertThisInitialized(_this), "sortSeries", function (_ref3) {
+      var destination = _ref3.destination,
+        source = _ref3.source;
+      _this.props.onChange({
+        series: Object(_lib_reorder__WEBPACK_IMPORTED_MODULE_8__["reorder"])(_toConsumableArray(_this.props.model.series), source.index, destination.index)
       });
     });
-    _defineProperty(this, "sortAggregations", ({
-      destination,
-      source
-    }) => {
-      const extractId = ({
-        droppableId
-      }) => droppableId.split(':')[1];
-      const id = extractId(source);
-      const canSort = id === extractId(destination);
+    _defineProperty(_assertThisInitialized(_this), "sortAggregations", function (_ref4) {
+      var destination = _ref4.destination,
+        source = _ref4.source;
+      var extractId = function extractId(_ref5) {
+        var droppableId = _ref5.droppableId;
+        return droppableId.split(':')[1];
+      };
+      var id = extractId(source);
+      var canSort = id === extractId(destination);
       if (canSort) {
-        const model = [...this.props.model.series];
-        const series = Object(lodash__WEBPACK_IMPORTED_MODULE_2__["find"])(model, {
-          id
+        var model = _toConsumableArray(_this.props.model.series);
+        var series = Object(lodash__WEBPACK_IMPORTED_MODULE_2__["find"])(model, {
+          id: id
         });
-        series.metrics = Object(_lib_reorder__WEBPACK_IMPORTED_MODULE_8__["reorder"])([...series.metrics], source.index, destination.index);
-        this.props.onChange({
+        series.metrics = Object(_lib_reorder__WEBPACK_IMPORTED_MODULE_8__["reorder"])(_toConsumableArray(series.metrics), source.index, destination.index);
+        _this.props.onChange({
           series: model
         });
       }
     });
+    return _this;
   }
-  render() {
-    const {
-      limit,
-      model,
-      name,
-      fields,
-      colorPicker
-    } = this.props;
-    const list = model[name].filter((val, index) => index < (limit || Infinity));
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiDragDropContext"], {
-      onDragEnd: this.sortHandler
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiDroppable"], {
-      droppableId: DROPPABLE_ID,
-      spacing: "l",
-      type: "MACRO"
-    }, list.map((row, idx) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiDraggable"], {
-      spacing: "m",
-      key: row.id,
-      index: idx,
-      customDragHandle: true,
-      draggableId: `${DROPPABLE_ID}:${row.id}`,
-      disableInteractiveElementBlocking: true
-    }, provided => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_series__WEBPACK_IMPORTED_MODULE_4__["Series"], {
-      className: "tvbSeriesEditor",
-      colorPicker: colorPicker,
-      disableAdd: model[name].length >= limit,
-      disableDelete: model[name].length < 2,
-      fields: fields,
-      onAdd: () => Object(_lib_collection_actions__WEBPACK_IMPORTED_MODULE_5__["handleAdd"])(this.props, _lib_new_series_fn__WEBPACK_IMPORTED_MODULE_6__["newSeriesFn"]),
-      onChange: doc => Object(_lib_collection_actions__WEBPACK_IMPORTED_MODULE_5__["handleChange"])(this.props, doc),
-      onClone: () => this.handleClone(row),
-      onDelete: () => Object(_lib_collection_actions__WEBPACK_IMPORTED_MODULE_5__["handleDelete"])(this.props, row),
-      model: row,
-      panel: model,
-      dragHandleProps: provided.dragHandleProps
-    })))));
-  }
-}
+  _createClass(SeriesEditor, [{
+    key: "render",
+    value: function render() {
+      var _this2 = this;
+      var _this$props = this.props,
+        limit = _this$props.limit,
+        model = _this$props.model,
+        name = _this$props.name,
+        fields = _this$props.fields,
+        colorPicker = _this$props.colorPicker;
+      var list = model[name].filter(function (val, index) {
+        return index < (limit || Infinity);
+      });
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiDragDropContext"], {
+        onDragEnd: this.sortHandler
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiDroppable"], {
+        droppableId: DROPPABLE_ID,
+        spacing: "l",
+        type: "MACRO"
+      }, list.map(function (row, idx) {
+        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiDraggable"], {
+          spacing: "m",
+          key: row.id,
+          index: idx,
+          customDragHandle: true,
+          draggableId: "".concat(DROPPABLE_ID, ":").concat(row.id),
+          disableInteractiveElementBlocking: true
+        }, function (provided) {
+          return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_series__WEBPACK_IMPORTED_MODULE_4__["Series"], {
+            className: "tvbSeriesEditor",
+            colorPicker: colorPicker,
+            disableAdd: model[name].length >= limit,
+            disableDelete: model[name].length < 2,
+            fields: fields,
+            onAdd: function onAdd() {
+              return Object(_lib_collection_actions__WEBPACK_IMPORTED_MODULE_5__["handleAdd"])(_this2.props, _lib_new_series_fn__WEBPACK_IMPORTED_MODULE_6__["newSeriesFn"]);
+            },
+            onChange: function onChange(doc) {
+              return Object(_lib_collection_actions__WEBPACK_IMPORTED_MODULE_5__["handleChange"])(_this2.props, doc);
+            },
+            onClone: function onClone() {
+              return _this2.handleClone(row);
+            },
+            onDelete: function onDelete() {
+              return Object(_lib_collection_actions__WEBPACK_IMPORTED_MODULE_5__["handleDelete"])(_this2.props, row);
+            },
+            model: row,
+            panel: model,
+            dragHandleProps: provided.dragHandleProps
+          });
+        });
+      })));
+    }
+  }]);
+  return SeriesEditor;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
 SeriesEditor.defaultProps = {
   name: 'series',
   limit: Infinity,
@@ -11834,6 +12464,19 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _splits_unsupported_split__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./splits/unsupported_split */ "./public/application/components/splits/unsupported_split.js");
 /* harmony import */ var _lib_check_ui_restrictions__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../lib/check_ui_restrictions */ "./public/application/lib/check_ui_restrictions.js");
 /* harmony import */ var _lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./lib/get_default_query_language */ "./public/application/components/lib/get_default_query_language.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -11875,65 +12518,76 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const SPLIT_MODES = {
+var SPLIT_MODES = {
   FILTERS: 'filters',
   FILTER: 'filter',
   TERMS: 'terms',
   EVERYTHING: 'everything'
 };
-class Split extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  UNSAFE_componentWillReceiveProps(nextProps) {
-    const {
-      model
-    } = nextProps;
-    if (model.split_mode === 'filters' && !model.split_filters) {
-      this.props.onChange({
-        split_filters: [{
-          color: model.color,
-          id: uuid__WEBPACK_IMPORTED_MODULE_2___default.a.v1(),
-          filter: {
-            query: '',
-            language: Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_10__["getDefaultQueryLanguage"])()
-          }
-        }]
+var Split = /*#__PURE__*/function (_Component) {
+  _inherits(Split, _Component);
+  var _super = _createSuper(Split);
+  function Split() {
+    _classCallCheck(this, Split);
+    return _super.apply(this, arguments);
+  }
+  _createClass(Split, [{
+    key: "UNSAFE_componentWillReceiveProps",
+    value: function UNSAFE_componentWillReceiveProps(nextProps) {
+      var model = nextProps.model;
+      if (model.split_mode === 'filters' && !model.split_filters) {
+        this.props.onChange({
+          split_filters: [{
+            color: model.color,
+            id: uuid__WEBPACK_IMPORTED_MODULE_2___default.a.v1(),
+            filter: {
+              query: '',
+              language: Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_10__["getDefaultQueryLanguage"])()
+            }
+          }]
+        });
+      }
+    }
+  }, {
+    key: "getComponent",
+    value: function getComponent(splitMode, uiRestrictions) {
+      if (!Object(_lib_check_ui_restrictions__WEBPACK_IMPORTED_MODULE_9__["isGroupByFieldsEnabled"])(splitMode, uiRestrictions)) {
+        return _splits_unsupported_split__WEBPACK_IMPORTED_MODULE_8__["SplitUnsupported"];
+      }
+      switch (splitMode) {
+        case SPLIT_MODES.TERMS:
+          return _splits_terms__WEBPACK_IMPORTED_MODULE_4__["SplitByTerms"];
+        case SPLIT_MODES.FILTER:
+          return _splits_filter__WEBPACK_IMPORTED_MODULE_5__["SplitByFilter"];
+        case SPLIT_MODES.FILTERS:
+          return _splits_filters__WEBPACK_IMPORTED_MODULE_6__["SplitByFilters"];
+        default:
+          return _splits_everything__WEBPACK_IMPORTED_MODULE_7__["SplitByEverything"];
+      }
+    }
+  }, {
+    key: "render",
+    value: function render() {
+      var _this$props = this.props,
+        model = _this$props.model,
+        panel = _this$props.panel,
+        uiRestrictions = _this$props.uiRestrictions,
+        seriesQuantity = _this$props.seriesQuantity;
+      var indexPattern = model.override_index_pattern && model.series_index_pattern || panel.index_pattern;
+      var splitMode = Object(lodash__WEBPACK_IMPORTED_MODULE_3__["get"])(this.props, 'model.split_mode', SPLIT_MODES.EVERYTHING);
+      var Component = this.getComponent(splitMode, uiRestrictions);
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(Component, {
+        model: model,
+        indexPattern: indexPattern,
+        fields: this.props.fields,
+        onChange: this.props.onChange,
+        uiRestrictions: uiRestrictions,
+        seriesQuantity: seriesQuantity
       });
     }
-  }
-  getComponent(splitMode, uiRestrictions) {
-    if (!Object(_lib_check_ui_restrictions__WEBPACK_IMPORTED_MODULE_9__["isGroupByFieldsEnabled"])(splitMode, uiRestrictions)) {
-      return _splits_unsupported_split__WEBPACK_IMPORTED_MODULE_8__["SplitUnsupported"];
-    }
-    switch (splitMode) {
-      case SPLIT_MODES.TERMS:
-        return _splits_terms__WEBPACK_IMPORTED_MODULE_4__["SplitByTerms"];
-      case SPLIT_MODES.FILTER:
-        return _splits_filter__WEBPACK_IMPORTED_MODULE_5__["SplitByFilter"];
-      case SPLIT_MODES.FILTERS:
-        return _splits_filters__WEBPACK_IMPORTED_MODULE_6__["SplitByFilters"];
-      default:
-        return _splits_everything__WEBPACK_IMPORTED_MODULE_7__["SplitByEverything"];
-    }
-  }
-  render() {
-    const {
-      model,
-      panel,
-      uiRestrictions,
-      seriesQuantity
-    } = this.props;
-    const indexPattern = model.override_index_pattern && model.series_index_pattern || panel.index_pattern;
-    const splitMode = Object(lodash__WEBPACK_IMPORTED_MODULE_3__["get"])(this.props, 'model.split_mode', SPLIT_MODES.EVERYTHING);
-    const Component = this.getComponent(splitMode, uiRestrictions);
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(Component, {
-      model: model,
-      indexPattern: indexPattern,
-      fields: this.props.fields,
-      onChange: this.props.onChange,
-      uiRestrictions: uiRestrictions,
-      seriesQuantity: seriesQuantity
-    });
-  }
-}
+  }]);
+  return Split;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
 Split.propTypes = {
   fields: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
   model: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
@@ -12000,14 +12654,12 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const SplitByEverything = props => {
-  const {
-    onChange,
-    model,
-    uiRestrictions
-  } = props;
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["htmlIdGenerator"])();
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_0__["createSelectHandler"])(onChange);
+var SplitByEverything = function SplitByEverything(props) {
+  var onChange = props.onChange,
+    model = props.model,
+    uiRestrictions = props.uiRestrictions;
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["htmlIdGenerator"])();
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_0__["createSelectHandler"])(onChange);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexGroup"], {
     alignItems: "center"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFormRow"], {
@@ -12052,6 +12704,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_5__);
 /* harmony import */ var _lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../lib/get_default_query_language */ "./public/application/components/lib/get_default_query_language.js");
 /* harmony import */ var _query_bar_wrapper__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../query_bar_wrapper */ "./public/application/components/query_bar_wrapper.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -12090,24 +12748,19 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const SplitByFilter = props => {
-  const {
-    onChange,
-    uiRestrictions,
-    indexPattern
-  } = props;
-  const defaults = {
+var SplitByFilter = function SplitByFilter(props) {
+  var _onChange = props.onChange,
+    uiRestrictions = props.uiRestrictions,
+    indexPattern = props.indexPattern;
+  var defaults = {
     filter: {
       language: Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_6__["getDefaultQueryLanguage"])(),
       query: ''
     }
   };
-  const model = {
-    ...defaults,
-    ...props.model
-  };
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["htmlIdGenerator"])();
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_0__["createSelectHandler"])(onChange);
+  var model = _objectSpread(_objectSpread({}, defaults), props.model);
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["htmlIdGenerator"])();
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_0__["createSelectHandler"])(_onChange);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexGroup"], {
     alignItems: "center"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFormRow"], {
@@ -12131,9 +12784,11 @@ const SplitByFilter = props => {
       language: model.filter.language || Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_6__["getDefaultQueryLanguage"])(),
       query: model.filter.query || ''
     },
-    onChange: filter => onChange({
-      filter
-    }),
+    onChange: function onChange(filter) {
+      return _onChange({
+        filter: filter
+      });
+    },
     indexPatterns: [indexPattern]
   }))));
 };
@@ -12173,9 +12828,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__);
 /* harmony import */ var _lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../lib/get_default_query_language */ "./public/application/components/lib/get_default_query_language.js");
 /* harmony import */ var _query_bar_wrapper__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../query_bar_wrapper */ "./public/application/components/query_bar_wrapper.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -12217,109 +12885,120 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-class FilterItemsUi extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  constructor(props) {
-    super(props);
-    _defineProperty(this, "handleQueryChange", (model, filter) => {
-      const part = {
-        filter
+var FilterItemsUi = /*#__PURE__*/function (_Component) {
+  _inherits(FilterItemsUi, _Component);
+  var _super = _createSuper(FilterItemsUi);
+  function FilterItemsUi(props) {
+    var _this;
+    _classCallCheck(this, FilterItemsUi);
+    _this = _super.call(this, props);
+    _defineProperty(_assertThisInitialized(_this), "handleQueryChange", function (model, filter) {
+      var part = {
+        filter: filter
       };
-      _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleChange(this.props, lodash__WEBPACK_IMPORTED_MODULE_2___default.a.assign({}, model, part));
+      _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleChange(_this.props, lodash__WEBPACK_IMPORTED_MODULE_2___default.a.assign({}, model, part));
     });
-    this.renderRow = this.renderRow.bind(this);
+    _this.renderRow = _this.renderRow.bind(_assertThisInitialized(_this));
+    return _this;
   }
-  handleChange(item, name) {
-    return e => {
-      const handleChange = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleChange.bind(null, this.props);
-      handleChange(lodash__WEBPACK_IMPORTED_MODULE_2___default.a.assign({}, item, {
-        [name]: lodash__WEBPACK_IMPORTED_MODULE_2___default.a.get(e, 'value', lodash__WEBPACK_IMPORTED_MODULE_2___default.a.get(e, 'target.value'))
-      }));
-    };
-  }
-  renderRow(row, i, items) {
-    const indexPatterns = this.props.indexPatterns;
-    const defaults = {
-      filter: '',
-      label: ''
-    };
-    const model = {
-      ...defaults,
-      ...row
-    };
-    const handleChange = part => {
-      const fn = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleChange.bind(null, this.props);
-      fn(lodash__WEBPACK_IMPORTED_MODULE_2___default.a.assign({}, model, part));
-    };
-    const newFilter = () => ({
-      color: this.props.model.color,
-      id: uuid__WEBPACK_IMPORTED_MODULE_6___default.a.v1(),
-      filter: {
-        language: model.filter.language || Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_9__["getDefaultQueryLanguage"])(),
-        query: ''
-      }
-    });
-    const handleAdd = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleAdd.bind(null, this.props, newFilter);
-    const handleDelete = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleDelete.bind(null, this.props, model);
-    const {
-      intl
-    } = this.props;
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexGroup"], {
-      gutterSize: "s",
-      className: "tvbAggRow",
-      alignItems: "center",
-      key: model.id
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexItem"], {
-      grow: false
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_picker__WEBPACK_IMPORTED_MODULE_5__["ColorPicker"], {
-      disableTrash: true,
-      onChange: handleChange,
-      name: "color",
-      value: model.color
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_query_bar_wrapper__WEBPACK_IMPORTED_MODULE_10__["QueryBarWrapper"], {
-      query: {
-        language: model.filter.language || Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_9__["getDefaultQueryLanguage"])(),
-        query: model.filter.query || ''
-      },
-      onChange: query => this.handleQueryChange(model, query),
-      indexPatterns: [indexPatterns]
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFieldText"], {
-      placeholder: intl.formatMessage({
-        id: 'visTypeTimeseries.splits.filterItems.labelPlaceholder',
-        defaultMessage: 'Label'
-      }),
-      "aria-label": intl.formatMessage({
-        id: 'visTypeTimeseries.splits.filterItems.labelAriaLabel',
-        defaultMessage: 'Label'
-      }),
-      onChange: this.handleChange(model, 'label'),
-      value: model.label,
-      fullWidth: true
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexItem"], {
-      grow: false
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_add_delete_buttons__WEBPACK_IMPORTED_MODULE_4__["AddDeleteButtons"], {
-      onAdd: handleAdd,
-      onDelete: handleDelete,
-      disableDelete: items.length < 2,
-      responsive: false
-    })));
-  }
-  render() {
-    const {
-      model,
-      name
-    } = this.props;
-    if (!model[name]) return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null);
-    const rows = model[name].map(this.renderRow);
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, rows);
-  }
-}
+  _createClass(FilterItemsUi, [{
+    key: "handleChange",
+    value: function handleChange(item, name) {
+      var _this2 = this;
+      return function (e) {
+        var handleChange = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleChange.bind(null, _this2.props);
+        handleChange(lodash__WEBPACK_IMPORTED_MODULE_2___default.a.assign({}, item, _defineProperty({}, name, lodash__WEBPACK_IMPORTED_MODULE_2___default.a.get(e, 'value', lodash__WEBPACK_IMPORTED_MODULE_2___default.a.get(e, 'target.value')))));
+      };
+    }
+  }, {
+    key: "renderRow",
+    value: function renderRow(row, i, items) {
+      var _this3 = this;
+      var indexPatterns = this.props.indexPatterns;
+      var defaults = {
+        filter: '',
+        label: ''
+      };
+      var model = _objectSpread(_objectSpread({}, defaults), row);
+      var handleChange = function handleChange(part) {
+        var fn = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleChange.bind(null, _this3.props);
+        fn(lodash__WEBPACK_IMPORTED_MODULE_2___default.a.assign({}, model, part));
+      };
+      var newFilter = function newFilter() {
+        return {
+          color: _this3.props.model.color,
+          id: uuid__WEBPACK_IMPORTED_MODULE_6___default.a.v1(),
+          filter: {
+            language: model.filter.language || Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_9__["getDefaultQueryLanguage"])(),
+            query: ''
+          }
+        };
+      };
+      var handleAdd = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleAdd.bind(null, this.props, newFilter);
+      var handleDelete = _lib_collection_actions__WEBPACK_IMPORTED_MODULE_3__["collectionActions"].handleDelete.bind(null, this.props, model);
+      var intl = this.props.intl;
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexGroup"], {
+        gutterSize: "s",
+        className: "tvbAggRow",
+        alignItems: "center",
+        key: model.id
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexItem"], {
+        grow: false
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_picker__WEBPACK_IMPORTED_MODULE_5__["ColorPicker"], {
+        disableTrash: true,
+        onChange: handleChange,
+        name: "color",
+        value: model.color
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_query_bar_wrapper__WEBPACK_IMPORTED_MODULE_10__["QueryBarWrapper"], {
+        query: {
+          language: model.filter.language || Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_9__["getDefaultQueryLanguage"])(),
+          query: model.filter.query || ''
+        },
+        onChange: function onChange(query) {
+          return _this3.handleQueryChange(model, query);
+        },
+        indexPatterns: [indexPatterns]
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFieldText"], {
+        placeholder: intl.formatMessage({
+          id: 'visTypeTimeseries.splits.filterItems.labelPlaceholder',
+          defaultMessage: 'Label'
+        }),
+        "aria-label": intl.formatMessage({
+          id: 'visTypeTimeseries.splits.filterItems.labelAriaLabel',
+          defaultMessage: 'Label'
+        }),
+        onChange: this.handleChange(model, 'label'),
+        value: model.label,
+        fullWidth: true
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexItem"], {
+        grow: false
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_add_delete_buttons__WEBPACK_IMPORTED_MODULE_4__["AddDeleteButtons"], {
+        onAdd: handleAdd,
+        onDelete: handleDelete,
+        disableDelete: items.length < 2,
+        responsive: false
+      })));
+    }
+  }, {
+    key: "render",
+    value: function render() {
+      var _this$props = this.props,
+        model = _this$props.model,
+        name = _this$props.name;
+      if (!model[name]) return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null);
+      var rows = model[name].map(this.renderRow);
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, rows);
+    }
+  }]);
+  return FilterItemsUi;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
 FilterItemsUi.propTypes = {
   name: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.string,
   model: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
   onChange: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.func,
   indexPatterns: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.string
 };
-const FilterItems = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["injectI18n"])(FilterItemsUi);
+var FilterItems = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["injectI18n"])(FilterItemsUi);
 
 /***/ }),
 
@@ -12381,15 +13060,13 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const SplitByFilters = props => {
-  const {
-    onChange,
-    model,
-    uiRestrictions,
-    indexPattern
-  } = props;
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_5__["htmlIdGenerator"])();
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_0__["createSelectHandler"])(onChange);
+var SplitByFilters = function SplitByFilters(props) {
+  var onChange = props.onChange,
+    model = props.model,
+    uiRestrictions = props.uiRestrictions,
+    indexPattern = props.indexPattern;
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_5__["htmlIdGenerator"])();
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_0__["createSelectHandler"])(onChange);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_5__["EuiFlexGroup"], {
     alignItems: "center"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_5__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_5__["EuiFormRow"], {
@@ -12437,6 +13114,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @osd/i18n/react */ "@osd/i18n/react");
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__);
 /* harmony import */ var _lib_check_ui_restrictions__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../lib/check_ui_restrictions */ "./public/application/lib/check_ui_restrictions.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -12473,11 +13156,9 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function GroupBySelectUi(props) {
-  const {
-    intl,
-    uiRestrictions
-  } = props;
-  const modeOptions = [{
+  var intl = props.intl,
+    uiRestrictions = props.uiRestrictions;
+  var modeOptions = [{
     label: intl.formatMessage({
       id: 'visTypeTimeseries.splits.groupBySelect.modeOptions.everythingLabel',
       defaultMessage: 'Everything'
@@ -12501,12 +13182,13 @@ function GroupBySelectUi(props) {
       defaultMessage: 'Terms'
     }),
     value: 'terms'
-  }].map(field => ({
-    ...field,
-    disabled: !Object(_lib_check_ui_restrictions__WEBPACK_IMPORTED_MODULE_4__["isGroupByFieldsEnabled"])(field.value, uiRestrictions)
-  }));
-  const selectedValue = props.value || 'everything';
-  const selectedOption = modeOptions.find(option => {
+  }].map(function (field) {
+    return _objectSpread(_objectSpread({}, field), {}, {
+      disabled: !Object(_lib_check_ui_restrictions__WEBPACK_IMPORTED_MODULE_4__["isGroupByFieldsEnabled"])(field.value, uiRestrictions)
+    });
+  });
+  var selectedValue = props.value || 'everything';
+  var selectedOption = modeOptions.find(function (option) {
     return selectedValue === option.value;
   });
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiComboBox"], {
@@ -12525,7 +13207,7 @@ GroupBySelectUi.propTypes = {
   value: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.string,
   uiRestrictions: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object
 };
-const GroupBySelect = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["injectI18n"])(GroupBySelectUi);
+var GroupBySelect = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["injectI18n"])(GroupBySelectUi);
 
 /***/ }),
 
@@ -12558,6 +13240,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__);
 /* harmony import */ var _plugins_vis_type_timeseries_common_field_types__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ../../../../../../plugins/vis_type_timeseries/common/field_types */ "./common/field_types.js");
 /* harmony import */ var _visualizations_constants__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ../../visualizations/constants */ "./public/application/visualizations/constants/index.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -12601,45 +13289,39 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const DEFAULTS = {
+var DEFAULTS = {
   terms_direction: 'desc',
   terms_size: 10,
   terms_order_by: '_count'
 };
-const SplitByTermsUI = ({
-  onChange,
-  indexPattern,
-  intl,
-  model: seriesModel,
-  fields,
-  uiRestrictions,
-  seriesQuantity
-}) => {
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["htmlIdGenerator"])();
-  const handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_4__["createTextHandler"])(onChange);
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_5__["createSelectHandler"])(onChange);
-  const model = {
-    ...DEFAULTS,
-    ...seriesModel
-  };
-  const {
-    metrics
-  } = model;
-  const defaultCount = {
+var SplitByTermsUI = function SplitByTermsUI(_ref) {
+  var onChange = _ref.onChange,
+    indexPattern = _ref.indexPattern,
+    intl = _ref.intl,
+    seriesModel = _ref.model,
+    fields = _ref.fields,
+    uiRestrictions = _ref.uiRestrictions,
+    seriesQuantity = _ref.seriesQuantity;
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["htmlIdGenerator"])();
+  var handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_4__["createTextHandler"])(onChange);
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_5__["createSelectHandler"])(onChange);
+  var model = _objectSpread(_objectSpread({}, DEFAULTS), seriesModel);
+  var metrics = model.metrics;
+  var defaultCount = {
     value: '_count',
     label: intl.formatMessage({
       id: 'visTypeTimeseries.splits.terms.defaultCountLabel',
       defaultMessage: 'Doc Count (default)'
     })
   };
-  const terms = {
+  var terms = {
     value: '_key',
     label: intl.formatMessage({
       id: 'visTypeTimeseries.splits.terms.termsLabel',
       defaultMessage: 'Terms'
     })
   };
-  const dirOptions = [{
+  var dirOptions = [{
     value: 'desc',
     label: intl.formatMessage({
       id: 'visTypeTimeseries.splits.terms.dirOptions.descendingLabel',
@@ -12652,17 +13334,16 @@ const SplitByTermsUI = ({
       defaultMessage: 'Ascending'
     })
   }];
-  const selectedDirectionOption = dirOptions.find(option => {
+  var selectedDirectionOption = dirOptions.find(function (option) {
     return model.terms_direction === option.value;
   });
-  const selectedField = Object(lodash__WEBPACK_IMPORTED_MODULE_2__["find"])(fields[indexPattern], ({
-    name
-  }) => name === model.terms_field);
-  const selectedFieldType = Object(lodash__WEBPACK_IMPORTED_MODULE_2__["get"])(selectedField, 'type');
+  var selectedField = Object(lodash__WEBPACK_IMPORTED_MODULE_2__["find"])(fields[indexPattern], function (_ref2) {
+    var name = _ref2.name;
+    return name === model.terms_field;
+  });
+  var selectedFieldType = Object(lodash__WEBPACK_IMPORTED_MODULE_2__["get"])(selectedField, 'type');
   if (seriesQuantity && model.stacked === _visualizations_constants__WEBPACK_IMPORTED_MODULE_12__["STACKED_OPTIONS"].PERCENT && Object(_lib_stacked__WEBPACK_IMPORTED_MODULE_6__["isPercentDisabled"])(seriesQuantity[model.id])) {
-    onChange({
-      ['stacked']: _visualizations_constants__WEBPACK_IMPORTED_MODULE_12__["STACKED_OPTIONS"].NONE
-    });
+    onChange(_defineProperty({}, 'stacked', _visualizations_constants__WEBPACK_IMPORTED_MODULE_12__["STACKED_OPTIONS"].NONE));
   }
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexGroup"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
     id: htmlId('group'),
@@ -12758,7 +13439,7 @@ SplitByTermsUI.propTypes = {
   uiRestrictions: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
   seriesQuantity: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object
 };
-const SplitByTerms = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["injectI18n"])(SplitByTermsUI);
+var SplitByTerms = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["injectI18n"])(SplitByTermsUI);
 
 /***/ }),
 
@@ -12818,14 +13499,12 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const SplitUnsupported = props => {
-  const {
-    onChange,
-    model,
-    uiRestrictions
-  } = props;
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["htmlIdGenerator"])();
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_0__["createSelectHandler"])(onChange);
+var SplitUnsupported = function SplitUnsupported(props) {
+  var onChange = props.onChange,
+    model = props.model,
+    uiRestrictions = props.uiRestrictions;
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["htmlIdGenerator"])();
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_0__["createSelectHandler"])(onChange);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexGroup"], {
     alignItems: "center"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFormRow"], {
@@ -12900,14 +13579,16 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const bombIcon = () => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("svg", {
-  xmlns: "http://www.w3.org/2000/svg",
-  width: "16",
-  height: "16",
-  viewBox: "0 0 16 16"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("path", {
-  d: "M3.92176768,4.53361616 L3.46466635,5.59664282 L2.65302767,4.14840719 L0.999875397,3.99598886 L2.12641918,2.77654518 L1.76052549,1.15720408 L3.26840652,1.85178207 L4.69542405,1.00339256 L4.500802,2.65210905 L5.74864103,3.7471166 L4.73514583,3.9490388 L5.61669633,5.03766301 C6.0459022,4.69009896 6.67559863,4.75628272 7.02316269,5.18548858 L7.15815921,5.3521954 C7.8837785,5.06498672 8.68754455,4.943927 9.51742529,5.03115098 C12.2637217,5.31979836 14.2560398,7.78010639 13.9673924,10.5264028 C13.6787451,13.2726992 11.218437,15.2650173 8.47214065,14.9763699 C5.72584427,14.6877226 3.73352611,12.2274145 4.02217349,9.48111814 C4.10939747,8.6512374 4.39492411,7.8902053 4.82672133,7.24015658 L4.6917248,7.07344975 C4.34416075,6.64424389 4.41034451,6.01454746 4.83955037,5.6669834 L3.92176768,4.53361616 Z M5.46887076,6.44412936 L6.12580983,7.24015658 C6.03489722,7.30663504 5.87952666,7.491071 5.65969815,7.79346445 C5.30650784,8.32517447 5.08508565,8.93495668 5.01669539,9.5856466 C4.78577748,11.7826837 6.37963201,13.7509301 8.57666912,13.981848 C10.7737062,14.2127659 12.7419526,12.6189114 12.9728706,10.4218743 C13.2037885,8.2248372 11.6099339,6.25659078 9.41289682,6.02567287 C8.7622069,5.95728261 8.11971364,6.04708534 7.52619036,6.28200886 C7.24048061,6.40187373 7.0242157,6.5121707 6.87739563,6.61289978 L6.24601673,5.81480897 L5.46887076,6.44412936 Z M3.34009664,3.61834468 C3.6160708,3.60870745 3.83197954,3.37717367 3.82234231,3.10119951 C3.81270508,2.82522536 3.5811713,2.60931662 3.30519715,2.61895385 C3.02922299,2.62859108 2.81331425,2.86012485 2.82295148,3.13609901 C2.83258871,3.41207317 3.06412249,3.62798191 3.34009664,3.61834468 Z M9.2038399,8.01471666 C8.92921026,7.98585193 8.72997844,7.73982112 8.75884318,7.46519148 C8.78770792,7.19056185 9.03373872,6.99133003 9.30836836,7.02019477 C10.7411945,7.17079087 11.8319627,8.30660625 11.9782919,9.68376241 C11.9842403,9.72621687 11.9855849,9.77015886 11.9808868,9.81485847 C11.9520221,10.0894881 11.7059913,10.2887199 11.4313616,10.2598552 C11.1835304,10.2338071 10.9971003,10.0309074 10.9842889,9.78973323 C10.8859009,8.87197536 10.1588372,8.11509093 9.2038399,8.01471666 Z"
-}));
+var bombIcon = function bombIcon() {
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("svg", {
+    xmlns: "http://www.w3.org/2000/svg",
+    width: "16",
+    height: "16",
+    viewBox: "0 0 16 16"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("path", {
+    d: "M3.92176768,4.53361616 L3.46466635,5.59664282 L2.65302767,4.14840719 L0.999875397,3.99598886 L2.12641918,2.77654518 L1.76052549,1.15720408 L3.26840652,1.85178207 L4.69542405,1.00339256 L4.500802,2.65210905 L5.74864103,3.7471166 L4.73514583,3.9490388 L5.61669633,5.03766301 C6.0459022,4.69009896 6.67559863,4.75628272 7.02316269,5.18548858 L7.15815921,5.3521954 C7.8837785,5.06498672 8.68754455,4.943927 9.51742529,5.03115098 C12.2637217,5.31979836 14.2560398,7.78010639 13.9673924,10.5264028 C13.6787451,13.2726992 11.218437,15.2650173 8.47214065,14.9763699 C5.72584427,14.6877226 3.73352611,12.2274145 4.02217349,9.48111814 C4.10939747,8.6512374 4.39492411,7.8902053 4.82672133,7.24015658 L4.6917248,7.07344975 C4.34416075,6.64424389 4.41034451,6.01454746 4.83955037,5.6669834 L3.92176768,4.53361616 Z M5.46887076,6.44412936 L6.12580983,7.24015658 C6.03489722,7.30663504 5.87952666,7.491071 5.65969815,7.79346445 C5.30650784,8.32517447 5.08508565,8.93495668 5.01669539,9.5856466 C4.78577748,11.7826837 6.37963201,13.7509301 8.57666912,13.981848 C10.7737062,14.2127659 12.7419526,12.6189114 12.9728706,10.4218743 C13.2037885,8.2248372 11.6099339,6.25659078 9.41289682,6.02567287 C8.7622069,5.95728261 8.11971364,6.04708534 7.52619036,6.28200886 C7.24048061,6.40187373 7.0242157,6.5121707 6.87739563,6.61289978 L6.24601673,5.81480897 L5.46887076,6.44412936 Z M3.34009664,3.61834468 C3.6160708,3.60870745 3.83197954,3.37717367 3.82234231,3.10119951 C3.81270508,2.82522536 3.5811713,2.60931662 3.30519715,2.61895385 C3.02922299,2.62859108 2.81331425,2.86012485 2.82295148,3.13609901 C2.83258871,3.41207317 3.06412249,3.62798191 3.34009664,3.61834468 Z M9.2038399,8.01471666 C8.92921026,7.98585193 8.72997844,7.73982112 8.75884318,7.46519148 C8.78770792,7.19056185 9.03373872,6.99133003 9.30836836,7.02019477 C10.7411945,7.17079087 11.8319627,8.30660625 11.9782919,9.68376241 C11.9842403,9.72621687 11.9855849,9.77015886 11.9808868,9.81485847 C11.9520221,10.0894881 11.7059913,10.2887199 11.4313616,10.2598552 C11.1835304,10.2338071 10.9971003,10.0309074 10.9842889,9.78973323 C10.8859009,8.87197536 10.1588372,8.11509093 9.2038399,8.01471666 Z"
+  }));
+};
 
 /***/ }),
 
@@ -12954,14 +13635,16 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const fireIcon = () => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("svg", {
-  xmlns: "http://www.w3.org/2000/svg",
-  width: "16",
-  height: "16",
-  viewBox: "0 0 16 16"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("path", {
-  d: "M10.4285489,13.2131862 C11.3850613,12.5116211 12,11.4062861 12,10.1681623 C12,8.88948911 11.7647926,7.64522527 11.315853,6.48027409 L10.7184365,8.07936372 L9.62838732,6.51595716 C8.65161637,5.11502026 7.41222171,3.90368767 5.9820674,2.94508952 C5.99399825,3.12925457 6,3.31436795 6,3.50022638 C6,5.08794888 5.48443413,6.95085436 4.74437685,7.94154468 C4.26219055,8.5870316 4,9.35779518 4,10.1681623 C4,11.4427639 4.65170744,12.5766371 5.65687647,13.2741368 C5.73557697,13.041105 5.84196228,12.8229717 5.97161458,12.624616 C6.26836682,12.1706132 6.5,11.2280234 6.5,10.4287008 C6.5,9.92871906 6.42479348,9.44813694 6.28619258,9 C7.47628141,9.64169048 8.4897566,10.6210605 9.22434324,11.8251557 C9.23213615,11.8013168 9.2406884,11.7775998 9.25,11.7540048 C9.39656041,11.3826304 9.5,11.0805724 9.5,10.6495848 C9.5,10.6240812 9.49971537,10.5986511 9.49914944,10.5732981 C9.96875289,11.3529062 10.2928315,12.2486386 10.4285489,13.2131862 Z M10.4486865,5.94402249 C10.4642723,5.90230435 10.4813768,5.86079967 10.5,5.81950846 C10.7931208,5.16960326 11,4.64100165 11,3.88677339 C11,3.84214218 10.9994307,3.79763944 10.9982989,3.7532716 C12.2630338,5.59045545 13,7.7961396 13,10.1681623 C13,12.8367126 10.7614237,15 8,15 C5.23857625,15 3,12.8367126 3,10.1681623 C3,9.11340491 3.34972471,8.13758287 3.94322917,7.34307798 C4.53673363,6.54857309 5,4.8990409 5,3.50022638 C5,2.62525836 4.84958695,1.78423964 4.57238517,1 C6.95256283,2.12295834 8.97951321,3.83685594 10.4486865,5.94402249 Z"
-}));
+var fireIcon = function fireIcon() {
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("svg", {
+    xmlns: "http://www.w3.org/2000/svg",
+    width: "16",
+    height: "16",
+    viewBox: "0 0 16 16"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("path", {
+    d: "M10.4285489,13.2131862 C11.3850613,12.5116211 12,11.4062861 12,10.1681623 C12,8.88948911 11.7647926,7.64522527 11.315853,6.48027409 L10.7184365,8.07936372 L9.62838732,6.51595716 C8.65161637,5.11502026 7.41222171,3.90368767 5.9820674,2.94508952 C5.99399825,3.12925457 6,3.31436795 6,3.50022638 C6,5.08794888 5.48443413,6.95085436 4.74437685,7.94154468 C4.26219055,8.5870316 4,9.35779518 4,10.1681623 C4,11.4427639 4.65170744,12.5766371 5.65687647,13.2741368 C5.73557697,13.041105 5.84196228,12.8229717 5.97161458,12.624616 C6.26836682,12.1706132 6.5,11.2280234 6.5,10.4287008 C6.5,9.92871906 6.42479348,9.44813694 6.28619258,9 C7.47628141,9.64169048 8.4897566,10.6210605 9.22434324,11.8251557 C9.23213615,11.8013168 9.2406884,11.7775998 9.25,11.7540048 C9.39656041,11.3826304 9.5,11.0805724 9.5,10.6495848 C9.5,10.6240812 9.49971537,10.5986511 9.49914944,10.5732981 C9.96875289,11.3529062 10.2928315,12.2486386 10.4285489,13.2131862 Z M10.4486865,5.94402249 C10.4642723,5.90230435 10.4813768,5.86079967 10.5,5.81950846 C10.7931208,5.16960326 11,4.64100165 11,3.88677339 C11,3.84214218 10.9994307,3.79763944 10.9982989,3.7532716 C12.2630338,5.59045545 13,7.7961396 13,10.1681623 C13,12.8367126 10.7614237,15 8,15 C5.23857625,15 3,12.8367126 3,10.1681623 C3,9.11340491 3.34972471,8.13758287 3.94322917,7.34307798 C4.53673363,6.54857309 5,4.8990409 5,3.50022638 C5,2.62525836 4.84958695,1.78423964 4.57238517,1 C6.95256283,2.12295834 8.97951321,3.83685594 10.4486865,5.94402249 Z"
+  }));
+};
 
 /***/ }),
 
@@ -12999,9 +13682,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _plugins_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_14___default = /*#__PURE__*/__webpack_require__.n(_plugins_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_14__);
 /* harmony import */ var _plugins_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ../../../../../plugins/opensearch_dashboards_utils/public */ "plugin/opensearchDashboardsUtils/public");
 /* harmony import */ var _plugins_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_15___default = /*#__PURE__*/__webpack_require__.n(_plugins_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_15__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -13048,182 +13744,196 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-const VIS_STATE_DEBOUNCE_DELAY = 200;
-const APP_NAME = 'VisEditor';
-class VisEditor extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  constructor(props) {
-    super(props);
-    _defineProperty(this, "getConfig", (...args) => {
-      return this.props.config.get(...args);
+var VIS_STATE_DEBOUNCE_DELAY = 200;
+var APP_NAME = 'VisEditor';
+var VisEditor = /*#__PURE__*/function (_Component) {
+  _inherits(VisEditor, _Component);
+  var _super = _createSuper(VisEditor);
+  function VisEditor(props) {
+    var _this;
+    _classCallCheck(this, VisEditor);
+    _this = _super.call(this, props);
+    _defineProperty(_assertThisInitialized(_this), "getConfig", function () {
+      var _this$props$config;
+      return (_this$props$config = _this.props.config).get.apply(_this$props$config, arguments);
     });
-    _defineProperty(this, "handleUiState", (field, value) => {
-      this.props.vis.uiState.set(field, value);
+    _defineProperty(_assertThisInitialized(_this), "handleUiState", function (field, value) {
+      _this.props.vis.uiState.set(field, value);
       // reload visualization because data might need to be re-fetched
-      this.props.vis.uiState.emit('reload');
+      _this.props.vis.uiState.emit('reload');
     });
-    _defineProperty(this, "updateVisState", Object(lodash__WEBPACK_IMPORTED_MODULE_4__["debounce"])(() => {
-      this.props.vis.params = this.state.model;
-      this.props.embeddableHandler.reload();
-      this.props.eventEmitter.emit('dirtyStateChange', {
+    _defineProperty(_assertThisInitialized(_this), "updateVisState", Object(lodash__WEBPACK_IMPORTED_MODULE_4__["debounce"])(function () {
+      _this.props.vis.params = _this.state.model;
+      _this.props.embeddableHandler.reload();
+      _this.props.eventEmitter.emit('dirtyStateChange', {
         isDirty: false
       });
     }, VIS_STATE_DEBOUNCE_DELAY));
-    _defineProperty(this, "handleChange", partialModel => {
+    _defineProperty(_assertThisInitialized(_this), "handleChange", function (partialModel) {
       if (Object(lodash__WEBPACK_IMPORTED_MODULE_4__["isEmpty"])(partialModel)) {
         return;
       }
-      const hasTypeChanged = partialModel.type && this.state.model.type !== partialModel.type;
-      const nextModel = {
-        ...this.state.model,
-        ...partialModel
-      };
-      let dirty = true;
-      if (this.state.autoApply || hasTypeChanged) {
-        this.updateVisState();
+      var hasTypeChanged = partialModel.type && _this.state.model.type !== partialModel.type;
+      var nextModel = _objectSpread(_objectSpread({}, _this.state.model), partialModel);
+      var dirty = true;
+      if (_this.state.autoApply || hasTypeChanged) {
+        _this.updateVisState();
         dirty = false;
       }
-      if (this.props.isEditorMode) {
-        const extractedIndexPatterns = Object(_plugins_vis_type_timeseries_common_extract_index_patterns__WEBPACK_IMPORTED_MODULE_11__["extractIndexPatterns"])(nextModel);
-        if (!Object(lodash__WEBPACK_IMPORTED_MODULE_4__["isEqual"])(this.state.extractedIndexPatterns, extractedIndexPatterns)) {
-          Object(_lib_fetch_fields__WEBPACK_IMPORTED_MODULE_10__["fetchFields"])(extractedIndexPatterns).then(visFields => this.setState({
-            visFields,
-            extractedIndexPatterns
-          }));
+      if (_this.props.isEditorMode) {
+        var extractedIndexPatterns = Object(_plugins_vis_type_timeseries_common_extract_index_patterns__WEBPACK_IMPORTED_MODULE_11__["extractIndexPatterns"])(nextModel);
+        if (!Object(lodash__WEBPACK_IMPORTED_MODULE_4__["isEqual"])(_this.state.extractedIndexPatterns, extractedIndexPatterns)) {
+          Object(_lib_fetch_fields__WEBPACK_IMPORTED_MODULE_10__["fetchFields"])(extractedIndexPatterns).then(function (visFields) {
+            return _this.setState({
+              visFields: visFields,
+              extractedIndexPatterns: extractedIndexPatterns
+            });
+          });
         }
       }
-      this.setState({
-        dirty,
+      _this.setState({
+        dirty: dirty,
         model: nextModel
       });
     });
-    _defineProperty(this, "updateModel", () => {
-      const {
-        params
-      } = this.props.vis.clone();
-      this.setState({
+    _defineProperty(_assertThisInitialized(_this), "updateModel", function () {
+      var _this$props$vis$clone = _this.props.vis.clone(),
+        params = _this$props$vis$clone.params;
+      _this.setState({
         model: params
       });
     });
-    _defineProperty(this, "handleCommit", () => {
-      this.updateVisState();
-      this.setState({
+    _defineProperty(_assertThisInitialized(_this), "handleCommit", function () {
+      _this.updateVisState();
+      _this.setState({
         dirty: false
       });
     });
-    _defineProperty(this, "handleAutoApplyToggle", event => {
-      this.setState({
+    _defineProperty(_assertThisInitialized(_this), "handleAutoApplyToggle", function (event) {
+      _this.setState({
         autoApply: event.target.checked
       });
     });
-    _defineProperty(this, "onDataChange", ({
-      visData
-    }) => {
-      this.visDataSubject.next(visData);
+    _defineProperty(_assertThisInitialized(_this), "onDataChange", function (_ref) {
+      var visData = _ref.visData;
+      _this.visDataSubject.next(visData);
     });
-    this.localStorage = new _plugins_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_15__["Storage"](window.localStorage);
-    this.state = {
+    _this.localStorage = new _plugins_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_15__["Storage"](window.localStorage);
+    _this.state = {
       model: props.visParams,
       dirty: false,
       autoApply: true,
       visFields: props.visFields,
       extractedIndexPatterns: ['']
     };
-    this.onBrush = Object(_lib_create_brush_handler__WEBPACK_IMPORTED_MODULE_9__["createBrushHandler"])(data => props.vis.API.events.applyFilter(data));
-    this.visDataSubject = new rxjs__WEBPACK_IMPORTED_MODULE_2__["BehaviorSubject"](this.props.visData);
-    this.visData$ = this.visDataSubject.asObservable().pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_3__["share"])());
+    _this.onBrush = Object(_lib_create_brush_handler__WEBPACK_IMPORTED_MODULE_9__["createBrushHandler"])(function (data) {
+      return props.vis.API.events.applyFilter(data);
+    });
+    _this.visDataSubject = new rxjs__WEBPACK_IMPORTED_MODULE_2__["BehaviorSubject"](_this.props.visData);
+    _this.visData$ = _this.visDataSubject.asObservable().pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_3__["share"])());
 
     // In new_platform, this context should be populated with
     // core dependencies required by React components downstream.
-    this.coreContext = {
+    _this.coreContext = {
       appName: APP_NAME,
       uiSettings: Object(_services__WEBPACK_IMPORTED_MODULE_12__["getUISettings"])(),
       savedObjectsClient: Object(_services__WEBPACK_IMPORTED_MODULE_12__["getSavedObjectsClient"])(),
-      store: this.localStorage
+      store: _this.localStorage
     };
+    return _this;
   }
-  get uiState() {
-    return this.props.vis.uiState;
-  }
-  render() {
-    if (!this.props.isEditorMode) {
-      if (!this.props.visParams || !this.props.visData) {
-        return null;
-      }
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_visualization__WEBPACK_IMPORTED_MODULE_6__["Visualization"], {
-        dateFormat: this.props.config.get('dateFormat'),
-        onBrush: this.onBrush,
-        onUiState: this.handleUiState,
-        uiState: this.uiState,
-        model: this.props.visParams,
-        visData: this.props.visData,
-        getConfig: this.getConfig
-      });
+  _createClass(VisEditor, [{
+    key: "uiState",
+    get: function get() {
+      return this.props.vis.uiState;
     }
-    const {
-      model
-    } = this.state;
-    if (model) {
-      //TODO: Remove CoreStartContextProvider, OpenSearchDashboardsContextProvider should be raised to the top of the plugin.
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_plugins_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_14__["OpenSearchDashboardsContextProvider"], {
-        services: {
-          appName: APP_NAME,
-          storage: this.localStorage,
-          data: Object(_services__WEBPACK_IMPORTED_MODULE_12__["getDataStart"])(),
-          ...Object(_services__WEBPACK_IMPORTED_MODULE_12__["getCoreStart"])()
+  }, {
+    key: "render",
+    value: function render() {
+      if (!this.props.isEditorMode) {
+        if (!this.props.visParams || !this.props.visData) {
+          return null;
         }
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-        className: "tvbEditor",
-        "data-test-subj": "tvbVisEditor"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-        className: "tvbEditor--hideForReporting"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_vis_picker__WEBPACK_IMPORTED_MODULE_7__["VisPicker"], {
-        model: model,
-        onChange: this.handleChange
-      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_vis_editor_visualization__WEBPACK_IMPORTED_MODULE_5__["VisEditorVisualization"], {
-        dirty: this.state.dirty,
-        autoApply: this.state.autoApply,
-        model: model,
-        embeddableHandler: this.props.embeddableHandler,
-        eventEmitter: this.props.eventEmitter,
-        vis: this.props.vis,
-        timeRange: this.props.timeRange,
-        uiState: this.uiState,
-        onCommit: this.handleCommit,
-        onToggleAutoApply: this.handleAutoApplyToggle,
-        title: this.props.vis.title,
-        description: this.props.vis.description,
-        onDataChange: this.onDataChange
-      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-        className: "tvbEditor--hideForReporting"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_contexts_query_input_bar_context__WEBPACK_IMPORTED_MODULE_13__["CoreStartContextProvider"], {
-        value: this.coreContext
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_panel_config__WEBPACK_IMPORTED_MODULE_8__["PanelConfig"], {
-        fields: this.state.visFields,
-        model: model,
-        visData$: this.visData$,
-        dateFormat: this.props.config.get('dateFormat'),
-        onChange: this.handleChange,
-        getConfig: this.getConfig
-      })))));
+        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_visualization__WEBPACK_IMPORTED_MODULE_6__["Visualization"], {
+          dateFormat: this.props.config.get('dateFormat'),
+          onBrush: this.onBrush,
+          onUiState: this.handleUiState,
+          uiState: this.uiState,
+          model: this.props.visParams,
+          visData: this.props.visData,
+          getConfig: this.getConfig
+        });
+      }
+      var model = this.state.model;
+      if (model) {
+        //TODO: Remove CoreStartContextProvider, OpenSearchDashboardsContextProvider should be raised to the top of the plugin.
+        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_plugins_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_14__["OpenSearchDashboardsContextProvider"], {
+          services: _objectSpread({
+            appName: APP_NAME,
+            storage: this.localStorage,
+            data: Object(_services__WEBPACK_IMPORTED_MODULE_12__["getDataStart"])()
+          }, Object(_services__WEBPACK_IMPORTED_MODULE_12__["getCoreStart"])())
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+          className: "tvbEditor",
+          "data-test-subj": "tvbVisEditor"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+          className: "tvbEditor--hideForReporting"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_vis_picker__WEBPACK_IMPORTED_MODULE_7__["VisPicker"], {
+          model: model,
+          onChange: this.handleChange
+        })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_vis_editor_visualization__WEBPACK_IMPORTED_MODULE_5__["VisEditorVisualization"], {
+          dirty: this.state.dirty,
+          autoApply: this.state.autoApply,
+          model: model,
+          embeddableHandler: this.props.embeddableHandler,
+          eventEmitter: this.props.eventEmitter,
+          vis: this.props.vis,
+          timeRange: this.props.timeRange,
+          uiState: this.uiState,
+          onCommit: this.handleCommit,
+          onToggleAutoApply: this.handleAutoApplyToggle,
+          title: this.props.vis.title,
+          description: this.props.vis.description,
+          onDataChange: this.onDataChange
+        }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+          className: "tvbEditor--hideForReporting"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_contexts_query_input_bar_context__WEBPACK_IMPORTED_MODULE_13__["CoreStartContextProvider"], {
+          value: this.coreContext
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_panel_config__WEBPACK_IMPORTED_MODULE_8__["PanelConfig"], {
+          fields: this.state.visFields,
+          model: model,
+          visData$: this.visData$,
+          dateFormat: this.props.config.get('dateFormat'),
+          onChange: this.handleChange,
+          getConfig: this.getConfig
+        })))));
+      }
+      return null;
     }
-    return null;
-  }
-  componentDidMount() {
-    this.props.renderComplete();
-    if (this.props.isEditorMode && this.props.eventEmitter) {
-      this.props.eventEmitter.on('updateEditor', this.updateModel);
+  }, {
+    key: "componentDidMount",
+    value: function componentDidMount() {
+      this.props.renderComplete();
+      if (this.props.isEditorMode && this.props.eventEmitter) {
+        this.props.eventEmitter.on('updateEditor', this.updateModel);
+      }
     }
-  }
-  componentDidUpdate() {
-    this.props.renderComplete();
-  }
-  componentWillUnmount() {
-    this.updateVisState.cancel();
-    if (this.props.isEditorMode && this.props.eventEmitter) {
-      this.props.eventEmitter.off('updateEditor', this.updateModel);
+  }, {
+    key: "componentDidUpdate",
+    value: function componentDidUpdate() {
+      this.props.renderComplete();
     }
-  }
-}
+  }, {
+    key: "componentWillUnmount",
+    value: function componentWillUnmount() {
+      this.updateVisState.cancel();
+      if (this.props.isEditorMode && this.props.eventEmitter) {
+        this.props.eventEmitter.off('updateEditor', this.updateModel);
+      }
+    }
+  }]);
+  return VisEditor;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
 VisEditor.defaultProps = {
   visData: {}
 };
@@ -13267,9 +13977,23 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__);
 /* harmony import */ var _lib_get_interval__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./lib/get_interval */ "./public/application/components/lib/get_interval.js");
 /* harmony import */ var _plugins_vis_type_timeseries_common_panel_types__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../../../../../plugins/vis_type_timeseries/common/panel_types */ "./common/panel_types.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -13307,27 +14031,33 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-const MIN_CHART_HEIGHT = 300;
-class VisEditorVisualizationUI extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  constructor(props) {
-    super(props);
-    _defineProperty(this, "handleMouseDown", () => {
-      window.addEventListener('mouseup', this.handleMouseUp);
-      this.setState({
+var MIN_CHART_HEIGHT = 300;
+var VisEditorVisualizationUI = /*#__PURE__*/function (_Component) {
+  _inherits(VisEditorVisualizationUI, _Component);
+  var _super = _createSuper(VisEditorVisualizationUI);
+  function VisEditorVisualizationUI(props) {
+    var _this;
+    _classCallCheck(this, VisEditorVisualizationUI);
+    _this = _super.call(this, props);
+    _defineProperty(_assertThisInitialized(_this), "handleMouseDown", function () {
+      window.addEventListener('mouseup', _this.handleMouseUp);
+      _this.setState({
         dragging: true
       });
     });
-    _defineProperty(this, "handleMouseUp", () => {
-      window.removeEventListener('mouseup', this.handleMouseUp);
-      this.setState({
+    _defineProperty(_assertThisInitialized(_this), "handleMouseUp", function () {
+      window.removeEventListener('mouseup', _this.handleMouseUp);
+      _this.setState({
         dragging: false
       });
     });
-    _defineProperty(this, "handleMouseMove", event => {
-      if (this.state.dragging) {
-        this.setState(prevState => ({
-          height: Math.max(MIN_CHART_HEIGHT, prevState.height + event.movementY)
-        }));
+    _defineProperty(_assertThisInitialized(_this), "handleMouseMove", function (event) {
+      if (_this.state.dragging) {
+        _this.setState(function (prevState) {
+          return {
+            height: Math.max(MIN_CHART_HEIGHT, prevState.height + event.movementY)
+          };
+        });
       }
     });
     /**
@@ -13336,182 +14066,215 @@ class VisEditorVisualizationUI extends react__WEBPACK_IMPORTED_MODULE_1__["Compo
      * We use 15px steps to do the scaling and make sure the chart has at least its
      * defined minimum width (MIN_CHART_HEIGHT).
      */
-    _defineProperty(this, "onSizeHandleKeyDown", ev => {
-      const {
-        key
-      } = ev;
+    _defineProperty(_assertThisInitialized(_this), "onSizeHandleKeyDown", function (ev) {
+      var key = ev.key;
       if (key === _elastic_eui__WEBPACK_IMPORTED_MODULE_3__["keys"].ARROW_UP || key === _elastic_eui__WEBPACK_IMPORTED_MODULE_3__["keys"].ARROW_DOWN) {
         ev.preventDefault();
-        this.setState(prevState => {
-          const newHeight = prevState.height + (key === _elastic_eui__WEBPACK_IMPORTED_MODULE_3__["keys"].ARROW_UP ? -15 : 15);
+        _this.setState(function (prevState) {
+          var newHeight = prevState.height + (key === _elastic_eui__WEBPACK_IMPORTED_MODULE_3__["keys"].ARROW_UP ? -15 : 15);
           return {
             height: Math.max(MIN_CHART_HEIGHT, newHeight)
           };
         });
       }
     });
-    this.state = {
+    _this.state = {
       height: MIN_CHART_HEIGHT,
       dragging: false,
       panelInterval: 0
     };
-    this._visEl = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createRef();
-    this._subscription = null;
+    _this._visEl = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createRef();
+    _this._subscription = null;
+    return _this;
   }
-  async _loadVisualization() {
-    if (!this._visEl.current) {
-      // In case the visualize loader isn't done before the component is unmounted.
-      return;
-    }
-    const {
-      onDataChange,
-      embeddableHandler
-    } = this.props;
-    this._handler = embeddableHandler;
-    await this._handler.render(this._visEl.current);
-    this.props.eventEmitter.emit('embeddableRendered');
-    this._subscription = this._handler.handler.data$.subscribe(data => {
-      this.setPanelInterval(data.value.visData);
-      onDataChange(data.value);
-    });
-  }
-  setPanelInterval(visData) {
-    const panelInterval = Object(_lib_get_interval__WEBPACK_IMPORTED_MODULE_5__["getInterval"])(visData, this.props.model);
-    if (this.state.panelInterval !== panelInterval) {
-      this.setState({
-        panelInterval
-      });
-    }
-  }
-  hasShowPanelIntervalValue() {
-    const type = Object(lodash__WEBPACK_IMPORTED_MODULE_2__["get"])(this.props, 'model.type', '');
-    const interval = Object(lodash__WEBPACK_IMPORTED_MODULE_2__["get"])(this.props, 'model.interval', _lib_get_interval__WEBPACK_IMPORTED_MODULE_5__["AUTO_INTERVAL"]);
-    return [_plugins_vis_type_timeseries_common_panel_types__WEBPACK_IMPORTED_MODULE_6__["PANEL_TYPES"].METRIC, _plugins_vis_type_timeseries_common_panel_types__WEBPACK_IMPORTED_MODULE_6__["PANEL_TYPES"].TOP_N, _plugins_vis_type_timeseries_common_panel_types__WEBPACK_IMPORTED_MODULE_6__["PANEL_TYPES"].GAUGE, _plugins_vis_type_timeseries_common_panel_types__WEBPACK_IMPORTED_MODULE_6__["PANEL_TYPES"].MARKDOWN, _plugins_vis_type_timeseries_common_panel_types__WEBPACK_IMPORTED_MODULE_6__["PANEL_TYPES"].TABLE].includes(type) && (Object(_lib_get_interval__WEBPACK_IMPORTED_MODULE_5__["isAutoInterval"])(interval) || Object(_lib_get_interval__WEBPACK_IMPORTED_MODULE_5__["isGteInterval"])(interval));
-  }
-  getFormattedPanelInterval() {
-    const interval = Object(_lib_get_interval__WEBPACK_IMPORTED_MODULE_5__["convertIntervalIntoUnit"])(this.state.panelInterval, false);
-    return interval ? `${interval.unitValue}${interval.unitString}` : null;
-  }
-  componentWillUnmount() {
-    window.removeEventListener('mousemove', this.handleMouseMove);
-    window.removeEventListener('mouseup', this.handleMouseUp);
-    if (this._handler) {
-      this._handler.destroy();
-    }
-    if (this._subscription) {
-      this._subscription.unsubscribe();
-    }
-  }
-  componentDidMount() {
-    window.addEventListener('mousemove', this.handleMouseMove);
-    this._loadVisualization();
-  }
-  componentDidUpdate() {
-    if (this._handler) {
-      this._handler.updateInput({
-        timeRange: this.props.timeRange,
-        filters: this.props.filters || [],
-        query: this.props.query
-      });
-    }
-  }
-  render() {
-    const {
-      dirty,
-      autoApply,
-      title,
-      description,
-      onToggleAutoApply,
-      onCommit
-    } = this.props;
-    const style = {
-      height: this.state.height
-    };
-    if (this.state.dragging) {
-      style.userSelect = 'none';
-    }
-    const panelInterval = this.hasShowPanelIntervalValue() && this.getFormattedPanelInterval();
-    let applyMessage = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
-      id: "visTypeTimeseries.visEditorVisualization.changesSuccessfullyAppliedMessage",
-      defaultMessage: "The latest changes have been applied."
-    });
-    if (dirty) {
-      applyMessage = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
-        id: "visTypeTimeseries.visEditorVisualization.changesHaveNotBeenAppliedMessage",
-        defaultMessage: "The changes to this visualization have not been applied."
-      });
-    }
-    if (autoApply) {
-      applyMessage = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
-        id: "visTypeTimeseries.visEditorVisualization.changesWillBeAutomaticallyAppliedMessage",
-        defaultMessage: "The changes will be automatically applied."
-      });
-    }
-    const applyButton = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexGroup"], {
-      className: "tvbEditorVisualization__apply",
-      alignItems: "center"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
-      grow: true
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiSwitch"], {
-      id: "tsvbAutoApplyInput",
-      label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
-        id: "visTypeTimeseries.visEditorVisualization.autoApplyLabel",
-        defaultMessage: "Auto apply"
-      }),
-      checked: autoApply,
-      onChange: onToggleAutoApply
-    })), panelInterval && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
-      grow: false
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiText"], {
-      color: "default",
-      size: "xs"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
-      id: "visTypeTimeseries.visEditorVisualization.panelInterval",
-      defaultMessage: "Interval: {panelInterval}",
-      values: {
-        panelInterval
+  _createClass(VisEditorVisualizationUI, [{
+    key: "_loadVisualization",
+    value: function () {
+      var _loadVisualization2 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee() {
+        var _this2 = this;
+        var _this$props, onDataChange, embeddableHandler;
+        return _regeneratorRuntime().wrap(function _callee$(_context) {
+          while (1) switch (_context.prev = _context.next) {
+            case 0:
+              if (this._visEl.current) {
+                _context.next = 2;
+                break;
+              }
+              return _context.abrupt("return");
+            case 2:
+              _this$props = this.props, onDataChange = _this$props.onDataChange, embeddableHandler = _this$props.embeddableHandler;
+              this._handler = embeddableHandler;
+              _context.next = 6;
+              return this._handler.render(this._visEl.current);
+            case 6:
+              this.props.eventEmitter.emit('embeddableRendered');
+              this._subscription = this._handler.handler.data$.subscribe(function (data) {
+                _this2.setPanelInterval(data.value.visData);
+                onDataChange(data.value);
+              });
+            case 8:
+            case "end":
+              return _context.stop();
+          }
+        }, _callee, this);
+      }));
+      function _loadVisualization() {
+        return _loadVisualization2.apply(this, arguments);
       }
-    })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
-      grow: false
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiText"], {
-      color: dirty ? 'default' : 'subdued',
-      size: "xs"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", null, applyMessage))), !autoApply && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
-      grow: false
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiButton"], {
-      iconType: "play",
-      fill: true,
-      size: "s",
-      onClick: onCommit,
-      disabled: !dirty,
-      "data-test-subj": "applyBtn"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
-      id: "visTypeTimeseries.visEditorVisualization.applyChangesLabel",
-      defaultMessage: "Apply changes"
-    }))));
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-      style: style,
-      className: "tvbEditorVisualization",
-      "data-shared-items-container": true,
-      "data-title": title,
-      "data-description": description,
-      ref: this._visEl
-    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-      className: "tvbEditor--hideForReporting"
-    }, applyButton, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("button", {
-      className: "tvbEditorVisualization__draghandle",
-      onMouseDown: this.handleMouseDown,
-      onMouseUp: this.handleMouseUp,
-      onKeyDown: this.onSizeHandleKeyDown,
-      "aria-label": this.props.intl.formatMessage({
-        id: 'visTypeTimeseries.colorRules.adjustChartSizeAriaLabel',
-        defaultMessage: 'Press up/down to adjust the chart size'
-      })
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("i", {
-      className: "fa fa-ellipsis-h"
-    }))));
-  }
-}
+      return _loadVisualization;
+    }()
+  }, {
+    key: "setPanelInterval",
+    value: function setPanelInterval(visData) {
+      var panelInterval = Object(_lib_get_interval__WEBPACK_IMPORTED_MODULE_5__["getInterval"])(visData, this.props.model);
+      if (this.state.panelInterval !== panelInterval) {
+        this.setState({
+          panelInterval: panelInterval
+        });
+      }
+    }
+  }, {
+    key: "hasShowPanelIntervalValue",
+    value: function hasShowPanelIntervalValue() {
+      var type = Object(lodash__WEBPACK_IMPORTED_MODULE_2__["get"])(this.props, 'model.type', '');
+      var interval = Object(lodash__WEBPACK_IMPORTED_MODULE_2__["get"])(this.props, 'model.interval', _lib_get_interval__WEBPACK_IMPORTED_MODULE_5__["AUTO_INTERVAL"]);
+      return [_plugins_vis_type_timeseries_common_panel_types__WEBPACK_IMPORTED_MODULE_6__["PANEL_TYPES"].METRIC, _plugins_vis_type_timeseries_common_panel_types__WEBPACK_IMPORTED_MODULE_6__["PANEL_TYPES"].TOP_N, _plugins_vis_type_timeseries_common_panel_types__WEBPACK_IMPORTED_MODULE_6__["PANEL_TYPES"].GAUGE, _plugins_vis_type_timeseries_common_panel_types__WEBPACK_IMPORTED_MODULE_6__["PANEL_TYPES"].MARKDOWN, _plugins_vis_type_timeseries_common_panel_types__WEBPACK_IMPORTED_MODULE_6__["PANEL_TYPES"].TABLE].includes(type) && (Object(_lib_get_interval__WEBPACK_IMPORTED_MODULE_5__["isAutoInterval"])(interval) || Object(_lib_get_interval__WEBPACK_IMPORTED_MODULE_5__["isGteInterval"])(interval));
+    }
+  }, {
+    key: "getFormattedPanelInterval",
+    value: function getFormattedPanelInterval() {
+      var interval = Object(_lib_get_interval__WEBPACK_IMPORTED_MODULE_5__["convertIntervalIntoUnit"])(this.state.panelInterval, false);
+      return interval ? "".concat(interval.unitValue).concat(interval.unitString) : null;
+    }
+  }, {
+    key: "componentWillUnmount",
+    value: function componentWillUnmount() {
+      window.removeEventListener('mousemove', this.handleMouseMove);
+      window.removeEventListener('mouseup', this.handleMouseUp);
+      if (this._handler) {
+        this._handler.destroy();
+      }
+      if (this._subscription) {
+        this._subscription.unsubscribe();
+      }
+    }
+  }, {
+    key: "componentDidMount",
+    value: function componentDidMount() {
+      window.addEventListener('mousemove', this.handleMouseMove);
+      this._loadVisualization();
+    }
+  }, {
+    key: "componentDidUpdate",
+    value: function componentDidUpdate() {
+      if (this._handler) {
+        this._handler.updateInput({
+          timeRange: this.props.timeRange,
+          filters: this.props.filters || [],
+          query: this.props.query
+        });
+      }
+    }
+  }, {
+    key: "render",
+    value: function render() {
+      var _this$props2 = this.props,
+        dirty = _this$props2.dirty,
+        autoApply = _this$props2.autoApply,
+        title = _this$props2.title,
+        description = _this$props2.description,
+        onToggleAutoApply = _this$props2.onToggleAutoApply,
+        onCommit = _this$props2.onCommit;
+      var style = {
+        height: this.state.height
+      };
+      if (this.state.dragging) {
+        style.userSelect = 'none';
+      }
+      var panelInterval = this.hasShowPanelIntervalValue() && this.getFormattedPanelInterval();
+      var applyMessage = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
+        id: "visTypeTimeseries.visEditorVisualization.changesSuccessfullyAppliedMessage",
+        defaultMessage: "The latest changes have been applied."
+      });
+      if (dirty) {
+        applyMessage = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
+          id: "visTypeTimeseries.visEditorVisualization.changesHaveNotBeenAppliedMessage",
+          defaultMessage: "The changes to this visualization have not been applied."
+        });
+      }
+      if (autoApply) {
+        applyMessage = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
+          id: "visTypeTimeseries.visEditorVisualization.changesWillBeAutomaticallyAppliedMessage",
+          defaultMessage: "The changes will be automatically applied."
+        });
+      }
+      var applyButton = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexGroup"], {
+        className: "tvbEditorVisualization__apply",
+        alignItems: "center"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
+        grow: true
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiSwitch"], {
+        id: "tsvbAutoApplyInput",
+        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
+          id: "visTypeTimeseries.visEditorVisualization.autoApplyLabel",
+          defaultMessage: "Auto apply"
+        }),
+        checked: autoApply,
+        onChange: onToggleAutoApply
+      })), panelInterval && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
+        grow: false
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiText"], {
+        color: "default",
+        size: "xs"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
+        id: "visTypeTimeseries.visEditorVisualization.panelInterval",
+        defaultMessage: "Interval: {panelInterval}",
+        values: {
+          panelInterval: panelInterval
+        }
+      })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
+        grow: false
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiText"], {
+        color: dirty ? 'default' : 'subdued',
+        size: "xs"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", null, applyMessage))), !autoApply && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
+        grow: false
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiButton"], {
+        iconType: "play",
+        fill: true,
+        size: "s",
+        onClick: onCommit,
+        disabled: !dirty,
+        "data-test-subj": "applyBtn"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
+        id: "visTypeTimeseries.visEditorVisualization.applyChangesLabel",
+        defaultMessage: "Apply changes"
+      }))));
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+        style: style,
+        className: "tvbEditorVisualization",
+        "data-shared-items-container": true,
+        "data-title": title,
+        "data-description": description,
+        ref: this._visEl
+      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+        className: "tvbEditor--hideForReporting"
+      }, applyButton, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("button", {
+        className: "tvbEditorVisualization__draghandle",
+        onMouseDown: this.handleMouseDown,
+        onMouseUp: this.handleMouseUp,
+        onKeyDown: this.onSizeHandleKeyDown,
+        "aria-label": this.props.intl.formatMessage({
+          id: 'visTypeTimeseries.colorRules.adjustChartSizeAriaLabel',
+          defaultMessage: 'Press up/down to adjust the chart size'
+        })
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("i", {
+        className: "fa fa-ellipsis-h"
+      }))));
+    }
+  }]);
+  return VisEditorVisualizationUI;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
 VisEditorVisualizationUI.propTypes = {
   model: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
   onCommit: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.func,
@@ -13523,7 +14286,7 @@ VisEditorVisualizationUI.propTypes = {
   dirty: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.bool,
   autoApply: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.bool
 };
-const VisEditorVisualization = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["injectI18n"])(VisEditorVisualizationUI);
+var VisEditorVisualization = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["injectI18n"])(VisEditorVisualizationUI);
 
 /***/ }),
 
@@ -13583,17 +14346,17 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 function VisPickerItem(props) {
-  const {
-    label,
-    type,
-    selected
-  } = props;
-  const itemClassName = 'tvbVisPickerItem';
+  var label = props.label,
+    type = props.type,
+    selected = props.selected;
+  var itemClassName = 'tvbVisPickerItem';
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiTab"], {
     className: itemClassName,
     isSelected: selected,
-    onClick: () => props.onClick(type),
-    "data-test-subj": `${type}TsvbTypeBtn`
+    onClick: function onClick() {
+      return props.onClick(type);
+    },
+    "data-test-subj": "".concat(type, "TsvbTypeBtn")
   }, label);
 }
 VisPickerItem.propTypes = {
@@ -13602,17 +14365,15 @@ VisPickerItem.propTypes = {
   type: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.string,
   selected: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.bool
 };
-const VisPicker = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["injectI18n"])(function (props) {
-  const handleChange = type => {
+var VisPicker = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["injectI18n"])(function (props) {
+  var handleChange = function handleChange(type) {
     props.onChange({
-      type
+      type: type
     });
   };
-  const {
-    model,
-    intl
-  } = props;
-  const tabs = [{
+  var model = props.model,
+    intl = props.intl;
+  var tabs = [{
     type: _plugins_vis_type_timeseries_common_panel_types__WEBPACK_IMPORTED_MODULE_4__["PANEL_TYPES"].TIMESERIES,
     label: intl.formatMessage({
       id: 'visTypeTimeseries.visPicker.timeSeriesLabel',
@@ -13645,7 +14406,7 @@ const VisPicker = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["injectI18
       id: 'visTypeTimeseries.visPicker.tableLabel',
       defaultMessage: 'Table'
     })
-  }].map(item => {
+  }].map(function (item) {
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(VisPickerItem, _extends({
       key: item.type,
       onClick: handleChange,
@@ -13686,6 +14447,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! @osd/i18n/react */ "@osd/i18n/react");
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__);
 /* harmony import */ var _aggs_aggs__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../../aggs/aggs */ "./public/application/components/aggs/aggs.tsx");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -13728,33 +14495,28 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function GaugeSeriesUi(props) {
-  const {
-    panel,
-    fields,
-    onAdd,
-    name,
-    onChange,
-    onDelete,
-    disableDelete,
-    disableAdd,
-    selectedTab,
-    visible,
-    intl,
-    uiRestrictions
-  } = props;
-  const defaults = {
+  var panel = props.panel,
+    fields = props.fields,
+    onAdd = props.onAdd,
+    name = props.name,
+    onChange = props.onChange,
+    onDelete = props.onDelete,
+    disableDelete = props.disableDelete,
+    disableAdd = props.disableAdd,
+    selectedTab = props.selectedTab,
+    visible = props.visible,
+    intl = props.intl,
+    uiRestrictions = props.uiRestrictions;
+  var defaults = {
     label: ''
   };
-  const model = {
-    ...defaults,
-    ...props.model
-  };
-  const handleChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_8__["createTextHandler"])(onChange);
-  let caretIcon = 'arrowDown';
+  var model = _objectSpread(_objectSpread({}, defaults), props.model);
+  var handleChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_8__["createTextHandler"])(onChange);
+  var caretIcon = 'arrowDown';
   if (!visible) caretIcon = 'arrowRight';
-  let body = null;
+  var body = null;
   if (visible) {
-    let seriesBody;
+    var seriesBody;
     if (selectedTab === 'metrics') {
       seriesBody = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_aggs_aggs__WEBPACK_IMPORTED_MODULE_10__["Aggs"], {
         onChange: props.onChange,
@@ -13787,27 +14549,31 @@ function GaugeSeriesUi(props) {
       size: "s"
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiTab"], {
       isSelected: selectedTab === 'metrics',
-      onClick: () => props.switchTab('metrics')
+      onClick: function onClick() {
+        return props.switchTab('metrics');
+      }
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["FormattedMessage"], {
       id: "visTypeTimeseries.gauge.dataTab.metricsButtonLabel",
       defaultMessage: "Metrics"
     })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiTab"], {
       "data-test-subj": "seriesOptions",
       isSelected: selectedTab === 'options',
-      onClick: () => props.switchTab('options')
+      onClick: function onClick() {
+        return props.switchTab('options');
+      }
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["FormattedMessage"], {
       id: "visTypeTimeseries.gauge.optionsTab.optionsButtonLabel",
       defaultMessage: "Options"
     }))), seriesBody);
   }
-  const colorPicker = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_picker__WEBPACK_IMPORTED_MODULE_2__["ColorPicker"], {
+  var colorPicker = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_picker__WEBPACK_IMPORTED_MODULE_2__["ColorPicker"], {
     disableTrash: true,
     onChange: props.onChange,
     name: "color",
     value: model.color
   });
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-    className: `${props.className}`,
+    className: "".concat(props.className),
     style: props.style
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexGroup"], {
     responsive: false,
@@ -13882,7 +14648,7 @@ GaugeSeriesUi.propTypes = {
   dragHandleProps: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
   indexPatternForQuery: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.string
 };
-const GaugeSeries = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["injectI18n"])(GaugeSeriesUi);
+var GaugeSeries = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["injectI18n"])(GaugeSeriesUi);
 
 /***/ }),
 
@@ -13944,17 +14710,17 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function getColors(props) {
-  const {
-    model,
-    visData
-  } = props;
-  const series = Object(lodash__WEBPACK_IMPORTED_MODULE_4__["get"])(visData, `${model.id}.series`, []).filter(s => !Object(lodash__WEBPACK_IMPORTED_MODULE_4__["isUndefined"])(s));
-  let text;
-  let gauge;
+  var model = props.model,
+    visData = props.visData;
+  var series = Object(lodash__WEBPACK_IMPORTED_MODULE_4__["get"])(visData, "".concat(model.id, ".series"), []).filter(function (s) {
+    return !Object(lodash__WEBPACK_IMPORTED_MODULE_4__["isUndefined"])(s);
+  });
+  var text;
+  var gauge;
   if (model.gauge_color_rules) {
-    model.gauge_color_rules.forEach(rule => {
+    model.gauge_color_rules.forEach(function (rule) {
       if (rule.operator && rule.value != null) {
-        const value = series[0] && Object(_plugins_vis_type_timeseries_common_get_last_value__WEBPACK_IMPORTED_MODULE_6__["getLastValue"])(series[0].data) || 0;
+        var value = series[0] && Object(_plugins_vis_type_timeseries_common_get_last_value__WEBPACK_IMPORTED_MODULE_6__["getLastValue"])(series[0].data) || 0;
         if (lodash__WEBPACK_IMPORTED_MODULE_4___default.a[rule.operator](value, rule.value)) {
           gauge = rule.gauge;
           text = rule.text;
@@ -13963,31 +14729,33 @@ function getColors(props) {
     });
   }
   return {
-    text,
-    gauge
+    text: text,
+    gauge: gauge
   };
 }
 function GaugeVisualization(props) {
-  const {
-    backgroundColor,
-    model,
-    visData
-  } = props;
-  const colors = getColors(props);
-  const series = Object(lodash__WEBPACK_IMPORTED_MODULE_4__["get"])(visData, `${model.id}.series`, []).filter(row => row).map((row, i) => {
-    const seriesDef = model.series.find(s => Object(lodash__WEBPACK_IMPORTED_MODULE_4__["includes"])(row.id, s.id));
-    const newProps = {};
+  var backgroundColor = props.backgroundColor,
+    model = props.model,
+    visData = props.visData;
+  var colors = getColors(props);
+  var series = Object(lodash__WEBPACK_IMPORTED_MODULE_4__["get"])(visData, "".concat(model.id, ".series"), []).filter(function (row) {
+    return row;
+  }).map(function (row, i) {
+    var seriesDef = model.series.find(function (s) {
+      return Object(lodash__WEBPACK_IMPORTED_MODULE_4__["includes"])(row.id, s.id);
+    });
+    var newProps = {};
     if (seriesDef) {
       newProps.formatter = Object(_lib_tick_formatter__WEBPACK_IMPORTED_MODULE_3__["createTickFormatter"])(seriesDef.formatter, seriesDef.value_template, props.getConfig);
     }
     if (i === 0 && colors.gauge) newProps.color = colors.gauge;
     return Object(lodash__WEBPACK_IMPORTED_MODULE_4__["assign"])({}, row, newProps);
   });
-  const panelBackgroundColor = model.background_color || backgroundColor;
-  const style = {
+  var panelBackgroundColor = model.background_color || backgroundColor;
+  var style = {
     backgroundColor: panelBackgroundColor
   };
-  const params = {
+  var params = {
     metric: series[0],
     type: model.gauge_style || 'half',
     additionalLabel: props.additionalLabel,
@@ -14015,7 +14783,7 @@ GaugeVisualization.propTypes = {
   visData: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
   getConfig: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.func
 };
-const gauge = Object(_vis_with_splits__WEBPACK_IMPORTED_MODULE_2__["visWithSplits"])(GaugeVisualization);
+var gauge = Object(_vis_with_splits__WEBPACK_IMPORTED_MODULE_2__["visWithSplits"])(GaugeVisualization);
 
 /***/ }),
 
@@ -14043,6 +14811,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_7__);
 /* harmony import */ var _aggs_aggs__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../../aggs/aggs */ "./public/application/components/aggs/aggs.tsx");
 /* harmony import */ var _series_drag_handler__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../../series_drag_handler */ "./public/application/components/series_drag_handler.tsx");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -14084,34 +14858,29 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function MarkdownSeriesUi(props) {
-  const {
-    panel,
-    fields,
-    onAdd,
-    onChange,
-    onDelete,
-    disableDelete,
-    disableAdd,
-    selectedTab,
-    visible,
-    intl,
-    name,
-    uiRestrictions
-  } = props;
-  const defaults = {
+  var panel = props.panel,
+    fields = props.fields,
+    onAdd = props.onAdd,
+    onChange = props.onChange,
+    onDelete = props.onDelete,
+    disableDelete = props.disableDelete,
+    disableAdd = props.disableAdd,
+    selectedTab = props.selectedTab,
+    visible = props.visible,
+    intl = props.intl,
+    name = props.name,
+    uiRestrictions = props.uiRestrictions;
+  var defaults = {
     label: '',
     var_name: ''
   };
-  const model = {
-    ...defaults,
-    ...props.model
-  };
-  const handleChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_5__["createTextHandler"])(onChange);
-  let caretIcon = 'arrowDown';
+  var model = _objectSpread(_objectSpread({}, defaults), props.model);
+  var handleChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_5__["createTextHandler"])(onChange);
+  var caretIcon = 'arrowDown';
   if (!visible) caretIcon = 'arrowRight';
-  let body = null;
+  var body = null;
   if (visible) {
-    let seriesBody;
+    var seriesBody;
     if (selectedTab === 'metrics') {
       seriesBody = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_aggs_aggs__WEBPACK_IMPORTED_MODULE_8__["Aggs"], {
         onChange: props.onChange,
@@ -14144,21 +14913,25 @@ function MarkdownSeriesUi(props) {
       size: "s"
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiTab"], {
       isSelected: selectedTab === 'metrics',
-      onClick: () => props.switchTab('metrics')
+      onClick: function onClick() {
+        return props.switchTab('metrics');
+      }
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_7__["FormattedMessage"], {
       id: "visTypeTimeseries.markdown.dataTab.metricsButtonLabel",
       defaultMessage: "Metrics"
     })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiTab"], {
       "data-test-subj": "seriesOptions",
       isSelected: selectedTab === 'options',
-      onClick: () => props.switchTab('options')
+      onClick: function onClick() {
+        return props.switchTab('options');
+      }
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_7__["FormattedMessage"], {
       id: "visTypeTimeseries.markdown.optionsTab.optionsButtonLabel",
       defaultMessage: "Options"
     }))), seriesBody);
   }
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-    className: `${props.className}`,
+    className: "".concat(props.className),
     style: props.style
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexGroup"], {
     responsive: false,
@@ -14239,7 +15012,7 @@ MarkdownSeriesUi.propTypes = {
   dragHandleProps: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
   indexPatternForQuery: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.string
 };
-const MarkdownSeries = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_7__["injectI18n"])(MarkdownSeriesUi);
+var MarkdownSeries = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_7__["injectI18n"])(MarkdownSeriesUi);
 
 /***/ }),
 
@@ -14269,6 +15042,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _lib_replace_vars__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../../lib/replace_vars */ "./public/application/components/lib/replace_vars.js");
 /* harmony import */ var _lib_convert_series_to_vars__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../../lib/convert_series_to_vars */ "./public/application/components/lib/convert_series_to_vars.js");
 /* harmony import */ var _lib_set_is_reversed__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../../../lib/set_is_reversed */ "./public/application/lib/set_is_reversed.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -14309,38 +15088,37 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const getMarkdownId = id => `markdown-${id}`;
+var getMarkdownId = function getMarkdownId(id) {
+  return "markdown-".concat(id);
+};
 function MarkdownVisualization(props) {
-  const {
-    backgroundColor,
-    model,
-    visData,
-    dateFormat
-  } = props;
-  const series = Object(lodash__WEBPACK_IMPORTED_MODULE_4__["get"])(visData, `${model.id}.series`, []);
-  const variables = Object(_lib_convert_series_to_vars__WEBPACK_IMPORTED_MODULE_8__["convertSeriesToVars"])(series, model, dateFormat, props.getConfig);
-  const markdownElementId = getMarkdownId(uuid__WEBPACK_IMPORTED_MODULE_3___default.a.v1());
-  const panelBackgroundColor = model.background_color || backgroundColor;
-  const style = {
+  var backgroundColor = props.backgroundColor,
+    model = props.model,
+    visData = props.visData,
+    dateFormat = props.dateFormat;
+  var series = Object(lodash__WEBPACK_IMPORTED_MODULE_4__["get"])(visData, "".concat(model.id, ".series"), []);
+  var variables = Object(_lib_convert_series_to_vars__WEBPACK_IMPORTED_MODULE_8__["convertSeriesToVars"])(series, model, dateFormat, props.getConfig);
+  var markdownElementId = getMarkdownId(uuid__WEBPACK_IMPORTED_MODULE_3___default.a.v1());
+  var panelBackgroundColor = model.background_color || backgroundColor;
+  var style = {
     backgroundColor: panelBackgroundColor
   };
-  let markdown;
-  let markdownCss = '';
+  var markdown;
+  var markdownCss = '';
   if (model.markdown) {
-    const markdownSource = Object(_lib_replace_vars__WEBPACK_IMPORTED_MODULE_7__["replaceVars"])(model.markdown, {}, {
-      _all: variables,
-      ...variables
-    });
+    var markdownSource = Object(_lib_replace_vars__WEBPACK_IMPORTED_MODULE_7__["replaceVars"])(model.markdown, {}, _objectSpread({
+      _all: variables
+    }, variables));
     if (model.markdown_css) {
       markdownCss = model.markdown_css.replace(new RegExp(getMarkdownId(model.id), 'g'), markdownElementId);
     }
-    const markdownClasses = classnames__WEBPACK_IMPORTED_MODULE_2___default()('osdMarkdown__body', {
+    var markdownClasses = classnames__WEBPACK_IMPORTED_MODULE_2___default()('osdMarkdown__body', {
       'osdMarkdown__body--reversed': Object(_lib_set_is_reversed__WEBPACK_IMPORTED_MODULE_9__["isBackgroundInverted"])(panelBackgroundColor)
     });
-    const contentClasses = classnames__WEBPACK_IMPORTED_MODULE_2___default()('tvbMarkdown__content', `tvbMarkdown__content--${model.markdown_vertical_align}`, {
+    var contentClasses = classnames__WEBPACK_IMPORTED_MODULE_2___default()('tvbMarkdown__content', "tvbMarkdown__content--".concat(model.markdown_vertical_align), {
       'tvbMarkdown__content-isScrolling': model.markdown_scrollbars
     }, markdownClasses);
-    const markdownError = markdownSource instanceof Error ? markdownSource : null;
+    var markdownError = markdownSource instanceof Error ? markdownSource : null;
     markdown = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
       className: "tvbMarkdown",
       "data-test-subj": "tsvbMarkdown"
@@ -14400,6 +15178,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! @osd/i18n/react */ "@osd/i18n/react");
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__);
 /* harmony import */ var _aggs_aggs__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../../aggs/aggs */ "./public/application/components/aggs/aggs.tsx");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -14442,33 +15226,28 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function MetricSeriesUi(props) {
-  const {
-    panel,
-    fields,
-    name,
-    onAdd,
-    onChange,
-    onDelete,
-    disableDelete,
-    disableAdd,
-    selectedTab,
-    visible,
-    intl,
-    uiRestrictions
-  } = props;
-  const defaults = {
+  var panel = props.panel,
+    fields = props.fields,
+    name = props.name,
+    onAdd = props.onAdd,
+    onChange = props.onChange,
+    onDelete = props.onDelete,
+    disableDelete = props.disableDelete,
+    disableAdd = props.disableAdd,
+    selectedTab = props.selectedTab,
+    visible = props.visible,
+    intl = props.intl,
+    uiRestrictions = props.uiRestrictions;
+  var defaults = {
     label: ''
   };
-  const model = {
-    ...defaults,
-    ...props.model
-  };
-  const handleChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_8__["createTextHandler"])(onChange);
-  let caretIcon = 'arrowDown';
+  var model = _objectSpread(_objectSpread({}, defaults), props.model);
+  var handleChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_8__["createTextHandler"])(onChange);
+  var caretIcon = 'arrowDown';
   if (!visible) caretIcon = 'arrowRight';
-  let body = null;
+  var body = null;
   if (visible) {
-    let seriesBody;
+    var seriesBody;
     if (selectedTab === 'metrics') {
       seriesBody = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_aggs_aggs__WEBPACK_IMPORTED_MODULE_10__["Aggs"], {
         onChange: props.onChange,
@@ -14501,20 +15280,24 @@ function MetricSeriesUi(props) {
       size: "s"
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiTab"], {
       isSelected: selectedTab === 'metrics',
-      onClick: () => props.switchTab('metrics')
+      onClick: function onClick() {
+        return props.switchTab('metrics');
+      }
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["FormattedMessage"], {
       id: "visTypeTimeseries.metric.dataTab.metricsButtonLabel",
       defaultMessage: "Metrics"
     })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiTab"], {
       "data-test-subj": "seriesOptions",
       isSelected: selectedTab === 'options',
-      onClick: () => props.switchTab('options')
+      onClick: function onClick() {
+        return props.switchTab('options');
+      }
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["FormattedMessage"], {
       id: "visTypeTimeseries.metric.optionsTab.optionsButtonLabel",
       defaultMessage: "Options"
     }))), seriesBody);
   }
-  let colorPicker;
+  var colorPicker;
   if (props.colorPicker) {
     colorPicker = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexItem"], {
       grow: false
@@ -14526,7 +15309,7 @@ function MetricSeriesUi(props) {
     }));
   }
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-    className: `${props.className}`,
+    className: "".concat(props.className),
     style: props.style
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexGroup"], {
     responsive: false,
@@ -14602,7 +15385,7 @@ MetricSeriesUi.propTypes = {
   dragHandleProps: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
   indexPatternForQuery: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.string
 };
-const MetricSeries = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["injectI18n"])(MetricSeriesUi);
+var MetricSeries = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["injectI18n"])(MetricSeriesUi);
 
 /***/ }),
 
@@ -14666,17 +15449,17 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function getColors(props) {
-  const {
-    model,
-    visData
-  } = props;
-  const series = Object(lodash__WEBPACK_IMPORTED_MODULE_4__["get"])(visData, `${model.id}.series`, []).filter(s => !Object(lodash__WEBPACK_IMPORTED_MODULE_4__["isUndefined"])(s));
-  let color;
-  let background;
+  var model = props.model,
+    visData = props.visData;
+  var series = Object(lodash__WEBPACK_IMPORTED_MODULE_4__["get"])(visData, "".concat(model.id, ".series"), []).filter(function (s) {
+    return !Object(lodash__WEBPACK_IMPORTED_MODULE_4__["isUndefined"])(s);
+  });
+  var color;
+  var background;
   if (model.background_color_rules) {
-    model.background_color_rules.forEach(rule => {
+    model.background_color_rules.forEach(function (rule) {
       if (rule.operator && rule.value != null) {
-        const value = series[0] && Object(_common_get_last_value__WEBPACK_IMPORTED_MODULE_6__["getLastValue"])(series[0].data) || 0;
+        var value = series[0] && Object(_common_get_last_value__WEBPACK_IMPORTED_MODULE_6__["getLastValue"])(series[0].data) || 0;
         if (lodash__WEBPACK_IMPORTED_MODULE_4___default.a[rule.operator](value, rule.value)) {
           background = rule.background_color;
           color = rule.color;
@@ -14685,31 +15468,33 @@ function getColors(props) {
     });
   }
   return {
-    color,
-    background
+    color: color,
+    background: background
   };
 }
 function MetricVisualization(props) {
-  const {
-    backgroundColor,
-    model,
-    visData
-  } = props;
-  const colors = getColors(props);
-  const series = Object(lodash__WEBPACK_IMPORTED_MODULE_4__["get"])(visData, `${model.id}.series`, []).filter(row => row).map((row, i) => {
-    const seriesDef = model.series.find(s => Object(lodash__WEBPACK_IMPORTED_MODULE_4__["includes"])(row.id, s.id));
-    const newProps = {};
+  var backgroundColor = props.backgroundColor,
+    model = props.model,
+    visData = props.visData;
+  var colors = getColors(props);
+  var series = Object(lodash__WEBPACK_IMPORTED_MODULE_4__["get"])(visData, "".concat(model.id, ".series"), []).filter(function (row) {
+    return row;
+  }).map(function (row, i) {
+    var seriesDef = model.series.find(function (s) {
+      return Object(lodash__WEBPACK_IMPORTED_MODULE_4__["includes"])(row.id, s.id);
+    });
+    var newProps = {};
     if (seriesDef) {
       newProps.formatter = Object(_lib_tick_formatter__WEBPACK_IMPORTED_MODULE_3__["createTickFormatter"])(seriesDef.formatter, seriesDef.value_template, props.getConfig);
     }
     if (i === 0 && colors.color) newProps.color = colors.color;
     return Object(lodash__WEBPACK_IMPORTED_MODULE_4__["assign"])({}, Object(lodash__WEBPACK_IMPORTED_MODULE_4__["pick"])(row, ['label', 'data']), newProps);
   });
-  const panelBackgroundColor = colors.background || backgroundColor;
-  const style = {
+  var panelBackgroundColor = colors.background || backgroundColor;
+  var style = {
     backgroundColor: panelBackgroundColor
   };
-  const params = {
+  var params = {
     metric: series[0],
     additionalLabel: props.additionalLabel,
     reversed: Object(_lib_set_is_reversed__WEBPACK_IMPORTED_MODULE_7__["isBackgroundInverted"])(panelBackgroundColor)
@@ -14732,7 +15517,7 @@ MetricVisualization.propTypes = {
   visData: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
   getConfig: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.func
 };
-const metric = Object(_vis_with_splits__WEBPACK_IMPORTED_MODULE_2__["visWithSplits"])(MetricVisualization);
+var metric = Object(_vis_with_splits__WEBPACK_IMPORTED_MODULE_2__["visWithSplits"])(MetricVisualization);
 
 /***/ }),
 
@@ -14764,6 +15549,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__);
 /* harmony import */ var _lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ../../lib/get_default_query_language */ "./public/application/components/lib/get_default_query_language.js");
 /* harmony import */ var _query_bar_wrapper__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ../../query_bar_wrapper */ "./public/application/components/query_bar_wrapper.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -14807,215 +15608,223 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-class TableSeriesConfigUI extends react__WEBPACK_IMPORTED_MODULE_0__["Component"] {
-  UNSAFE_componentWillMount() {
-    const {
-      model
-    } = this.props;
-    if (!model.color_rules || model.color_rules && model.color_rules.length === 0) {
-      this.props.onChange({
-        color_rules: [{
-          id: uuid__WEBPACK_IMPORTED_MODULE_2___default.a.v1()
-        }]
-      });
+var TableSeriesConfigUI = /*#__PURE__*/function (_Component) {
+  _inherits(TableSeriesConfigUI, _Component);
+  var _super = _createSuper(TableSeriesConfigUI);
+  function TableSeriesConfigUI() {
+    _classCallCheck(this, TableSeriesConfigUI);
+    return _super.apply(this, arguments);
+  }
+  _createClass(TableSeriesConfigUI, [{
+    key: "UNSAFE_componentWillMount",
+    value: function UNSAFE_componentWillMount() {
+      var model = this.props.model;
+      if (!model.color_rules || model.color_rules && model.color_rules.length === 0) {
+        this.props.onChange({
+          color_rules: [{
+            id: uuid__WEBPACK_IMPORTED_MODULE_2___default.a.v1()
+          }]
+        });
+      }
     }
-  }
-  render() {
-    const defaults = {
-      offset_time: '',
-      value_template: ''
-    };
-    const model = {
-      ...defaults,
-      ...this.props.model
-    };
-    const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_4__["createSelectHandler"])(this.props.onChange);
-    const handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_5__["createTextHandler"])(this.props.onChange);
-    const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["htmlIdGenerator"])();
-    const {
-      intl
-    } = this.props;
-    const functionOptions = [{
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.table.sumLabel',
-        defaultMessage: 'Sum'
-      }),
-      value: 'sum'
-    }, {
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.table.maxLabel',
-        defaultMessage: 'Max'
-      }),
-      value: 'max'
-    }, {
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.table.minLabel',
-        defaultMessage: 'Min'
-      }),
-      value: 'min'
-    }, {
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.table.avgLabel',
-        defaultMessage: 'Avg'
-      }),
-      value: 'mean'
-    }, {
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.table.overallSumLabel',
-        defaultMessage: 'Overall Sum'
-      }),
-      value: 'overall_sum'
-    }, {
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.table.overallMaxLabel',
-        defaultMessage: 'Overall Max'
-      }),
-      value: 'overall_max'
-    }, {
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.table.overallMinLabel',
-        defaultMessage: 'Overall Min'
-      }),
-      value: 'overall_min'
-    }, {
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.table.overallAvgLabel',
-        defaultMessage: 'Overall Avg'
-      }),
-      value: 'overall_avg'
-    }, {
-      label: intl.formatMessage({
-        id: 'visTypeTimeseries.table.cumulativeSumLabel',
-        defaultMessage: 'Cumulative Sum'
-      }),
-      value: 'cumulative_sum'
-    }];
-    const selectedAggFuncOption = functionOptions.find(option => {
-      return model.aggregate_function === option.value;
-    });
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
-      className: "tvbAggRow"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexGroup"], {
-      gutterSize: "s"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
-      grow: false
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_data_format_picker__WEBPACK_IMPORTED_MODULE_3__["DataFormatPicker"], {
-      onChange: handleSelectChange('formatter'),
-      value: model.formatter
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
-      id: htmlId('template'),
-      label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-        id: "visTypeTimeseries.table.templateLabel",
-        defaultMessage: "Template"
-      }),
-      helpText: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-        id: "visTypeTimeseries.table.templateHelpText",
-        defaultMessage: "eg.{templateExample}",
-        values: {
-          templateExample: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiCode"], null, '{{value}}/s')
-        }
-      })),
-      fullWidth: true
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFieldText"], {
-      onChange: handleTextChange('value_template'),
-      value: model.value_template,
-      fullWidth: true
-    })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiHorizontalRule"], {
-      margin: "s"
-    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexGroup"], {
-      responsive: false,
-      wrap: true
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
-      grow: true
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
-      id: htmlId('filterInput'),
-      label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-        id: "visTypeTimeseries.table.filterLabel",
-        defaultMessage: "Filter"
-      }),
-      fullWidth: true
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_query_bar_wrapper__WEBPACK_IMPORTED_MODULE_12__["QueryBarWrapper"], {
-      query: {
-        language: model.filter && model.filter.language ? model.filter.language : Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_11__["getDefaultQueryLanguage"])(),
-        query: model.filter && model.filter.query ? model.filter.query : ''
-      },
-      onChange: filter => this.props.onChange({
-        filter
-      }),
-      indexPatterns: [this.props.indexPatternForQuery]
-    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
-      grow: false
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-      id: "visTypeTimeseries.table.showTrendArrowsLabel",
-      defaultMessage: "Show trend arrows?"
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], {
-      size: "s"
-    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_7__["YesNo"], {
-      value: model.trend_arrows,
-      name: "trend_arrows",
-      onChange: this.props.onChange
-    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiHorizontalRule"], {
-      margin: "s"
-    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexGroup"], {
-      responsive: false,
-      wrap: true
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
-      grow: true
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
-      id: htmlId('field'),
-      label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-        id: "visTypeTimeseries.table.fieldLabel",
-        defaultMessage: "Field"
-      })
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_aggs_field_select__WEBPACK_IMPORTED_MODULE_6__["FieldSelect"], {
-      fields: this.props.fields,
-      indexPattern: this.props.panel.index_pattern,
-      value: model.aggregate_by,
-      onChange: handleSelectChange('aggregate_by'),
-      fullWidth: true
-    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
-      grow: true
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
-      id: htmlId('aggregateFunctionInput'),
-      label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-        id: "visTypeTimeseries.table.aggregateFunctionLabel",
-        defaultMessage: "Aggregate function"
-      }),
-      fullWidth: true
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiComboBox"], {
-      options: functionOptions,
-      selectedOptions: selectedAggFuncOption ? [selectedAggFuncOption] : [],
-      onChange: handleSelectChange('aggregate_function'),
-      singleSelection: {
-        asPlainText: true
-      },
-      fullWidth: true
-    })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiHorizontalRule"], {
-      margin: "s"
-    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTitle"], {
-      size: "xxs"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-      id: "visTypeTimeseries.table.colorRulesLabel",
-      defaultMessage: "Color rules"
-    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], {
-      size: "s"
-    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_color_rules__WEBPACK_IMPORTED_MODULE_8__["ColorRules"], {
-      primaryName: "text",
-      primaryVarName: "text",
-      hideSecondary: true,
-      model: model,
-      onChange: this.props.onChange,
-      name: "color_rules"
-    }));
-  }
-}
+  }, {
+    key: "render",
+    value: function render() {
+      var _this = this;
+      var defaults = {
+        offset_time: '',
+        value_template: ''
+      };
+      var model = _objectSpread(_objectSpread({}, defaults), this.props.model);
+      var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_4__["createSelectHandler"])(this.props.onChange);
+      var handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_5__["createTextHandler"])(this.props.onChange);
+      var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["htmlIdGenerator"])();
+      var intl = this.props.intl;
+      var functionOptions = [{
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.table.sumLabel',
+          defaultMessage: 'Sum'
+        }),
+        value: 'sum'
+      }, {
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.table.maxLabel',
+          defaultMessage: 'Max'
+        }),
+        value: 'max'
+      }, {
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.table.minLabel',
+          defaultMessage: 'Min'
+        }),
+        value: 'min'
+      }, {
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.table.avgLabel',
+          defaultMessage: 'Avg'
+        }),
+        value: 'mean'
+      }, {
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.table.overallSumLabel',
+          defaultMessage: 'Overall Sum'
+        }),
+        value: 'overall_sum'
+      }, {
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.table.overallMaxLabel',
+          defaultMessage: 'Overall Max'
+        }),
+        value: 'overall_max'
+      }, {
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.table.overallMinLabel',
+          defaultMessage: 'Overall Min'
+        }),
+        value: 'overall_min'
+      }, {
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.table.overallAvgLabel',
+          defaultMessage: 'Overall Avg'
+        }),
+        value: 'overall_avg'
+      }, {
+        label: intl.formatMessage({
+          id: 'visTypeTimeseries.table.cumulativeSumLabel',
+          defaultMessage: 'Cumulative Sum'
+        }),
+        value: 'cumulative_sum'
+      }];
+      var selectedAggFuncOption = functionOptions.find(function (option) {
+        return model.aggregate_function === option.value;
+      });
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+        className: "tvbAggRow"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexGroup"], {
+        gutterSize: "s"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
+        grow: false
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_data_format_picker__WEBPACK_IMPORTED_MODULE_3__["DataFormatPicker"], {
+        onChange: handleSelectChange('formatter'),
+        value: model.formatter
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
+        id: htmlId('template'),
+        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+          id: "visTypeTimeseries.table.templateLabel",
+          defaultMessage: "Template"
+        }),
+        helpText: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+          id: "visTypeTimeseries.table.templateHelpText",
+          defaultMessage: "eg.{templateExample}",
+          values: {
+            templateExample: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiCode"], null, '{{value}}/s')
+          }
+        })),
+        fullWidth: true
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFieldText"], {
+        onChange: handleTextChange('value_template'),
+        value: model.value_template,
+        fullWidth: true
+      })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiHorizontalRule"], {
+        margin: "s"
+      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexGroup"], {
+        responsive: false,
+        wrap: true
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
+        grow: true
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
+        id: htmlId('filterInput'),
+        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+          id: "visTypeTimeseries.table.filterLabel",
+          defaultMessage: "Filter"
+        }),
+        fullWidth: true
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_query_bar_wrapper__WEBPACK_IMPORTED_MODULE_12__["QueryBarWrapper"], {
+        query: {
+          language: model.filter && model.filter.language ? model.filter.language : Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_11__["getDefaultQueryLanguage"])(),
+          query: model.filter && model.filter.query ? model.filter.query : ''
+        },
+        onChange: function onChange(filter) {
+          return _this.props.onChange({
+            filter: filter
+          });
+        },
+        indexPatterns: [this.props.indexPatternForQuery]
+      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
+        grow: false
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormLabel"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+        id: "visTypeTimeseries.table.showTrendArrowsLabel",
+        defaultMessage: "Show trend arrows?"
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], {
+        size: "s"
+      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_yes_no__WEBPACK_IMPORTED_MODULE_7__["YesNo"], {
+        value: model.trend_arrows,
+        name: "trend_arrows",
+        onChange: this.props.onChange
+      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiHorizontalRule"], {
+        margin: "s"
+      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexGroup"], {
+        responsive: false,
+        wrap: true
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
+        grow: true
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
+        id: htmlId('field'),
+        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+          id: "visTypeTimeseries.table.fieldLabel",
+          defaultMessage: "Field"
+        })
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_aggs_field_select__WEBPACK_IMPORTED_MODULE_6__["FieldSelect"], {
+        fields: this.props.fields,
+        indexPattern: this.props.panel.index_pattern,
+        value: model.aggregate_by,
+        onChange: handleSelectChange('aggregate_by'),
+        fullWidth: true
+      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFlexItem"], {
+        grow: true
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiFormRow"], {
+        id: htmlId('aggregateFunctionInput'),
+        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+          id: "visTypeTimeseries.table.aggregateFunctionLabel",
+          defaultMessage: "Aggregate function"
+        }),
+        fullWidth: true
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiComboBox"], {
+        options: functionOptions,
+        selectedOptions: selectedAggFuncOption ? [selectedAggFuncOption] : [],
+        onChange: handleSelectChange('aggregate_function'),
+        singleSelection: {
+          asPlainText: true
+        },
+        fullWidth: true
+      })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiHorizontalRule"], {
+        margin: "s"
+      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiTitle"], {
+        size: "xxs"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("span", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+        id: "visTypeTimeseries.table.colorRulesLabel",
+        defaultMessage: "Color rules"
+      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_9__["EuiSpacer"], {
+        size: "s"
+      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_color_rules__WEBPACK_IMPORTED_MODULE_8__["ColorRules"], {
+        primaryName: "text",
+        primaryVarName: "text",
+        hideSecondary: true,
+        model: model,
+        onChange: this.props.onChange,
+        name: "color_rules"
+      }));
+    }
+  }]);
+  return TableSeriesConfigUI;
+}(react__WEBPACK_IMPORTED_MODULE_0__["Component"]);
 TableSeriesConfigUI.propTypes = {
   fields: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.object,
   model: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.object,
   onChange: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.func,
   indexPatternForQuery: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string
 };
-const TableSeriesConfig = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["injectI18n"])(TableSeriesConfigUI);
+var TableSeriesConfig = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["injectI18n"])(TableSeriesConfigUI);
 
 /***/ }),
 
@@ -15130,27 +15939,25 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function TableSeriesUI(props) {
-  const {
-    model,
-    onAdd,
-    name,
-    fields,
-    panel,
-    onChange,
-    onDelete,
-    disableDelete,
-    disableAdd,
-    selectedTab,
-    visible,
-    intl,
-    uiRestrictions
-  } = props;
-  const handleChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_6__["createTextHandler"])(onChange);
-  let caretIcon = 'arrowDown';
+  var model = props.model,
+    onAdd = props.onAdd,
+    name = props.name,
+    fields = props.fields,
+    panel = props.panel,
+    onChange = props.onChange,
+    onDelete = props.onDelete,
+    disableDelete = props.disableDelete,
+    disableAdd = props.disableAdd,
+    selectedTab = props.selectedTab,
+    visible = props.visible,
+    intl = props.intl,
+    uiRestrictions = props.uiRestrictions;
+  var handleChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_6__["createTextHandler"])(onChange);
+  var caretIcon = 'arrowDown';
   if (!visible) caretIcon = 'arrowRight';
-  let body = null;
+  var body = null;
   if (visible) {
-    let seriesBody;
+    var seriesBody;
     if (selectedTab === 'metrics') {
       seriesBody = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_aggs_aggs__WEBPACK_IMPORTED_MODULE_8__["Aggs"], {
         onChange: props.onChange,
@@ -15176,21 +15983,25 @@ function TableSeriesUI(props) {
       size: "s"
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_5__["EuiTab"], {
       isSelected: selectedTab === 'metrics',
-      onClick: () => props.switchTab('metrics')
+      onClick: function onClick() {
+        return props.switchTab('metrics');
+      }
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_7__["FormattedMessage"], {
       id: "visTypeTimeseries.table.tab.metricsLabel",
       defaultMessage: "Metrics"
     })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_5__["EuiTab"], {
       "data-test-subj": "seriesOptions",
       isSelected: selectedTab === 'options',
-      onClick: () => props.switchTab('options')
+      onClick: function onClick() {
+        return props.switchTab('options');
+      }
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_7__["FormattedMessage"], {
       id: "visTypeTimeseries.table.tab.optionsLabel",
       defaultMessage: "Options"
     }))), seriesBody);
   }
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
-    className: `${props.className}`,
+    className: "".concat(props.className),
     style: props.style
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_5__["EuiFlexGroup"], {
     responsive: false,
@@ -15269,7 +16080,7 @@ TableSeriesUI.propTypes = {
   dragHandleProps: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.object,
   indexPatternForQuery: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string
 };
-const TableSeries = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_7__["injectI18n"])(TableSeriesUI);
+var TableSeries = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_7__["injectI18n"])(TableSeriesUI);
 
 /***/ }),
 
@@ -15303,9 +16114,20 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__);
 /* harmony import */ var _services__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ../../../../services */ "./public/services.ts");
 /* harmony import */ var _plugins_vis_type_timeseries_common_metric_types__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ../../../../../../../plugins/vis_type_timeseries/common/metric_types */ "./common/metric_types.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -15350,9 +16172,9 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 function getColor(rules, colorKey, value) {
-  let color;
+  var color;
   if (rules) {
-    rules.forEach(rule => {
+    rules.forEach(function (rule) {
       if (rule.operator && rule.value != null) {
         if (lodash__WEBPACK_IMPORTED_MODULE_0___default.a[rule.operator](value, rule.value)) {
           color = rule[colorKey];
@@ -15362,40 +16184,46 @@ function getColor(rules, colorKey, value) {
   }
   return color;
 }
-class TableVis extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  constructor(props) {
-    super(props);
-    _defineProperty(this, "renderRow", row => {
-      const {
-        model
-      } = this.props;
-      let rowDisplay = model.pivot_type === 'date' ? this.dateFormatter.convert(row.key) : row.key;
+var TableVis = /*#__PURE__*/function (_Component) {
+  _inherits(TableVis, _Component);
+  var _super = _createSuper(TableVis);
+  function TableVis(props) {
+    var _this;
+    _classCallCheck(this, TableVis);
+    _this = _super.call(this, props);
+    _defineProperty(_assertThisInitialized(_this), "renderRow", function (row) {
+      var model = _this.props.model;
+      var rowDisplay = model.pivot_type === 'date' ? _this.dateFormatter.convert(row.key) : row.key;
       if (model.drilldown_url) {
-        const url = Object(_lib_replace_vars__WEBPACK_IMPORTED_MODULE_8__["replaceVars"])(model.drilldown_url, {}, {
+        var url = Object(_lib_replace_vars__WEBPACK_IMPORTED_MODULE_8__["replaceVars"])(model.drilldown_url, {}, {
           key: row.key
         });
         rowDisplay = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
           href: url
         }, rowDisplay);
       }
-      const columns = row.series.filter(item => item).map(item => {
-        const column = this.visibleSeries.find(c => c.id === item.id);
+      var columns = row.series.filter(function (item) {
+        return item;
+      }).map(function (item) {
+        var column = _this.visibleSeries.find(function (c) {
+          return c.id === item.id;
+        });
         if (!column) return null;
-        const formatter = Object(_lib_tick_formatter__WEBPACK_IMPORTED_MODULE_4__["createTickFormatter"])(column.formatter, column.value_template, this.props.getConfig);
-        const value = formatter(item.last);
-        let trend;
+        var formatter = Object(_lib_tick_formatter__WEBPACK_IMPORTED_MODULE_4__["createTickFormatter"])(column.formatter, column.value_template, _this.props.getConfig);
+        var value = formatter(item.last);
+        var trend;
         if (column.trend_arrows) {
-          const trendIcon = item.slope > 0 ? 'sortUp' : 'sortDown';
+          var trendIcon = item.slope > 0 ? 'sortUp' : 'sortDown';
           trend = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, "\xA0 ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiIcon"], {
             type: trendIcon,
             color: "subdued"
           }));
         }
-        const style = {
+        var style = {
           color: getColor(column.color_rules, 'text', item.last)
         };
         return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("td", {
-          key: `${row.key}-${item.id}`,
+          key: "".concat(row.key, "-").concat(item.id),
           "data-test-subj": "tvbTableVis__value",
           className: "eui-textRight",
           style: style
@@ -15405,136 +16233,145 @@ class TableVis extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
         key: row.key
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("td", null, rowDisplay), columns);
     });
-    const fieldFormatsService = Object(_services__WEBPACK_IMPORTED_MODULE_11__["getFieldFormats"])();
-    const DateFormat = fieldFormatsService.getType(_plugins_data_public__WEBPACK_IMPORTED_MODULE_9__["fieldFormats"].FIELD_FORMAT_IDS.DATE);
-    this.dateFormatter = new DateFormat({}, this.props.getConfig);
+    var fieldFormatsService = Object(_services__WEBPACK_IMPORTED_MODULE_11__["getFieldFormats"])();
+    var DateFormat = fieldFormatsService.getType(_plugins_data_public__WEBPACK_IMPORTED_MODULE_9__["fieldFormats"].FIELD_FORMAT_IDS.DATE);
+    _this.dateFormatter = new DateFormat({}, _this.props.getConfig);
+    return _this;
   }
-  get visibleSeries() {
-    return Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(this.props, 'model.series', []).filter(series => !series.hidden);
-  }
-  renderHeader() {
-    const {
-      model,
-      uiState,
-      onUiState
-    } = this.props;
-    const stateKey = `${model.type}.sort`;
-    const sort = uiState.get(stateKey, {
-      column: '_default_',
-      order: 'asc'
-    });
-    const calculateHeaderLabel = (metric, item) => {
-      const defaultLabel = item.label || Object(_plugins_vis_type_timeseries_common_calculate_label__WEBPACK_IMPORTED_MODULE_5__["calculateLabel"])(metric, item.metrics);
-      switch (metric.type) {
-        case _plugins_vis_type_timeseries_common_metric_types__WEBPACK_IMPORTED_MODULE_12__["METRIC_TYPES"].PERCENTILE:
-          return `${defaultLabel} (${Object(lodash__WEBPACK_IMPORTED_MODULE_0__["last"])(metric.percentiles).value || 0})`;
-        case _plugins_vis_type_timeseries_common_metric_types__WEBPACK_IMPORTED_MODULE_12__["METRIC_TYPES"].PERCENTILE_RANK:
-          return `${defaultLabel} (${Object(lodash__WEBPACK_IMPORTED_MODULE_0__["last"])(metric.values) || 0})`;
-        default:
-          return defaultLabel;
+  _createClass(TableVis, [{
+    key: "visibleSeries",
+    get: function get() {
+      return Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(this.props, 'model.series', []).filter(function (series) {
+        return !series.hidden;
+      });
+    }
+  }, {
+    key: "renderHeader",
+    value: function renderHeader() {
+      var _this$props = this.props,
+        model = _this$props.model,
+        uiState = _this$props.uiState,
+        onUiState = _this$props.onUiState;
+      var stateKey = "".concat(model.type, ".sort");
+      var sort = uiState.get(stateKey, {
+        column: '_default_',
+        order: 'asc'
+      });
+      var calculateHeaderLabel = function calculateHeaderLabel(metric, item) {
+        var defaultLabel = item.label || Object(_plugins_vis_type_timeseries_common_calculate_label__WEBPACK_IMPORTED_MODULE_5__["calculateLabel"])(metric, item.metrics);
+        switch (metric.type) {
+          case _plugins_vis_type_timeseries_common_metric_types__WEBPACK_IMPORTED_MODULE_12__["METRIC_TYPES"].PERCENTILE:
+            return "".concat(defaultLabel, " (").concat(Object(lodash__WEBPACK_IMPORTED_MODULE_0__["last"])(metric.percentiles).value || 0, ")");
+          case _plugins_vis_type_timeseries_common_metric_types__WEBPACK_IMPORTED_MODULE_12__["METRIC_TYPES"].PERCENTILE_RANK:
+            return "".concat(defaultLabel, " (").concat(Object(lodash__WEBPACK_IMPORTED_MODULE_0__["last"])(metric.values) || 0, ")");
+          default:
+            return defaultLabel;
+        }
+      };
+      var columns = this.visibleSeries.map(function (item) {
+        var metric = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["last"])(item.metrics);
+        var label = calculateHeaderLabel(metric, item);
+        var handleClick = function handleClick() {
+          if (!Object(_is_sortable__WEBPACK_IMPORTED_MODULE_6__["isSortable"])(metric)) return;
+          var order;
+          if (sort.column === item.id) {
+            order = sort.order === 'asc' ? 'desc' : 'asc';
+          } else {
+            order = 'asc';
+          }
+          onUiState(stateKey, {
+            column: item.id,
+            order: order
+          });
+        };
+        var sortComponent;
+        if (Object(_is_sortable__WEBPACK_IMPORTED_MODULE_6__["isSortable"])(metric)) {
+          var _sortIcon;
+          if (sort.column === item.id) {
+            _sortIcon = sort.order === 'asc' ? 'sortUp' : 'sortDown';
+          } else {
+            _sortIcon = 'empty';
+          }
+          sortComponent = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiIcon"], {
+            type: _sortIcon
+          });
+        }
+        var headerContent = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, label, " ", sortComponent);
+        if (!Object(_is_sortable__WEBPACK_IMPORTED_MODULE_6__["isSortable"])(metric)) {
+          headerContent = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiToolTip"], {
+            content: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+              id: "visTypeTimeseries.table.columnNotSortableTooltip",
+              defaultMessage: "This column is not sortable"
+            })
+          }, headerContent);
+        }
+        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("th", {
+          onClick: handleClick,
+          key: item.id,
+          scope: "col"
+        }, headerContent);
+      });
+      var label = model.pivot_label || model.pivot_field || model.pivot_id;
+      var sortIcon;
+      if (sort.column === '_default_') {
+        sortIcon = sort.order === 'asc' ? 'sortUp' : 'sortDown';
+      } else {
+        sortIcon = 'empty';
       }
-    };
-    const columns = this.visibleSeries.map(item => {
-      const metric = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["last"])(item.metrics);
-      const label = calculateHeaderLabel(metric, item);
-      const handleClick = () => {
-        if (!Object(_is_sortable__WEBPACK_IMPORTED_MODULE_6__["isSortable"])(metric)) return;
-        let order;
-        if (sort.column === item.id) {
+      var sortComponent = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiIcon"], {
+        type: sortIcon
+      });
+      var handleSortClick = function handleSortClick() {
+        var order;
+        if (sort.column === '_default_') {
           order = sort.order === 'asc' ? 'desc' : 'asc';
         } else {
           order = 'asc';
         }
         onUiState(stateKey, {
-          column: item.id,
-          order
+          column: '_default_',
+          order: order
         });
       };
-      let sortComponent;
-      if (Object(_is_sortable__WEBPACK_IMPORTED_MODULE_6__["isSortable"])(metric)) {
-        let sortIcon;
-        if (sort.column === item.id) {
-          sortIcon = sort.order === 'asc' ? 'sortUp' : 'sortDown';
-        } else {
-          sortIcon = 'empty';
-        }
-        sortComponent = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiIcon"], {
-          type: sortIcon
-        });
-      }
-      let headerContent = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("span", null, label, " ", sortComponent);
-      if (!Object(_is_sortable__WEBPACK_IMPORTED_MODULE_6__["isSortable"])(metric)) {
-        headerContent = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiToolTip"], {
-          content: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-            id: "visTypeTimeseries.table.columnNotSortableTooltip",
-            defaultMessage: "This column is not sortable"
-          })
-        }, headerContent);
-      }
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("th", {
-        onClick: handleClick,
-        key: item.id,
-        scope: "col"
-      }, headerContent);
-    });
-    const label = model.pivot_label || model.pivot_field || model.pivot_id;
-    let sortIcon;
-    if (sort.column === '_default_') {
-      sortIcon = sort.order === 'asc' ? 'sortUp' : 'sortDown';
-    } else {
-      sortIcon = 'empty';
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("tr", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("th", {
+        className: "eui-textLeft",
+        scope: "col",
+        onClick: handleSortClick
+      }, label, " ", sortComponent), columns);
     }
-    const sortComponent = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiIcon"], {
-      type: sortIcon
-    });
-    const handleSortClick = () => {
-      let order;
-      if (sort.column === '_default_') {
-        order = sort.order === 'asc' ? 'desc' : 'asc';
+  }, {
+    key: "render",
+    value: function render() {
+      var _this$props2 = this.props,
+        visData = _this$props2.visData,
+        model = _this$props2.model;
+      var header = this.renderHeader();
+      var rows;
+      if (Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isArray"])(visData.series) && visData.series.length) {
+        rows = visData.series.map(this.renderRow);
       } else {
-        order = 'asc';
+        var message = model.pivot_id ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+          id: "visTypeTimeseries.table.noResultsAvailableMessage",
+          defaultMessage: "No results available."
+        }) : /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
+          id: "visTypeTimeseries.table.noResultsAvailableWithDescriptionMessage",
+          defaultMessage: "No results available. You must choose a group by field for this visualization."
+        });
+        rows = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("tr", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("td", {
+          colSpan: this.visibleSeries.length + 1
+        }, message));
       }
-      onUiState(stateKey, {
-        column: '_default_',
-        order
-      });
-    };
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("tr", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("th", {
-      className: "eui-textLeft",
-      scope: "col",
-      onClick: handleSortClick
-    }, label, " ", sortComponent), columns);
-  }
-  render() {
-    const {
-      visData,
-      model
-    } = this.props;
-    const header = this.renderHeader();
-    let rows;
-    if (Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isArray"])(visData.series) && visData.series.length) {
-      rows = visData.series.map(this.renderRow);
-    } else {
-      const message = model.pivot_id ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-        id: "visTypeTimeseries.table.noResultsAvailableMessage",
-        defaultMessage: "No results available."
-      }) : /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
-        id: "visTypeTimeseries.table.noResultsAvailableWithDescriptionMessage",
-        defaultMessage: "No results available. You must choose a group by field for this visualization."
-      });
-      rows = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("tr", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("td", {
-        colSpan: this.visibleSeries.length + 1
-      }, message));
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_3__["RedirectAppLinks"], {
+        application: Object(_services__WEBPACK_IMPORTED_MODULE_11__["getCoreStart"])().application,
+        className: "tvbVis",
+        "data-test-subj": "tableView"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("table", {
+        className: "table"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("thead", null, header), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("tbody", null, rows)));
     }
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_3__["RedirectAppLinks"], {
-      application: Object(_services__WEBPACK_IMPORTED_MODULE_11__["getCoreStart"])().application,
-      className: "tvbVis",
-      "data-test-subj": "tableView"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("table", {
-      className: "table"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("thead", null, header), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("tbody", null, rows)));
-  }
-}
+  }]);
+  return TableVis;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
 TableVis.defaultProps = {
   sort: {}
 };
@@ -15578,7 +16415,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _query_bar_wrapper__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../../query_bar_wrapper */ "./public/application/components/query_bar_wrapper.js");
 /* harmony import */ var _lib_stacked__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ../../lib/stacked */ "./public/application/components/lib/stacked.js");
 /* harmony import */ var _visualizations_constants_chart__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ../../../visualizations/constants/chart */ "./public/application/visualizations/constants/chart.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -15622,10 +16465,10 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const TimeseriesConfig = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["injectI18n"])(function (props) {
-  const handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_3__["createSelectHandler"])(props.onChange);
-  const handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_5__["createTextHandler"])(props.onChange);
-  const defaults = {
+var TimeseriesConfig = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["injectI18n"])(function (props) {
+  var handleSelectChange = Object(_lib_create_select_handler__WEBPACK_IMPORTED_MODULE_3__["createSelectHandler"])(props.onChange);
+  var handleTextChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_5__["createTextHandler"])(props.onChange);
+  var defaults = {
     fill: '',
     line_width: '',
     point_size: '',
@@ -15637,15 +16480,10 @@ const TimeseriesConfig = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["in
     stacked: _visualizations_constants_chart__WEBPACK_IMPORTED_MODULE_12__["STACKED_OPTIONS"].NONE,
     steps: 0
   };
-  const model = {
-    ...defaults,
-    ...props.model
-  };
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["htmlIdGenerator"])();
-  const {
-    intl
-  } = props;
-  const stackedOptions = [{
+  var model = _objectSpread(_objectSpread({}, defaults), props.model);
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["htmlIdGenerator"])();
+  var intl = props.intl;
+  var stackedOptions = [{
     label: intl.formatMessage({
       id: 'visTypeTimeseries.timeSeries.noneLabel',
       defaultMessage: 'None'
@@ -15671,10 +16509,10 @@ const TimeseriesConfig = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["in
     value: _visualizations_constants_chart__WEBPACK_IMPORTED_MODULE_12__["STACKED_OPTIONS"].PERCENT,
     disabled: Object(_lib_stacked__WEBPACK_IMPORTED_MODULE_11__["isPercentDisabled"])(props.seriesQuantity[model.id])
   }];
-  const selectedStackedOption = stackedOptions.find(option => {
+  var selectedStackedOption = stackedOptions.find(function (option) {
     return model.stacked === option.value;
   });
-  const positionOptions = [{
+  var positionOptions = [{
     label: intl.formatMessage({
       id: 'visTypeTimeseries.timeSeries.rightLabel',
       defaultMessage: 'Right'
@@ -15687,10 +16525,10 @@ const TimeseriesConfig = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["in
     }),
     value: 'left'
   }];
-  const selectedAxisPosOption = positionOptions.find(option => {
+  var selectedAxisPosOption = positionOptions.find(function (option) {
     return model.axis_position === option.value;
   });
-  const chartTypeOptions = [{
+  var chartTypeOptions = [{
     label: intl.formatMessage({
       id: 'visTypeTimeseries.timeSeries.barLabel',
       defaultMessage: 'Bar'
@@ -15703,10 +16541,10 @@ const TimeseriesConfig = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["in
     }),
     value: 'line'
   }];
-  const selectedChartTypeOption = chartTypeOptions.find(option => {
+  var selectedChartTypeOption = chartTypeOptions.find(function (option) {
     return model.chart_type === option.value;
   });
-  const splitColorOptions = [{
+  var splitColorOptions = [{
     label: intl.formatMessage({
       id: 'visTypeTimeseries.timeSeries.defaultPaletteLabel',
       defaultMessage: 'Default palette'
@@ -15725,10 +16563,10 @@ const TimeseriesConfig = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["in
     }),
     value: 'gradient'
   }];
-  const selectedSplitColorOption = splitColorOptions.find(option => {
+  var selectedSplitColorOption = splitColorOptions.find(function (option) {
     return model.split_color_mode === option.value;
   });
-  let type;
+  var type;
   if (model.chart_type === 'line') {
     type = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexGroup"], {
       gutterSize: "s",
@@ -15875,8 +16713,8 @@ const TimeseriesConfig = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["in
       value: Number(model.line_width)
     }))));
   }
-  const disableSeparateYaxis = model.separate_axis ? false : true;
-  const seriesIndexPattern = props.model.override_index_pattern && props.model.series_index_pattern ? props.model.series_index_pattern : props.indexPatternForQuery;
+  var disableSeparateYaxis = model.separate_axis ? false : true;
+  var seriesIndexPattern = props.model.override_index_pattern && props.model.series_index_pattern ? props.model.series_index_pattern : props.indexPatternForQuery;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
     className: "tvbAggRow"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexGroup"], {
@@ -15919,9 +16757,11 @@ const TimeseriesConfig = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["in
       language: model.filter && model.filter.language ? model.filter.language : Object(_lib_get_default_query_language__WEBPACK_IMPORTED_MODULE_9__["getDefaultQueryLanguage"])(),
       query: model.filter && model.filter.query ? model.filter.query : ''
     },
-    onChange: filter => props.onChange({
-      filter
-    }),
+    onChange: function onChange(filter) {
+      return props.onChange({
+        filter: filter
+      });
+    },
     indexPatterns: [seriesIndexPattern]
   }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiHorizontalRule"], {
     margin: "s"
@@ -16089,6 +16929,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! @osd/i18n/react */ "@osd/i18n/react");
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__);
 /* harmony import */ var _common_panel_types__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ../../../../../common/panel_types */ "./common/panel_types.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -16131,36 +16977,31 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const TimeseriesSeriesUI = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["injectI18n"])(function (props) {
-  const {
-    panel,
-    fields,
-    onAdd,
-    onDelete,
-    disableDelete,
-    disableAdd,
-    selectedTab,
-    onChange,
-    visible,
-    intl,
-    name,
-    uiRestrictions,
-    seriesQuantity
-  } = props;
-  const defaults = {
+var TimeseriesSeriesUI = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["injectI18n"])(function (props) {
+  var panel = props.panel,
+    fields = props.fields,
+    onAdd = props.onAdd,
+    onDelete = props.onDelete,
+    disableDelete = props.disableDelete,
+    disableAdd = props.disableAdd,
+    selectedTab = props.selectedTab,
+    onChange = props.onChange,
+    visible = props.visible,
+    intl = props.intl,
+    name = props.name,
+    uiRestrictions = props.uiRestrictions,
+    seriesQuantity = props.seriesQuantity;
+  var defaults = {
     label: '',
     type: _common_panel_types__WEBPACK_IMPORTED_MODULE_11__["PANEL_TYPES"].TIMESERIES
   };
-  const model = {
-    ...defaults,
-    ...props.model
-  };
-  const handleChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_9__["createTextHandler"])(onChange);
-  let caretIcon = 'arrowDown';
+  var model = _objectSpread(_objectSpread({}, defaults), props.model);
+  var handleChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_9__["createTextHandler"])(onChange);
+  var caretIcon = 'arrowDown';
   if (!visible) caretIcon = 'arrowRight';
-  let body = null;
+  var body = null;
   if (visible) {
-    let seriesBody;
+    var seriesBody;
     if (selectedTab === 'metrics') {
       seriesBody = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_components_aggs_aggs__WEBPACK_IMPORTED_MODULE_4__["Aggs"], {
         onChange: props.onChange,
@@ -16195,27 +17036,31 @@ const TimeseriesSeriesUI = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__[
       size: "s"
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiTab"], {
       isSelected: selectedTab === 'metrics',
-      onClick: () => props.switchTab('metrics')
+      onClick: function onClick() {
+        return props.switchTab('metrics');
+      }
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
       id: "visTypeTimeseries.timeSeries.tab.metricsLabel",
       defaultMessage: "Metrics"
     })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiTab"], {
       "data-test-subj": "seriesOptions",
       isSelected: selectedTab === 'options',
-      onClick: () => props.switchTab('options')
+      onClick: function onClick() {
+        return props.switchTab('options');
+      }
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["FormattedMessage"], {
       id: "visTypeTimeseries.timeSeries.tab.optionsLabel",
       defaultMessage: "Options"
     }))), seriesBody);
   }
-  const colorPicker = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_picker__WEBPACK_IMPORTED_MODULE_2__["ColorPicker"], {
+  var colorPicker = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_picker__WEBPACK_IMPORTED_MODULE_2__["ColorPicker"], {
     disableTrash: true,
     onChange: props.onChange,
     name: "color",
     value: model.color
   });
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-    className: `${props.className}`,
+    className: "".concat(props.className),
     style: props.style
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexGroup"], {
     responsive: false,
@@ -16294,7 +17139,7 @@ TimeseriesSeriesUI.propTypes = {
   indexPatternForQuery: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.string,
   seriesQuantity: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object
 };
-const TimeseriesSeries = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["injectI18n"])(TimeseriesSeriesUI);
+var TimeseriesSeries = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_10__["injectI18n"])(TimeseriesSeriesUI);
 
 /***/ }),
 
@@ -16330,9 +17175,25 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _lib_create_xaxis_formatter__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ../../lib/create_xaxis_formatter */ "./public/application/components/lib/create_xaxis_formatter.js");
 /* harmony import */ var _visualizations_constants__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ../../../visualizations/constants */ "./public/application/visualizations/constants/index.js");
 /* harmony import */ var _services__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ../../../../services */ "./public/services.ts");
+var _excluded = ["docs"];
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -16378,158 +17239,183 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-class TimeseriesVisualization extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  constructor(...args) {
-    super(...args);
-    _defineProperty(this, "xAxisFormatter", interval => val => {
-      const {
-        scaledDataFormat,
-        dateFormat
-      } = this.props.visData;
-      const formatter = Object(_lib_create_xaxis_formatter__WEBPACK_IMPORTED_MODULE_12__["createXaxisFormatter"])(interval, scaledDataFormat, dateFormat);
-      return formatter(val);
+var TimeseriesVisualization = /*#__PURE__*/function (_Component) {
+  _inherits(TimeseriesVisualization, _Component);
+  var _super = _createSuper(TimeseriesVisualization);
+  function TimeseriesVisualization() {
+    var _this;
+    _classCallCheck(this, TimeseriesVisualization);
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    _this = _super.call.apply(_super, [this].concat(args));
+    _defineProperty(_assertThisInitialized(_this), "xAxisFormatter", function (interval) {
+      return function (val) {
+        var _this$props$visData = _this.props.visData,
+          scaledDataFormat = _this$props$visData.scaledDataFormat,
+          dateFormat = _this$props$visData.dateFormat;
+        var formatter = Object(_lib_create_xaxis_formatter__WEBPACK_IMPORTED_MODULE_12__["createXaxisFormatter"])(interval, scaledDataFormat, dateFormat);
+        return formatter(val);
+      };
     });
-    _defineProperty(this, "yAxisStackedByPercentFormatter", val => {
-      const n = Number(val) * 100;
-      return `${(Number.isNaN(n) ? 0 : n).toFixed(0)}%`;
+    _defineProperty(_assertThisInitialized(_this), "yAxisStackedByPercentFormatter", function (val) {
+      var n = Number(val) * 100;
+      return "".concat((Number.isNaN(n) ? 0 : n).toFixed(0), "%");
     });
-    _defineProperty(this, "applyDocTo", template => doc => {
-      const vars = Object(_lib_replace_vars__WEBPACK_IMPORTED_MODULE_9__["replaceVars"])(template, null, doc);
-      if (vars instanceof Error) {
-        this.showToastNotification = vars.error.caused_by;
-        return template;
-      }
-      return vars;
+    _defineProperty(_assertThisInitialized(_this), "applyDocTo", function (template) {
+      return function (doc) {
+        var vars = Object(_lib_replace_vars__WEBPACK_IMPORTED_MODULE_9__["replaceVars"])(template, null, doc);
+        if (vars instanceof Error) {
+          _this.showToastNotification = vars.error.caused_by;
+          return template;
+        }
+        return vars;
+      };
     });
-    _defineProperty(this, "prepareAnnotations", () => {
-      const {
-        model,
-        visData
-      } = this.props;
-      return Object(lodash__WEBPACK_IMPORTED_MODULE_3__["map"])(model.annotations, ({
-        id,
-        color,
-        icon,
-        template
-      }) => {
-        const annotationData = Object(lodash__WEBPACK_IMPORTED_MODULE_3__["get"])(visData, `${model.id}.annotations.${id}`, []);
-        const applyDocToTemplate = this.applyDocTo(template);
+    _defineProperty(_assertThisInitialized(_this), "prepareAnnotations", function () {
+      var _this$props = _this.props,
+        model = _this$props.model,
+        visData = _this$props.visData;
+      return Object(lodash__WEBPACK_IMPORTED_MODULE_3__["map"])(model.annotations, function (_ref) {
+        var id = _ref.id,
+          color = _ref.color,
+          icon = _ref.icon,
+          template = _ref.template;
+        var annotationData = Object(lodash__WEBPACK_IMPORTED_MODULE_3__["get"])(visData, "".concat(model.id, ".annotations.").concat(id), []);
+        var applyDocToTemplate = _this.applyDocTo(template);
         return {
-          id,
-          color,
-          icon,
-          data: annotationData.map(({
-            docs,
-            ...rest
-          }) => ({
-            ...rest,
-            docs: docs.map(applyDocToTemplate)
-          }))
+          id: id,
+          color: color,
+          icon: icon,
+          data: annotationData.map(function (_ref2) {
+            var docs = _ref2.docs,
+              rest = _objectWithoutProperties(_ref2, _excluded);
+            return _objectSpread(_objectSpread({}, rest), {}, {
+              docs: docs.map(applyDocToTemplate)
+            });
+          })
         };
       });
     });
+    return _this;
   }
-  componentDidUpdate() {
-    const toastNotifications = Object(_services__WEBPACK_IMPORTED_MODULE_14__["getCoreStart"])().notifications.toasts;
-    if (this.showToastNotification && this.notificationReason !== this.showToastNotification.reason) {
-      if (this.notification) {
-        toastNotifications.remove(this.notification);
-      }
-      this.notificationReason = this.showToastNotification.reason;
-      this.notification = toastNotifications.addDanger({
-        title: this.showToastNotification.title,
-        text: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_plugins_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_8__["MarkdownSimple"], null, this.showToastNotification.reason)
-      });
-    }
-    if (!this.showToastNotification && this.notification) {
-      toastNotifications.remove(this.notification);
-      this.notificationReason = null;
-      this.notification = null;
-    }
-  }
-  render() {
-    const {
-      model,
-      visData,
-      onBrush
-    } = this.props;
-    const styles = reactcss__WEBPACK_IMPORTED_MODULE_2___default()({
-      default: {
-        tvbVis: {
-          borderColor: Object(lodash__WEBPACK_IMPORTED_MODULE_3__["get"])(model, 'background_color')
+  _createClass(TimeseriesVisualization, [{
+    key: "componentDidUpdate",
+    value: function componentDidUpdate() {
+      var toastNotifications = Object(_services__WEBPACK_IMPORTED_MODULE_14__["getCoreStart"])().notifications.toasts;
+      if (this.showToastNotification && this.notificationReason !== this.showToastNotification.reason) {
+        if (this.notification) {
+          toastNotifications.remove(this.notification);
         }
+        this.notificationReason = this.showToastNotification.reason;
+        this.notification = toastNotifications.addDanger({
+          title: this.showToastNotification.title,
+          text: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_plugins_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_8__["MarkdownSimple"], null, this.showToastNotification.reason)
+        });
       }
-    });
-    const series = Object(lodash__WEBPACK_IMPORTED_MODULE_3__["get"])(visData, `${model.id}.series`, []);
-    const interval = Object(_lib_get_interval__WEBPACK_IMPORTED_MODULE_11__["getInterval"])(visData, model);
-    const yAxisIdGenerator = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["htmlIdGenerator"])('yaxis');
-    const mainAxisGroupId = yAxisIdGenerator('main_group');
-    const seriesModel = model.series.filter(s => !s.hidden).map(s => Object(lodash__WEBPACK_IMPORTED_MODULE_3__["cloneDeep"])(s));
-    const mainAxisScaleType = TimeseriesVisualization.getAxisScaleType(model);
-    const mainAxisDomain = TimeseriesVisualization.getYAxisDomain(model);
-    const yAxis = [];
-    let mainDomainAdded = false;
-    const allSeriesHaveSameFormatters = seriesModel.every(seriesGroup => seriesGroup.formatter === seriesModel[0].formatter);
-    this.showToastNotification = null;
-    seriesModel.forEach(seriesGroup => {
-      const isStackedWithinSeries = seriesGroup.stacked === _visualizations_constants__WEBPACK_IMPORTED_MODULE_13__["STACKED_OPTIONS"].STACKED_WITHIN_SERIES;
-      const hasSeparateAxis = Boolean(seriesGroup.separate_axis);
-      const groupId = hasSeparateAxis || isStackedWithinSeries ? seriesGroup.id : mainAxisGroupId;
-      const domain = hasSeparateAxis ? TimeseriesVisualization.getYAxisDomain(seriesGroup) : undefined;
-      const isCustomDomain = groupId !== mainAxisGroupId;
-      const seriesGroupTickFormatter = TimeseriesVisualization.getTickFormatter(seriesGroup, this.props.getConfig);
-      const yScaleType = hasSeparateAxis ? TimeseriesVisualization.getAxisScaleType(seriesGroup) : mainAxisScaleType;
-      if (seriesGroup.stacked === _visualizations_constants__WEBPACK_IMPORTED_MODULE_13__["STACKED_OPTIONS"].PERCENT) {
-        seriesGroup.separate_axis = true;
-        seriesGroup.axisFormatter = 'percent';
-        seriesGroup.axis_min = seriesGroup.axis_min || 0;
-        seriesGroup.axis_max = seriesGroup.axis_max || 1;
-        seriesGroup.axis_position = model.axis_position;
+      if (!this.showToastNotification && this.notification) {
+        toastNotifications.remove(this.notification);
+        this.notificationReason = null;
+        this.notification = null;
       }
-      series.filter(r => Object(lodash__WEBPACK_IMPORTED_MODULE_3__["startsWith"])(r.id, seriesGroup.id)).forEach(seriesDataRow => {
-        seriesDataRow.tickFormat = seriesGroupTickFormatter;
-        seriesDataRow.groupId = groupId;
-        seriesDataRow.yScaleType = yScaleType;
-        seriesDataRow.hideInLegend = Boolean(seriesGroup.hide_in_legend);
+    }
+  }, {
+    key: "render",
+    value: function render() {
+      var _this2 = this;
+      var _this$props2 = this.props,
+        model = _this$props2.model,
+        visData = _this$props2.visData,
+        onBrush = _this$props2.onBrush;
+      var styles = reactcss__WEBPACK_IMPORTED_MODULE_2___default()({
+        "default": {
+          tvbVis: {
+            borderColor: Object(lodash__WEBPACK_IMPORTED_MODULE_3__["get"])(model, 'background_color')
+          }
+        }
       });
-      if (isCustomDomain) {
-        TimeseriesVisualization.addYAxis(yAxis, {
-          domain,
-          groupId,
-          id: yAxisIdGenerator(seriesGroup.id),
-          position: seriesGroup.axis_position,
-          hide: isStackedWithinSeries,
-          tickFormatter: seriesGroup.stacked === _visualizations_constants__WEBPACK_IMPORTED_MODULE_13__["STACKED_OPTIONS"].PERCENT ? this.yAxisStackedByPercentFormatter : seriesGroupTickFormatter
+      var series = Object(lodash__WEBPACK_IMPORTED_MODULE_3__["get"])(visData, "".concat(model.id, ".series"), []);
+      var interval = Object(_lib_get_interval__WEBPACK_IMPORTED_MODULE_11__["getInterval"])(visData, model);
+      var yAxisIdGenerator = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["htmlIdGenerator"])('yaxis');
+      var mainAxisGroupId = yAxisIdGenerator('main_group');
+      var seriesModel = model.series.filter(function (s) {
+        return !s.hidden;
+      }).map(function (s) {
+        return Object(lodash__WEBPACK_IMPORTED_MODULE_3__["cloneDeep"])(s);
+      });
+      var mainAxisScaleType = TimeseriesVisualization.getAxisScaleType(model);
+      var mainAxisDomain = TimeseriesVisualization.getYAxisDomain(model);
+      var yAxis = [];
+      var mainDomainAdded = false;
+      var allSeriesHaveSameFormatters = seriesModel.every(function (seriesGroup) {
+        return seriesGroup.formatter === seriesModel[0].formatter;
+      });
+      this.showToastNotification = null;
+      seriesModel.forEach(function (seriesGroup) {
+        var isStackedWithinSeries = seriesGroup.stacked === _visualizations_constants__WEBPACK_IMPORTED_MODULE_13__["STACKED_OPTIONS"].STACKED_WITHIN_SERIES;
+        var hasSeparateAxis = Boolean(seriesGroup.separate_axis);
+        var groupId = hasSeparateAxis || isStackedWithinSeries ? seriesGroup.id : mainAxisGroupId;
+        var domain = hasSeparateAxis ? TimeseriesVisualization.getYAxisDomain(seriesGroup) : undefined;
+        var isCustomDomain = groupId !== mainAxisGroupId;
+        var seriesGroupTickFormatter = TimeseriesVisualization.getTickFormatter(seriesGroup, _this2.props.getConfig);
+        var yScaleType = hasSeparateAxis ? TimeseriesVisualization.getAxisScaleType(seriesGroup) : mainAxisScaleType;
+        if (seriesGroup.stacked === _visualizations_constants__WEBPACK_IMPORTED_MODULE_13__["STACKED_OPTIONS"].PERCENT) {
+          seriesGroup.separate_axis = true;
+          seriesGroup.axisFormatter = 'percent';
+          seriesGroup.axis_min = seriesGroup.axis_min || 0;
+          seriesGroup.axis_max = seriesGroup.axis_max || 1;
+          seriesGroup.axis_position = model.axis_position;
+        }
+        series.filter(function (r) {
+          return Object(lodash__WEBPACK_IMPORTED_MODULE_3__["startsWith"])(r.id, seriesGroup.id);
+        }).forEach(function (seriesDataRow) {
+          seriesDataRow.tickFormat = seriesGroupTickFormatter;
+          seriesDataRow.groupId = groupId;
+          seriesDataRow.yScaleType = yScaleType;
+          seriesDataRow.hideInLegend = Boolean(seriesGroup.hide_in_legend);
         });
-      } else if (!mainDomainAdded) {
-        TimeseriesVisualization.addYAxis(yAxis, {
-          tickFormatter: allSeriesHaveSameFormatters ? seriesGroupTickFormatter : val => val,
-          id: yAxisIdGenerator('main'),
-          groupId: mainAxisGroupId,
-          position: model.axis_position,
-          domain: mainAxisDomain
-        });
-        mainDomainAdded = true;
-      }
-    });
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-      className: "tvbVis",
-      style: styles.tvbVis
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_visualizations_views_timeseries__WEBPACK_IMPORTED_MODULE_7__["TimeSeries"], {
-      series: series,
-      yAxis: yAxis,
-      onBrush: onBrush,
-      backgroundColor: model.background_color,
-      showGrid: Boolean(model.show_grid),
-      legend: Boolean(model.show_legend),
-      legendPosition: model.legend_position,
-      tooltipMode: model.tooltip_mode,
-      xAxisLabel: Object(_lib_get_axis_label_string__WEBPACK_IMPORTED_MODULE_10__["getAxisLabelString"])(interval),
-      xAxisFormatter: this.xAxisFormatter(interval),
-      annotations: this.prepareAnnotations()
-    }));
-  }
-}
+        if (isCustomDomain) {
+          TimeseriesVisualization.addYAxis(yAxis, {
+            domain: domain,
+            groupId: groupId,
+            id: yAxisIdGenerator(seriesGroup.id),
+            position: seriesGroup.axis_position,
+            hide: isStackedWithinSeries,
+            tickFormatter: seriesGroup.stacked === _visualizations_constants__WEBPACK_IMPORTED_MODULE_13__["STACKED_OPTIONS"].PERCENT ? _this2.yAxisStackedByPercentFormatter : seriesGroupTickFormatter
+          });
+        } else if (!mainDomainAdded) {
+          TimeseriesVisualization.addYAxis(yAxis, {
+            tickFormatter: allSeriesHaveSameFormatters ? seriesGroupTickFormatter : function (val) {
+              return val;
+            },
+            id: yAxisIdGenerator('main'),
+            groupId: mainAxisGroupId,
+            position: model.axis_position,
+            domain: mainAxisDomain
+          });
+          mainDomainAdded = true;
+        }
+      });
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+        className: "tvbVis",
+        style: styles.tvbVis
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_visualizations_views_timeseries__WEBPACK_IMPORTED_MODULE_7__["TimeSeries"], {
+        series: series,
+        yAxis: yAxis,
+        onBrush: onBrush,
+        backgroundColor: model.background_color,
+        showGrid: Boolean(model.show_grid),
+        legend: Boolean(model.show_legend),
+        legendPosition: model.legend_position,
+        tooltipMode: model.tooltip_mode,
+        xAxisLabel: Object(_lib_get_axis_label_string__WEBPACK_IMPORTED_MODULE_10__["getAxisLabelString"])(interval),
+        xAxisFormatter: this.xAxisFormatter(interval),
+        annotations: this.prepareAnnotations()
+      }));
+    }
+  }]);
+  return TimeseriesVisualization;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
 _defineProperty(TimeseriesVisualization, "propTypes", {
   model: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
   onBrush: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.func,
@@ -16537,39 +17423,44 @@ _defineProperty(TimeseriesVisualization, "propTypes", {
   dateFormat: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.string,
   getConfig: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.func
 });
-_defineProperty(TimeseriesVisualization, "getYAxisDomain", model => {
-  const axisMin = Object(lodash__WEBPACK_IMPORTED_MODULE_3__["get"])(model, 'axis_min', '').toString();
-  const axisMax = Object(lodash__WEBPACK_IMPORTED_MODULE_3__["get"])(model, 'axis_max', '').toString();
-  const fit = model.series ? model.series.filter(({
-    hidden
-  }) => !hidden).every(({
-    fill
-  }) => fill === '0') : model.fill === '0';
+_defineProperty(TimeseriesVisualization, "getYAxisDomain", function (model) {
+  var axisMin = Object(lodash__WEBPACK_IMPORTED_MODULE_3__["get"])(model, 'axis_min', '').toString();
+  var axisMax = Object(lodash__WEBPACK_IMPORTED_MODULE_3__["get"])(model, 'axis_max', '').toString();
+  var fit = model.series ? model.series.filter(function (_ref3) {
+    var hidden = _ref3.hidden;
+    return !hidden;
+  }).every(function (_ref4) {
+    var fill = _ref4.fill;
+    return fill === '0';
+  }) : model.fill === '0';
   return {
     min: axisMin.length ? Number(axisMin) : undefined,
     max: axisMax.length ? Number(axisMax) : undefined,
-    fit
+    fit: fit
   };
 });
-_defineProperty(TimeseriesVisualization, "addYAxis", (yAxis, {
-  id,
-  groupId,
-  position,
-  tickFormatter,
-  domain,
-  hide
-}) => {
+_defineProperty(TimeseriesVisualization, "addYAxis", function (yAxis, _ref5) {
+  var id = _ref5.id,
+    groupId = _ref5.groupId,
+    position = _ref5.position,
+    tickFormatter = _ref5.tickFormatter,
+    domain = _ref5.domain,
+    hide = _ref5.hide;
   yAxis.push({
-    id,
-    groupId,
-    position,
-    tickFormatter,
-    domain,
-    hide
+    id: id,
+    groupId: groupId,
+    position: position,
+    tickFormatter: tickFormatter,
+    domain: domain,
+    hide: hide
   });
 });
-_defineProperty(TimeseriesVisualization, "getAxisScaleType", model => Object(lodash__WEBPACK_IMPORTED_MODULE_3__["get"])(model, 'axis_scale') === 'log' ? _elastic_charts__WEBPACK_IMPORTED_MODULE_5__["ScaleType"].Log : _elastic_charts__WEBPACK_IMPORTED_MODULE_5__["ScaleType"].Linear);
-_defineProperty(TimeseriesVisualization, "getTickFormatter", (model, getConfig) => Object(_lib_tick_formatter__WEBPACK_IMPORTED_MODULE_6__["createTickFormatter"])(Object(lodash__WEBPACK_IMPORTED_MODULE_3__["get"])(model, 'formatter'), Object(lodash__WEBPACK_IMPORTED_MODULE_3__["get"])(model, 'value_template'), getConfig));
+_defineProperty(TimeseriesVisualization, "getAxisScaleType", function (model) {
+  return Object(lodash__WEBPACK_IMPORTED_MODULE_3__["get"])(model, 'axis_scale') === 'log' ? _elastic_charts__WEBPACK_IMPORTED_MODULE_5__["ScaleType"].Log : _elastic_charts__WEBPACK_IMPORTED_MODULE_5__["ScaleType"].Linear;
+});
+_defineProperty(TimeseriesVisualization, "getTickFormatter", function (model, getConfig) {
+  return Object(_lib_tick_formatter__WEBPACK_IMPORTED_MODULE_6__["createTickFormatter"])(Object(lodash__WEBPACK_IMPORTED_MODULE_3__["get"])(model, 'formatter'), Object(lodash__WEBPACK_IMPORTED_MODULE_3__["get"])(model, 'value_template'), getConfig);
+});
 
 /***/ }),
 
@@ -16639,28 +17530,26 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const TopNSeries = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["injectI18n"])(function (props) {
-  const {
-    panel,
-    model,
-    name,
-    fields,
-    onAdd,
-    onChange,
-    onDelete,
-    disableDelete,
-    disableAdd,
-    selectedTab,
-    visible,
-    intl,
-    uiRestrictions
-  } = props;
-  const handleChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_8__["createTextHandler"])(onChange);
-  let caretIcon = 'arrowDown';
+var TopNSeries = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["injectI18n"])(function (props) {
+  var panel = props.panel,
+    model = props.model,
+    name = props.name,
+    fields = props.fields,
+    onAdd = props.onAdd,
+    onChange = props.onChange,
+    onDelete = props.onDelete,
+    disableDelete = props.disableDelete,
+    disableAdd = props.disableAdd,
+    selectedTab = props.selectedTab,
+    visible = props.visible,
+    intl = props.intl,
+    uiRestrictions = props.uiRestrictions;
+  var handleChange = Object(_lib_create_text_handler__WEBPACK_IMPORTED_MODULE_8__["createTextHandler"])(onChange);
+  var caretIcon = 'arrowDown';
   if (!visible) caretIcon = 'arrowRight';
-  let body = null;
+  var body = null;
   if (visible) {
-    let seriesBody;
+    var seriesBody;
     if (selectedTab === 'metrics') {
       seriesBody = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_aggs_aggs__WEBPACK_IMPORTED_MODULE_10__["Aggs"], {
         onChange: props.onChange,
@@ -16693,27 +17582,31 @@ const TopNSeries = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["injectI1
       size: "s"
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiTab"], {
       isSelected: selectedTab === 'metrics',
-      onClick: () => props.switchTab('metrics')
+      onClick: function onClick() {
+        return props.switchTab('metrics');
+      }
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["FormattedMessage"], {
       id: "visTypeTimeseries.topN.tab.metricsLabel",
       defaultMessage: "Metrics"
     })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiTab"], {
       "data-test-subj": "seriesOptions",
       isSelected: selectedTab === 'options',
-      onClick: () => props.switchTab('options')
+      onClick: function onClick() {
+        return props.switchTab('options');
+      }
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["FormattedMessage"], {
       id: "visTypeTimeseries.topN.tab.optionsLabel",
       defaultMessage: "Options"
     }))), seriesBody);
   }
-  const colorPicker = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_picker__WEBPACK_IMPORTED_MODULE_2__["ColorPicker"], {
+  var colorPicker = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_color_picker__WEBPACK_IMPORTED_MODULE_2__["ColorPicker"], {
     disableTrash: true,
     onChange: props.onChange,
     name: "color",
     value: model.color
   });
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-    className: `${props.className}`,
+    className: "".concat(props.className),
     style: props.style
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexGroup"], {
     responsive: false,
@@ -16816,6 +17709,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_7__);
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! lodash */ "lodash");
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(lodash__WEBPACK_IMPORTED_MODULE_8__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -16855,7 +17754,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const OPERATORS = {
+var OPERATORS = {
   gt: lodash__WEBPACK_IMPORTED_MODULE_8__["gt"],
   gte: lodash__WEBPACK_IMPORTED_MODULE_8__["gte"],
   lt: lodash__WEBPACK_IMPORTED_MODULE_8__["lt"],
@@ -16868,32 +17767,34 @@ function sortByDirection(data, direction, fn) {
   return Object(lodash__WEBPACK_IMPORTED_MODULE_8__["sortBy"])(data, fn);
 }
 function sortSeries(visData, model) {
-  const series = Object(lodash__WEBPACK_IMPORTED_MODULE_8__["get"])(visData, `${model.id}.series`, []);
-  return model.series.reduce((acc, item) => {
-    const itemSeries = series.filter(s => {
-      const id = Object(lodash__WEBPACK_IMPORTED_MODULE_8__["first"])(s.id.split(/:/));
+  var series = Object(lodash__WEBPACK_IMPORTED_MODULE_8__["get"])(visData, "".concat(model.id, ".series"), []);
+  return model.series.reduce(function (acc, item) {
+    var itemSeries = series.filter(function (s) {
+      var id = Object(lodash__WEBPACK_IMPORTED_MODULE_8__["first"])(s.id.split(/:/));
       return id === item.id;
     });
-    const direction = item.terms_direction || 'desc';
+    var direction = item.terms_direction || 'desc';
     if (item.terms_order_by === '_key') return acc.concat(itemSeries);
-    return acc.concat(sortByDirection(itemSeries, direction, s => Object(_common_get_last_value__WEBPACK_IMPORTED_MODULE_3__["getLastValue"])(s.data)));
+    return acc.concat(sortByDirection(itemSeries, direction, function (s) {
+      return Object(_common_get_last_value__WEBPACK_IMPORTED_MODULE_3__["getLastValue"])(s.data);
+    }));
   }, []);
 }
 function TopNVisualization(props) {
-  const {
-    backgroundColor,
-    model,
-    visData
-  } = props;
-  const series = sortSeries(visData, model).map(item => {
-    const id = Object(lodash__WEBPACK_IMPORTED_MODULE_8__["first"])(item.id.split(/:/));
-    const seriesConfig = model.series.find(s => s.id === id);
+  var backgroundColor = props.backgroundColor,
+    model = props.model,
+    visData = props.visData;
+  var series = sortSeries(visData, model).map(function (item) {
+    var id = Object(lodash__WEBPACK_IMPORTED_MODULE_8__["first"])(item.id.split(/:/));
+    var seriesConfig = model.series.find(function (s) {
+      return s.id === id;
+    });
     if (seriesConfig) {
-      const tickFormatter = Object(_lib_tick_formatter__WEBPACK_IMPORTED_MODULE_1__["createTickFormatter"])(seriesConfig.formatter, seriesConfig.value_template, props.getConfig);
-      const value = Object(_common_get_last_value__WEBPACK_IMPORTED_MODULE_3__["getLastValue"])(item.data);
-      let color = item.color || seriesConfig.color;
+      var tickFormatter = Object(_lib_tick_formatter__WEBPACK_IMPORTED_MODULE_1__["createTickFormatter"])(seriesConfig.formatter, seriesConfig.value_template, props.getConfig);
+      var value = Object(_common_get_last_value__WEBPACK_IMPORTED_MODULE_3__["getLastValue"])(item.data);
+      var color = item.color || seriesConfig.color;
       if (model.bar_color_rules) {
-        model.bar_color_rules.forEach(rule => {
+        model.bar_color_rules.forEach(function (rule) {
           if (rule.operator && rule.value != null && rule.bar_color) {
             if (OPERATORS[rule.operator](value, rule.value)) {
               color = rule.bar_color;
@@ -16901,25 +17802,24 @@ function TopNVisualization(props) {
           }
         });
       }
-      return {
-        ...item,
-        color,
-        tickFormatter
-      };
+      return _objectSpread(_objectSpread({}, item), {}, {
+        color: color,
+        tickFormatter: tickFormatter
+      });
     }
     return item;
   });
-  const panelBackgroundColor = model.background_color || backgroundColor;
-  const style = {
+  var panelBackgroundColor = model.background_color || backgroundColor;
+  var style = {
     backgroundColor: panelBackgroundColor
   };
-  const params = {
+  var params = {
     series: series,
     reversed: Object(_lib_set_is_reversed__WEBPACK_IMPORTED_MODULE_4__["isBackgroundInverted"])(panelBackgroundColor)
   };
   if (model.drilldown_url) {
-    params.onClick = item => {
-      const url = Object(_lib_replace_vars__WEBPACK_IMPORTED_MODULE_5__["replaceVars"])(model.drilldown_url, {}, {
+    params.onClick = function (item) {
+      var url = Object(_lib_replace_vars__WEBPACK_IMPORTED_MODULE_5__["replaceVars"])(model.drilldown_url, {}, {
         key: item.label
       });
       Object(_services__WEBPACK_IMPORTED_MODULE_0__["getCoreStart"])().application.navigateToUrl(url);
@@ -16958,6 +17858,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! lodash */ "lodash");
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(lodash__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _plugins_vis_type_timeseries_common_calculate_label__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../../../../../plugins/vis_type_timeseries/common/calculate_label */ "./common/calculate_label.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -16994,53 +17910,57 @@ __webpack_require__.r(__webpack_exports__);
 
 function visWithSplits(WrappedComponent) {
   function SplitVisComponent(props) {
-    const {
-      model,
-      visData
-    } = props;
+    var model = props.model,
+      visData = props.visData;
     if (!model || !visData || !visData[model.id]) return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(WrappedComponent, props);
-    if (visData[model.id].series.every(s => s.id.split(':').length === 1)) {
+    if (visData[model.id].series.every(function (s) {
+      return s.id.split(':').length === 1;
+    })) {
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(WrappedComponent, props);
     }
-    const splitsVisData = visData[model.id].series.reduce((acc, series) => {
-      const [seriesId, splitId] = series.id.split(':');
-      const seriesModel = model.series.find(s => s.id === seriesId);
+    var splitsVisData = visData[model.id].series.reduce(function (acc, series) {
+      var _series$id$split = series.id.split(':'),
+        _series$id$split2 = _slicedToArray(_series$id$split, 2),
+        seriesId = _series$id$split2[0],
+        splitId = _series$id$split2[1];
+      var seriesModel = model.series.find(function (s) {
+        return s.id === seriesId;
+      });
       if (!seriesModel || !splitId) return acc;
-      const metric = Object(lodash__WEBPACK_IMPORTED_MODULE_2__["last"])(seriesModel.metrics);
-      const label = Object(_plugins_vis_type_timeseries_common_calculate_label__WEBPACK_IMPORTED_MODULE_3__["calculateLabel"])(metric, seriesModel.metrics);
+      var metric = Object(lodash__WEBPACK_IMPORTED_MODULE_2__["last"])(seriesModel.metrics);
+      var label = Object(_plugins_vis_type_timeseries_common_calculate_label__WEBPACK_IMPORTED_MODULE_3__["calculateLabel"])(metric, seriesModel.metrics);
       if (!acc[splitId]) {
         acc[splitId] = {
           series: [],
           label: series.label.toString()
         };
       }
-      acc[splitId].series.push({
-        ...series,
+      acc[splitId].series.push(_objectSpread(_objectSpread({}, series), {}, {
         id: seriesId,
         color: series.color || seriesModel.color,
         label: seriesModel.label || label
-      });
+      }));
       return acc;
     }, {});
-    const nonSplitSeries = Object(lodash__WEBPACK_IMPORTED_MODULE_2__["first"])(visData[model.id].series.filter(series => {
-      const seriesModel = model.series.find(s => s.id === series.id);
+    var nonSplitSeries = Object(lodash__WEBPACK_IMPORTED_MODULE_2__["first"])(visData[model.id].series.filter(function (series) {
+      var seriesModel = model.series.find(function (s) {
+        return s.id === series.id;
+      });
       if (!seriesModel) return false;
       return ['everything', 'filter'].includes(seriesModel.split_mode);
     }));
-    const indexOfNonSplit = nonSplitSeries ? Object(lodash__WEBPACK_IMPORTED_MODULE_2__["findIndex"])(model.series, s => s.id === nonSplitSeries.id) : null;
-    const rows = Object.keys(splitsVisData).map(key => {
-      const splitData = splitsVisData[key];
-      const {
-        series,
-        label
-      } = splitData;
-      const newSeries = indexOfNonSplit != null && indexOfNonSplit > 0 ? [...series, nonSplitSeries] : [nonSplitSeries, ...series];
-      const newVisData = {
-        [model.id]: {
-          id: model.id,
-          series: newSeries || series
-        }
-      };
+    var indexOfNonSplit = nonSplitSeries ? Object(lodash__WEBPACK_IMPORTED_MODULE_2__["findIndex"])(model.series, function (s) {
+      return s.id === nonSplitSeries.id;
+    }) : null;
+    var rows = Object.keys(splitsVisData).map(function (key) {
+      var splitData = splitsVisData[key];
+      var series = splitData.series,
+        label = splitData.label;
+      var newSeries = indexOfNonSplit != null && indexOfNonSplit > 0 ? [].concat(_toConsumableArray(series), [nonSplitSeries]) : [nonSplitSeries].concat(_toConsumableArray(series));
+      var newVisData = _defineProperty({}, model.id, {
+        id: model.id,
+        series: newSeries || series
+      });
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
         key: key,
         className: "tvbSplitVis__split"
@@ -17057,7 +17977,7 @@ function visWithSplits(WrappedComponent) {
       className: "tvbSplitVis"
     }, rows);
   }
-  SplitVisComponent.displayName = `SplitVisComponent(${Object(_lib_get_display_name__WEBPACK_IMPORTED_MODULE_1__["getDisplayName"])(WrappedComponent)})`;
+  SplitVisComponent.displayName = "SplitVisComponent(".concat(Object(_lib_get_display_name__WEBPACK_IMPORTED_MODULE_1__["getDisplayName"])(WrappedComponent), ")");
   return SplitVisComponent;
 }
 
@@ -17128,7 +18048,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const types = {
+var types = {
   timeseries: _vis_types_timeseries_vis__WEBPACK_IMPORTED_MODULE_3__["TimeseriesVisualization"],
   metric: _vis_types_metric_vis__WEBPACK_IMPORTED_MODULE_4__["metric"],
   top_n: _vis_types_top_n_vis__WEBPACK_IMPORTED_MODULE_5__["TopNVisualization"],
@@ -17137,12 +18057,10 @@ const types = {
   markdown: _vis_types_markdown_vis__WEBPACK_IMPORTED_MODULE_8__["MarkdownVisualization"]
 };
 function Visualization(props) {
-  const {
-    visData,
-    model
-  } = props;
+  var visData = props.visData,
+    model = props.model;
   // Show the error panel
-  const error = lodash__WEBPACK_IMPORTED_MODULE_2___default.a.get(visData, `${model.id}.error`);
+  var error = lodash__WEBPACK_IMPORTED_MODULE_2___default.a.get(visData, "".concat(model.id, ".error"));
   if (error) {
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
       className: props.className
@@ -17150,14 +18068,14 @@ function Visualization(props) {
       error: error
     }));
   }
-  const path = visData.type === 'table' ? 'series' : `${model.id}.series`;
-  const noData = lodash__WEBPACK_IMPORTED_MODULE_2___default.a.get(visData, path, []).length === 0;
+  var path = visData.type === 'table' ? 'series' : "".concat(model.id, ".series");
+  var noData = lodash__WEBPACK_IMPORTED_MODULE_2___default.a.get(visData, path, []).length === 0;
   if (noData) {
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
       className: props.className
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_no_data__WEBPACK_IMPORTED_MODULE_10__["NoDataComponent"], null));
   }
-  const component = types[model.type];
+  var component = types[model.type];
   if (component) {
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(component, {
       dateFormat: props.dateFormat,
@@ -17213,6 +18131,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @osd/i18n/react */ "@osd/i18n/react");
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -17249,28 +18171,22 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function YesNo(props) {
-  const {
-    name,
-    value,
-    disabled,
-    'data-test-subj': dataTestSubj
-  } = props;
-  const handleChange = value => {
-    const {
-      name
-    } = props;
-    return () => {
-      const parts = {
-        [name]: value
-      };
+  var name = props.name,
+    value = props.value,
+    disabled = props.disabled,
+    dataTestSubj = props['data-test-subj'];
+  var handleChange = function handleChange(value) {
+    var name = props.name;
+    return function () {
+      var parts = _defineProperty({}, name, value);
       props.onChange(parts);
     };
   };
-  const htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["htmlIdGenerator"])();
-  const inputName = name + lodash__WEBPACK_IMPORTED_MODULE_2___default.a.uniqueId();
+  var htmlId = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["htmlIdGenerator"])();
+  var inputName = name + lodash__WEBPACK_IMPORTED_MODULE_2___default.a.uniqueId();
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiRadio"], {
     id: htmlId('yes'),
-    "data-test-subj": `${dataTestSubj}-yes`,
+    "data-test-subj": "".concat(dataTestSubj, "-yes"),
     label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
       id: "visTypeTimeseries.yesButtonLabel",
       defaultMessage: "Yes",
@@ -17284,7 +18200,7 @@ function YesNo(props) {
     disabled: disabled
   }), "\u2003", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiRadio"], {
     id: htmlId('no'),
-    "data-test-subj": `${dataTestSubj}-no`,
+    "data-test-subj": "".concat(dataTestSubj, "-no"),
     label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
       id: "visTypeTimeseries.noButtonLabel",
       defaultMessage: "No",
@@ -17351,7 +18267,7 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const FormValidationContext = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createContext({});
+var FormValidationContext = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createContext({});
 
 /***/ }),
 
@@ -17399,8 +18315,8 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const CoreStartContext = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createContext(null);
-const CoreStartContextProvider = CoreStartContext.Provider;
+var CoreStartContext = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createContext(null);
+var CoreStartContextProvider = CoreStartContext.Provider;
 
 /***/ }),
 
@@ -17447,7 +18363,7 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const VisDataContext = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createContext({});
+var VisDataContext = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createContext({});
 
 /***/ }),
 
@@ -17504,8 +18420,10 @@ __webpack_require__.r(__webpack_exports__);
  * Generic method for checking all types of the UI Restrictions
  * @private
  */
-const checkUIRestrictions = (key, restrictions = _plugins_vis_type_timeseries_common_ui_restrictions__WEBPACK_IMPORTED_MODULE_1__["DEFAULT_UI_RESTRICTION"], type) => {
-  const isAllEnabled = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(restrictions, `${type}.*`, true);
+var checkUIRestrictions = function checkUIRestrictions(key) {
+  var restrictions = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : _plugins_vis_type_timeseries_common_ui_restrictions__WEBPACK_IMPORTED_MODULE_1__["DEFAULT_UI_RESTRICTION"];
+  var type = arguments.length > 2 ? arguments[2] : undefined;
+  var isAllEnabled = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(restrictions, "".concat(type, ".*"), true);
   return isAllEnabled || Boolean(Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(restrictions, type, {})[key]);
 };
 
@@ -17517,7 +18435,7 @@ const checkUIRestrictions = (key, restrictions = _plugins_vis_type_timeseries_co
  * @param restrictions - uiRestrictions object. Comes from the /data request.
  * @return {boolean}
  */
-const isMetricEnabled = (key, restrictions) => {
+var isMetricEnabled = function isMetricEnabled(key, restrictions) {
   return checkUIRestrictions(key, restrictions, _plugins_vis_type_timeseries_common_ui_restrictions__WEBPACK_IMPORTED_MODULE_1__["RESTRICTIONS_KEYS"].ALLOW_LISTED_METRICS);
 };
 
@@ -17530,7 +18448,8 @@ const isMetricEnabled = (key, restrictions) => {
  * @param restrictions - uiRestrictions object. Comes from the /data request.
  * @return {boolean}
  */
-const isFieldEnabled = (field, metricType, restrictions = _plugins_vis_type_timeseries_common_ui_restrictions__WEBPACK_IMPORTED_MODULE_1__["DEFAULT_UI_RESTRICTION"]) => {
+var isFieldEnabled = function isFieldEnabled(field, metricType) {
+  var restrictions = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : _plugins_vis_type_timeseries_common_ui_restrictions__WEBPACK_IMPORTED_MODULE_1__["DEFAULT_UI_RESTRICTION"];
   if (isMetricEnabled(metricType, restrictions)) {
     return checkUIRestrictions(field, restrictions[_plugins_vis_type_timeseries_common_ui_restrictions__WEBPACK_IMPORTED_MODULE_1__["RESTRICTIONS_KEYS"].ALLOW_LISTED_METRICS], metricType);
   }
@@ -17546,7 +18465,7 @@ const isFieldEnabled = (field, metricType, restrictions = _plugins_vis_type_time
  * @param restrictions - uiRestrictions object. Comes from the /data request.
  * @return {boolean}
  */
-const isGroupByFieldsEnabled = (key, restrictions) => {
+var isGroupByFieldsEnabled = function isGroupByFieldsEnabled(key, restrictions) {
   return checkUIRestrictions(key, restrictions, _plugins_vis_type_timeseries_common_ui_restrictions__WEBPACK_IMPORTED_MODULE_1__["RESTRICTIONS_KEYS"].ALLOW_LISTED_GROUP_BY_FIELDS);
 };
 
@@ -17559,7 +18478,7 @@ const isGroupByFieldsEnabled = (key, restrictions) => {
  * @param restrictions - uiRestrictions object. Comes from the /data request.
  * @return {boolean}
  */
-const isTimerangeModeEnabled = (key, restrictions) => {
+var isTimerangeModeEnabled = function isTimerangeModeEnabled(key, restrictions) {
   return checkUIRestrictions(key, restrictions, _plugins_vis_type_timeseries_common_ui_restrictions__WEBPACK_IMPORTED_MODULE_1__["RESTRICTIONS_KEYS"].ALLOW_LISTED_TIMERANGE_MODES);
 };
 
@@ -17605,18 +18524,20 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const createBrushHandler = applyFilter => (gte, lte) => {
-  return applyFilter({
-    timeFieldName: '*',
-    filters: [{
-      range: {
-        '*': {
-          gte,
-          lte
+var createBrushHandler = function createBrushHandler(applyFilter) {
+  return function (gte, lte) {
+    return applyFilter({
+      timeFieldName: '*',
+      filters: [{
+        range: {
+          '*': {
+            gte: gte,
+            lte: lte
+          }
         }
-      }
-    }]
-  });
+      }]
+    });
+  };
 };
 
 /***/ }),
@@ -17668,12 +18589,14 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const isDarkTheme = () => Object(_services__WEBPACK_IMPORTED_MODULE_1__["getUISettings"])().get('theme:darkMode');
+var isDarkTheme = function isDarkTheme() {
+  return Object(_services__WEBPACK_IMPORTED_MODULE_1__["getUISettings"])().get('theme:darkMode');
+};
 
 /**
  * Returns true if the color that is passed has low luminosity
  */
-const isColorDark = c => {
+var isColorDark = function isColorDark(c) {
   return color__WEBPACK_IMPORTED_MODULE_0___default()(c).luminosity() < 0.45;
 };
 
@@ -17681,8 +18604,8 @@ const isColorDark = c => {
  * Checks to see if the `currentTheme` is dark in luminosity.
  * Defaults to checking `theme:darkMode`.
  */
-const isThemeDark = currentTheme => {
-  let themeIsDark = currentTheme || isDarkTheme();
+var isThemeDark = function isThemeDark(currentTheme) {
+  var themeIsDark = currentTheme || isDarkTheme();
 
   // If passing a string, check the luminosity
   if (typeof currentTheme === 'string') {
@@ -17695,8 +18618,8 @@ const isThemeDark = currentTheme => {
  * Checks to find if the ultimate `backgroundColor` is dark.
  * Defaults to returning if the `currentTheme` is dark.
  */
-const isBackgroundDark = (backgroundColor, currentTheme) => {
-  const themeIsDark = isThemeDark(currentTheme);
+var isBackgroundDark = function isBackgroundDark(backgroundColor, currentTheme) {
+  var themeIsDark = isThemeDark(currentTheme);
 
   // If a background color doesn't exist or it inherits, pass back if it's a darktheme
   if (!backgroundColor || backgroundColor === 'inherit') {
@@ -17710,9 +18633,9 @@ const isBackgroundDark = (backgroundColor, currentTheme) => {
 /**
  * Checks to see if `backgroundColor` is the the same lightness spectrum as `currentTheme`.
  */
-const isBackgroundInverted = (backgroundColor, currentTheme) => {
-  const backgroundIsDark = isBackgroundDark(backgroundColor, currentTheme);
-  const themeIsDark = isThemeDark(currentTheme);
+var isBackgroundInverted = function isBackgroundInverted(backgroundColor, currentTheme) {
+  var backgroundIsDark = isBackgroundDark(backgroundColor, currentTheme);
+  var themeIsDark = isThemeDark(currentTheme);
   return backgroundIsDark !== themeIsDark;
 };
 
@@ -17764,21 +18687,21 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const COLORS = {
+var COLORS = {
   LINE_COLOR: 'rgba(105,112,125,0.2)',
   TEXT_COLOR: 'rgba(0,0,0,0.4)',
   TEXT_COLOR_REVERSED: 'rgba(255,255,255,0.5)',
   VALUE_COLOR: 'rgba(0,0,0,0.7)',
   VALUE_COLOR_REVERSED: 'rgba(255,255,255,0.8)'
 };
-const GRID_LINE_CONFIG = {
+var GRID_LINE_CONFIG = {
   stroke: 'rgba(125,125,125,0.1)'
 };
-const X_ACCESSOR_INDEX = 0;
-const STACK_ACCESSORS = [0];
-const Y_ACCESSOR_INDEXES = [1];
-const Y0_ACCESSOR_INDEXES = [2];
-const STACKED_OPTIONS = {
+var X_ACCESSOR_INDEX = 0;
+var STACK_ACCESSORS = [0];
+var Y_ACCESSOR_INDEXES = [1];
+var Y0_ACCESSOR_INDEXES = [2];
+var STACKED_OPTIONS = {
   NONE: 'none',
   PERCENT: 'percent',
   STACKED: 'stacked',
@@ -17800,6 +18723,11 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ICON_TYPES_MAP", function() { return ICON_TYPES_MAP; });
 /* harmony import */ var _components_svg_bomb_icon__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../components/svg/bomb_icon */ "./public/application/components/svg/bomb_icon.js");
 /* harmony import */ var _components_svg_fire_icon__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../../components/svg/fire_icon */ "./public/application/components/svg/fire_icon.js");
+var _ICON_TYPES_MAP;
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -17832,7 +18760,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const ICON_NAMES = {
+var ICON_NAMES = {
   ASTERISK: 'fa-asterisk',
   BELL: 'fa-bell',
   BOLT: 'fa-bolt',
@@ -17849,24 +18777,7 @@ const ICON_NAMES = {
   STAR: 'fa-star',
   TAG: 'fa-tag'
 };
-const ICON_TYPES_MAP = {
-  [ICON_NAMES.ASTERISK]: 'asterisk',
-  [ICON_NAMES.BELL]: 'bell',
-  [ICON_NAMES.BOLT]: 'bolt',
-  [ICON_NAMES.BOMB]: _components_svg_bomb_icon__WEBPACK_IMPORTED_MODULE_0__["bombIcon"],
-  [ICON_NAMES.BUG]: 'bug',
-  [ICON_NAMES.COMMENT]: 'editorComment',
-  [ICON_NAMES.EXCLAMATION_CIRCLE]: 'alert',
-  // TODO: Change as an exclamation mark is added
-  [ICON_NAMES.EXCLAMATION_TRIANGLE]: 'alert',
-  [ICON_NAMES.FIRE]: _components_svg_fire_icon__WEBPACK_IMPORTED_MODULE_1__["fireIcon"],
-  [ICON_NAMES.FLAG]: 'flag',
-  [ICON_NAMES.HEART]: 'heart',
-  [ICON_NAMES.MAP_MARKER]: 'mapMarker',
-  [ICON_NAMES.MAP_PIN]: 'pinFilled',
-  [ICON_NAMES.STAR]: 'starFilled',
-  [ICON_NAMES.TAG]: 'tag'
-};
+var ICON_TYPES_MAP = (_ICON_TYPES_MAP = {}, _defineProperty(_defineProperty(_defineProperty(_defineProperty(_defineProperty(_defineProperty(_defineProperty(_defineProperty(_defineProperty(_defineProperty(_ICON_TYPES_MAP, ICON_NAMES.ASTERISK, 'asterisk'), ICON_NAMES.BELL, 'bell'), ICON_NAMES.BOLT, 'bolt'), ICON_NAMES.BOMB, _components_svg_bomb_icon__WEBPACK_IMPORTED_MODULE_0__["bombIcon"]), ICON_NAMES.BUG, 'bug'), ICON_NAMES.COMMENT, 'editorComment'), ICON_NAMES.EXCLAMATION_CIRCLE, 'alert'), ICON_NAMES.EXCLAMATION_TRIANGLE, 'alert'), ICON_NAMES.FIRE, _components_svg_fire_icon__WEBPACK_IMPORTED_MODULE_1__["fireIcon"]), ICON_NAMES.FLAG, 'flag'), _defineProperty(_defineProperty(_defineProperty(_defineProperty(_defineProperty(_ICON_TYPES_MAP, ICON_NAMES.HEART, 'heart'), ICON_NAMES.MAP_MARKER, 'mapMarker'), ICON_NAMES.MAP_PIN, 'pinFilled'), ICON_NAMES.STAR, 'starFilled'), ICON_NAMES.TAG, 'tag'));
 
 /***/ }),
 
@@ -17979,8 +18890,8 @@ __webpack_require__.r(__webpack_exports__);
 
 // TODO: Remove bus when action/triggers are available with LegacyPluginApi or metric is converted to Embeddable
 
-const ACTIVE_CURSOR = 'ACTIVE_CURSOR';
-const eventBus = jquery__WEBPACK_IMPORTED_MODULE_0___default()({});
+var ACTIVE_CURSOR = 'ACTIVE_CURSOR';
+var eventBus = jquery__WEBPACK_IMPORTED_MODULE_0___default()({});
 
 /***/ }),
 
@@ -18025,8 +18936,8 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 function calcDimensions(el, scale) {
-  const newWidth = Math.floor(el.clientWidth * scale);
-  const newHeight = Math.floor(el.clientHeight * scale);
+  var newWidth = Math.floor(el.clientWidth * scale);
+  var newHeight = Math.floor(el.clientHeight * scale);
   return [newWidth, newHeight];
 }
 
@@ -18045,6 +18956,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react-dom */ "react-dom");
 /* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react_dom__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _calc_dimensions__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./calc_dimensions */ "./public/application/visualizations/lib/calc_dimensions.js");
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -18078,9 +18995,9 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function calculateCoordinates(innerRef, resizeRef, state) {
-  const inner = Object(react_dom__WEBPACK_IMPORTED_MODULE_0__["findDOMNode"])(innerRef);
-  const resize = Object(react_dom__WEBPACK_IMPORTED_MODULE_0__["findDOMNode"])(resizeRef);
-  let scale = state.scale;
+  var inner = Object(react_dom__WEBPACK_IMPORTED_MODULE_0__["findDOMNode"])(innerRef);
+  var resize = Object(react_dom__WEBPACK_IMPORTED_MODULE_0__["findDOMNode"])(resizeRef);
+  var scale = state.scale;
 
   // Let's start by scaling to the largest dimension
   if (resize.clientWidth - resize.clientHeight < 0) {
@@ -18088,7 +19005,10 @@ function calculateCoordinates(innerRef, resizeRef, state) {
   } else {
     scale = resize.clientHeight / inner.clientHeight;
   }
-  let [newWidth, newHeight] = Object(_calc_dimensions__WEBPACK_IMPORTED_MODULE_1__["calcDimensions"])(inner, scale);
+  var _calcDimensions = Object(_calc_dimensions__WEBPACK_IMPORTED_MODULE_1__["calcDimensions"])(inner, scale),
+    _calcDimensions2 = _slicedToArray(_calcDimensions, 2),
+    newWidth = _calcDimensions2[0],
+    newHeight = _calcDimensions2[1];
 
   // Now we need to check to see if it will still fit
   if (newWidth > resize.clientWidth) {
@@ -18099,22 +19019,24 @@ function calculateCoordinates(innerRef, resizeRef, state) {
   }
 
   // Calculate the final dimensions
-  [newWidth, newHeight] = Object(_calc_dimensions__WEBPACK_IMPORTED_MODULE_1__["calcDimensions"])(inner, scale);
-
   // Because scale is middle out we need to translate
   // the new X,Y coordinates
-  const translateX = (newWidth - inner.clientWidth) / 2;
-  const translateY = (newHeight - inner.clientHeight) / 2;
+  var _calcDimensions3 = Object(_calc_dimensions__WEBPACK_IMPORTED_MODULE_1__["calcDimensions"])(inner, scale);
+  var _calcDimensions4 = _slicedToArray(_calcDimensions3, 2);
+  newWidth = _calcDimensions4[0];
+  newHeight = _calcDimensions4[1];
+  var translateX = (newWidth - inner.clientWidth) / 2;
+  var translateY = (newHeight - inner.clientHeight) / 2;
 
   // Center up and down
-  const top = Math.floor((resize.clientHeight - newHeight) / 2);
-  const left = Math.floor((resize.clientWidth - newWidth) / 2);
+  var top = Math.floor((resize.clientHeight - newHeight) / 2);
+  var left = Math.floor((resize.clientWidth - newWidth) / 2);
   return {
-    scale,
-    top,
-    left,
-    translateY,
-    translateX
+    scale: scale,
+    top: top,
+    left: left,
+    translateY: translateY,
+    translateX: translateX
   };
 }
 
@@ -18163,10 +19085,12 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const getValueBy = (fn, data) => {
+var getValueBy = function getValueBy(fn, data) {
   if (lodash__WEBPACK_IMPORTED_MODULE_0___default.a.isNumber(data)) return data;
   if (!Array.isArray(data)) return 0;
-  const values = data.map(v => v[1]);
+  var values = data.map(function (v) {
+    return v[1];
+  });
   return lodash__WEBPACK_IMPORTED_MODULE_0___default.a[fn](values);
 };
 
@@ -18197,6 +19121,19 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var reactcss__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! reactcss */ "../../../node_modules/reactcss/lib/index.js");
 /* harmony import */ var reactcss__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(reactcss__WEBPACK_IMPORTED_MODULE_8__);
 /* harmony import */ var _lib_calculate_coordinates__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../lib/calculate_coordinates */ "./public/application/visualizations/lib/calculate_coordinates.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -18237,127 +19174,152 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-class Gauge extends react__WEBPACK_IMPORTED_MODULE_2__["Component"] {
-  constructor(props) {
-    super(props);
-    this.state = {
+var Gauge = /*#__PURE__*/function (_Component) {
+  _inherits(Gauge, _Component);
+  var _super = _createSuper(Gauge);
+  function Gauge(props) {
+    var _this;
+    _classCallCheck(this, Gauge);
+    _this = _super.call(this, props);
+    _this.state = {
       scale: 1,
       top: 0,
       left: 0,
       translateX: 1,
       translateY: 1
     };
-    this.handleResize = this.handleResize.bind(this);
+    _this.handleResize = _this.handleResize.bind(_assertThisInitialized(_this));
+    return _this;
   }
-  UNSAFE_componentWillMount() {
-    const check = () => {
-      this.timeout = setTimeout(() => {
-        const newState = Object(_lib_calculate_coordinates__WEBPACK_IMPORTED_MODULE_9__["calculateCoordinates"])(this.inner, this.resize, this.state);
-        if (newState && this.state && !lodash__WEBPACK_IMPORTED_MODULE_0___default.a.isEqual(newState, this.state)) {
-          this.handleResize();
+  _createClass(Gauge, [{
+    key: "UNSAFE_componentWillMount",
+    value: function UNSAFE_componentWillMount() {
+      var _this2 = this;
+      var check = function check() {
+        _this2.timeout = setTimeout(function () {
+          var newState = Object(_lib_calculate_coordinates__WEBPACK_IMPORTED_MODULE_9__["calculateCoordinates"])(_this2.inner, _this2.resize, _this2.state);
+          if (newState && _this2.state && !lodash__WEBPACK_IMPORTED_MODULE_0___default.a.isEqual(newState, _this2.state)) {
+            _this2.handleResize();
+          }
+          check();
+        }, 500);
+      };
+      check();
+    }
+  }, {
+    key: "componentWillUnmount",
+    value: function componentWillUnmount() {
+      clearTimeout(this.timeout);
+    }
+  }, {
+    key: "componentDidMount",
+    value: function componentDidMount() {
+      this.handleResize();
+    }
+  }, {
+    key: "handleResize",
+    value: function handleResize() {
+      // Bingo!
+      var newState = Object(_lib_calculate_coordinates__WEBPACK_IMPORTED_MODULE_9__["calculateCoordinates"])(this.inner, this.resize, this.state);
+      this.setState(newState);
+    }
+  }, {
+    key: "render",
+    value: function render() {
+      var _this3 = this;
+      var _this$props = this.props,
+        metric = _this$props.metric,
+        type = _this$props.type;
+      var _this$state = this.state,
+        scale = _this$state.scale,
+        translateX = _this$state.translateX,
+        translateY = _this$state.translateY;
+      var value = metric && Object(_plugins_vis_type_timeseries_common_get_last_value__WEBPACK_IMPORTED_MODULE_5__["getLastValue"])(metric.data) || 0;
+      var max = metric && Object(_lib_get_value_by__WEBPACK_IMPORTED_MODULE_6__["getValueBy"])('max', metric.data) || 1;
+      var formatter = metric && (metric.tickFormatter || metric.formatter) || this.props.tickFormatter || function (v) {
+        return v;
+      };
+      var title = metric && metric.label || '';
+      var styles = reactcss__WEBPACK_IMPORTED_MODULE_8___default()({
+        "default": {
+          inner: {
+            top: this.state.top || 0,
+            left: this.state.left || 0,
+            transform: "matrix(".concat(scale, ", 0, 0, ").concat(scale, ", ").concat(translateX, ", ").concat(translateY, ")")
+          }
+        },
+        valueColor: {
+          value: {
+            color: this.props.valueColor
+          }
         }
-        check();
-      }, 500);
-    };
-    check();
-  }
-  componentWillUnmount() {
-    clearTimeout(this.timeout);
-  }
-  componentDidMount() {
-    this.handleResize();
-  }
-  handleResize() {
-    // Bingo!
-    const newState = Object(_lib_calculate_coordinates__WEBPACK_IMPORTED_MODULE_9__["calculateCoordinates"])(this.inner, this.resize, this.state);
-    this.setState(newState);
-  }
-  render() {
-    const {
-      metric,
-      type
-    } = this.props;
-    const {
-      scale,
-      translateX,
-      translateY
-    } = this.state;
-    const value = metric && Object(_plugins_vis_type_timeseries_common_get_last_value__WEBPACK_IMPORTED_MODULE_5__["getLastValue"])(metric.data) || 0;
-    const max = metric && Object(_lib_get_value_by__WEBPACK_IMPORTED_MODULE_6__["getValueBy"])('max', metric.data) || 1;
-    const formatter = metric && (metric.tickFormatter || metric.formatter) || this.props.tickFormatter || (v => v);
-    const title = metric && metric.label || '';
-    const styles = reactcss__WEBPACK_IMPORTED_MODULE_8___default()({
-      default: {
-        inner: {
-          top: this.state.top || 0,
-          left: this.state.left || 0,
-          transform: `matrix(${scale}, 0, 0, ${scale}, ${translateX}, ${translateY})`
-        }
-      },
-      valueColor: {
-        value: {
-          color: this.props.valueColor
-        }
+      }, this.props);
+      var gaugeProps = {
+        value: value,
+        reversed: Object(_lib_set_is_reversed__WEBPACK_IMPORTED_MODULE_4__["isBackgroundDark"])(this.props.backgroundColor),
+        gaugeLine: this.props.gaugeLine,
+        innerLine: this.props.innerLine,
+        innerColor: this.props.innerColor,
+        max: this.props.max || max,
+        color: metric && metric.color || '#8ac336',
+        type: type
+      };
+      var metrics;
+      var additionalLabel;
+      if (this.props.additionalLabel) {
+        additionalLabel = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
+          className: "tvbVisGauge__additionalLabel"
+        }, this.props.additionalLabel);
       }
-    }, this.props);
-    const gaugeProps = {
-      value,
-      reversed: Object(_lib_set_is_reversed__WEBPACK_IMPORTED_MODULE_4__["isBackgroundDark"])(this.props.backgroundColor),
-      gaugeLine: this.props.gaugeLine,
-      innerLine: this.props.innerLine,
-      innerColor: this.props.innerColor,
-      max: this.props.max || max,
-      color: metric && metric.color || '#8ac336',
-      type
-    };
-    let metrics;
-    let additionalLabel;
-    if (this.props.additionalLabel) {
-      additionalLabel = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
-        className: "tvbVisGauge__additionalLabel"
-      }, this.props.additionalLabel);
-    }
-    if (type === 'half') {
-      metrics = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
-        className: "tvbVisHalfGauge__metrics",
-        ref: el => this.inner = el,
-        style: styles.inner
+      if (type === 'half') {
+        metrics = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
+          className: "tvbVisHalfGauge__metrics",
+          ref: function ref(el) {
+            return _this3.inner = el;
+          },
+          style: styles.inner
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
+          className: "tvbVisGauge__label",
+          ref: "title"
+        }, title), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
+          className: "tvbVisGauge__value",
+          style: styles.value,
+          ref: "label"
+        }, formatter(value)), additionalLabel);
+      } else {
+        metrics = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
+          className: "tvbVisCircleGauge__metrics",
+          ref: function ref(el) {
+            return _this3.inner = el;
+          },
+          style: styles.inner
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
+          className: "tvbVisGauge__value",
+          style: styles.value,
+          ref: "label"
+        }, formatter(value)), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
+          className: "tvbVisGauge__label",
+          ref: "title"
+        }, title), additionalLabel);
+      }
+      var classes = classnames__WEBPACK_IMPORTED_MODULE_3___default()({
+        tvbVisHalfGauge: type === 'half',
+        tvbVisCircleGauge: type === 'circle',
+        'tvbVisGauge--reversed': Object(_lib_set_is_reversed__WEBPACK_IMPORTED_MODULE_4__["isBackgroundInverted"])(this.props.backgroundColor)
+      });
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
+        className: classes
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
-        className: "tvbVisGauge__label",
-        ref: "title"
-      }, title), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
-        className: "tvbVisGauge__value",
-        style: styles.value,
-        ref: "label"
-      }, formatter(value)), additionalLabel);
-    } else {
-      metrics = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
-        className: "tvbVisCircleGauge__metrics",
-        ref: el => this.inner = el,
-        style: styles.inner
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
-        className: "tvbVisGauge__value",
-        style: styles.value,
-        ref: "label"
-      }, formatter(value)), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
-        className: "tvbVisGauge__label",
-        ref: "title"
-      }, title), additionalLabel);
+        ref: function ref(el) {
+          return _this3.resize = el;
+        },
+        className: "tvbVisGauge__resize",
+        "data-test-subj": "tvbVisGaugeContainer"
+      }, metrics, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_gauge_vis__WEBPACK_IMPORTED_MODULE_7__["GaugeVis"], gaugeProps)));
     }
-    const classes = classnames__WEBPACK_IMPORTED_MODULE_3___default()({
-      tvbVisHalfGauge: type === 'half',
-      tvbVisCircleGauge: type === 'circle',
-      'tvbVisGauge--reversed': Object(_lib_set_is_reversed__WEBPACK_IMPORTED_MODULE_4__["isBackgroundInverted"])(this.props.backgroundColor)
-    });
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
-      className: classes
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
-      ref: el => this.resize = el,
-      className: `tvbVisGauge__resize`,
-      "data-test-subj": "tvbVisGaugeContainer"
-    }, metrics, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_gauge_vis__WEBPACK_IMPORTED_MODULE_7__["GaugeVis"], gaugeProps)));
-  }
-}
+  }]);
+  return Gauge;
+}(react__WEBPACK_IMPORTED_MODULE_2__["Component"]);
 Gauge.defaultProps = {
   type: 'half',
   innerLine: 2,
@@ -18397,7 +19359,20 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var reactcss__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(reactcss__WEBPACK_IMPORTED_MODULE_3__);
 /* harmony import */ var _lib_calculate_coordinates__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../lib/calculate_coordinates */ "./public/application/visualizations/lib/calculate_coordinates.js");
 /* harmony import */ var _constants_chart__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../constants/chart */ "./public/application/visualizations/constants/chart.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -18434,140 +19409,161 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-class GaugeVis extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  constructor(props) {
-    super(props);
-    this.state = {
+var GaugeVis = /*#__PURE__*/function (_Component) {
+  _inherits(GaugeVis, _Component);
+  var _super = _createSuper(GaugeVis);
+  function GaugeVis(props) {
+    var _this;
+    _classCallCheck(this, GaugeVis);
+    _this = _super.call(this, props);
+    _this.state = {
       scale: 1,
       top: 0,
       left: 0,
       translateX: 1,
       translateY: 1
     };
-    this.handleResize = this.handleResize.bind(this);
+    _this.handleResize = _this.handleResize.bind(_assertThisInitialized(_this));
+    return _this;
   }
-  UNSAFE_componentWillMount() {
-    const check = () => {
-      this.timeout = setTimeout(() => {
-        const newState = Object(_lib_calculate_coordinates__WEBPACK_IMPORTED_MODULE_4__["calculateCoordinates"])(this.inner, this.resize, this.state);
-        if (newState && this.state && !lodash__WEBPACK_IMPORTED_MODULE_2___default.a.isEqual(newState, this.state)) {
-          this.handleResize();
-        }
-        check();
-      }, 500);
-    };
-    check();
-  }
-  componentWillUnmount() {
-    clearTimeout(this.timeout);
-  }
-  componentDidMount() {
-    this.handleResize();
-  }
-  handleResize() {
-    // Bingo!
-    const newState = Object(_lib_calculate_coordinates__WEBPACK_IMPORTED_MODULE_4__["calculateCoordinates"])(this.inner, this.resize, this.state);
-    this.setState(newState);
-  }
-  render() {
-    const {
-      type,
-      value,
-      max,
-      color
-    } = this.props;
-    const {
-      scale,
-      translateX,
-      translateY
-    } = this.state;
-    const size = 2 * Math.PI * 50;
-    const sliceSize = type === 'half' ? 0.6 : 1;
-    const percent = value < max ? value / max : 1;
-    const styles = reactcss__WEBPACK_IMPORTED_MODULE_3___default()({
-      default: {
-        resize: {
-          position: 'relative',
-          display: 'flex',
-          rowDirection: 'column',
-          flex: '1 0 auto',
-          overflow: 'hidden' // Fixes IE scrollbars issue
-        },
+  _createClass(GaugeVis, [{
+    key: "UNSAFE_componentWillMount",
+    value: function UNSAFE_componentWillMount() {
+      var _this2 = this;
+      var check = function check() {
+        _this2.timeout = setTimeout(function () {
+          var newState = Object(_lib_calculate_coordinates__WEBPACK_IMPORTED_MODULE_4__["calculateCoordinates"])(_this2.inner, _this2.resize, _this2.state);
+          if (newState && _this2.state && !lodash__WEBPACK_IMPORTED_MODULE_2___default.a.isEqual(newState, _this2.state)) {
+            _this2.handleResize();
+          }
+          check();
+        }, 500);
+      };
+      check();
+    }
+  }, {
+    key: "componentWillUnmount",
+    value: function componentWillUnmount() {
+      clearTimeout(this.timeout);
+    }
+  }, {
+    key: "componentDidMount",
+    value: function componentDidMount() {
+      this.handleResize();
+    }
+  }, {
+    key: "handleResize",
+    value: function handleResize() {
+      // Bingo!
+      var newState = Object(_lib_calculate_coordinates__WEBPACK_IMPORTED_MODULE_4__["calculateCoordinates"])(this.inner, this.resize, this.state);
+      this.setState(newState);
+    }
+  }, {
+    key: "render",
+    value: function render() {
+      var _this3 = this;
+      var _this$props = this.props,
+        type = _this$props.type,
+        value = _this$props.value,
+        max = _this$props.max,
+        color = _this$props.color;
+      var _this$state = this.state,
+        scale = _this$state.scale,
+        translateX = _this$state.translateX,
+        translateY = _this$state.translateY;
+      var size = 2 * Math.PI * 50;
+      var sliceSize = type === 'half' ? 0.6 : 1;
+      var percent = value < max ? value / max : 1;
+      var styles = reactcss__WEBPACK_IMPORTED_MODULE_3___default()({
+        "default": {
+          resize: {
+            position: 'relative',
+            display: 'flex',
+            rowDirection: 'column',
+            flex: '1 0 auto',
+            overflow: 'hidden' // Fixes IE scrollbars issue
+          },
 
-        svg: {
-          position: 'absolute',
-          top: this.state.top,
-          left: this.state.left,
-          transform: `matrix(${scale}, 0, 0, ${scale}, ${translateX}, ${translateY})`
+          svg: {
+            position: 'absolute',
+            top: this.state.top,
+            left: this.state.left,
+            transform: "matrix(".concat(scale, ", 0, 0, ").concat(scale, ", ").concat(translateX, ", ").concat(translateY, ")")
+          },
+          innerLine: {
+            strokeWidth: this.props.innerLine
+          },
+          gaugeLine: {
+            strokeWidth: this.props.gaugeLine
+          }
         },
-        innerLine: {
+        half: {
+          svg: {
+            transform: "matrix(".concat(scale, ", 0, 0, ").concat(scale, ", ").concat(translateX, ", ").concat(translateY, ")")
+          }
+        }
+      }, {
+        half: type === 'half'
+      });
+      var props = {
+        circle: {
+          r: 50,
+          cx: 60,
+          cy: 60,
+          fill: 'rgba(0,0,0,0)',
+          stroke: color,
+          strokeWidth: this.props.gaugeLine,
+          strokeDasharray: "".concat(percent * sliceSize * size, " ").concat(size),
+          transform: 'rotate(-90 60 60)'
+        },
+        circleBackground: {
+          r: 50,
+          cx: 60,
+          cy: 60,
+          fill: 'rgba(0,0,0,0)',
+          stroke: _constants_chart__WEBPACK_IMPORTED_MODULE_5__["COLORS"].LINE_COLOR,
+          strokeDasharray: "".concat(sliceSize * size, " ").concat(size),
           strokeWidth: this.props.innerLine
+        }
+      };
+      if (type === 'half') {
+        props.circle.transform = 'rotate(-197.8 60 60)';
+        props.circleBackground.transform = 'rotate(162 60 60)';
+      }
+      if (this.props.innerColor) {
+        props.circleBackground.stroke = this.props.innerColor;
+      }
+      var svg;
+      if (type === 'half') {
+        svg = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("svg", {
+          width: 120.72,
+          height: 78.72
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("circle", _extends({}, props.circleBackground, {
+          style: styles.innerLine
+        })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("circle", _extends({}, props.circle, {
+          style: styles.gaugeLine
+        })));
+      } else {
+        svg = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("svg", {
+          width: 120.72,
+          height: 120.72
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("circle", props.circleBackground), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("circle", props.circle));
+      }
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+        ref: function ref(el) {
+          return _this3.resize = el;
         },
-        gaugeLine: {
-          strokeWidth: this.props.gaugeLine
+        style: styles.resize
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+        style: styles.svg,
+        ref: function ref(el) {
+          return _this3.inner = el;
         }
-      },
-      half: {
-        svg: {
-          transform: `matrix(${scale}, 0, 0, ${scale}, ${translateX}, ${translateY})`
-        }
-      }
-    }, {
-      half: type === 'half'
-    });
-    const props = {
-      circle: {
-        r: 50,
-        cx: 60,
-        cy: 60,
-        fill: 'rgba(0,0,0,0)',
-        stroke: color,
-        strokeWidth: this.props.gaugeLine,
-        strokeDasharray: `${percent * sliceSize * size} ${size}`,
-        transform: 'rotate(-90 60 60)'
-      },
-      circleBackground: {
-        r: 50,
-        cx: 60,
-        cy: 60,
-        fill: 'rgba(0,0,0,0)',
-        stroke: _constants_chart__WEBPACK_IMPORTED_MODULE_5__["COLORS"].LINE_COLOR,
-        strokeDasharray: `${sliceSize * size} ${size}`,
-        strokeWidth: this.props.innerLine
-      }
-    };
-    if (type === 'half') {
-      props.circle.transform = 'rotate(-197.8 60 60)';
-      props.circleBackground.transform = 'rotate(162 60 60)';
+      }, svg));
     }
-    if (this.props.innerColor) {
-      props.circleBackground.stroke = this.props.innerColor;
-    }
-    let svg;
-    if (type === 'half') {
-      svg = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("svg", {
-        width: 120.72,
-        height: 78.72
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("circle", _extends({}, props.circleBackground, {
-        style: styles.innerLine
-      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("circle", _extends({}, props.circle, {
-        style: styles.gaugeLine
-      })));
-    } else {
-      svg = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("svg", {
-        width: 120.72,
-        height: 120.72
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("circle", props.circleBackground), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("circle", props.circle));
-    }
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-      ref: el => this.resize = el,
-      style: styles.resize
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-      style: styles.svg,
-      ref: el => this.inner = el
-    }, svg));
-  }
-}
+  }]);
+  return GaugeVis;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
 GaugeVis.defaultProps = {
   innerLine: 2,
   gaugeLine: 10
@@ -18606,6 +19602,19 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var reactcss__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! reactcss */ "../../../node_modules/reactcss/lib/index.js");
 /* harmony import */ var reactcss__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(reactcss__WEBPACK_IMPORTED_MODULE_4__);
 /* harmony import */ var _lib_calculate_coordinates__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../lib/calculate_coordinates */ "./public/application/visualizations/lib/calculate_coordinates.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -18642,127 +19651,152 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-class Metric extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  constructor(props) {
-    super(props);
-    this.state = {
+var Metric = /*#__PURE__*/function (_Component) {
+  _inherits(Metric, _Component);
+  var _super = _createSuper(Metric);
+  function Metric(props) {
+    var _this;
+    _classCallCheck(this, Metric);
+    _this = _super.call(this, props);
+    _this.state = {
       scale: 1,
       left: 0,
       top: 0,
       translateX: 1,
       translateY: 1
     };
-    this.handleResize = this.handleResize.bind(this);
+    _this.handleResize = _this.handleResize.bind(_assertThisInitialized(_this));
+    return _this;
   }
-  UNSAFE_componentWillMount() {
-    const check = () => {
-      this.timeout = setTimeout(() => {
-        const newState = Object(_lib_calculate_coordinates__WEBPACK_IMPORTED_MODULE_5__["calculateCoordinates"])(this.inner, this.resize, this.state);
-        if (newState && this.state && !lodash__WEBPACK_IMPORTED_MODULE_2___default.a.isEqual(newState, this.state)) {
-          this.handleResize();
-        }
-        check();
-      }, 500);
-    };
-    check();
-  }
-  componentWillUnmount() {
-    clearTimeout(this.timeout);
-  }
-  componentDidMount() {
-    this.handleResize();
-  }
-  handleResize() {
-    // Bingo!
-    const newState = Object(_lib_calculate_coordinates__WEBPACK_IMPORTED_MODULE_5__["calculateCoordinates"])(this.inner, this.resize, this.state);
-    this.setState(newState);
-  }
-  render() {
-    const {
-      metric,
-      secondary
-    } = this.props;
-    const {
-      scale,
-      translateX,
-      translateY
-    } = this.state;
-    const primaryFormatter = metric && (metric.tickFormatter || metric.formatter) || (n => n);
-    const primaryValue = primaryFormatter(Object(_plugins_vis_type_timeseries_common_get_last_value__WEBPACK_IMPORTED_MODULE_3__["getLastValue"])(metric && metric.data || 0));
-    const styles = reactcss__WEBPACK_IMPORTED_MODULE_4___default()({
-      default: {
-        container: {},
-        inner: {
-          top: this.state.top || 0,
-          left: this.state.left || 0,
-          transform: `matrix(${scale}, 0, 0, ${scale}, ${translateX}, ${translateY})`
+  _createClass(Metric, [{
+    key: "UNSAFE_componentWillMount",
+    value: function UNSAFE_componentWillMount() {
+      var _this2 = this;
+      var check = function check() {
+        _this2.timeout = setTimeout(function () {
+          var newState = Object(_lib_calculate_coordinates__WEBPACK_IMPORTED_MODULE_5__["calculateCoordinates"])(_this2.inner, _this2.resize, _this2.state);
+          if (newState && _this2.state && !lodash__WEBPACK_IMPORTED_MODULE_2___default.a.isEqual(newState, _this2.state)) {
+            _this2.handleResize();
+          }
+          check();
+        }, 500);
+      };
+      check();
+    }
+  }, {
+    key: "componentWillUnmount",
+    value: function componentWillUnmount() {
+      clearTimeout(this.timeout);
+    }
+  }, {
+    key: "componentDidMount",
+    value: function componentDidMount() {
+      this.handleResize();
+    }
+  }, {
+    key: "handleResize",
+    value: function handleResize() {
+      // Bingo!
+      var newState = Object(_lib_calculate_coordinates__WEBPACK_IMPORTED_MODULE_5__["calculateCoordinates"])(this.inner, this.resize, this.state);
+      this.setState(newState);
+    }
+  }, {
+    key: "render",
+    value: function render() {
+      var _this3 = this;
+      var _this$props = this.props,
+        metric = _this$props.metric,
+        secondary = _this$props.secondary;
+      var _this$state = this.state,
+        scale = _this$state.scale,
+        translateX = _this$state.translateX,
+        translateY = _this$state.translateY;
+      var primaryFormatter = metric && (metric.tickFormatter || metric.formatter) || function (n) {
+        return n;
+      };
+      var primaryValue = primaryFormatter(Object(_plugins_vis_type_timeseries_common_get_last_value__WEBPACK_IMPORTED_MODULE_3__["getLastValue"])(metric && metric.data || 0));
+      var styles = reactcss__WEBPACK_IMPORTED_MODULE_4___default()({
+        "default": {
+          container: {},
+          inner: {
+            top: this.state.top || 0,
+            left: this.state.left || 0,
+            transform: "matrix(".concat(scale, ", 0, 0, ").concat(scale, ", ").concat(translateX, ", ").concat(translateY, ")")
+          },
+          primary_value: {},
+          secondary_value: {}
         },
-        primary_value: {},
-        secondary_value: {}
-      },
-      reversed: {
-        primary_value: {},
-        secondary_value: {}
+        reversed: {
+          primary_value: {},
+          secondary_value: {}
+        }
+      }, this.props);
+      if (this.props.backgroundColor) styles.container.backgroundColor = this.props.backgroundColor;
+      if (metric && metric.color) styles.primary_value.color = metric.color;
+      var primaryLabel;
+      if (metric && metric.label) {
+        primaryLabel = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+          className: "tvbVisMetric__label--primary"
+        }, metric.label);
       }
-    }, this.props);
-    if (this.props.backgroundColor) styles.container.backgroundColor = this.props.backgroundColor;
-    if (metric && metric.color) styles.primary_value.color = metric.color;
-    let primaryLabel;
-    if (metric && metric.label) {
-      primaryLabel = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-        className: "tvbVisMetric__label--primary"
-      }, metric.label);
-    }
-    let secondarySnippet;
-    if (secondary) {
-      const secondaryFormatter = secondary.formatter || (n => n);
-      const secondaryValue = secondaryFormatter(Object(_plugins_vis_type_timeseries_common_get_last_value__WEBPACK_IMPORTED_MODULE_3__["getLastValue"])(secondary.data));
-      if (secondary.color) styles.secondary_value.color = secondary.color;
-      let secondaryLabel;
-      if (secondary.label) {
-        secondaryLabel = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-          className: "tvbVisMetric__label--secondary"
-        }, secondary.label);
+      var secondarySnippet;
+      if (secondary) {
+        var secondaryFormatter = secondary.formatter || function (n) {
+          return n;
+        };
+        var secondaryValue = secondaryFormatter(Object(_plugins_vis_type_timeseries_common_get_last_value__WEBPACK_IMPORTED_MODULE_3__["getLastValue"])(secondary.data));
+        if (secondary.color) styles.secondary_value.color = secondary.color;
+        var secondaryLabel;
+        if (secondary.label) {
+          secondaryLabel = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+            className: "tvbVisMetric__label--secondary"
+          }, secondary.label);
+        }
+        secondarySnippet = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+          className: "tvbVisMetric__secondary"
+        }, secondaryLabel, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+          style: styles.secondary_value,
+          className: "tvbVisMetric__value--secondary"
+        }, secondaryValue));
       }
-      secondarySnippet = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-        className: "tvbVisMetric__secondary"
-      }, secondaryLabel, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-        style: styles.secondary_value,
-        className: "tvbVisMetric__value--secondary"
-      }, secondaryValue));
+      var additionalLabel;
+      if (this.props.additionalLabel) {
+        additionalLabel = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+          className: "tvbVisMetric__label--additional"
+        }, this.props.additionalLabel);
+      }
+      var className = 'tvbVisMetric';
+      if (!styles.container.backgroundColor) {
+        className += ' tvbVisMetric--noBackground';
+      }
+      if (this.props.reversed) {
+        className += ' tvbVisMetric--reversed';
+      }
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+        className: className,
+        style: styles.container
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+        ref: function ref(el) {
+          return _this3.resize = el;
+        },
+        className: "tvbVisMetric__resize"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+        ref: function ref(el) {
+          return _this3.inner = el;
+        },
+        className: "tvbVisMetric__inner",
+        style: styles.inner
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+        className: "tvbVisMetric__primary"
+      }, primaryLabel, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+        style: styles.primary_value,
+        "data-test-subj": "tsvbMetricValue",
+        className: "tvbVisMetric__value--primary"
+      }, primaryValue)), secondarySnippet, additionalLabel)));
     }
-    let additionalLabel;
-    if (this.props.additionalLabel) {
-      additionalLabel = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-        className: "tvbVisMetric__label--additional"
-      }, this.props.additionalLabel);
-    }
-    let className = 'tvbVisMetric';
-    if (!styles.container.backgroundColor) {
-      className += ' tvbVisMetric--noBackground';
-    }
-    if (this.props.reversed) {
-      className += ' tvbVisMetric--reversed';
-    }
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-      className: className,
-      style: styles.container
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-      ref: el => this.resize = el,
-      className: "tvbVisMetric__resize"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-      ref: el => this.inner = el,
-      className: "tvbVisMetric__inner",
-      style: styles.inner
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-      className: "tvbVisMetric__primary"
-    }, primaryLabel, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-      style: styles.primary_value,
-      "data-test-subj": "tsvbMetricValue",
-      className: "tvbVisMetric__value--primary"
-    }, primaryValue)), secondarySnippet, additionalLabel)));
-  }
-}
+  }]);
+  return Metric;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
 Metric.propTypes = {
   backgroundColor: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.string,
   metric: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.object,
@@ -18790,6 +19824,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _utils_series_styles__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../utils/series_styles */ "./public/application/visualizations/views/timeseries/utils/series_styles.js");
 /* harmony import */ var _model_charts__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../model/charts */ "./public/application/visualizations/views/timeseries/model/charts.js");
 /* harmony import */ var _constants__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../../constants */ "./public/application/visualizations/constants/index.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -18825,57 +19865,55 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function AreaSeriesDecorator({
-  seriesId,
-  seriesGroupId,
-  name,
-  data,
-  hideInLegend,
-  lines,
-  color,
-  stackAccessors,
-  stackMode,
-  points,
-  xScaleType,
-  yScaleType,
-  timeZone,
-  enableHistogramMode,
-  useDefaultGroupDomain,
-  sortIndex,
-  y1AccessorFormat,
-  y0AccessorFormat,
-  tickFormat
-}) {
-  const id = seriesId;
-  const groupId = seriesGroupId;
-  const areaSeriesStyle = Object(_utils_series_styles__WEBPACK_IMPORTED_MODULE_2__["getAreaStyles"])({
-    points,
-    lines,
-    color
+function AreaSeriesDecorator(_ref) {
+  var seriesId = _ref.seriesId,
+    seriesGroupId = _ref.seriesGroupId,
+    name = _ref.name,
+    data = _ref.data,
+    hideInLegend = _ref.hideInLegend,
+    lines = _ref.lines,
+    color = _ref.color,
+    stackAccessors = _ref.stackAccessors,
+    stackMode = _ref.stackMode,
+    points = _ref.points,
+    xScaleType = _ref.xScaleType,
+    yScaleType = _ref.yScaleType,
+    timeZone = _ref.timeZone,
+    enableHistogramMode = _ref.enableHistogramMode,
+    useDefaultGroupDomain = _ref.useDefaultGroupDomain,
+    sortIndex = _ref.sortIndex,
+    y1AccessorFormat = _ref.y1AccessorFormat,
+    y0AccessorFormat = _ref.y0AccessorFormat,
+    tickFormat = _ref.tickFormat;
+  var id = seriesId;
+  var groupId = seriesGroupId;
+  var areaSeriesStyle = Object(_utils_series_styles__WEBPACK_IMPORTED_MODULE_2__["getAreaStyles"])({
+    points: points,
+    lines: lines,
+    color: color
   });
-  const seriesSettings = {
-    id,
-    name,
-    groupId,
-    data,
-    color,
-    hideInLegend,
+  var seriesSettings = _objectSpread({
+    id: id,
+    name: name,
+    groupId: groupId,
+    data: data,
+    color: color,
+    hideInLegend: hideInLegend,
     xAccessor: _constants__WEBPACK_IMPORTED_MODULE_4__["X_ACCESSOR_INDEX"],
     yAccessors: _constants__WEBPACK_IMPORTED_MODULE_4__["Y_ACCESSOR_INDEXES"],
     y0Accessors: lines.mode === 'band' ? _constants__WEBPACK_IMPORTED_MODULE_4__["Y0_ACCESSOR_INDEXES"] : undefined,
-    y1AccessorFormat,
-    y0AccessorFormat,
-    stackAccessors,
-    stackMode,
-    xScaleType,
-    yScaleType,
-    timeZone,
-    enableHistogramMode,
-    useDefaultGroupDomain,
-    sortIndex,
-    tickFormat,
-    ...areaSeriesStyle
-  };
+    y1AccessorFormat: y1AccessorFormat,
+    y0AccessorFormat: y0AccessorFormat,
+    stackAccessors: stackAccessors,
+    stackMode: stackMode,
+    xScaleType: xScaleType,
+    yScaleType: yScaleType,
+    timeZone: timeZone,
+    enableHistogramMode: enableHistogramMode,
+    useDefaultGroupDomain: useDefaultGroupDomain,
+    sortIndex: sortIndex,
+    tickFormat: tickFormat
+  }, areaSeriesStyle);
   if (enableHistogramMode) {
     seriesSettings.histogramModeAlignment = 'center';
   }
@@ -18906,6 +19944,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _utils_series_styles__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../utils/series_styles */ "./public/application/visualizations/views/timeseries/utils/series_styles.js");
 /* harmony import */ var _model_charts__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../model/charts */ "./public/application/visualizations/views/timeseries/model/charts.js");
 /* harmony import */ var _constants__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../../constants */ "./public/application/visualizations/constants/index.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -18941,52 +19985,50 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function BarSeriesDecorator({
-  seriesId,
-  seriesGroupId,
-  name,
-  data,
-  hideInLegend,
-  bars,
-  color,
-  stackAccessors,
-  stackMode,
-  xScaleType,
-  yScaleType,
-  timeZone,
-  enableHistogramMode,
-  useDefaultGroupDomain,
-  sortIndex,
-  y1AccessorFormat,
-  y0AccessorFormat,
-  tickFormat
-}) {
-  const id = seriesId;
-  const groupId = seriesGroupId;
-  const barSeriesStyle = Object(_utils_series_styles__WEBPACK_IMPORTED_MODULE_2__["getBarStyles"])(bars, color);
-  const seriesSettings = {
-    id,
-    name,
-    groupId,
-    data,
-    color,
-    hideInLegend,
+function BarSeriesDecorator(_ref) {
+  var seriesId = _ref.seriesId,
+    seriesGroupId = _ref.seriesGroupId,
+    name = _ref.name,
+    data = _ref.data,
+    hideInLegend = _ref.hideInLegend,
+    bars = _ref.bars,
+    color = _ref.color,
+    stackAccessors = _ref.stackAccessors,
+    stackMode = _ref.stackMode,
+    xScaleType = _ref.xScaleType,
+    yScaleType = _ref.yScaleType,
+    timeZone = _ref.timeZone,
+    enableHistogramMode = _ref.enableHistogramMode,
+    useDefaultGroupDomain = _ref.useDefaultGroupDomain,
+    sortIndex = _ref.sortIndex,
+    y1AccessorFormat = _ref.y1AccessorFormat,
+    y0AccessorFormat = _ref.y0AccessorFormat,
+    tickFormat = _ref.tickFormat;
+  var id = seriesId;
+  var groupId = seriesGroupId;
+  var barSeriesStyle = Object(_utils_series_styles__WEBPACK_IMPORTED_MODULE_2__["getBarStyles"])(bars, color);
+  var seriesSettings = _objectSpread({
+    id: id,
+    name: name,
+    groupId: groupId,
+    data: data,
+    color: color,
+    hideInLegend: hideInLegend,
     xAccessor: _constants__WEBPACK_IMPORTED_MODULE_4__["X_ACCESSOR_INDEX"],
     yAccessors: _constants__WEBPACK_IMPORTED_MODULE_4__["Y_ACCESSOR_INDEXES"],
     y0Accessors: bars.mode === 'band' ? _constants__WEBPACK_IMPORTED_MODULE_4__["Y0_ACCESSOR_INDEXES"] : undefined,
-    y1AccessorFormat,
-    y0AccessorFormat,
-    stackAccessors,
-    stackMode,
-    xScaleType,
-    yScaleType,
-    timeZone,
-    enableHistogramMode,
-    useDefaultGroupDomain,
-    sortIndex,
-    tickFormat,
-    ...barSeriesStyle
-  };
+    y1AccessorFormat: y1AccessorFormat,
+    y0AccessorFormat: y0AccessorFormat,
+    stackAccessors: stackAccessors,
+    stackMode: stackMode,
+    xScaleType: xScaleType,
+    yScaleType: yScaleType,
+    timeZone: timeZone,
+    enableHistogramMode: enableHistogramMode,
+    useDefaultGroupDomain: useDefaultGroupDomain,
+    sortIndex: sortIndex,
+    tickFormat: tickFormat
+  }, barSeriesStyle);
   if (enableHistogramMode) {
     seriesSettings.histogramModeAlignment = 'center';
   }
@@ -19028,6 +20070,18 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _decorators_bar_decorator__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./decorators/bar_decorator */ "./public/application/visualizations/views/timeseries/decorators/bar_decorator.js");
 /* harmony import */ var _utils_stack_format__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./utils/stack_format */ "./public/application/visualizations/views/timeseries/utils/stack_format.js");
 /* harmony import */ var _utils_theme__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./utils/theme */ "./public/application/visualizations/views/timeseries/utils/theme.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -19071,77 +20125,85 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const generateAnnotationData = (values, formatter) => values.map(({
-  key,
-  docs
-}) => ({
-  dataValue: key,
-  details: docs[0],
-  header: formatter({
-    value: key
-  })
-}));
-const decorateFormatter = formatter => ({
-  value
-}) => formatter(value);
-const handleCursorUpdate = cursor => {
+var generateAnnotationData = function generateAnnotationData(values, formatter) {
+  return values.map(function (_ref) {
+    var key = _ref.key,
+      docs = _ref.docs;
+    return {
+      dataValue: key,
+      details: docs[0],
+      header: formatter({
+        value: key
+      })
+    };
+  });
+};
+var decorateFormatter = function decorateFormatter(formatter) {
+  return function (_ref2) {
+    var value = _ref2.value;
+    return formatter(value);
+  };
+};
+var handleCursorUpdate = function handleCursorUpdate(cursor) {
   _lib_active_cursor__WEBPACK_IMPORTED_MODULE_6__["eventBus"].trigger(_lib_active_cursor__WEBPACK_IMPORTED_MODULE_6__["ACTIVE_CURSOR"], cursor);
 };
-const TimeSeries = ({
-  backgroundColor,
-  showGrid,
-  legend,
-  legendPosition,
-  tooltipMode,
-  xAxisLabel,
-  series,
-  yAxis,
-  onBrush,
-  xAxisFormatter,
-  annotations
-}) => {
-  const chartRef = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])();
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
-    const updateCursor = (_, cursor) => {
+var TimeSeries = function TimeSeries(_ref3) {
+  var backgroundColor = _ref3.backgroundColor,
+    showGrid = _ref3.showGrid,
+    legend = _ref3.legend,
+    legendPosition = _ref3.legendPosition,
+    tooltipMode = _ref3.tooltipMode,
+    xAxisLabel = _ref3.xAxisLabel,
+    series = _ref3.series,
+    yAxis = _ref3.yAxis,
+    onBrush = _ref3.onBrush,
+    xAxisFormatter = _ref3.xAxisFormatter,
+    annotations = _ref3.annotations;
+  var chartRef = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])();
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
+    var updateCursor = function updateCursor(_, cursor) {
       if (chartRef.current) {
         chartRef.current.dispatchExternalPointerEvent(cursor);
       }
     };
     _lib_active_cursor__WEBPACK_IMPORTED_MODULE_6__["eventBus"].on(_lib_active_cursor__WEBPACK_IMPORTED_MODULE_6__["ACTIVE_CURSOR"], updateCursor);
-    return () => {
+    return function () {
       _lib_active_cursor__WEBPACK_IMPORTED_MODULE_6__["eventBus"].off(_lib_active_cursor__WEBPACK_IMPORTED_MODULE_6__["ACTIVE_CURSOR"], undefined, updateCursor);
     };
   }, []);
-  const tooltipFormatter = decorateFormatter(xAxisFormatter);
-  const uiSettings = Object(_services__WEBPACK_IMPORTED_MODULE_7__["getUISettings"])();
-  const timeZone = Object(_lib_get_timezone__WEBPACK_IMPORTED_MODULE_5__["getTimezone"])(uiSettings);
-  const hasBarChart = series.some(({
-    bars
-  }) => bars === null || bars === void 0 ? void 0 : bars.show);
+  var tooltipFormatter = decorateFormatter(xAxisFormatter);
+  var uiSettings = Object(_services__WEBPACK_IMPORTED_MODULE_7__["getUISettings"])();
+  var timeZone = Object(_lib_get_timezone__WEBPACK_IMPORTED_MODULE_5__["getTimezone"])(uiSettings);
+  var hasBarChart = series.some(function (_ref4) {
+    var bars = _ref4.bars;
+    return bars === null || bars === void 0 ? void 0 : bars.show;
+  });
 
   // apply legend style change if bgColor is configured
-  const classes = classnames__WEBPACK_IMPORTED_MODULE_2___default()('tvbVisTimeSeries', Object(_utils_theme__WEBPACK_IMPORTED_MODULE_12__["getChartClasses"])(backgroundColor));
+  var classes = classnames__WEBPACK_IMPORTED_MODULE_2___default()('tvbVisTimeSeries', Object(_utils_theme__WEBPACK_IMPORTED_MODULE_12__["getChartClasses"])(backgroundColor));
 
   // If the color isn't configured by the user, use the color mapping service
   // to assign a color from the OpenSearch Dashboards palette. Colors will be shared across the
   // session, including dashboards.
-  const {
-    colors,
-    theme: themeService
-  } = Object(_services__WEBPACK_IMPORTED_MODULE_7__["getChartsSetup"])();
-  const baseTheme = Object(_utils_theme__WEBPACK_IMPORTED_MODULE_12__["getBaseTheme"])(themeService.useChartsBaseTheme(), backgroundColor);
-  colors.mappedColors.mapKeys(series.filter(({
-    color
-  }) => !color).map(({
-    label
-  }) => label));
-  const onBrushEndListener = ({
-    x
-  }) => {
+  var _getChartsSetup = Object(_services__WEBPACK_IMPORTED_MODULE_7__["getChartsSetup"])(),
+    colors = _getChartsSetup.colors,
+    themeService = _getChartsSetup.theme;
+  var baseTheme = Object(_utils_theme__WEBPACK_IMPORTED_MODULE_12__["getBaseTheme"])(themeService.useChartsBaseTheme(), backgroundColor);
+  colors.mappedColors.mapKeys(series.filter(function (_ref5) {
+    var color = _ref5.color;
+    return !color;
+  }).map(function (_ref6) {
+    var label = _ref6.label;
+    return label;
+  }));
+  var onBrushEndListener = function onBrushEndListener(_ref7) {
+    var x = _ref7.x;
     if (!x) {
       return;
     }
-    const [min, max] = x;
+    var _x = _slicedToArray(x, 2),
+      min = _x[0],
+      max = _x[1];
     onBrush(min, max);
   };
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_charts__WEBPACK_IMPORTED_MODULE_3__["Chart"], {
@@ -19177,14 +20239,13 @@ const TimeSeries = ({
         visible: false
       }
     }
-  }), annotations.map(({
-    id,
-    data,
-    icon,
-    color
-  }) => {
-    const dataValues = generateAnnotationData(data, tooltipFormatter);
-    const style = {
+  }), annotations.map(function (_ref8) {
+    var id = _ref8.id,
+      data = _ref8.data,
+      icon = _ref8.icon,
+      color = _ref8.color;
+    var dataValues = generateAnnotationData(data, tooltipFormatter);
+    var style = {
       line: {
         stroke: color
       }
@@ -19200,30 +20261,29 @@ const TimeSeries = ({
       hideLinesTooltips: true,
       style: style
     });
-  }), series.map(({
-    id,
-    label,
-    bars,
-    lines,
-    data,
-    hideInLegend,
-    xScaleType,
-    yScaleType,
-    groupId,
-    color,
-    stack,
-    points,
-    useDefaultGroupDomain,
-    y1AccessorFormat,
-    y0AccessorFormat,
-    tickFormat
-  }, sortIndex) => {
-    const stackAccessors = Object(_utils_stack_format__WEBPACK_IMPORTED_MODULE_11__["getStackAccessors"])(stack);
-    const isPercentage = stack === _constants__WEBPACK_IMPORTED_MODULE_8__["STACKED_OPTIONS"].PERCENT;
-    const isStacked = stack !== _constants__WEBPACK_IMPORTED_MODULE_8__["STACKED_OPTIONS"].NONE;
-    const key = `${id}-${label}`;
+  }), series.map(function (_ref9, sortIndex) {
+    var id = _ref9.id,
+      label = _ref9.label,
+      bars = _ref9.bars,
+      lines = _ref9.lines,
+      data = _ref9.data,
+      hideInLegend = _ref9.hideInLegend,
+      xScaleType = _ref9.xScaleType,
+      yScaleType = _ref9.yScaleType,
+      groupId = _ref9.groupId,
+      color = _ref9.color,
+      stack = _ref9.stack,
+      points = _ref9.points,
+      useDefaultGroupDomain = _ref9.useDefaultGroupDomain,
+      y1AccessorFormat = _ref9.y1AccessorFormat,
+      y0AccessorFormat = _ref9.y0AccessorFormat,
+      tickFormat = _ref9.tickFormat;
+    var stackAccessors = Object(_utils_stack_format__WEBPACK_IMPORTED_MODULE_11__["getStackAccessors"])(stack);
+    var isPercentage = stack === _constants__WEBPACK_IMPORTED_MODULE_8__["STACKED_OPTIONS"].PERCENT;
+    var isStacked = stack !== _constants__WEBPACK_IMPORTED_MODULE_8__["STACKED_OPTIONS"].NONE;
+    var key = "".concat(id, "-").concat(label);
     // Only use color mapping if there is no color from the server
-    const finalColor = color !== null && color !== void 0 ? color : colors.mappedColors.mapping[label];
+    var finalColor = color !== null && color !== void 0 ? color : colors.mappedColors.mapping[label];
     if (bars !== null && bars !== void 0 && bars.show) {
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_decorators_bar_decorator__WEBPACK_IMPORTED_MODULE_10__["BarSeriesDecorator"], {
         key: key,
@@ -19272,34 +20332,33 @@ const TimeSeries = ({
       });
     }
     return null;
-  }), yAxis.map(({
-    id,
-    groupId,
-    position,
-    tickFormatter,
-    domain,
-    hide
-  }) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_charts__WEBPACK_IMPORTED_MODULE_3__["Axis"], {
-    key: groupId,
-    groupId: groupId,
-    id: id,
-    position: position,
-    domain: domain,
-    hide: hide,
-    gridLine: {
-      ..._constants__WEBPACK_IMPORTED_MODULE_8__["GRID_LINE_CONFIG"],
-      visible: showGrid
-    },
-    tickFormat: tickFormatter
-  })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_charts__WEBPACK_IMPORTED_MODULE_3__["Axis"], {
+  }), yAxis.map(function (_ref10) {
+    var id = _ref10.id,
+      groupId = _ref10.groupId,
+      position = _ref10.position,
+      tickFormatter = _ref10.tickFormatter,
+      domain = _ref10.domain,
+      hide = _ref10.hide;
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_charts__WEBPACK_IMPORTED_MODULE_3__["Axis"], {
+      key: groupId,
+      groupId: groupId,
+      id: id,
+      position: position,
+      domain: domain,
+      hide: hide,
+      gridLine: _objectSpread(_objectSpread({}, _constants__WEBPACK_IMPORTED_MODULE_8__["GRID_LINE_CONFIG"]), {}, {
+        visible: showGrid
+      }),
+      tickFormat: tickFormatter
+    });
+  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_charts__WEBPACK_IMPORTED_MODULE_3__["Axis"], {
     id: "bottom",
     position: _elastic_charts__WEBPACK_IMPORTED_MODULE_3__["Position"].Bottom,
     title: xAxisLabel,
     tickFormat: xAxisFormatter,
-    gridLine: {
-      ..._constants__WEBPACK_IMPORTED_MODULE_8__["GRID_LINE_CONFIG"],
+    gridLine: _objectSpread(_objectSpread({}, _constants__WEBPACK_IMPORTED_MODULE_8__["GRID_LINE_CONFIG"]), {}, {
       visible: showGrid
-    }
+    })
   }));
 };
 TimeSeries.defaultProps = {
@@ -19334,6 +20393,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ChartsEntities", function() { return ChartsEntities; });
 /* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! prop-types */ "../../../node_modules/prop-types/index.js");
 /* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_0__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -19365,7 +20430,7 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const Chart = {
+var Chart = {
   seriesId: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.string.isRequired,
   seriesGroupId: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.string.isRequired,
   name: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.string.isRequired,
@@ -19385,16 +20450,14 @@ const Chart = {
   useDefaultGroupDomain: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.bool,
   sortIndex: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.number
 };
-const BarChart = {
-  ...Chart,
+var BarChart = _objectSpread(_objectSpread({}, Chart), {}, {
   bars: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.shape({
     fill: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.number,
     lineWidth: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.number,
-    show: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.boolean
+    show: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a["boolean"]
   }).isRequired
-};
-const AreaChart = {
-  ...Chart,
+});
+var AreaChart = _objectSpread(_objectSpread({}, Chart), {}, {
   lines: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.shape({
     fill: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.number,
     lineWidth: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.number,
@@ -19406,10 +20469,10 @@ const AreaChart = {
     radius: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.number,
     show: prop_types__WEBPACK_IMPORTED_MODULE_0___default.a.bool
   }).isRequired
-};
-const ChartsEntities = {
-  BarChart,
-  AreaChart
+});
+var ChartsEntities = {
+  BarChart: BarChart,
+  AreaChart: AreaChart
 };
 
 /***/ }),
@@ -19458,49 +20521,54 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const DEFAULT_COLOR = '#000';
-const getAreaStyles = ({
-  points,
-  lines,
-  color
-}) => ({
-  areaSeriesStyle: {
-    line: {
-      stroke: color,
-      strokeWidth: Number(lines.lineWidth) || 0,
-      visible: Boolean(lines.show && lines.lineWidth)
+var DEFAULT_COLOR = '#000';
+var getAreaStyles = function getAreaStyles(_ref) {
+  var points = _ref.points,
+    lines = _ref.lines,
+    color = _ref.color;
+  return {
+    areaSeriesStyle: {
+      line: {
+        stroke: color,
+        strokeWidth: Number(lines.lineWidth) || 0,
+        visible: Boolean(lines.show && lines.lineWidth)
+      },
+      area: {
+        fill: color,
+        opacity: lines.fill <= 0 ? 0 : lines.fill,
+        visible: Boolean(lines.show)
+      },
+      point: {
+        radius: points.radius || 0.5,
+        stroke: color || DEFAULT_COLOR,
+        strokeWidth: points.lineWidth || 5,
+        visible: points.lineWidth > 0 && Boolean(points.show)
+      }
     },
-    area: {
-      fill: color,
-      opacity: lines.fill <= 0 ? 0 : lines.fill,
-      visible: Boolean(lines.show)
-    },
-    point: {
-      radius: points.radius || 0.5,
-      stroke: color || DEFAULT_COLOR,
-      strokeWidth: points.lineWidth || 5,
-      visible: points.lineWidth > 0 && Boolean(points.show)
+    curve: lines.steps ? _elastic_charts__WEBPACK_IMPORTED_MODULE_0__["CurveType"].CURVE_STEP : _elastic_charts__WEBPACK_IMPORTED_MODULE_0__["CurveType"].LINEAR
+  };
+};
+var getBarStyles = function getBarStyles(_ref2, color) {
+  var _ref2$show = _ref2.show,
+    show = _ref2$show === void 0 ? true : _ref2$show,
+    _ref2$lineWidth = _ref2.lineWidth,
+    lineWidth = _ref2$lineWidth === void 0 ? 0 : _ref2$lineWidth,
+    _ref2$fill = _ref2.fill,
+    fill = _ref2$fill === void 0 ? 1 : _ref2$fill;
+  return {
+    barSeriesStyle: {
+      rectBorder: {
+        stroke: color || DEFAULT_COLOR,
+        strokeWidth: lineWidth,
+        visible: show
+      },
+      rect: {
+        fill: color || DEFAULT_COLOR,
+        opacity: fill
+      }
     }
-  },
-  curve: lines.steps ? _elastic_charts__WEBPACK_IMPORTED_MODULE_0__["CurveType"].CURVE_STEP : _elastic_charts__WEBPACK_IMPORTED_MODULE_0__["CurveType"].LINEAR
-});
-const getBarStyles = ({
-  show = true,
-  lineWidth = 0,
-  fill = 1
-}, color) => ({
-  barSeriesStyle: {
-    rectBorder: {
-      stroke: color || DEFAULT_COLOR,
-      strokeWidth: lineWidth,
-      visible: show
-    },
-    rect: {
-      fill: color || DEFAULT_COLOR,
-      opacity: fill
-    }
-  }
-});
+  };
+};
 
 /***/ }),
 
@@ -19546,7 +20614,7 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const getStackAccessors = stack => {
+var getStackAccessors = function getStackAccessors(stack) {
   switch (stack) {
     case _constants__WEBPACK_IMPORTED_MODULE_0__["STACKED_OPTIONS"].STACKED:
     case _constants__WEBPACK_IMPORTED_MODULE_0__["STACKED_OPTIONS"].STACKED_WITHIN_SERIES:
@@ -19574,6 +20642,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var color__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(color__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _elastic_charts__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @elastic/charts */ "@elastic/charts");
 /* harmony import */ var _elastic_charts__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_elastic_charts__WEBPACK_IMPORTED_MODULE_1__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -19613,9 +20687,10 @@ function computeRelativeLuminosity(rgb) {
 function computeContrast(rgb1, rgb2) {
   return color__WEBPACK_IMPORTED_MODULE_0___default()(rgb1).contrast(color__WEBPACK_IMPORTED_MODULE_0___default()(rgb2));
 }
-function getAAARelativeLum(bgColor, fgColor, ratio = 7) {
-  const relLum1 = computeRelativeLuminosity(bgColor);
-  const relLum2 = computeRelativeLuminosity(fgColor);
+function getAAARelativeLum(bgColor, fgColor) {
+  var ratio = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 7;
+  var relLum1 = computeRelativeLuminosity(bgColor);
+  var relLum2 = computeRelativeLuminosity(fgColor);
   if (relLum1 > relLum2) {
     // relLum1 is brighter, relLum2 is darker
     return (relLum1 + 0.05 - ratio * 0.05) / ratio;
@@ -19632,17 +20707,19 @@ function getGrayFromRelLum(relLum) {
   }
 }
 function getGrayRGBfromGray(gray) {
-  const g = Math.round(gray * 255);
-  return `rgb(${g},${g},${g})`;
+  var g = Math.round(gray * 255);
+  return "rgb(".concat(g, ",").concat(g, ",").concat(g, ")");
 }
-function getAAAGray(bgColor, fgColor, ratio = 7) {
-  const relLum = getAAARelativeLum(bgColor, fgColor, ratio);
-  const gray = getGrayFromRelLum(relLum);
+function getAAAGray(bgColor, fgColor) {
+  var ratio = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 7;
+  var relLum = getAAARelativeLum(bgColor, fgColor, ratio);
+  var gray = getGrayFromRelLum(relLum);
   return getGrayRGBfromGray(gray);
 }
-function findBestContrastColor(bgColor, lightFgColor, darkFgColor, ratio = 4.5) {
-  const lc = computeContrast(bgColor, lightFgColor);
-  const dc = computeContrast(bgColor, darkFgColor);
+function findBestContrastColor(bgColor, lightFgColor, darkFgColor) {
+  var ratio = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : 4.5;
+  var lc = computeContrast(bgColor, lightFgColor);
+  var dc = computeContrast(bgColor, darkFgColor);
   if (lc >= dc) {
     if (lc >= ratio) {
       return lightFgColor;
@@ -19664,7 +20741,7 @@ function isValidColor(color) {
   try {
     color__WEBPACK_IMPORTED_MODULE_0___default()(color);
     return true;
-  } catch {
+  } catch (_unused) {
     return false;
   }
 }
@@ -19679,38 +20756,32 @@ function getBaseTheme(baseTheme, bgColor) {
   if (!isValidColor(bgColor)) {
     return baseTheme;
   }
-  const bgLuminosity = computeRelativeLuminosity(bgColor);
-  const mainTheme = bgLuminosity <= 0.179 ? _elastic_charts__WEBPACK_IMPORTED_MODULE_1__["DARK_THEME"] : _elastic_charts__WEBPACK_IMPORTED_MODULE_1__["LIGHT_THEME"];
-  const color = findBestContrastColor(bgColor, _elastic_charts__WEBPACK_IMPORTED_MODULE_1__["LIGHT_THEME"].axes.axisTitle.fill, _elastic_charts__WEBPACK_IMPORTED_MODULE_1__["DARK_THEME"].axes.axisTitle.fill);
-  return {
-    ...mainTheme,
-    axes: {
-      ...mainTheme.axes,
-      axisTitle: {
-        ...mainTheme.axes.axisTitle,
+  var bgLuminosity = computeRelativeLuminosity(bgColor);
+  var mainTheme = bgLuminosity <= 0.179 ? _elastic_charts__WEBPACK_IMPORTED_MODULE_1__["DARK_THEME"] : _elastic_charts__WEBPACK_IMPORTED_MODULE_1__["LIGHT_THEME"];
+  var color = findBestContrastColor(bgColor, _elastic_charts__WEBPACK_IMPORTED_MODULE_1__["LIGHT_THEME"].axes.axisTitle.fill, _elastic_charts__WEBPACK_IMPORTED_MODULE_1__["DARK_THEME"].axes.axisTitle.fill);
+  return _objectSpread(_objectSpread({}, mainTheme), {}, {
+    axes: _objectSpread(_objectSpread({}, mainTheme.axes), {}, {
+      axisTitle: _objectSpread(_objectSpread({}, mainTheme.axes.axisTitle), {}, {
         fill: color
-      },
-      tickLabel: {
-        ...mainTheme.axes.tickLabel,
+      }),
+      tickLabel: _objectSpread(_objectSpread({}, mainTheme.axes.tickLabel), {}, {
         fill: color
-      },
-      axisLine: {
-        ...mainTheme.axes.axisLine,
+      }),
+      axisLine: _objectSpread(_objectSpread({}, mainTheme.axes.axisLine), {}, {
         stroke: color
-      },
-      tickLine: {
-        ...mainTheme.axes.tickLine,
+      }),
+      tickLine: _objectSpread(_objectSpread({}, mainTheme.axes.tickLine), {}, {
         stroke: color
-      }
-    }
-  };
+      })
+    })
+  });
 }
 function getChartClasses(bgColor) {
   // keep the original theme color if no bg color is specified
   if (typeof bgColor !== 'string') {
     return;
   }
-  const bgLuminosity = computeRelativeLuminosity(bgColor);
+  var bgLuminosity = computeRelativeLuminosity(bgColor);
   return bgLuminosity <= 0.179 ? 'tvbVisTimeSeriesDark' : 'tvbVisTimeSeriesLight';
 }
 
@@ -19733,9 +20804,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _plugins_vis_type_timeseries_common_get_last_value__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../../../../../plugins/vis_type_timeseries/common/get_last_value */ "./common/get_last_value.js");
 /* harmony import */ var reactcss__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! reactcss */ "../../../node_modules/reactcss/lib/index.js");
 /* harmony import */ var reactcss__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(reactcss__WEBPACK_IMPORTED_MODULE_3__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -19770,126 +20854,141 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-const RENDER_MODES = {
+var RENDER_MODES = {
   POSITIVE: 'positive',
   NEGATIVE: 'negative',
   MIXED: 'mixed'
 };
-class TopN extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  constructor(props) {
-    super(props);
-    this.tableRef = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createRef();
-    this.state = {
+var TopN = /*#__PURE__*/function (_Component) {
+  _inherits(TopN, _Component);
+  var _super = _createSuper(TopN);
+  function TopN(props) {
+    var _this;
+    _classCallCheck(this, TopN);
+    _this = _super.call(this, props);
+    _this.tableRef = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createRef();
+    _this.state = {
       labelMaxWidth: 150
     };
+    return _this;
   }
-  get labelMaxWidth() {
-    // calculate max-width of a label column as 35% of the table
-    return this.tableRef.current.offsetWidth * 0.35;
-  }
-  componentDidMount() {
-    this.setState({
-      labelMaxWidth: this.labelMaxWidth
-    });
-  }
-  componentDidUpdate(prevProps, prevState) {
-    if (prevState.labelMaxWidth !== this.labelMaxWidth) {
+  _createClass(TopN, [{
+    key: "labelMaxWidth",
+    get: function get() {
+      // calculate max-width of a label column as 35% of the table
+      return this.tableRef.current.offsetWidth * 0.35;
+    }
+  }, {
+    key: "componentDidMount",
+    value: function componentDidMount() {
       this.setState({
         labelMaxWidth: this.labelMaxWidth
       });
     }
-  }
-  handleClick(item) {
-    return () => {
-      if (this.props.onClick) {
-        this.props.onClick(item);
+  }, {
+    key: "componentDidUpdate",
+    value: function componentDidUpdate(prevProps, prevState) {
+      if (prevState.labelMaxWidth !== this.labelMaxWidth) {
+        this.setState({
+          labelMaxWidth: this.labelMaxWidth
+        });
       }
-    };
-  }
-  renderRow({
-    min,
-    max
-  }) {
-    return item => {
-      const renderMode = TopN.getRenderMode(min, max);
-      const key = `${item.id || item.label}`;
-      const lastValue = Object(_plugins_vis_type_timeseries_common_get_last_value__WEBPACK_IMPORTED_MODULE_2__["getLastValue"])(item.data);
-      const formatter = item.tickFormatter || this.props.tickFormatter;
-      const isPositiveValue = lastValue >= 0;
-      const intervalLength = TopN.calcDomain(renderMode, min, max);
-      // if both are 0, the division returns NaN causing unexpected behavior.
-      // For this it defaults to 0
-      const width = 100 * (Math.abs(lastValue) / intervalLength) || 0;
-      const styles = reactcss__WEBPACK_IMPORTED_MODULE_3___default()({
-        default: {
-          innerBar: {
-            ...TopN.calcInnerBarStyles(renderMode, isPositiveValue)
-          },
-          innerBarValue: {
-            ...TopN.calcInnerBarDivStyles(item, width, isPositiveValue)
-          },
-          label: {
-            maxWidth: this.state.labelMaxWidth
-          }
-        },
-        onClick: {
-          row: {
-            cursor: 'pointer'
-          }
-        }
-      }, this.props);
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("tr", {
-        key: key,
-        onClick: this.handleClick({
-          lastValue,
-          ...item
-        }),
-        style: styles.row
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("td", {
-        title: item.label,
-        className: "tvbVisTopN__label",
-        style: styles.label
-      }, item.label), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("td", {
-        width: "100%",
-        className: "tvbVisTopN__bar"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-        className: "tvbVisTopN__innerBar",
-        style: styles.innerBar
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-        style: styles.innerBarValue
-      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("td", {
-        className: "tvbVisTopN__value",
-        "data-test-subj": "tsvbTopNValue"
-      }, formatter(lastValue)));
-    };
-  }
-  render() {
-    if (!this.props.series) return null;
-    const intervalSettings = this.props.series.reduce((acc, series, index) => {
-      const value = Object(_plugins_vis_type_timeseries_common_get_last_value__WEBPACK_IMPORTED_MODULE_2__["getLastValue"])(series.data);
-      return {
-        min: !index || value < acc.min ? value : acc.min,
-        max: !index || value > acc.max ? value : acc.max
-      };
-    }, {
-      min: undefined,
-      max: undefined
-    });
-    const rows = this.props.series.map(this.renderRow(intervalSettings));
-    let className = 'tvbVisTopN';
-    if (this.props.reversed) {
-      className += ' tvbVisTopN--reversed';
     }
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-      className: className
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("table", {
-      className: "tvbVisTopN__table",
-      "data-test-subj": "tvbVisTopNTable",
-      ref: this.tableRef
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("tbody", null, rows)));
-  }
-}
-_defineProperty(TopN, "getRenderMode", (min, max) => {
+  }, {
+    key: "handleClick",
+    value: function handleClick(item) {
+      var _this2 = this;
+      return function () {
+        if (_this2.props.onClick) {
+          _this2.props.onClick(item);
+        }
+      };
+    }
+  }, {
+    key: "renderRow",
+    value: function renderRow(_ref) {
+      var _this3 = this;
+      var min = _ref.min,
+        max = _ref.max;
+      return function (item) {
+        var renderMode = TopN.getRenderMode(min, max);
+        var key = "".concat(item.id || item.label);
+        var lastValue = Object(_plugins_vis_type_timeseries_common_get_last_value__WEBPACK_IMPORTED_MODULE_2__["getLastValue"])(item.data);
+        var formatter = item.tickFormatter || _this3.props.tickFormatter;
+        var isPositiveValue = lastValue >= 0;
+        var intervalLength = TopN.calcDomain(renderMode, min, max);
+        // if both are 0, the division returns NaN causing unexpected behavior.
+        // For this it defaults to 0
+        var width = 100 * (Math.abs(lastValue) / intervalLength) || 0;
+        var styles = reactcss__WEBPACK_IMPORTED_MODULE_3___default()({
+          "default": {
+            innerBar: _objectSpread({}, TopN.calcInnerBarStyles(renderMode, isPositiveValue)),
+            innerBarValue: _objectSpread({}, TopN.calcInnerBarDivStyles(item, width, isPositiveValue)),
+            label: {
+              maxWidth: _this3.state.labelMaxWidth
+            }
+          },
+          onClick: {
+            row: {
+              cursor: 'pointer'
+            }
+          }
+        }, _this3.props);
+        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("tr", {
+          key: key,
+          onClick: _this3.handleClick(_objectSpread({
+            lastValue: lastValue
+          }, item)),
+          style: styles.row
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("td", {
+          title: item.label,
+          className: "tvbVisTopN__label",
+          style: styles.label
+        }, item.label), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("td", {
+          width: "100%",
+          className: "tvbVisTopN__bar"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+          className: "tvbVisTopN__innerBar",
+          style: styles.innerBar
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+          style: styles.innerBarValue
+        }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("td", {
+          className: "tvbVisTopN__value",
+          "data-test-subj": "tsvbTopNValue"
+        }, formatter(lastValue)));
+      };
+    }
+  }, {
+    key: "render",
+    value: function render() {
+      if (!this.props.series) return null;
+      var intervalSettings = this.props.series.reduce(function (acc, series, index) {
+        var value = Object(_plugins_vis_type_timeseries_common_get_last_value__WEBPACK_IMPORTED_MODULE_2__["getLastValue"])(series.data);
+        return {
+          min: !index || value < acc.min ? value : acc.min,
+          max: !index || value > acc.max ? value : acc.max
+        };
+      }, {
+        min: undefined,
+        max: undefined
+      });
+      var rows = this.props.series.map(this.renderRow(intervalSettings));
+      var className = 'tvbVisTopN';
+      if (this.props.reversed) {
+        className += ' tvbVisTopN--reversed';
+      }
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+        className: className
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("table", {
+        className: "tvbVisTopN__table",
+        "data-test-subj": "tvbVisTopNTable",
+        ref: this.tableRef
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("tbody", null, rows)));
+    }
+  }]);
+  return TopN;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
+_defineProperty(TopN, "getRenderMode", function (min, max) {
   if (min >= 0) {
     return RENDER_MODES.POSITIVE;
   } else if (max < 0) {
@@ -19897,22 +20996,20 @@ _defineProperty(TopN, "getRenderMode", (min, max) => {
   }
   return RENDER_MODES.MIXED;
 });
-_defineProperty(TopN, "calcInnerBarStyles", (renderMode, isPositive) => {
+_defineProperty(TopN, "calcInnerBarStyles", function (renderMode, isPositive) {
   if (renderMode === RENDER_MODES.MIXED) {
-    return {
-      [isPositive ? 'marginLeft' : 'marginRight']: '50%'
-    };
+    return _defineProperty({}, isPositive ? 'marginLeft' : 'marginRight', '50%');
   }
   return {};
 });
-_defineProperty(TopN, "calcInnerBarDivStyles", (item, width, isPositive) => {
+_defineProperty(TopN, "calcInnerBarDivStyles", function (item, width, isPositive) {
   return {
     backgroundColor: item.color,
     width: width + '%',
-    float: isPositive ? 'left' : 'right'
+    "float": isPositive ? 'left' : 'right'
   };
 });
-_defineProperty(TopN, "calcDomain", (renderMode, min, max) => {
+_defineProperty(TopN, "calcDomain", function (renderMode, min, max) {
   if (renderMode === RENDER_MODES.MIXED) {
     return Math.max(max, Math.abs(min));
   } else if (renderMode === RENDER_MODES.NEGATIVE) {
@@ -19921,8 +21018,12 @@ _defineProperty(TopN, "calcDomain", (renderMode, min, max) => {
   return max;
 });
 TopN.defaultProps = {
-  tickFormatter: n => n,
-  onClick: i => i,
+  tickFormatter: function tickFormatter(n) {
+    return n;
+  },
+  onClick: function onClick(i) {
+    return i;
+  },
   direction: 'desc'
 };
 TopN.propTypes = {

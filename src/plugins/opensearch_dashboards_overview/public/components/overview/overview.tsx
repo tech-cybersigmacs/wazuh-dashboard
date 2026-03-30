@@ -150,7 +150,7 @@ export const Overview: FC<Props> = ({ newsFetchResult, solutions, features, logo
         showIcon={true}
         title={
           <FormattedMessage
-            defaultMessage="OpenSearch Dashboards"
+            defaultMessage="CyberShield Dashboard"
             id="opensearchDashboardsOverview.header.title"
           />
         }

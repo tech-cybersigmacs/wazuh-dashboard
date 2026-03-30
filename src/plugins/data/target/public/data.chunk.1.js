@@ -16,6 +16,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_2__);
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -50,22 +56,29 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const NO_DATA_POPOVER_STORAGE_KEY = 'data.noDataPopover';
-function NoDataPopover({
-  showNoDataPopover,
-  storage,
-  children
-}) {
-  const [noDataPopoverDismissed, setNoDataPopoverDismissed] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(() => Boolean(storage.get(NO_DATA_POPOVER_STORAGE_KEY)));
-  const [noDataPopoverVisible, setNoDataPopoverVisible] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+var NO_DATA_POPOVER_STORAGE_KEY = 'data.noDataPopover';
+function NoDataPopover(_ref) {
+  var showNoDataPopover = _ref.showNoDataPopover,
+    storage = _ref.storage,
+    children = _ref.children;
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(function () {
+      return Boolean(storage.get(NO_DATA_POPOVER_STORAGE_KEY));
+    }),
+    _useState2 = _slicedToArray(_useState, 2),
+    noDataPopoverDismissed = _useState2[0],
+    setNoDataPopoverDismissed = _useState2[1];
+  var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false),
+    _useState4 = _slicedToArray(_useState3, 2),
+    noDataPopoverVisible = _useState4[0],
+    setNoDataPopoverVisible = _useState4[1];
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     if (showNoDataPopover && !noDataPopoverDismissed) {
       setNoDataPopoverVisible(true);
     }
   }, [noDataPopoverDismissed, showNoDataPopover]);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiTourStep"], {
-    onFinish: () => {},
-    closePopover: () => {
+    onFinish: function onFinish() {},
+    closePopover: function closePopover() {
       setNoDataPopoverVisible(false);
     },
     content: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiText"], {
@@ -94,7 +107,7 @@ function NoDataPopover({
       flush: "right",
       color: "text",
       "data-test-subj": "noDataPopoverDismissButton",
-      onClick: () => {
+      onClick: function onClick() {
         storage.set(NO_DATA_POPOVER_STORAGE_KEY, true);
         setNoDataPopoverDismissed(true);
         setNoDataPopoverVisible(false);
@@ -103,7 +116,7 @@ function NoDataPopover({
       defaultMessage: "Don't show again"
     }))
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
-    onFocus: () => {
+    onFocus: function onFocus() {
       setNoDataPopoverVisible(false);
     }
   }, children));
@@ -139,6 +152,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _common__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../../../common */ "./common/index.ts");
 /* harmony import */ var _query__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../../query */ "./public/query/index.tsx");
 /* harmony import */ var _no_data_popover__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./no_data_popover */ "./public/ui/query_string_input/no_data_popover.tsx");
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -182,26 +201,33 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const QueryStringInput = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_6__["withOpenSearchDashboards"])(_query_string_input__WEBPACK_IMPORTED_MODULE_7__["default"]);
+var QueryStringInput = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_6__["withOpenSearchDashboards"])(_query_string_input__WEBPACK_IMPORTED_MODULE_7__["default"]);
 
 // @internal
 
 // Needed for React.lazy
 // eslint-disable-next-line import/no-default-export
 function QueryBarTopRow(props) {
-  const [isDateRangeInvalid, setIsDateRangeInvalid] = Object(react__WEBPACK_IMPORTED_MODULE_2__["useState"])(false);
-  const [isQueryInputFocused, setIsQueryInputFocused] = Object(react__WEBPACK_IMPORTED_MODULE_2__["useState"])(false);
-  const opensearchDashboards = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_6__["useOpenSearchDashboards"])();
-  const {
-    uiSettings,
-    notifications,
-    storage,
-    appName,
-    docLinks
-  } = opensearchDashboards.services;
-  const osdDQLDocs = docLinks.links.opensearchDashboards.dql.base;
-  const queryLanguage = props.query && props.query.language;
-  const persistedLog = react__WEBPACK_IMPORTED_MODULE_2___default.a.useMemo(() => queryLanguage && uiSettings && storage && appName ? Object(_query__WEBPACK_IMPORTED_MODULE_9__["getQueryLog"])(uiSettings, storage, appName, queryLanguage) : undefined, [appName, queryLanguage, uiSettings, storage]);
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_2__["useState"])(false),
+    _useState2 = _slicedToArray(_useState, 2),
+    isDateRangeInvalid = _useState2[0],
+    setIsDateRangeInvalid = _useState2[1];
+  var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_2__["useState"])(false),
+    _useState4 = _slicedToArray(_useState3, 2),
+    isQueryInputFocused = _useState4[0],
+    setIsQueryInputFocused = _useState4[1];
+  var opensearchDashboards = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_6__["useOpenSearchDashboards"])();
+  var _opensearchDashboards = opensearchDashboards.services,
+    uiSettings = _opensearchDashboards.uiSettings,
+    notifications = _opensearchDashboards.notifications,
+    storage = _opensearchDashboards.storage,
+    appName = _opensearchDashboards.appName,
+    docLinks = _opensearchDashboards.docLinks;
+  var osdDQLDocs = docLinks.links.opensearchDashboards.dql.base;
+  var queryLanguage = props.query && props.query.language;
+  var persistedLog = react__WEBPACK_IMPORTED_MODULE_2___default.a.useMemo(function () {
+    return queryLanguage && uiSettings && storage && appName ? Object(_query__WEBPACK_IMPORTED_MODULE_9__["getQueryLog"])(uiSettings, storage, appName, queryLanguage) : undefined;
+  }, [appName, queryLanguage, uiSettings, storage]);
   function onClickSubmitButton(event) {
     if (persistedLog && props.query) {
       persistedLog.add(props.query.query);
@@ -213,7 +239,7 @@ function QueryBarTopRow(props) {
     });
   }
   function getDateRange() {
-    const defaultTimeSetting = uiSettings.get(_common__WEBPACK_IMPORTED_MODULE_8__["UI_SETTINGS"].TIMEPICKER_TIME_DEFAULTS);
+    var defaultTimeSetting = uiSettings.get(_common__WEBPACK_IMPORTED_MODULE_8__["UI_SETTINGS"].TIMEPICKER_TIME_DEFAULTS);
     return {
       from: props.dateRangeFrom || defaultTimeSetting.from,
       to: props.dateRangeTo || defaultTimeSetting.to
@@ -221,21 +247,20 @@ function QueryBarTopRow(props) {
   }
   function onQueryChange(query) {
     props.onChange({
-      query,
+      query: query,
       dateRange: getDateRange()
     });
   }
   function onChangeQueryInputFocus(isFocused) {
     setIsQueryInputFocused(isFocused);
   }
-  function onTimeChange({
-    start,
-    end,
-    isInvalid,
-    isQuickSelection
-  }) {
+  function onTimeChange(_ref) {
+    var start = _ref.start,
+      end = _ref.end,
+      isInvalid = _ref.isInvalid,
+      isQuickSelection = _ref.isQuickSelection;
     setIsDateRangeInvalid(isInvalid);
-    const retVal = {
+    var retVal = {
       query: props.query,
       dateRange: {
         from: start,
@@ -248,11 +273,10 @@ function QueryBarTopRow(props) {
       props.onChange(retVal);
     }
   }
-  function onRefresh({
-    start,
-    end
-  }) {
-    const retVal = {
+  function onRefresh(_ref2) {
+    var start = _ref2.start,
+      end = _ref2.end;
+    var retVal = {
       dateRange: {
         from: start,
         to: end
@@ -262,28 +286,28 @@ function QueryBarTopRow(props) {
       props.onRefresh(retVal);
     }
   }
-  function onSubmit({
-    query,
-    dateRange
-  }) {
+  function onSubmit(_ref3) {
+    var query = _ref3.query,
+      dateRange = _ref3.dateRange;
     handleLuceneSyntaxWarning();
     if (props.timeHistory) {
       props.timeHistory.add(dateRange);
     }
     props.onSubmit({
-      query,
-      dateRange
+      query: query,
+      dateRange: dateRange
     });
   }
   function onInputSubmit(query) {
     onSubmit({
-      query,
+      query: query,
       dateRange: getDateRange()
     });
   }
-  function toAbsoluteString(value, roundUp = false) {
-    const valueAsMoment = _elastic_datemath__WEBPACK_IMPORTED_MODULE_0___default.a.parse(value, {
-      roundUp
+  function toAbsoluteString(value) {
+    var roundUp = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
+    var valueAsMoment = _elastic_datemath__WEBPACK_IMPORTED_MODULE_0___default.a.parse(value, {
+      roundUp: roundUp
     });
     if (!valueAsMoment) {
       return value;
@@ -306,11 +330,10 @@ function QueryBarTopRow(props) {
     }));
   }
   function renderSharingMetaFields() {
-    const {
-      from,
-      to
-    } = getDateRange();
-    const dateRangePretty = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["prettyDuration"])(toAbsoluteString(from), toAbsoluteString(to), [], uiSettings.get('dateFormat'));
+    var _getDateRange = getDateRange(),
+      from = _getDateRange.from,
+      to = _getDateRange.to;
+    var dateRangePretty = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["prettyDuration"])(toAbsoluteString(from), toAbsoluteString(to), [], uiSettings.get('dateFormat'));
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
       "data-shared-timefilter-duration": dateRangePretty,
       "data-test-subj": "dataSharedTimefilterDuration"
@@ -323,7 +346,7 @@ function QueryBarTopRow(props) {
     return Boolean(props.showQueryInput && props.indexPatterns && props.query && storage);
   }
   function renderUpdateButton() {
-    const button = props.customSubmitButton ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.cloneElement(props.customSubmitButton, {
+    var button = props.customSubmitButton ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.cloneElement(props.customSubmitButton, {
       onClick: onClickSubmitButton
     }) : /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSuperUpdateButton"], {
       needsUpdate: props.isDirty,
@@ -349,30 +372,28 @@ function QueryBarTopRow(props) {
     if (!shouldRenderDatePicker()) {
       return null;
     }
-    let recentlyUsedRanges;
+    var recentlyUsedRanges;
     if (props.timeHistory) {
-      recentlyUsedRanges = props.timeHistory.get().map(({
-        from,
-        to
-      }) => {
+      recentlyUsedRanges = props.timeHistory.get().map(function (_ref4) {
+        var from = _ref4.from,
+          to = _ref4.to;
         return {
           start: from,
           end: to
         };
       });
     }
-    const commonlyUsedRanges = uiSettings.get(_common__WEBPACK_IMPORTED_MODULE_8__["UI_SETTINGS"].TIMEPICKER_QUICK_RANGES).map(({
-      from,
-      to,
-      display
-    }) => {
+    var commonlyUsedRanges = uiSettings.get(_common__WEBPACK_IMPORTED_MODULE_8__["UI_SETTINGS"].TIMEPICKER_QUICK_RANGES).map(function (_ref5) {
+      var from = _ref5.from,
+        to = _ref5.to,
+        display = _ref5.display;
       return {
         start: from,
         end: to,
         label: display
       };
     });
-    const wrapperClasses = classnames__WEBPACK_IMPORTED_MODULE_1___default()('osdQueryBar__datePickerWrapper', {
+    var wrapperClasses = classnames__WEBPACK_IMPORTED_MODULE_1___default()('osdQueryBar__datePickerWrapper', {
       // eslint-disable-next-line @typescript-eslint/naming-convention
       'osdQueryBar__datePickerWrapper-isHidden': isQueryInputFocused
     });
@@ -396,12 +417,11 @@ function QueryBarTopRow(props) {
   }
   function handleLuceneSyntaxWarning() {
     if (!props.query) return;
-    const {
-      query,
-      language
-    } = props.query;
+    var _props$query = props.query,
+      query = _props$query.query,
+      language = _props$query.language;
     if (language === 'kuery' && typeof query === 'string' && (!storage || !storage.get('opensearchDashboards.luceneSyntaxWarningOptOut')) && Object(_common__WEBPACK_IMPORTED_MODULE_8__["doesKueryExpressionHaveLuceneSyntaxError"])(query)) {
-      const toast = notifications.toasts.addWarning({
+      var toast = notifications.toasts.addWarning({
         title: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('data.query.queryBar.luceneSyntaxWarningTitle', {
           defaultMessage: 'Lucene syntax warning'
         }),
@@ -424,7 +444,9 @@ function QueryBarTopRow(props) {
           grow: false
         }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiButton"], {
           size: "s",
-          onClick: () => onLuceneSyntaxWarningOptOut(toast)
+          onClick: function onClick() {
+            return onLuceneSyntaxWarningOptOut(toast);
+          }
         }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_5__["FormattedMessage"], {
           id: "data.query.queryBar.luceneSyntaxWarningOptOutText",
           defaultMessage: "Don't show again"
@@ -437,7 +459,7 @@ function QueryBarTopRow(props) {
     storage.set('opensearchDashboards.luceneSyntaxWarningOptOut', true);
     notifications.toasts.remove(toast);
   }
-  const classes = classnames__WEBPACK_IMPORTED_MODULE_1___default()('osdQueryBar', {
+  var classes = classnames__WEBPACK_IMPORTED_MODULE_1___default()('osdQueryBar', {
     'osdQueryBar--withDatePicker': props.showDatePicker
   });
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexGroup"], {

@@ -1,6 +1,6 @@
 # this is only human readable for debugging, please don't try to parse this
-@elastic/safer-lodash-set:438abc4f1d3e7c79fc5e78dee17aa36bdd79d312
-@osd/apm-config-loader:f1f40e7a3524f6fa3d5edc0eb8e5109bf17abcf6
-@osd/config-schema:b05958c06351dd77590efe5a447cf67fdcfb919e
-@osd/cross-platform:5b6fcfc47634026c68eb27b0f1057de9164cbdff
-@osd/utils:c9a5292b3e1f9e214061e380f93cd824f5e7bd1e
+@elastic/safer-lodash-set:bd984b38044d307e2b723fa10be6fc9186a07ddd
+@osd/apm-config-loader:dcfe9b5fc428800f7c19586ea56316ac733c1b1d
+@osd/config-schema:c3552afa6fef5e3d5f2c306163047d81572c8724
+@osd/cross-platform:c3552afa6fef5e3d5f2c306163047d81572c8724
+@osd/utils:6a78f33b6df4b96ff507a7dc77241e138fd56b11

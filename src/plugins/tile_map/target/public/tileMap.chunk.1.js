@@ -1,9 +1,9 @@
 (window["tileMap_bundle_jsonpfunction"] = window["tileMap_bundle_jsonpfunction"] || []).push([[1],{
 
 /***/ "../../../node_modules/d3/d3.js":
-/*!**********************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/d3/d3.js ***!
-  \**********************************************************************************/
+/*!****************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/d3/d3.js ***!
+  \****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -9569,9 +9569,9 @@ var __WEBPACK_AMD_DEFINE_FACTORY__, __WEBPACK_AMD_DEFINE_RESULT__;!function() {
 /***/ }),
 
 /***/ "../../../node_modules/node-libs-browser/node_modules/events/events.js":
-/*!*************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/node-libs-browser/node_modules/events/events.js ***!
-  \*************************************************************************************************************************/
+/*!*******************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/node-libs-browser/node_modules/events/events.js ***!
+  \*******************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 

@@ -1,9 +1,9 @@
 (window["data_bundle_jsonpfunction"] = window["data_bundle_jsonpfunction"] || []).push([[4],{
 
 /***/ "../../../node_modules/classnames/index.js":
-/*!*********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/classnames/index.js ***!
-  \*********************************************************************************************/
+/*!***************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/classnames/index.js ***!
+  \***************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -114,19 +114,19 @@ __webpack_require__.r(__webpack_exports__);
  * Minimum width in px to display suggestion description correctly
  * @public
  */
-const SUGGESTIONS_LIST_REQUIRED_WIDTH = 600;
+var SUGGESTIONS_LIST_REQUIRED_WIDTH = 600;
 
 /**
  * Minimum bottom distance in px to display list of suggestions
  * @public
  */
-const SUGGESTIONS_LIST_REQUIRED_BOTTOM_SPACE = 250;
+var SUGGESTIONS_LIST_REQUIRED_BOTTOM_SPACE = 250;
 
 /**
  * A distance in px to display suggestions list right under the query input without a gap
  * @public
  */
-const SUGGESTIONS_LIST_REQUIRED_TOP_OFFSET = 1;
+var SUGGESTIONS_LIST_REQUIRED_TOP_OFFSET = 1;
 
 /***/ }),
 
@@ -192,7 +192,7 @@ function getEuiIconType(type) {
     case 'operator':
       return 'kqlOperand';
     default:
-      throw new Error(`Unknown type: ${type}`);
+      throw new Error("Unknown type: ".concat(type));
   }
 }
 function SuggestionComponent(props) {
@@ -212,12 +212,14 @@ function SuggestionComponent(props) {
         active: props.selected
       }),
       role: "option",
-      onClick: () => props.onClick(props.suggestion),
+      onClick: function onClick() {
+        return props.onClick(props.suggestion);
+      },
       onMouseEnter: props.onMouseEnter,
       ref: props.innerRef,
       id: props.ariaId,
       "aria-selected": props.selected,
-      "data-test-subj": `autocompleteSuggestion-${props.suggestion.type}-${props.suggestion.text.replace(/\s/g, '-')}`
+      "data-test-subj": "autocompleteSuggestion-".concat(props.suggestion.type, "-").concat(props.suggestion.text.replace(/\s/g, '-'))
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
       className: 'osdSuggestionItem osdSuggestionItem--' + props.suggestion.type
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
@@ -255,9 +257,20 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var styled_components__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(styled_components__WEBPACK_IMPORTED_MODULE_3__);
 /* harmony import */ var _suggestion_component__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./suggestion_component */ "./public/ui/typeahead/suggestion_component.tsx");
 /* harmony import */ var _constants__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./constants */ "./public/ui/typeahead/constants.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -296,101 +309,114 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 // @internal
-
 // Needed for React.lazy
 // eslint-disable-next-line import/no-default-export
-class SuggestionsComponent extends react__WEBPACK_IMPORTED_MODULE_1__["Component"] {
-  constructor(...args) {
-    super(...args);
-    _defineProperty(this, "childNodes", []);
-    _defineProperty(this, "parentNode", null);
-    _defineProperty(this, "scrollIntoView", () => {
-      if (this.props.index === null) {
+var SuggestionsComponent = /*#__PURE__*/function (_Component) {
+  _inherits(SuggestionsComponent, _Component);
+  var _super = _createSuper(SuggestionsComponent);
+  function SuggestionsComponent() {
+    var _this;
+    _classCallCheck(this, SuggestionsComponent);
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    _this = _super.call.apply(_super, [this].concat(args));
+    _defineProperty(_assertThisInitialized(_this), "childNodes", []);
+    _defineProperty(_assertThisInitialized(_this), "parentNode", null);
+    _defineProperty(_assertThisInitialized(_this), "scrollIntoView", function () {
+      if (_this.props.index === null) {
         return;
       }
-      const parent = this.parentNode;
-      const child = this.childNodes[this.props.index];
-      if (this.props.index == null || !parent || !child) {
+      var parent = _this.parentNode;
+      var child = _this.childNodes[_this.props.index];
+      if (_this.props.index == null || !parent || !child) {
         return;
       }
-      const scrollTop = Math.max(Math.min(parent.scrollTop, child.offsetTop), child.offsetTop + child.offsetHeight - parent.offsetHeight);
+      var scrollTop = Math.max(Math.min(parent.scrollTop, child.offsetTop), child.offsetTop + child.offsetHeight - parent.offsetHeight);
       parent.scrollTop = scrollTop;
     });
-    _defineProperty(this, "handleScroll", () => {
-      if (!this.props.loadMore || !this.parentNode) {
+    _defineProperty(_assertThisInitialized(_this), "handleScroll", function () {
+      if (!_this.props.loadMore || !_this.parentNode) {
         return;
       }
-      const position = this.parentNode.scrollTop + this.parentNode.offsetHeight;
-      const height = this.parentNode.scrollHeight;
-      const remaining = height - position;
-      const margin = 50;
+      var position = _this.parentNode.scrollTop + _this.parentNode.offsetHeight;
+      var height = _this.parentNode.scrollHeight;
+      var remaining = height - position;
+      var margin = 50;
       if (!height || !position) {
         return;
       }
       if (remaining <= margin) {
-        this.props.loadMore();
+        _this.props.loadMore();
       }
     });
+    return _this;
   }
-  render() {
-    if (!this.props.queryBarRect || !this.props.show || Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isEmpty"])(this.props.suggestions)) {
-      return null;
-    }
-    const suggestions = this.props.suggestions.map((suggestion, index) => {
-      const isDescriptionFittable = this.props.queryBarRect.width >= _constants__WEBPACK_IMPORTED_MODULE_5__["SUGGESTIONS_LIST_REQUIRED_WIDTH"];
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_suggestion_component__WEBPACK_IMPORTED_MODULE_4__["SuggestionComponent"], {
-        innerRef: node => this.childNodes[index] = node,
-        selected: index === this.props.index,
-        suggestion: suggestion,
-        onClick: this.props.onClick,
-        onMouseEnter: () => this.props.onMouseEnter(index),
-        ariaId: 'suggestion-' + index,
-        key: `${suggestion.type} - ${suggestion.text}`,
-        shouldDisplayDescription: isDescriptionFittable
+  _createClass(SuggestionsComponent, [{
+    key: "render",
+    value: function render() {
+      var _this2 = this;
+      if (!this.props.queryBarRect || !this.props.show || Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isEmpty"])(this.props.suggestions)) {
+        return null;
+      }
+      var suggestions = this.props.suggestions.map(function (suggestion, index) {
+        var isDescriptionFittable = _this2.props.queryBarRect.width >= _constants__WEBPACK_IMPORTED_MODULE_5__["SUGGESTIONS_LIST_REQUIRED_WIDTH"];
+        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_suggestion_component__WEBPACK_IMPORTED_MODULE_4__["SuggestionComponent"], {
+          innerRef: function innerRef(node) {
+            return _this2.childNodes[index] = node;
+          },
+          selected: index === _this2.props.index,
+          suggestion: suggestion,
+          onClick: _this2.props.onClick,
+          onMouseEnter: function onMouseEnter() {
+            return _this2.props.onMouseEnter(index);
+          },
+          ariaId: 'suggestion-' + index,
+          key: "".concat(suggestion.type, " - ").concat(suggestion.text),
+          shouldDisplayDescription: isDescriptionFittable
+        });
       });
-    });
-    const documentHeight = document.documentElement.clientHeight || window.innerHeight;
-    const {
-      queryBarRect
-    } = this.props;
+      var documentHeight = document.documentElement.clientHeight || window.innerHeight;
+      var queryBarRect = this.props.queryBarRect;
 
-    // reflects if the suggestions list has enough space below to be opened down
-    const isSuggestionsListFittable = documentHeight - (queryBarRect.top + queryBarRect.height) > _constants__WEBPACK_IMPORTED_MODULE_5__["SUGGESTIONS_LIST_REQUIRED_BOTTOM_SPACE"];
-    const verticalListPosition = isSuggestionsListFittable ? `top: ${window.scrollY + queryBarRect.bottom - _constants__WEBPACK_IMPORTED_MODULE_5__["SUGGESTIONS_LIST_REQUIRED_TOP_OFFSET"]}px;` : `bottom: ${documentHeight - (window.scrollY + queryBarRect.top)}px;`;
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(StyledSuggestionsListDiv, {
-      queryBarRect: queryBarRect,
-      verticalListPosition: verticalListPosition
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-      className: classnames__WEBPACK_IMPORTED_MODULE_2___default()('osdTypeahead', {
-        'osdTypeahead--small': this.props.size === 's'
-      })
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-      className: classnames__WEBPACK_IMPORTED_MODULE_2___default()('osdTypeahead__popover', {
-        ['osdTypeahead__popover--bottom']: isSuggestionsListFittable,
-        ['osdTypeahead__popover--top']: !isSuggestionsListFittable
-      })
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-      id: "osdTypeahead__items",
-      role: "listbox",
-      ref: node => this.parentNode = node,
-      onScroll: this.handleScroll
-    }, suggestions))));
-  }
-  componentDidUpdate(prevProps) {
-    if (prevProps.index !== this.props.index) {
-      this.scrollIntoView();
+      // reflects if the suggestions list has enough space below to be opened down
+      var isSuggestionsListFittable = documentHeight - (queryBarRect.top + queryBarRect.height) > _constants__WEBPACK_IMPORTED_MODULE_5__["SUGGESTIONS_LIST_REQUIRED_BOTTOM_SPACE"];
+      var verticalListPosition = isSuggestionsListFittable ? "top: ".concat(window.scrollY + queryBarRect.bottom - _constants__WEBPACK_IMPORTED_MODULE_5__["SUGGESTIONS_LIST_REQUIRED_TOP_OFFSET"], "px;") : "bottom: ".concat(documentHeight - (window.scrollY + queryBarRect.top), "px;");
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(StyledSuggestionsListDiv, {
+        queryBarRect: queryBarRect,
+        verticalListPosition: verticalListPosition
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+        className: classnames__WEBPACK_IMPORTED_MODULE_2___default()('osdTypeahead', {
+          'osdTypeahead--small': this.props.size === 's'
+        })
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+        className: classnames__WEBPACK_IMPORTED_MODULE_2___default()('osdTypeahead__popover', _defineProperty(_defineProperty({}, 'osdTypeahead__popover--bottom', isSuggestionsListFittable), 'osdTypeahead__popover--top', !isSuggestionsListFittable))
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+        id: "osdTypeahead__items",
+        role: "listbox",
+        ref: function ref(node) {
+          return _this2.parentNode = node;
+        },
+        onScroll: this.handleScroll
+      }, suggestions))));
     }
-  }
-}
-const StyledSuggestionsListDiv = styled_components__WEBPACK_IMPORTED_MODULE_3___default.a.div.withConfig({
+  }, {
+    key: "componentDidUpdate",
+    value: function componentDidUpdate(prevProps) {
+      if (prevProps.index !== this.props.index) {
+        this.scrollIntoView();
+      }
+    }
+  }]);
+  return SuggestionsComponent;
+}(react__WEBPACK_IMPORTED_MODULE_1__["Component"]);
+
+var StyledSuggestionsListDiv = styled_components__WEBPACK_IMPORTED_MODULE_3___default.a.div.withConfig({
   displayName: "StyledSuggestionsListDiv",
   componentId: "sc-b1tlry-0"
-})(["", ""], props => `
-      position: absolute;
-      z-index: 4001;
-      left: ${props.queryBarRect.left}px;
-      width: ${props.queryBarRect.width}px;
-      ${props.verticalListPosition}`);
+})(["", ""], function (props) {
+  return "\n      position: absolute;\n      z-index: 4001;\n      left: ".concat(props.queryBarRect.left, "px;\n      width: ").concat(props.queryBarRect.width, "px;\n      ").concat(props.verticalListPosition);
+});
 
 /***/ })
 

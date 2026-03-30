@@ -202,9 +202,9 @@
 /******/ ({
 
 /***/ "../../../node_modules/val-loader/dist/cjs.js?key=visTypeTimeline!../../../packages/osd-ui-shared-deps/public_path_module_creator.js":
-/*!***********************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/val-loader/dist/cjs.js?key=visTypeTimeline!/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
-  \***********************************************************************************************************************************************************************************************************************************/
+/*!***********************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/val-loader/dist/cjs.js?key=visTypeTimeline!/home/openserach-123/Documents/wazuh-dashboard/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
+  \***********************************************************************************************************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -213,9 +213,9 @@ __webpack_require__.p = window.__osdPublicPath__['visTypeTimeline']
 /***/ }),
 
 /***/ "../../../packages/osd-optimizer/target/worker/entry_point_creator.js":
-/*!************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
-  \************************************************************************************************************************/
+/*!******************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
+  \******************************************************************************************************************/
 /*! no exports provided */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -326,9 +326,9 @@ function calculateInterval(from, to, size, interval, min) {
   if (interval !== 'auto') {
     return interval;
   }
-  const dateMathInterval = roundInterval((to - from) / size);
-  const dateMathIntervalMs = Object(_to_milliseconds__WEBPACK_IMPORTED_MODULE_0__["toMS"])(dateMathInterval);
-  const minMs = Object(_to_milliseconds__WEBPACK_IMPORTED_MODULE_0__["toMS"])(min);
+  var dateMathInterval = roundInterval((to - from) / size);
+  var dateMathIntervalMs = Object(_to_milliseconds__WEBPACK_IMPORTED_MODULE_0__["toMS"])(dateMathInterval);
+  var minMs = Object(_to_milliseconds__WEBPACK_IMPORTED_MODULE_0__["toMS"])(min);
   if (dateMathIntervalMs !== undefined && minMs !== undefined && dateMathIntervalMs < minMs) {
     return min;
   }
@@ -385,7 +385,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const DEFAULT_TIME_FORMAT = 'MMMM Do YYYY, HH:mm:ss.SSS';
+var DEFAULT_TIME_FORMAT = 'MMMM Do YYYY, HH:mm:ss.SSS';
 
 /***/ }),
 
@@ -437,20 +437,20 @@ __webpack_require__.r(__webpack_exports__);
 
 // map of moment's short/long unit ids and opensearch's long unit ids
 // to their value in milliseconds
-const unitMappings = [['ms', 'milliseconds', 'millisecond'], ['s', 'seconds', 'second', 'sec'], ['m', 'minutes', 'minute', 'min'], ['h', 'hours', 'hour'], ['d', 'days', 'day'], ['w', 'weeks', 'week'], ['M', 'months', 'month'], ['quarter'], ['y', 'years', 'year']];
-const vals = {};
-unitMappings.forEach(units => {
-  const normal = moment__WEBPACK_IMPORTED_MODULE_1___default.a.normalizeUnits(units[0]);
-  const val = moment__WEBPACK_IMPORTED_MODULE_1___default.a.duration(1, normal).asMilliseconds();
-  [].concat(normal, units).forEach(unit => {
+var unitMappings = [['ms', 'milliseconds', 'millisecond'], ['s', 'seconds', 'second', 'sec'], ['m', 'minutes', 'minute', 'min'], ['h', 'hours', 'hour'], ['d', 'days', 'day'], ['w', 'weeks', 'week'], ['M', 'months', 'month'], ['quarter'], ['y', 'years', 'year']];
+var vals = {};
+unitMappings.forEach(function (units) {
+  var normal = moment__WEBPACK_IMPORTED_MODULE_1___default.a.normalizeUnits(units[0]);
+  var val = moment__WEBPACK_IMPORTED_MODULE_1___default.a.duration(1, normal).asMilliseconds();
+  [].concat(normal, units).forEach(function (unit) {
     vals[unit] = val;
   });
 });
 
 // match any key from the vals object preceded by an optional number
-const parseRE = new RegExp('^(\\d+(?:\\.\\d*)?)?\\s*(' + Object(lodash__WEBPACK_IMPORTED_MODULE_0__["keys"])(vals).join('|') + ')$');
+var parseRE = new RegExp('^(\\d+(?:\\.\\d*)?)?\\s*(' + Object(lodash__WEBPACK_IMPORTED_MODULE_0__["keys"])(vals).join('|') + ')$');
 function toMS(expr) {
-  const match = expr.match(parseRE);
+  var match = expr.match(parseRE);
   if (match) {
     if (match[2] === 'M' && match[1] !== '1') {
       throw new Error('Invalid interval. 1M is only valid monthly interval.');
@@ -476,6 +476,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _plugin_services__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./plugin_services */ "./public/helpers/plugin_services.ts");
 /* harmony import */ var _data_public__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../../data/public */ "plugin/data/public");
 /* harmony import */ var _data_public__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_data_public__WEBPACK_IMPORTED_MODULE_2__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -510,34 +514,60 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function getArgValueSuggestions() {
-  const indexPatterns = Object(_plugin_services__WEBPACK_IMPORTED_MODULE_1__["getIndexPatterns"])();
-  const savedObjectsClient = Object(_plugin_services__WEBPACK_IMPORTED_MODULE_1__["getSavedObjectsClient"])();
-  async function getIndexPattern(functionArgs) {
-    const indexPatternArg = functionArgs.find(({
-      name
-    }) => name === 'index');
-    if (!indexPatternArg) {
-      // index argument not provided
-      return;
-    }
-    const indexPatternTitle = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(indexPatternArg, 'value.text');
-    const {
-      savedObjects
-    } = await savedObjectsClient.find({
-      type: 'index-pattern',
-      fields: ['title'],
-      search: `"${indexPatternTitle}"`,
-      searchFields: ['title'],
-      perPage: 10
-    });
-    const indexPatternSavedObject = savedObjects.find(({
-      attributes
-    }) => attributes.title === indexPatternTitle);
-    if (!indexPatternSavedObject) {
-      // index argument does not match an index pattern
-      return;
-    }
-    return await indexPatterns.get(indexPatternSavedObject.id);
+  var indexPatterns = Object(_plugin_services__WEBPACK_IMPORTED_MODULE_1__["getIndexPatterns"])();
+  var savedObjectsClient = Object(_plugin_services__WEBPACK_IMPORTED_MODULE_1__["getSavedObjectsClient"])();
+  function getIndexPattern(_x) {
+    return _getIndexPattern.apply(this, arguments);
+  }
+  function _getIndexPattern() {
+    _getIndexPattern = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee6(functionArgs) {
+      var indexPatternArg, indexPatternTitle, _yield$savedObjectsCl, savedObjects, indexPatternSavedObject;
+      return _regeneratorRuntime().wrap(function _callee6$(_context6) {
+        while (1) switch (_context6.prev = _context6.next) {
+          case 0:
+            indexPatternArg = functionArgs.find(function (_ref) {
+              var name = _ref.name;
+              return name === 'index';
+            });
+            if (indexPatternArg) {
+              _context6.next = 3;
+              break;
+            }
+            return _context6.abrupt("return");
+          case 3:
+            indexPatternTitle = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(indexPatternArg, 'value.text');
+            _context6.next = 6;
+            return savedObjectsClient.find({
+              type: 'index-pattern',
+              fields: ['title'],
+              search: "\"".concat(indexPatternTitle, "\""),
+              searchFields: ['title'],
+              perPage: 10
+            });
+          case 6:
+            _yield$savedObjectsCl = _context6.sent;
+            savedObjects = _yield$savedObjectsCl.savedObjects;
+            indexPatternSavedObject = savedObjects.find(function (_ref2) {
+              var attributes = _ref2.attributes;
+              return attributes.title === indexPatternTitle;
+            });
+            if (indexPatternSavedObject) {
+              _context6.next = 11;
+              break;
+            }
+            return _context6.abrupt("return");
+          case 11:
+            _context6.next = 13;
+            return indexPatterns.get(indexPatternSavedObject.id);
+          case 13:
+            return _context6.abrupt("return", _context6.sent);
+          case 14:
+          case "end":
+            return _context6.stop();
+        }
+      }, _callee6);
+    }));
+    return _getIndexPattern.apply(this, arguments);
   }
   function containsFieldName(partial, field) {
     if (!partial) {
@@ -548,81 +578,151 @@ function getArgValueSuggestions() {
 
   // Argument value suggestion handlers requiring custom client side code
   // Could not put with function definition since functions are defined on server
-  const customHandlers = {
+  var customHandlers = {
     es: {
-      async index(partial) {
-        const search = partial ? `${partial}*` : '*';
-        const resp = await savedObjectsClient.find({
-          type: 'index-pattern',
-          fields: ['title', 'type'],
-          search: `${search}`,
-          searchFields: ['title'],
-          perPage: 25
-        });
-        return resp.savedObjects.filter(savedObject => !savedObject.get('type')).map(savedObject => {
-          return {
-            name: savedObject.attributes.title
-          };
-        });
+      index: function index(partial) {
+        return _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee() {
+          var search, resp;
+          return _regeneratorRuntime().wrap(function _callee$(_context) {
+            while (1) switch (_context.prev = _context.next) {
+              case 0:
+                search = partial ? "".concat(partial, "*") : '*';
+                _context.next = 3;
+                return savedObjectsClient.find({
+                  type: 'index-pattern',
+                  fields: ['title', 'type'],
+                  search: "".concat(search),
+                  searchFields: ['title'],
+                  perPage: 25
+                });
+              case 3:
+                resp = _context.sent;
+                return _context.abrupt("return", resp.savedObjects.filter(function (savedObject) {
+                  return !savedObject.get('type');
+                }).map(function (savedObject) {
+                  return {
+                    name: savedObject.attributes.title
+                  };
+                }));
+              case 5:
+              case "end":
+                return _context.stop();
+            }
+          }, _callee);
+        }))();
       },
-      async metric(partial, functionArgs) {
-        if (!partial || !partial.includes(':')) {
-          return [{
-            name: 'avg:'
-          }, {
-            name: 'cardinality:'
-          }, {
-            name: 'count'
-          }, {
-            name: 'max:'
-          }, {
-            name: 'min:'
-          }, {
-            name: 'percentiles:'
-          }, {
-            name: 'sum:'
-          }];
-        }
-        const indexPattern = await getIndexPattern(functionArgs);
-        if (!indexPattern) {
-          return [];
-        }
-        const valueSplit = partial.split(':');
-        return indexPattern.fields.getAll().filter(field => {
-          return field.aggregatable && 'number' === field.type && containsFieldName(valueSplit[1], field) && !_data_public__WEBPACK_IMPORTED_MODULE_2__["indexPatterns"].isNestedField(field);
-        }).map(field => {
-          return {
-            name: `${valueSplit[0]}:${field.name}`,
-            help: field.type
-          };
-        });
+      metric: function metric(partial, functionArgs) {
+        return _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2() {
+          var indexPattern, valueSplit;
+          return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+            while (1) switch (_context2.prev = _context2.next) {
+              case 0:
+                if (!(!partial || !partial.includes(':'))) {
+                  _context2.next = 2;
+                  break;
+                }
+                return _context2.abrupt("return", [{
+                  name: 'avg:'
+                }, {
+                  name: 'cardinality:'
+                }, {
+                  name: 'count'
+                }, {
+                  name: 'max:'
+                }, {
+                  name: 'min:'
+                }, {
+                  name: 'percentiles:'
+                }, {
+                  name: 'sum:'
+                }]);
+              case 2:
+                _context2.next = 4;
+                return getIndexPattern(functionArgs);
+              case 4:
+                indexPattern = _context2.sent;
+                if (indexPattern) {
+                  _context2.next = 7;
+                  break;
+                }
+                return _context2.abrupt("return", []);
+              case 7:
+                valueSplit = partial.split(':');
+                return _context2.abrupt("return", indexPattern.fields.getAll().filter(function (field) {
+                  return field.aggregatable && 'number' === field.type && containsFieldName(valueSplit[1], field) && !_data_public__WEBPACK_IMPORTED_MODULE_2__["indexPatterns"].isNestedField(field);
+                }).map(function (field) {
+                  return {
+                    name: "".concat(valueSplit[0], ":").concat(field.name),
+                    help: field.type
+                  };
+                }));
+              case 9:
+              case "end":
+                return _context2.stop();
+            }
+          }, _callee2);
+        }))();
       },
-      async split(partial, functionArgs) {
-        const indexPattern = await getIndexPattern(functionArgs);
-        if (!indexPattern) {
-          return [];
-        }
-        return indexPattern.fields.getAll().filter(field => {
-          return field.aggregatable && ['number', 'boolean', 'date', 'ip', 'string'].includes(field.type) && containsFieldName(partial, field) && !_data_public__WEBPACK_IMPORTED_MODULE_2__["indexPatterns"].isNestedField(field);
-        }).map(field => {
-          return {
-            name: field.name,
-            help: field.type
-          };
-        });
+      split: function split(partial, functionArgs) {
+        return _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee3() {
+          var indexPattern;
+          return _regeneratorRuntime().wrap(function _callee3$(_context3) {
+            while (1) switch (_context3.prev = _context3.next) {
+              case 0:
+                _context3.next = 2;
+                return getIndexPattern(functionArgs);
+              case 2:
+                indexPattern = _context3.sent;
+                if (indexPattern) {
+                  _context3.next = 5;
+                  break;
+                }
+                return _context3.abrupt("return", []);
+              case 5:
+                return _context3.abrupt("return", indexPattern.fields.getAll().filter(function (field) {
+                  return field.aggregatable && ['number', 'boolean', 'date', 'ip', 'string'].includes(field.type) && containsFieldName(partial, field) && !_data_public__WEBPACK_IMPORTED_MODULE_2__["indexPatterns"].isNestedField(field);
+                }).map(function (field) {
+                  return {
+                    name: field.name,
+                    help: field.type
+                  };
+                }));
+              case 6:
+              case "end":
+                return _context3.stop();
+            }
+          }, _callee3);
+        }))();
       },
-      async timefield(partial, functionArgs) {
-        const indexPattern = await getIndexPattern(functionArgs);
-        if (!indexPattern) {
-          return [];
-        }
-        return indexPattern.fields.getAll().filter(field => {
-          return 'date' === field.type && containsFieldName(partial, field) && !_data_public__WEBPACK_IMPORTED_MODULE_2__["indexPatterns"].isNestedField(field);
-        }).map(field => {
-          return {
-            name: field.name
-          };
-        });
+      timefield: function timefield(partial, functionArgs) {
+        return _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee4() {
+          var indexPattern;
+          return _regeneratorRuntime().wrap(function _callee4$(_context4) {
+            while (1) switch (_context4.prev = _context4.next) {
+              case 0:
+                _context4.next = 2;
+                return getIndexPattern(functionArgs);
+              case 2:
+                indexPattern = _context4.sent;
+                if (indexPattern) {
+                  _context4.next = 5;
+                  break;
+                }
+                return _context4.abrupt("return", []);
+              case 5:
+                return _context4.abrupt("return", indexPattern.fields.getAll().filter(function (field) {
+                  return 'date' === field.type && containsFieldName(partial, field) && !_data_public__WEBPACK_IMPORTED_MODULE_2__["indexPatterns"].isNestedField(field);
+                }).map(function (field) {
+                  return {
+                    name: field.name
+                  };
+                }));
+              case 6:
+              case "end":
+                return _context4.stop();
+            }
+          }, _callee4);
+        }))();
       }
     }
   };
@@ -632,7 +732,7 @@ function getArgValueSuggestions() {
      * @param {string} argName - user provided argument name
      * @return {boolean} true when dynamic suggestion handler provided for function argument
      */
-    hasDynamicSuggestionsForArgument: (functionName, argName) => {
+    hasDynamicSuggestionsForArgument: function hasDynamicSuggestionsForArgument(functionName, argName) {
       return customHandlers[functionName] && customHandlers[functionName][argName];
     },
     /**
@@ -642,18 +742,39 @@ function getArgValueSuggestions() {
      * @param {string} partial - user provided argument value
      * @return {array} array of dynamic suggestions matching partial
      */
-    getDynamicSuggestionsForArgument: async (functionName, argName, functionArgs, partialInput = '') => {
-      // @ts-ignore
-      return await customHandlers[functionName][argName](partialInput, functionArgs);
-    },
+    getDynamicSuggestionsForArgument: function () {
+      var _getDynamicSuggestionsForArgument = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee5(functionName, argName, functionArgs) {
+        var partialInput,
+          _args5 = arguments;
+        return _regeneratorRuntime().wrap(function _callee5$(_context5) {
+          while (1) switch (_context5.prev = _context5.next) {
+            case 0:
+              partialInput = _args5.length > 3 && _args5[3] !== undefined ? _args5[3] : '';
+              _context5.next = 3;
+              return customHandlers[functionName][argName](partialInput, functionArgs);
+            case 3:
+              return _context5.abrupt("return", _context5.sent);
+            case 4:
+            case "end":
+              return _context5.stop();
+          }
+        }, _callee5);
+      }));
+      function getDynamicSuggestionsForArgument(_x2, _x3, _x4) {
+        return _getDynamicSuggestionsForArgument.apply(this, arguments);
+      }
+      return getDynamicSuggestionsForArgument;
+    }(),
     /**
      * @param {string} partial - user provided argument value
      * @param {array} staticSuggestions - argument value suggestions
      * @return {array} array of static suggestions matching partial
      */
-    getStaticSuggestionsForInput: (partialInput = '', staticSuggestions = []) => {
+    getStaticSuggestionsForInput: function getStaticSuggestionsForInput() {
+      var partialInput = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : '';
+      var staticSuggestions = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : [];
       if (partialInput) {
-        return staticSuggestions.filter(suggestion => {
+        return staticSuggestions.filter(function (suggestion) {
           return suggestion.name.includes(partialInput);
         });
       }
@@ -709,7 +830,7 @@ __webpack_require__.r(__webpack_exports__);
 
 function getTimezone(config) {
   if (config.isDefault('dateFormat:tz')) {
-    const detectedTimezone = moment_timezone__WEBPACK_IMPORTED_MODULE_0___default.a.tz.guess();
+    var detectedTimezone = moment_timezone__WEBPACK_IMPORTED_MODULE_0___default.a.tz.guess();
     if (detectedTimezone) return detectedTimezone;else return moment_timezone__WEBPACK_IMPORTED_MODULE_0___default()().format('Z');
   } else {
     return config.get('dateFormat:tz', 'Browser');
@@ -733,6 +854,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "setSavedObjectsClient", function() { return setSavedObjectsClient; });
 /* harmony import */ var _opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../../opensearch_dashboards_utils/public */ "plugin/opensearchDashboardsUtils/public");
 /* harmony import */ var _opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__);
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -764,8 +891,16 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const [getIndexPatterns, setIndexPatterns] = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('IndexPatterns');
-const [getSavedObjectsClient, setSavedObjectsClient] = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('SavedObjectsClient');
+var _createGetterSetter = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('IndexPatterns'),
+  _createGetterSetter2 = _slicedToArray(_createGetterSetter, 2),
+  getIndexPatterns = _createGetterSetter2[0],
+  setIndexPatterns = _createGetterSetter2[1];
+
+var _createGetterSetter3 = Object(_opensearch_dashboards_utils_public__WEBPACK_IMPORTED_MODULE_0__["createGetterSetter"])('SavedObjectsClient'),
+  _createGetterSetter4 = _slicedToArray(_createGetterSetter3, 2),
+  getSavedObjectsClient = _createGetterSetter4[0],
+  setSavedObjectsClient = _createGetterSetter4[1];
+
 
 /***/ }),
 
@@ -813,15 +948,15 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function baseTickFormatter(value, axis) {
-  const factor = axis.tickDecimals ? Math.pow(10, axis.tickDecimals) : 1;
-  const formatted = '' + Math.round(value * factor) / factor;
+  var factor = axis.tickDecimals ? Math.pow(10, axis.tickDecimals) : 1;
+  var formatted = '' + Math.round(value * factor) / factor;
 
   // If tickDecimals was specified, ensure that we have exactly that
   // much precision; otherwise default to the value's own precision.
 
   if (axis.tickDecimals != null) {
-    const decimal = formatted.indexOf('.');
-    const precision = decimal === -1 ? 0 : formatted.length - decimal - 1;
+    var decimal = formatted.indexOf('.');
+    var precision = decimal === -1 ? 0 : formatted.length - decimal - 1;
     if (precision < axis.tickDecimals) {
       return (precision ? formatted : formatted + '.') + ('' + factor).substr(1, axis.tickDecimals - precision);
     }
@@ -829,16 +964,16 @@ function baseTickFormatter(value, axis) {
   return formatted;
 }
 function unitFormatter(divisor, units) {
-  return val => {
-    let index = 0;
-    const isNegative = val < 0;
+  return function (val) {
+    var index = 0;
+    var isNegative = val < 0;
     val = Math.abs(val);
     while (val >= divisor && index < units.length) {
       val /= divisor;
       index++;
     }
-    const value = Math.round(val * 100) / 100 * (isNegative ? -1 : 1);
-    return `${value}${units[index]}`;
+    var value = Math.round(val * 100) / 100 * (isNegative ? -1 : 1);
+    return "".concat(value).concat(units[index]);
   };
 }
 function tickFormatters() {
@@ -847,14 +982,14 @@ function tickFormatters() {
     'bits/s': unitFormatter(1000, ['b/s', 'kb/s', 'mb/s', 'gb/s', 'tb/s', 'pb/s']),
     bytes: unitFormatter(1024, ['B', 'KB', 'MB', 'GB', 'TB', 'PB']),
     'bytes/s': unitFormatter(1024, ['B/s', 'KB/s', 'MB/s', 'GB/s', 'TB/s', 'PB/s']),
-    currency(val, axis) {
+    currency: function currency(val, axis) {
       return val.toLocaleString('en', {
         style: 'currency',
         currency: axis && axis.options && axis.options.units.prefix || 'USD'
       });
     },
-    percent(val, axis) {
-      let precision = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(axis, 'tickDecimals', 0) - Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(axis, 'options.units.tickDecimalsShift', 0);
+    percent: function percent(val, axis) {
+      var precision = Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(axis, 'tickDecimals', 0) - Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(axis, 'options.units.tickDecimalsShift', 0);
       // toFixed only accepts values between 0 and 20
       if (precision < 0) {
         precision = 0;
@@ -863,10 +998,10 @@ function tickFormatters() {
       }
       return (val * 100).toFixed(precision) + '%';
     },
-    custom(val, axis) {
-      const formattedVal = baseTickFormatter(val, axis);
-      const prefix = axis && axis.options && axis.options.units.prefix;
-      const suffix = axis && axis.options && axis.options.units.suffix;
+    custom: function custom(val, axis) {
+      var formattedVal = baseTickFormatter(val, axis);
+      var prefix = axis && axis.options && axis.options.units.prefix;
+      var suffix = axis && axis.options && axis.options.units.suffix;
       return prefix + formattedVal + suffix;
     }
   };
@@ -919,12 +1054,12 @@ function generateTicksProvider() {
     return base * Math.floor(n / base);
   }
   function generateTicks(axis) {
-    const returnTicks = [];
-    let tickSize = 2;
-    let delta = axis.delta || 0;
-    let steps = 0;
-    let tickVal;
-    let tickCount = 0;
+    var returnTicks = [];
+    var tickSize = 2;
+    var delta = axis.delta || 0;
+    var steps = 0;
+    var tickVal;
+    var tickCount = 0;
 
     // Count the steps
     while (Math.abs(delta) >= 1024) {
@@ -942,14 +1077,16 @@ function generateTicksProvider() {
     axis.tickSize = tickSize * Math.pow(1024, steps);
 
     // Calculate the new ticks
-    const tickMin = floorInBase(axis.min || 0, axis.tickSize);
+    var tickMin = floorInBase(axis.min || 0, axis.tickSize);
     do {
       tickVal = tickMin + tickCount++ * axis.tickSize;
       returnTicks.push(tickVal);
     } while (tickVal < (axis.max || 0));
     return returnTicks;
   }
-  return axis => generateTicks(axis);
+  return function (axis) {
+    return generateTicks(axis);
+  };
 }
 
 /***/ }),
@@ -969,6 +1106,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _data_public__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../../../data/public */ "plugin/data/public");
 /* harmony import */ var _data_public__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_data_public__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _get_timezone__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./get_timezone */ "./public/helpers/get_timezone.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -1002,57 +1143,73 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function getTimelineRequestHandler({
-  uiSettings,
-  http,
-  timefilter
-}) {
-  const timezone = Object(_get_timezone__WEBPACK_IMPORTED_MODULE_2__["getTimezone"])(uiSettings);
-  return async function ({
-    timeRange,
-    filters,
-    query,
-    visParams
-  }) {
-    const expression = visParams.expression;
-    if (!expression) {
-      throw new Error(_osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('timeline.emptyExpressionErrorMessage', {
-        defaultMessage: 'Timeline error: No expression provided'
-      }));
-    }
-    const opensearchQueryConfigs = _data_public__WEBPACK_IMPORTED_MODULE_1__["opensearchQuery"].getOpenSearchQueryConfig(uiSettings);
-
-    // parse the time range client side to make sure it behaves like other charts
-    const timeRangeBounds = timefilter.calculateBounds(timeRange);
-    try {
-      return await http.post('/api/timeline/run', {
-        body: JSON.stringify({
-          sheet: [expression],
-          extended: {
-            es: {
-              filter: _data_public__WEBPACK_IMPORTED_MODULE_1__["opensearchQuery"].buildOpenSearchQuery(undefined, query, filters, opensearchQueryConfigs)
+function getTimelineRequestHandler(_ref) {
+  var uiSettings = _ref.uiSettings,
+    http = _ref.http,
+    timefilter = _ref.timefilter;
+  var timezone = Object(_get_timezone__WEBPACK_IMPORTED_MODULE_2__["getTimezone"])(uiSettings);
+  return /*#__PURE__*/function () {
+    var _ref3 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(_ref2) {
+      var timeRange, filters, query, visParams, expression, opensearchQueryConfigs, timeRangeBounds, err;
+      return _regeneratorRuntime().wrap(function _callee$(_context) {
+        while (1) switch (_context.prev = _context.next) {
+          case 0:
+            timeRange = _ref2.timeRange, filters = _ref2.filters, query = _ref2.query, visParams = _ref2.visParams;
+            expression = visParams.expression;
+            if (expression) {
+              _context.next = 4;
+              break;
             }
-          },
-          time: {
-            from: timeRangeBounds.min,
-            to: timeRangeBounds.max,
-            interval: visParams.interval,
-            timezone
-          }
-        })
-      });
-    } catch (e) {
-      if (e && e.body) {
-        const err = new Error(`${_osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('timeline.requestHandlerErrorTitle', {
-          defaultMessage: 'Timeline request error'
-        })}: ${e.body.title} ${e.body.message}`);
-        err.stack = e.stack;
-        throw err;
-      } else {
-        throw e;
-      }
-    }
-  };
+            throw new Error(_osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('timeline.emptyExpressionErrorMessage', {
+              defaultMessage: 'Timeline error: No expression provided'
+            }));
+          case 4:
+            opensearchQueryConfigs = _data_public__WEBPACK_IMPORTED_MODULE_1__["opensearchQuery"].getOpenSearchQueryConfig(uiSettings); // parse the time range client side to make sure it behaves like other charts
+            timeRangeBounds = timefilter.calculateBounds(timeRange);
+            _context.prev = 6;
+            _context.next = 9;
+            return http.post('/api/timeline/run', {
+              body: JSON.stringify({
+                sheet: [expression],
+                extended: {
+                  es: {
+                    filter: _data_public__WEBPACK_IMPORTED_MODULE_1__["opensearchQuery"].buildOpenSearchQuery(undefined, query, filters, opensearchQueryConfigs)
+                  }
+                },
+                time: {
+                  from: timeRangeBounds.min,
+                  to: timeRangeBounds.max,
+                  interval: visParams.interval,
+                  timezone: timezone
+                }
+              })
+            });
+          case 9:
+            return _context.abrupt("return", _context.sent);
+          case 12:
+            _context.prev = 12;
+            _context.t0 = _context["catch"](6);
+            if (!(_context.t0 && _context.t0.body)) {
+              _context.next = 20;
+              break;
+            }
+            err = new Error("".concat(_osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('timeline.requestHandlerErrorTitle', {
+              defaultMessage: 'Timeline request error'
+            }), ": ").concat(_context.t0.body.title, " ").concat(_context.t0.body.message));
+            err.stack = _context.t0.stack;
+            throw err;
+          case 20:
+            throw _context.t0;
+          case 21:
+          case "end":
+            return _context.stop();
+        }
+      }, _callee, null, [[6, 12]]);
+    }));
+    return function (_x) {
+      return _ref3.apply(this, arguments);
+    };
+  }();
 }
 
 /***/ }),
@@ -1105,25 +1262,27 @@ __webpack_require__.r(__webpack_exports__);
 
 function xaxisFormatterProvider(config) {
   function getFormat(opensearchInterval) {
-    const parts = opensearchInterval.match(/(\d+)(ms|s|m|h|d|w|M|y|)/);
+    var parts = opensearchInterval.match(/(\d+)(ms|s|m|h|d|w|M|y|)/);
     if (parts === null || parts[1] === null || parts[2] === null) {
       throw new Error(_osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('timeline.panels.timechart.unknownIntervalErrorMessage', {
         defaultMessage: 'Unknown interval'
       }));
     }
-    const interval = moment__WEBPACK_IMPORTED_MODULE_0___default.a.duration(Number(parts[1]), parts[2]);
+    var interval = moment__WEBPACK_IMPORTED_MODULE_0___default.a.duration(Number(parts[1]), parts[2]);
 
     // Cribbed from OpenSearch Dashboards's TimeBuckets class
-    const rules = config.get('dateFormat:scaled');
-    for (let i = rules.length - 1; i >= 0; i--) {
-      const rule = rules[i];
+    var rules = config.get('dateFormat:scaled');
+    for (var i = rules.length - 1; i >= 0; i--) {
+      var rule = rules[i];
       if (!rule[0] || interval >= moment__WEBPACK_IMPORTED_MODULE_0___default.a.duration(rule[0])) {
         return rule[1];
       }
     }
     return config.get('dateFormat');
   }
-  return opensearchInterval => getFormat(opensearchInterval);
+  return function (opensearchInterval) {
+    return getFormat(opensearchInterval);
+  };
 }
 
 /***/ }),
@@ -1218,6 +1377,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _helpers_plugin_services__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./helpers/plugin_services */ "./public/helpers/plugin_services.ts");
 /* harmony import */ var _helpers_arg_value_suggestions__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./helpers/arg_value_suggestions */ "./public/helpers/arg_value_suggestions.ts");
 /* harmony import */ var _timeline_vis_renderer__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./timeline_vis_renderer */ "./public/timeline_vis_renderer.tsx");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -1263,32 +1428,40 @@ __webpack_require__.r(__webpack_exports__);
 /** @public */
 
 /** @internal */
-class TimelineVisPlugin {
-  constructor(initializerContext) {
+var TimelineVisPlugin = /*#__PURE__*/function () {
+  function TimelineVisPlugin(initializerContext) {
+    _classCallCheck(this, TimelineVisPlugin);
     this.initializerContext = initializerContext;
   }
-  setup(core, {
-    expressions,
-    visualizations,
-    data
-  }) {
-    const dependencies = {
-      uiSettings: core.uiSettings,
-      http: core.http,
-      timefilter: data.query.timefilter.timefilter
-    };
-    expressions.registerFunction(() => Object(_timeline_vis_fn__WEBPACK_IMPORTED_MODULE_0__["getTimelineVisualizationConfig"])(dependencies));
-    expressions.registerRenderer(Object(_timeline_vis_renderer__WEBPACK_IMPORTED_MODULE_4__["getTimelineVisRenderer"])(dependencies));
-    visualizations.createBaseVisualization(Object(_timeline_vis_type__WEBPACK_IMPORTED_MODULE_1__["getTimelineVisDefinition"])(dependencies));
-  }
-  start(core, plugins) {
-    Object(_helpers_plugin_services__WEBPACK_IMPORTED_MODULE_2__["setIndexPatterns"])(plugins.data.indexPatterns);
-    Object(_helpers_plugin_services__WEBPACK_IMPORTED_MODULE_2__["setSavedObjectsClient"])(core.savedObjects.client);
-    return {
-      getArgValueSuggestions: _helpers_arg_value_suggestions__WEBPACK_IMPORTED_MODULE_3__["getArgValueSuggestions"]
-    };
-  }
-}
+  _createClass(TimelineVisPlugin, [{
+    key: "setup",
+    value: function setup(core, _ref) {
+      var expressions = _ref.expressions,
+        visualizations = _ref.visualizations,
+        data = _ref.data;
+      var dependencies = {
+        uiSettings: core.uiSettings,
+        http: core.http,
+        timefilter: data.query.timefilter.timefilter
+      };
+      expressions.registerFunction(function () {
+        return Object(_timeline_vis_fn__WEBPACK_IMPORTED_MODULE_0__["getTimelineVisualizationConfig"])(dependencies);
+      });
+      expressions.registerRenderer(Object(_timeline_vis_renderer__WEBPACK_IMPORTED_MODULE_4__["getTimelineVisRenderer"])(dependencies));
+      visualizations.createBaseVisualization(Object(_timeline_vis_type__WEBPACK_IMPORTED_MODULE_1__["getTimelineVisDefinition"])(dependencies));
+    }
+  }, {
+    key: "start",
+    value: function start(core, plugins) {
+      Object(_helpers_plugin_services__WEBPACK_IMPORTED_MODULE_2__["setIndexPatterns"])(plugins.data.indexPatterns);
+      Object(_helpers_plugin_services__WEBPACK_IMPORTED_MODULE_2__["setSavedObjectsClient"])(core.savedObjects.client);
+      return {
+        getArgValueSuggestions: _helpers_arg_value_suggestions__WEBPACK_IMPORTED_MODULE_3__["getArgValueSuggestions"]
+      };
+    }
+  }]);
+  return TimelineVisPlugin;
+}();
 
 /***/ }),
 
@@ -1308,6 +1481,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _helpers_timeline_request_handler__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./helpers/timeline_request_handler */ "./public/helpers/timeline_request_handler.ts");
 /* harmony import */ var _timeline_vis_type__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./timeline_vis_type */ "./public/timeline_vis_type.tsx");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -1342,50 +1519,66 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const getTimelineVisualizationConfig = dependencies => ({
-  name: 'timeline_vis',
-  type: 'render',
-  inputTypes: ['opensearch_dashboards_context', 'null'],
-  help: _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('timeline.function.help', {
-    defaultMessage: 'Timeline visualization'
-  }),
-  args: {
-    expression: {
-      types: ['string'],
-      aliases: ['_'],
-      default: '".opensearch(*)"',
-      help: ''
-    },
-    interval: {
-      types: ['string'],
-      default: 'auto',
-      help: ''
-    }
-  },
-  async fn(input, args) {
-    const timelineRequestHandler = Object(_helpers_timeline_request_handler__WEBPACK_IMPORTED_MODULE_2__["getTimelineRequestHandler"])(dependencies);
-    const visParams = {
-      expression: args.expression,
-      interval: args.interval
-    };
-    const response = await timelineRequestHandler({
-      timeRange: Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(input, 'timeRange'),
-      query: Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(input, 'query'),
-      filters: Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(input, 'filters'),
-      visParams
-    });
-    response.visType = _timeline_vis_type__WEBPACK_IMPORTED_MODULE_3__["TIMELINE_VIS_NAME"];
-    return {
-      type: 'render',
-      as: 'timeline_vis',
-      value: {
-        visParams,
-        visType: _timeline_vis_type__WEBPACK_IMPORTED_MODULE_3__["TIMELINE_VIS_NAME"],
-        visData: response
+var getTimelineVisualizationConfig = function getTimelineVisualizationConfig(dependencies) {
+  return {
+    name: 'timeline_vis',
+    type: 'render',
+    inputTypes: ['opensearch_dashboards_context', 'null'],
+    help: _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('timeline.function.help', {
+      defaultMessage: 'Timeline visualization'
+    }),
+    args: {
+      expression: {
+        types: ['string'],
+        aliases: ['_'],
+        "default": '".opensearch(*)"',
+        help: ''
+      },
+      interval: {
+        types: ['string'],
+        "default": 'auto',
+        help: ''
       }
-    };
-  }
-});
+    },
+    fn: function fn(input, args) {
+      return _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee() {
+        var timelineRequestHandler, visParams, response;
+        return _regeneratorRuntime().wrap(function _callee$(_context) {
+          while (1) switch (_context.prev = _context.next) {
+            case 0:
+              timelineRequestHandler = Object(_helpers_timeline_request_handler__WEBPACK_IMPORTED_MODULE_2__["getTimelineRequestHandler"])(dependencies);
+              visParams = {
+                expression: args.expression,
+                interval: args.interval
+              };
+              _context.next = 4;
+              return timelineRequestHandler({
+                timeRange: Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(input, 'timeRange'),
+                query: Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(input, 'query'),
+                filters: Object(lodash__WEBPACK_IMPORTED_MODULE_0__["get"])(input, 'filters'),
+                visParams: visParams
+              });
+            case 4:
+              response = _context.sent;
+              response.visType = _timeline_vis_type__WEBPACK_IMPORTED_MODULE_3__["TIMELINE_VIS_NAME"];
+              return _context.abrupt("return", {
+                type: 'render',
+                as: 'timeline_vis',
+                value: {
+                  visParams: visParams,
+                  visType: _timeline_vis_type__WEBPACK_IMPORTED_MODULE_3__["TIMELINE_VIS_NAME"],
+                  visData: response
+                }
+              });
+            case 7:
+            case "end":
+              return _context.stop();
+          }
+        }, _callee);
+      }))();
+    }
+  };
+};
 
 /***/ }),
 
@@ -1407,6 +1600,18 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _visualizations_public__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../../visualizations/public */ "plugin/visualizations/public");
 /* harmony import */ var _visualizations_public__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_visualizations_public__WEBPACK_IMPORTED_MODULE_3__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -1442,39 +1647,41 @@ __webpack_require__.r(__webpack_exports__);
 
 
 // @ts-ignore
-const TimelineVisComponent = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["lazy"])(() => Promise.all(/*! import() */[__webpack_require__.e(0), __webpack_require__.e(2)]).then(__webpack_require__.bind(null, /*! ./components/timeline_vis_component */ "./public/components/timeline_vis_component.tsx")));
-const getTimelineVisRenderer = deps => ({
-  name: 'timeline_vis',
-  displayName: 'Timeline visualization',
-  reuseDomNode: true,
-  render: (domNode, {
-    visData,
-    visParams
-  }, handlers) => {
-    handlers.onDestroy(() => {
-      Object(react_dom__WEBPACK_IMPORTED_MODULE_1__["unmountComponentAtNode"])(domNode);
-    });
-    const [seriesList] = visData.sheet;
-    const showNoResult = !seriesList || !seriesList.list.length;
-    if (showNoResult) {
-      // send the render complete event when there is no data to show
-      // to notify that a chart is updated
-      handlers.done();
-    }
-    Object(react_dom__WEBPACK_IMPORTED_MODULE_1__["render"])( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_visualizations_public__WEBPACK_IMPORTED_MODULE_3__["VisualizationContainer"], {
-      showNoResult: showNoResult
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_2__["OpenSearchDashboardsContextProvider"], {
-      services: {
-        ...deps
-      }
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(TimelineVisComponent, {
-      interval: visParams.interval,
-      seriesList: seriesList,
-      renderComplete: handlers.done,
-      fireEvent: handlers.event
-    }))), domNode);
-  }
+var TimelineVisComponent = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["lazy"])(function () {
+  return Promise.all(/*! import() */[__webpack_require__.e(0), __webpack_require__.e(2)]).then(__webpack_require__.bind(null, /*! ./components/timeline_vis_component */ "./public/components/timeline_vis_component.tsx"));
 });
+var getTimelineVisRenderer = function getTimelineVisRenderer(deps) {
+  return {
+    name: 'timeline_vis',
+    displayName: 'Timeline visualization',
+    reuseDomNode: true,
+    render: function render(domNode, _ref, handlers) {
+      var visData = _ref.visData,
+        visParams = _ref.visParams;
+      handlers.onDestroy(function () {
+        Object(react_dom__WEBPACK_IMPORTED_MODULE_1__["unmountComponentAtNode"])(domNode);
+      });
+      var _visData$sheet = _slicedToArray(visData.sheet, 1),
+        seriesList = _visData$sheet[0];
+      var showNoResult = !seriesList || !seriesList.list.length;
+      if (showNoResult) {
+        // send the render complete event when there is no data to show
+        // to notify that a chart is updated
+        handlers.done();
+      }
+      Object(react_dom__WEBPACK_IMPORTED_MODULE_1__["render"])( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_visualizations_public__WEBPACK_IMPORTED_MODULE_3__["VisualizationContainer"], {
+        showNoResult: showNoResult
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_2__["OpenSearchDashboardsContextProvider"], {
+        services: _objectSpread({}, deps)
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(TimelineVisComponent, {
+        interval: visParams.interval,
+        seriesList: seriesList,
+        renderComplete: handlers.done,
+        fireEvent: handlers.event
+      }))), domNode);
+    }
+  };
+};
 
 /***/ }),
 
@@ -1536,10 +1743,12 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const TimelineOptions = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["lazy"])(() => Promise.all(/*! import() */[__webpack_require__.e(0), __webpack_require__.e(1)]).then(__webpack_require__.bind(null, /*! ./timeline_options */ "./public/timeline_options.tsx")));
-const TIMELINE_VIS_NAME = 'timelion';
+var TimelineOptions = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["lazy"])(function () {
+  return Promise.all(/*! import() */[__webpack_require__.e(0), __webpack_require__.e(1)]).then(__webpack_require__.bind(null, /*! ./timeline_options */ "./public/timeline_options.tsx"));
+});
+var TIMELINE_VIS_NAME = 'timelion';
 function getTimelineVisDefinition(dependencies) {
-  const timelineRequestHandler = Object(_helpers_timeline_request_handler__WEBPACK_IMPORTED_MODULE_3__["getTimelineRequestHandler"])(dependencies);
+  var timelineRequestHandler = Object(_helpers_timeline_request_handler__WEBPACK_IMPORTED_MODULE_3__["getTimelineRequestHandler"])(dependencies);
 
   // return the visType object, which OpenSearch Dashboards will use to display and configure new
   // Vis object of this type.
@@ -1557,16 +1766,18 @@ function getTimelineVisDefinition(dependencies) {
       }
     },
     editorConfig: {
-      optionsTemplate: props => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(TimelineOptions, _extends({
-        services: dependencies
-      }, props)),
+      optionsTemplate: function optionsTemplate(props) {
+        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(TimelineOptions, _extends({
+          services: dependencies
+        }, props));
+      },
       defaultSize: _vis_default_editor_public__WEBPACK_IMPORTED_MODULE_2__["DefaultEditorSize"].MEDIUM
     },
     requestHandler: timelineRequestHandler,
     toExpressionAst: _to_ast__WEBPACK_IMPORTED_MODULE_4__["toExpressionAst"],
     responseHandler: 'none',
     inspectorAdapters: {},
-    getSupportedTriggers: () => {
+    getSupportedTriggers: function getSupportedTriggers() {
       return [_visualizations_public__WEBPACK_IMPORTED_MODULE_5__["VIS_EVENT_TO_TRIGGER"].applyFilter];
     },
     options: {
@@ -1622,16 +1833,15 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const toExpressionAst = vis => {
-  const {
-    expression,
-    interval
-  } = vis.params;
-  const timeline = Object(_expressions_public__WEBPACK_IMPORTED_MODULE_0__["buildExpressionFunction"])('timeline_vis', {
-    expression,
-    interval
+var toExpressionAst = function toExpressionAst(vis) {
+  var _vis$params = vis.params,
+    expression = _vis$params.expression,
+    interval = _vis$params.interval;
+  var timeline = Object(_expressions_public__WEBPACK_IMPORTED_MODULE_0__["buildExpressionFunction"])('timeline_vis', {
+    expression: expression,
+    interval: interval
   });
-  const ast = Object(_expressions_public__WEBPACK_IMPORTED_MODULE_0__["buildExpression"])([timeline]);
+  var ast = Object(_expressions_public__WEBPACK_IMPORTED_MODULE_0__["buildExpression"])([timeline]);
   return ast.toAst();
 };
 

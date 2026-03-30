@@ -18,6 +18,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _shard_failure_description_header__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./shard_failure_description_header */ "./public/ui/shard_failure_modal/shard_failure_description_header.tsx");
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -59,7 +65,7 @@ __webpack_require__.r(__webpack_exports__);
  * @param key
  */
 function formatKey(key) {
-  const nameCapitalized = key.charAt(0).toUpperCase() + key.slice(1);
+  var nameCapitalized = key.charAt(0).toUpperCase() + key.slice(1);
   return nameCapitalized.replace(/[\._]/g, ' ');
 }
 /**
@@ -70,7 +76,7 @@ function formatKey(key) {
  */
 function formatValueByKey(value, key) {
   if (key === 'script' || key === 'script_stack') {
-    const valueScript = Array.isArray(value) ? value.join('\n') : String(value);
+    var valueScript = Array.isArray(value) ? value.join('\n') : String(value);
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiCodeBlock"], {
       language: "java",
       paddingSize: "s",
@@ -81,11 +87,16 @@ function formatValueByKey(value, key) {
   }
 }
 function ShardFailureDescription(props) {
-  const flattendReason = Object(_osd_std__WEBPACK_IMPORTED_MODULE_1__["getFlattenedObject"])(props.reason);
-  const listItems = Object.entries(flattendReason).map(([key, value]) => ({
-    title: formatKey(key),
-    description: formatValueByKey(value, key)
-  }));
+  var flattendReason = Object(_osd_std__WEBPACK_IMPORTED_MODULE_1__["getFlattenedObject"])(props.reason);
+  var listItems = Object.entries(flattendReason).map(function (_ref) {
+    var _ref2 = _slicedToArray(_ref, 2),
+      key = _ref2[0],
+      value = _ref2[1];
+    return {
+      title: formatKey(key),
+      description: formatValueByKey(value, key)
+    };
+  });
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_shard_failure_description_header__WEBPACK_IMPORTED_MODULE_3__["ShardFailureDescriptionHeader"], props), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiSpacer"], {
     size: "m"
   }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiDescriptionList"], {
@@ -157,35 +168,42 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function getFailurePropsForSummary(failure) {
-  const failureDetailProps = ['shard', 'index', 'node'];
-  return failureDetailProps.filter(key => typeof failure[key] === 'number' || typeof failure[key] === 'string').map(key => ({
-    key,
-    value: String(failure[key])
-  }));
+  var failureDetailProps = ['shard', 'index', 'node'];
+  return failureDetailProps.filter(function (key) {
+    return typeof failure[key] === 'number' || typeof failure[key] === 'string';
+  }).map(function (key) {
+    return {
+      key: key,
+      value: String(failure[key])
+    };
+  });
 }
 function getFailureSummaryText(failure, failureDetails) {
-  const failureName = failure.reason.type;
-  const displayDetails = typeof failureDetails === 'string' ? failureDetails : getFailureSummaryDetailsText(failure);
+  var failureName = failure.reason.type;
+  var displayDetails = typeof failureDetails === 'string' ? failureDetails : getFailureSummaryDetailsText(failure);
   return _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('data.search.searchSource.fetch.shardsFailedModal.failureHeader', {
     defaultMessage: '{failureName} at {failureDetails}',
     values: {
-      failureName,
+      failureName: failureName,
       failureDetails: displayDetails
     },
     description: 'Summary of shard failures, e.g. "IllegalArgumentException at shard 0 node xyz"'
   });
 }
 function getFailureSummaryDetailsText(failure) {
-  return getFailurePropsForSummary(failure).map(({
-    key,
-    value
-  }) => `${key}: ${value}`).join(', ');
+  return getFailurePropsForSummary(failure).map(function (_ref) {
+    var key = _ref.key,
+      value = _ref.value;
+    return "".concat(key, ": ").concat(value);
+  }).join(', ');
 }
 function ShardFailureDescriptionHeader(props) {
-  const failureDetails = getFailurePropsForSummary(props).map(kv => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("span", {
-    className: "shardFailureModal__keyValueTitle",
-    key: kv.key
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiCode"], null, kv.key), " ", kv.value));
+  var failureDetails = getFailurePropsForSummary(props).map(function (kv) {
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("span", {
+      className: "shardFailureModal__keyValueTitle",
+      key: kv.key
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiCode"], null, kv.key), " ", kv.value);
+  });
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiTitle"], {
     size: "xs"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h2", null, getFailureSummaryText(props, ''), failureDetails));
@@ -247,12 +265,11 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function ShardFailureModal({
-  request,
-  response,
-  title,
-  onClose
-}) {
+function ShardFailureModal(_ref) {
+  var request = _ref.request,
+    response = _ref.response,
+    title = _ref.title,
+    onClose = _ref.onClose;
   if (!response || !response._shards || !Array.isArray(response._shards.failures) || !request) {
     // this should never ever happen, but just in case
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiCallOut"], {
@@ -261,10 +278,10 @@ function ShardFailureModal({
       iconType: "alert"
     }, "The ShardFailureModal component received invalid properties");
   }
-  const failures = response._shards.failures;
-  const requestJSON = JSON.stringify(request, null, 2);
-  const responseJSON = JSON.stringify(response, null, 2);
-  const tabs = [{
+  var failures = response._shards.failures;
+  var requestJSON = JSON.stringify(request, null, 2);
+  var responseJSON = JSON.stringify(response, null, 2);
+  var tabs = [{
     id: 'table',
     name: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('data.search.searchSource.fetch.shardsFailedModal.tabHeaderShardFailures', {
       defaultMessage: 'Shard failures',
@@ -300,13 +317,17 @@ function ShardFailureModal({
     autoFocus: "selected"
   })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiModalFooter"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiCopy"], {
     textToCopy: responseJSON
-  }, copy => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiButtonEmpty"], {
-    onClick: copy
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
-    id: "data.search.searchSource.fetch.shardsFailedModal.copyToClipboard",
-    defaultMessage: "Copy response to clipboard"
-  }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiButton"], {
-    onClick: () => onClose(),
+  }, function (copy) {
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiButtonEmpty"], {
+      onClick: copy
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
+      id: "data.search.searchSource.fetch.shardsFailedModal.copyToClipboard",
+      defaultMessage: "Copy response to clipboard"
+    }));
+  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiButton"], {
+    onClick: function onClick() {
+      return onClose();
+    },
     fill: true,
     "data-test-sub": "closeShardFailureModal"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
@@ -379,17 +400,18 @@ __webpack_require__.r(__webpack_exports__);
 
 // Needed for React.lazy
 // eslint-disable-next-line import/no-default-export
-function ShardFailureOpenModalButton({
-  request,
-  response,
-  title
-}) {
+function ShardFailureOpenModalButton(_ref) {
+  var request = _ref.request,
+    response = _ref.response,
+    title = _ref.title;
   function onClick() {
-    const modal = Object(_services__WEBPACK_IMPORTED_MODULE_3__["getOverlays"])().openModal(Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__["toMountPoint"])( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_shard_failure_modal__WEBPACK_IMPORTED_MODULE_5__["ShardFailureModal"], {
+    var modal = Object(_services__WEBPACK_IMPORTED_MODULE_3__["getOverlays"])().openModal(Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__["toMountPoint"])( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_shard_failure_modal__WEBPACK_IMPORTED_MODULE_5__["ShardFailureModal"], {
       request: request,
       response: response,
       title: title,
-      onClose: () => modal.close()
+      onClose: function onClose() {
+        return modal.close();
+      }
     })), {
       className: 'shardFailureModal'
     });
@@ -430,6 +452,18 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_3__);
 /* harmony import */ var _shard_failure_description__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./shard_failure_description */ "./public/ui/shard_failure_modal/shard_failure_description.tsx");
 /* harmony import */ var _shard_failure_description_header__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./shard_failure_description_header */ "./public/ui/shard_failure_modal/shard_failure_description_header.tsx");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -468,31 +502,32 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function ShardFailureTable({
-  failures
-}) {
-  const itemList = failures.map((failure, idx) => ({
-    ...{
+function ShardFailureTable(_ref) {
+  var failures = _ref.failures;
+  var itemList = failures.map(function (failure, idx) {
+    return _objectSpread(_objectSpread({}, {
       id: String(idx)
-    },
-    ...failure
-  }));
-  const initalMap = {};
-  const [expandMap, setExpandMap] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(initalMap);
-  const columns = [{
+    }), failure);
+  });
+  var initalMap = {};
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(initalMap),
+    _useState2 = _slicedToArray(_useState, 2),
+    expandMap = _useState2[0],
+    setExpandMap = _useState2[1];
+  var columns = [{
     align: _elastic_eui_lib_services__WEBPACK_IMPORTED_MODULE_2__["RIGHT_ALIGNMENT"],
     width: '40px',
     isExpander: true,
-    render: item => {
-      const failureSummeryText = Object(_shard_failure_description_header__WEBPACK_IMPORTED_MODULE_5__["getFailureSummaryText"])(item);
-      const collapseLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('data.search.searchSource.fetch.shardsFailedModal.tableRowCollapse', {
+    render: function render(item) {
+      var failureSummeryText = Object(_shard_failure_description_header__WEBPACK_IMPORTED_MODULE_5__["getFailureSummaryText"])(item);
+      var collapseLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('data.search.searchSource.fetch.shardsFailedModal.tableRowCollapse', {
         defaultMessage: 'Collapse {rowDescription}',
         description: 'Collapse a row of a table with failures',
         values: {
           rowDescription: failureSummeryText
         }
       });
-      const expandLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('data.search.searchSource.fetch.shardsFailedModal.tableRowExpand', {
+      var expandLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('data.search.searchSource.fetch.shardsFailedModal.tableRowExpand', {
         defaultMessage: 'Expand {rowDescription}',
         description: 'Expand a row of a table with failures',
         values: {
@@ -500,9 +535,9 @@ function ShardFailureTable({
         }
       });
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiButtonIcon"], {
-        onClick: () => {
+        onClick: function onClick() {
           // toggle displaying the expanded view of the given list item
-          const map = Object.assign({}, expandMap);
+          var map = Object.assign({}, expandMap);
           if (map[item.id]) {
             delete map[item.id];
           } else {

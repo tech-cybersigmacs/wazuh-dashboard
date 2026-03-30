@@ -7,8 +7,8 @@
 
 // Custom nav background & text colors
 .osdCollapsibleNav--customTheme {
-  background-color: #172430;
-  color: #ff9e00;
+  background-color: #317b74;
+  color: #fff;
 
   .euiCollapsibleNav__content,
   .euiCollapsibleNavGroup,
@@ -17,7 +17,7 @@
   .euiListGroup,
   .euiListGroupItem,
   .euiListGroupItem__button {
-    background-color: #172430;
+    background-color: #317b74;
   }
 
   .euiCollapsibleNavGroup__title,
@@ -26,11 +26,17 @@
   .euiListGroupItem__label,
   .euiListGroupItem__text,
   .euiListGroupItem__button {
-    color: #ff9e00 !important;
+    color: #fff !important;
   }
 
   .euiListGroupItem__button .euiIcon,
   .euiListGroupItem__button svg {
-    fill: #ff9e00 !important;
+    fill: #fff !important;
+  }
+
+  // Make only the Management section icon white
+  [data-test-subj="collapsibleNavGroup-management"] .euiCollapsibleNavGroup__icon svg {
+    fill: #ffffff !important;
+    stroke: #ffffff !important;
   }
 }

@@ -202,9 +202,9 @@
 /******/ ({
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/map/index.scss?v7dark":
-/*!*********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-0-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-0-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-0-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-0-4!./public/map/index.scss?v7dark ***!
-  \*********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!*********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-0-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-0-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-0-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-0-4!./public/map/index.scss?v7dark ***!
+  \*********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -219,7 +219,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.mapButton{display:inline-block;font:normal normal normal 14px/1 FontAwesome,sans-serif;font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.visualization .leaflet-touch .leaflet-bar,.visualization .leaflet-draw-actions{box-shadow:0 6px 12px -1px rgba(0,0,0,.2),0 4px 4px -1px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.2);border:none}.visualization .leaflet-container{background:#1d1e24;font-family:var(--font-text);min-width:1px !important;min-height:1px !important}.visualization .leaflet-clickable:hover{stroke-width:8px;stroke-opacity:.8}.visualization .leaflet-draw-actions a,.visualization .leaflet-control a{background-color:#343741;border-color:#535966 !important;color:#dfe5ef !important}.visualization .leaflet-draw-actions a:hover,.visualization .leaflet-control a:hover{background-color:#25262e}.visualization .leaflet-draw-actions a{font-family:var(--font-text)}.visualization .leaflet-touch .leaflet-bar a:first-child{border-top-left-radius:4px;border-top-right-radius:4px}.visualization .leaflet-touch .leaflet-bar a:last-child{border-bottom-left-radius:4px;border-bottom-right-radius:4px}.visualization .leaflet-retina .leaflet-draw-toolbar a{background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 60' height='60' width='600'%3E%3Cg fill='rgb%28223, 229, 239%29'%3E%3Cg%3E%3Cpath d='M18 36v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M36 18v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M23.142 39.145l-2.285-2.29 16-15.998 2.285 2.285z'/%3E%3C/g%3E%3Cpath d='M100 24.565l-2.096 14.83L83.07 42 76 28.773 86.463 18z'/%3E%3Cpath d='M140 20h20v20h-20z'/%3E%3Cpath d='M221 30c0 6.078-4.926 11-11 11s-11-4.922-11-11c0-6.074 4.926-11 11-11s11 4.926 11 11z'/%3E%3Cpath d='M270,19c-4.971,0-9,4.029-9,9c0,4.971,5.001,12,9,14c4.001-2,9-9.029,9-14C279,23.029,274.971,19,270,19z M270,31.5c-2.484,0-4.5-2.014-4.5-4.5c0-2.484,2.016-4.5,4.5-4.5c2.485,0,4.5,2.016,4.5,4.5C274.5,29.486,272.485,31.5,270,31.5z'/%3E%3Cg%3E%3Cpath d='M337,30.156v0.407v5.604c0,1.658-1.344,3-3,3h-10c-1.655,0-3-1.342-3-3v-10c0-1.657,1.345-3,3-3h6.345 l3.19-3.17H324c-3.313,0-6,2.687-6,6v10c0,3.313,2.687,6,6,6h10c3.314,0,6-2.687,6-6v-8.809L337,30.156'/%3E%3Cpath d='M338.72 24.637l-8.892 8.892H327V30.7l8.89-8.89z'/%3E%3Cpath d='M338.697 17.826h4v4h-4z' transform='rotate(-134.99 340.703 19.817)'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M381 42h18V24h-18v18zm14-16h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26z'/%3E%3Cpath d='M395 20v-4h-10v4h-6v2h22v-2h-6zm-2 0h-6v-2h6v2z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E%0A\")}.visualization .leaflet-control-layers-expanded{padding:0;margin:0;font-size:11px;font-size:0.6875rem;font-family:var(--font-text);font-weight:500;line-height:1.5}.visualization .leaflet-control-layers-expanded label{font-weight:500;margin:0;padding:0}.visualization .leaflet-popup-content-wrapper{margin:0;padding:0;background:#000;color:#fff;border-radius:4px !important}.visualization .leaflet-popup{pointer-events:none}.visualization .leaflet-popup-content{margin:0;font-size:14px;font-size:0.875rem;line-height:1.5;font-weight:400;word-wrap:break-word;overflow:hidden;pointer-events:none}.visualization .leaflet-popup-content>*{margin:8px 8px 0}.visualization .leaflet-popup-content>:last-child{margin-bottom:8px}.visualization .leaflet-popup-content table td,.visualization .leaflet-popup-content table th{padding:4px}.visualization .leaflet-popup-tip-container,.visualization .leaflet-popup-close-button,.visualization .leaflet-draw-tooltip{display:none !important}.visualization .leaflet-container .leaflet-control-attribution{background-color:#343741;color:#98a2b3}.visualization .leaflet-container .leaflet-control-attribution p{display:inline}.visualization .leaflet-touch .leaflet-control-zoom-in,.visualization .leaflet-touch .leaflet-control-zoom-out{text-indent:-10000px;background-repeat:no-repeat;background-position:center}.visualization .leaflet-touch .leaflet-control-zoom-in{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%28223, 229, 239%29' d='M8,7 L8,3.5 C8,3.22385763 7.77614237,3 7.5,3 C7.22385763,3 7,3.22385763 7,3.5 L7,7 L3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L7,8 L7,11.5 C7,11.7761424 7.22385763,12 7.5,12 C7.77614237,12 8,11.7761424 8,11.5 L8,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L8,7 Z M7.5,15 C3.35786438,15 0,11.6421356 0,7.5 C0,3.35786438 3.35786438,0 7.5,0 C11.6421356,0 15,3.35786438 15,7.5 C15,11.6421356 11.6421356,15 7.5,15 Z' /%3E%3C/svg%3E\")}.visualization .leaflet-touch .leaflet-control-zoom-out{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%28223, 229, 239%29' d='M7.5,0 C11.6355882,0 15,3.36441176 15,7.5 C15,11.6355882 11.6355882,15 7.5,15 C3.36441176,15 0,11.6355882 0,7.5 C0,3.36441176 3.36441176,0 7.5,0 Z M3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L3.5,7 Z' /%3E%3C/svg%3E\")}.visualization img.leaflet-tile{filter:invert(1) brightness(1.75) grayscale(1)}.visMapLegend{font-size:11px;font-size:0.6875rem;box-shadow:0 6px 12px -1px rgba(0,0,0,.1),0 4px 4px -1px rgba(0,0,0,.1),0 2px 2px 0 rgba(0,0,0,.1);font-family:var(--font-text);font-weight:500;line-height:1.5;color:#98a2b3;padding:8px;background:rgba(29,30,36,.8);border-radius:4px}.visMapLegend i{width:10px;height:10px;display:inline-block;margin:3px 4px 0 0;border-radius:50%;border:1px solid #98a2b3;background:#98a2b3}.visMapLegend__title{font-weight:700}.leaflet-top.leaflet-left .visMapLegend__wrapper{position:absolute;left:40px;white-space:nowrap}\n", "",{"version":3,"sources":["webpack://./public/map/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,WAAW,oBAAoB,CAAC,uDAAuD,CAAC,iBAAiB,CAAC,mBAAmB,CAAC,kCAAkC,CAAC,iCAAiC,CAAC,gFAAgF,kGAAkG,CAAC,WAAW,CAAC,kCAAkC,kBAAkB,CAAC,4BAA4B,CAAC,wBAAwB,CAAC,yBAAyB,CAAC,wCAAwC,gBAAgB,CAAC,iBAAiB,CAAC,yEAAyE,wBAAwB,CAAC,+BAA+B,CAAC,wBAAwB,CAAC,qFAAqF,wBAAwB,CAAC,uCAAuC,4BAA4B,CAAC,yDAAyD,0BAA0B,CAAC,2BAA2B,CAAC,wDAAwD,6BAA6B,CAAC,8BAA8B,CAAC,uDAAuD,21CAA21C,CAAC,gDAAgD,SAAS,CAAC,QAAQ,CAAC,cAAc,CAAC,mBAAmB,CAAC,4BAA4B,CAAC,eAAe,CAAC,eAAe,CAAC,sDAAsD,eAAe,CAAC,QAAQ,CAAC,SAAS,CAAC,8CAA8C,QAAQ,CAAC,SAAS,CAAC,eAAe,CAAC,UAAU,CAAC,4BAA4B,CAAC,8BAA8B,mBAAmB,CAAC,sCAAsC,QAAQ,CAAC,cAAc,CAAC,kBAAkB,CAAC,eAAe,CAAC,eAAe,CAAC,oBAAoB,CAAC,eAAe,CAAC,mBAAmB,CAAC,wCAAwC,gBAAgB,CAAC,kDAAkD,iBAAiB,CAAC,8FAA8F,WAAW,CAAC,4HAA4H,uBAAuB,CAAC,+DAA+D,wBAAwB,CAAC,aAAa,CAAC,iEAAiE,cAAc,CAAC,+GAA+G,oBAAoB,CAAC,2BAA2B,CAAC,0BAA0B,CAAC,uDAAuD,4qBAA4qB,CAAC,wDAAwD,kgBAAkgB,CAAC,gCAAgC,8CAA8C,CAAC,cAAc,cAAc,CAAC,mBAAmB,CAAC,kGAAkG,CAAC,4BAA4B,CAAC,eAAe,CAAC,eAAe,CAAC,aAAa,CAAC,WAAW,CAAC,4BAA4B,CAAC,iBAAiB,CAAC,gBAAgB,UAAU,CAAC,WAAW,CAAC,oBAAoB,CAAC,kBAAkB,CAAC,iBAAiB,CAAC,wBAAwB,CAAC,kBAAkB,CAAC,qBAAqB,eAAe,CAAC,iDAAiD,iBAAiB,CAAC,SAAS,CAAC,kBAAkB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.mapButton{display:inline-block;font:normal normal normal 14px/1 FontAwesome,sans-serif;font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.visualization .leaflet-touch .leaflet-bar,.visualization .leaflet-draw-actions{box-shadow:0 6px 12px -1px rgba(0,0,0,.2),0 4px 4px -1px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.2);border:none}.visualization .leaflet-container{background:#1d1e24;font-family:var(--font-text);min-width:1px !important;min-height:1px !important}.visualization .leaflet-clickable:hover{stroke-width:8px;stroke-opacity:.8}.visualization .leaflet-draw-actions a,.visualization .leaflet-control a{background-color:#343741;border-color:#535966 !important;color:#dfe5ef !important}.visualization .leaflet-draw-actions a:hover,.visualization .leaflet-control a:hover{background-color:#25262e}.visualization .leaflet-draw-actions a{font-family:var(--font-text)}.visualization .leaflet-touch .leaflet-bar a:first-child{border-top-left-radius:4px;border-top-right-radius:4px}.visualization .leaflet-touch .leaflet-bar a:last-child{border-bottom-left-radius:4px;border-bottom-right-radius:4px}.visualization .leaflet-retina .leaflet-draw-toolbar a{background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 60' height='60' width='600'%3E%3Cg fill='rgb%28223, 229, 239%29'%3E%3Cg%3E%3Cpath d='M18 36v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M36 18v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M23.142 39.145l-2.285-2.29 16-15.998 2.285 2.285z'/%3E%3C/g%3E%3Cpath d='M100 24.565l-2.096 14.83L83.07 42 76 28.773 86.463 18z'/%3E%3Cpath d='M140 20h20v20h-20z'/%3E%3Cpath d='M221 30c0 6.078-4.926 11-11 11s-11-4.922-11-11c0-6.074 4.926-11 11-11s11 4.926 11 11z'/%3E%3Cpath d='M270,19c-4.971,0-9,4.029-9,9c0,4.971,5.001,12,9,14c4.001-2,9-9.029,9-14C279,23.029,274.971,19,270,19z M270,31.5c-2.484,0-4.5-2.014-4.5-4.5c0-2.484,2.016-4.5,4.5-4.5c2.485,0,4.5,2.016,4.5,4.5C274.5,29.486,272.485,31.5,270,31.5z'/%3E%3Cg%3E%3Cpath d='M337,30.156v0.407v5.604c0,1.658-1.344,3-3,3h-10c-1.655,0-3-1.342-3-3v-10c0-1.657,1.345-3,3-3h6.345 l3.19-3.17H324c-3.313,0-6,2.687-6,6v10c0,3.313,2.687,6,6,6h10c3.314,0,6-2.687,6-6v-8.809L337,30.156'/%3E%3Cpath d='M338.72 24.637l-8.892 8.892H327V30.7l8.89-8.89z'/%3E%3Cpath d='M338.697 17.826h4v4h-4z' transform='rotate(-134.99 340.703 19.817)'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M381 42h18V24h-18v18zm14-16h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26z'/%3E%3Cpath d='M395 20v-4h-10v4h-6v2h22v-2h-6zm-2 0h-6v-2h6v2z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E%0A\")}.visualization .leaflet-control-layers-expanded{padding:0;margin:0;font-size:11px;font-size:0.6875rem;font-family:var(--font-text);font-weight:500;line-height:1.5}.visualization .leaflet-control-layers-expanded label{font-weight:500;margin:0;padding:0}.visualization .leaflet-popup-content-wrapper{margin:0;padding:0;background:#000;color:#fff;border-radius:4px !important}.visualization .leaflet-popup{pointer-events:none}.visualization .leaflet-popup-content{margin:0;font-size:14px;font-size:0.875rem;line-height:1.5;font-weight:400;word-wrap:break-word;overflow:hidden;pointer-events:none}.visualization .leaflet-popup-content>*{margin:8px 8px 0}.visualization .leaflet-popup-content>:last-child{margin-bottom:8px}.visualization .leaflet-popup-content table td,.visualization .leaflet-popup-content table th{padding:4px}.visualization .leaflet-popup-tip-container,.visualization .leaflet-popup-close-button,.visualization .leaflet-draw-tooltip{display:none !important}.visualization .leaflet-container .leaflet-control-attribution{background-color:#343741;color:#98a2b3}.visualization .leaflet-container .leaflet-control-attribution p{display:inline}.visualization .leaflet-touch .leaflet-control-zoom-in,.visualization .leaflet-touch .leaflet-control-zoom-out{text-indent:-10000px;background-repeat:no-repeat;background-position:center}.visualization .leaflet-touch .leaflet-control-zoom-in{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%28223, 229, 239%29' d='M8,7 L8,3.5 C8,3.22385763 7.77614237,3 7.5,3 C7.22385763,3 7,3.22385763 7,3.5 L7,7 L3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L7,8 L7,11.5 C7,11.7761424 7.22385763,12 7.5,12 C7.77614237,12 8,11.7761424 8,11.5 L8,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L8,7 Z M7.5,15 C3.35786438,15 0,11.6421356 0,7.5 C0,3.35786438 3.35786438,0 7.5,0 C11.6421356,0 15,3.35786438 15,7.5 C15,11.6421356 11.6421356,15 7.5,15 Z' /%3E%3C/svg%3E\")}.visualization .leaflet-touch .leaflet-control-zoom-out{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%28223, 229, 239%29' d='M7.5,0 C11.6355882,0 15,3.36441176 15,7.5 C15,11.6355882 11.6355882,15 7.5,15 C3.36441176,15 0,11.6355882 0,7.5 C0,3.36441176 3.36441176,0 7.5,0 Z M3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L3.5,7 Z' /%3E%3C/svg%3E\")}.visualization img.leaflet-tile{filter:invert(1) brightness(1.75) grayscale(1)}.visMapLegend{font-size:11px;font-size:0.6875rem;box-shadow:0 6px 12px -1px rgba(0,0,0,.1),0 4px 4px -1px rgba(0,0,0,.1),0 2px 2px 0 rgba(0,0,0,.1);font-family:var(--font-text);font-weight:500;line-height:1.5;color:#98a2b3;padding:8px;background:rgba(29,30,36,.8);border-radius:4px}.visMapLegend i{width:10px;height:10px;display:inline-block;margin:3px 4px 0 0;border-radius:50%;border:1px solid #98a2b3;background:#98a2b3}.visMapLegend__title{font-weight:700}.leaflet-top.leaflet-left .visMapLegend__wrapper{position:absolute;left:40px;white-space:nowrap}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.mapButton{display:inline-block;font:normal normal normal 14px/1 FontAwesome,sans-serif;font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.visualization .leaflet-touch .leaflet-bar,.visualization .leaflet-draw-actions{box-shadow:0 6px 12px -1px rgba(0,0,0,.2),0 4px 4px -1px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.2);border:none}.visualization .leaflet-container{background:#1d1e24;font-family:var(--font-text);min-width:1px !important;min-height:1px !important}.visualization .leaflet-clickable:hover{stroke-width:8px;stroke-opacity:.8}.visualization .leaflet-draw-actions a,.visualization .leaflet-control a{background-color:#343741;border-color:#535966 !important;color:#dfe5ef !important}.visualization .leaflet-draw-actions a:hover,.visualization .leaflet-control a:hover{background-color:#25262e}.visualization .leaflet-draw-actions a{font-family:var(--font-text)}.visualization .leaflet-touch .leaflet-bar a:first-child{border-top-left-radius:4px;border-top-right-radius:4px}.visualization .leaflet-touch .leaflet-bar a:last-child{border-bottom-left-radius:4px;border-bottom-right-radius:4px}.visualization .leaflet-retina .leaflet-draw-toolbar a{background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 60' height='60' width='600'%3E%3Cg fill='rgb%28223, 229, 239%29'%3E%3Cg%3E%3Cpath d='M18 36v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M36 18v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M23.142 39.145l-2.285-2.29 16-15.998 2.285 2.285z'/%3E%3C/g%3E%3Cpath d='M100 24.565l-2.096 14.83L83.07 42 76 28.773 86.463 18z'/%3E%3Cpath d='M140 20h20v20h-20z'/%3E%3Cpath d='M221 30c0 6.078-4.926 11-11 11s-11-4.922-11-11c0-6.074 4.926-11 11-11s11 4.926 11 11z'/%3E%3Cpath d='M270,19c-4.971,0-9,4.029-9,9c0,4.971,5.001,12,9,14c4.001-2,9-9.029,9-14C279,23.029,274.971,19,270,19z M270,31.5c-2.484,0-4.5-2.014-4.5-4.5c0-2.484,2.016-4.5,4.5-4.5c2.485,0,4.5,2.016,4.5,4.5C274.5,29.486,272.485,31.5,270,31.5z'/%3E%3Cg%3E%3Cpath d='M337,30.156v0.407v5.604c0,1.658-1.344,3-3,3h-10c-1.655,0-3-1.342-3-3v-10c0-1.657,1.345-3,3-3h6.345 l3.19-3.17H324c-3.313,0-6,2.687-6,6v10c0,3.313,2.687,6,6,6h10c3.314,0,6-2.687,6-6v-8.809L337,30.156'/%3E%3Cpath d='M338.72 24.637l-8.892 8.892H327V30.7l8.89-8.89z'/%3E%3Cpath d='M338.697 17.826h4v4h-4z' transform='rotate(-134.99 340.703 19.817)'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M381 42h18V24h-18v18zm14-16h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26z'/%3E%3Cpath d='M395 20v-4h-10v4h-6v2h22v-2h-6zm-2 0h-6v-2h6v2z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E%0A\")}.visualization .leaflet-control-layers-expanded{padding:0;margin:0;font-size:11px;font-size:0.6875rem;font-family:var(--font-text);font-weight:500;line-height:1.5}.visualization .leaflet-control-layers-expanded label{font-weight:500;margin:0;padding:0}.visualization .leaflet-popup-content-wrapper{margin:0;padding:0;background:#000;color:#fff;border-radius:4px !important}.visualization .leaflet-popup{pointer-events:none}.visualization .leaflet-popup-content{margin:0;font-size:14px;font-size:0.875rem;line-height:1.5;font-weight:400;word-wrap:break-word;overflow:hidden;pointer-events:none}.visualization .leaflet-popup-content>*{margin:8px 8px 0}.visualization .leaflet-popup-content>:last-child{margin-bottom:8px}.visualization .leaflet-popup-content table td,.visualization .leaflet-popup-content table th{padding:4px}.visualization .leaflet-popup-tip-container,.visualization .leaflet-popup-close-button,.visualization .leaflet-draw-tooltip{display:none !important}.visualization .leaflet-container .leaflet-control-attribution{background-color:#343741;color:#98a2b3}.visualization .leaflet-container .leaflet-control-attribution p{display:inline}.visualization .leaflet-touch .leaflet-control-zoom-in,.visualization .leaflet-touch .leaflet-control-zoom-out{text-indent:-10000px;background-repeat:no-repeat;background-position:center}.visualization .leaflet-touch .leaflet-control-zoom-in{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%28223, 229, 239%29' d='M8,7 L8,3.5 C8,3.22385763 7.77614237,3 7.5,3 C7.22385763,3 7,3.22385763 7,3.5 L7,7 L3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L7,8 L7,11.5 C7,11.7761424 7.22385763,12 7.5,12 C7.77614237,12 8,11.7761424 8,11.5 L8,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L8,7 Z M7.5,15 C3.35786438,15 0,11.6421356 0,7.5 C0,3.35786438 3.35786438,0 7.5,0 C11.6421356,0 15,3.35786438 15,7.5 C15,11.6421356 11.6421356,15 7.5,15 Z' /%3E%3C/svg%3E\")}.visualization .leaflet-touch .leaflet-control-zoom-out{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%28223, 229, 239%29' d='M7.5,0 C11.6355882,0 15,3.36441176 15,7.5 C15,11.6355882 11.6355882,15 7.5,15 C3.36441176,15 0,11.6355882 0,7.5 C0,3.36441176 3.36441176,0 7.5,0 Z M3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L3.5,7 Z' /%3E%3C/svg%3E\")}.visualization img.leaflet-tile{filter:invert(1) brightness(1.75) grayscale(1)}.visMapLegend{font-size:11px;font-size:0.6875rem;box-shadow:0 6px 12px -1px rgba(0,0,0,.1),0 4px 4px -1px rgba(0,0,0,.1),0 2px 2px 0 rgba(0,0,0,.1);font-family:var(--font-text);font-weight:500;line-height:1.5;color:#98a2b3;padding:8px;background:rgba(29,30,36,.8);border-radius:4px}.visMapLegend i{width:10px;height:10px;display:inline-block;margin:3px 4px 0 0;border-radius:50%;border:1px solid #98a2b3;background:#98a2b3}.visMapLegend__title{font-weight:700}.leaflet-top.leaflet-left .visMapLegend__wrapper{position:absolute;left:40px;white-space:nowrap}\n", "",{"version":3,"sources":["webpack://./public/map/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,WAAW,oBAAoB,CAAC,uDAAuD,CAAC,iBAAiB,CAAC,mBAAmB,CAAC,kCAAkC,CAAC,iCAAiC,CAAC,gFAAgF,kGAAkG,CAAC,WAAW,CAAC,kCAAkC,kBAAkB,CAAC,4BAA4B,CAAC,wBAAwB,CAAC,yBAAyB,CAAC,wCAAwC,gBAAgB,CAAC,iBAAiB,CAAC,yEAAyE,wBAAwB,CAAC,+BAA+B,CAAC,wBAAwB,CAAC,qFAAqF,wBAAwB,CAAC,uCAAuC,4BAA4B,CAAC,yDAAyD,0BAA0B,CAAC,2BAA2B,CAAC,wDAAwD,6BAA6B,CAAC,8BAA8B,CAAC,uDAAuD,21CAA21C,CAAC,gDAAgD,SAAS,CAAC,QAAQ,CAAC,cAAc,CAAC,mBAAmB,CAAC,4BAA4B,CAAC,eAAe,CAAC,eAAe,CAAC,sDAAsD,eAAe,CAAC,QAAQ,CAAC,SAAS,CAAC,8CAA8C,QAAQ,CAAC,SAAS,CAAC,eAAe,CAAC,UAAU,CAAC,4BAA4B,CAAC,8BAA8B,mBAAmB,CAAC,sCAAsC,QAAQ,CAAC,cAAc,CAAC,kBAAkB,CAAC,eAAe,CAAC,eAAe,CAAC,oBAAoB,CAAC,eAAe,CAAC,mBAAmB,CAAC,wCAAwC,gBAAgB,CAAC,kDAAkD,iBAAiB,CAAC,8FAA8F,WAAW,CAAC,4HAA4H,uBAAuB,CAAC,+DAA+D,wBAAwB,CAAC,aAAa,CAAC,iEAAiE,cAAc,CAAC,+GAA+G,oBAAoB,CAAC,2BAA2B,CAAC,0BAA0B,CAAC,uDAAuD,4qBAA4qB,CAAC,wDAAwD,kgBAAkgB,CAAC,gCAAgC,8CAA8C,CAAC,cAAc,cAAc,CAAC,mBAAmB,CAAC,kGAAkG,CAAC,4BAA4B,CAAC,eAAe,CAAC,eAAe,CAAC,aAAa,CAAC,WAAW,CAAC,4BAA4B,CAAC,iBAAiB,CAAC,gBAAgB,UAAU,CAAC,WAAW,CAAC,oBAAoB,CAAC,kBAAkB,CAAC,iBAAiB,CAAC,wBAAwB,CAAC,kBAAkB,CAAC,qBAAqB,eAAe,CAAC,iDAAiD,iBAAiB,CAAC,SAAS,CAAC,kBAAkB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.mapButton{display:inline-block;font:normal normal normal 14px/1 FontAwesome,sans-serif;font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.visualization .leaflet-touch .leaflet-bar,.visualization .leaflet-draw-actions{box-shadow:0 6px 12px -1px rgba(0,0,0,.2),0 4px 4px -1px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.2);border:none}.visualization .leaflet-container{background:#1d1e24;font-family:var(--font-text);min-width:1px !important;min-height:1px !important}.visualization .leaflet-clickable:hover{stroke-width:8px;stroke-opacity:.8}.visualization .leaflet-draw-actions a,.visualization .leaflet-control a{background-color:#343741;border-color:#535966 !important;color:#dfe5ef !important}.visualization .leaflet-draw-actions a:hover,.visualization .leaflet-control a:hover{background-color:#25262e}.visualization .leaflet-draw-actions a{font-family:var(--font-text)}.visualization .leaflet-touch .leaflet-bar a:first-child{border-top-left-radius:4px;border-top-right-radius:4px}.visualization .leaflet-touch .leaflet-bar a:last-child{border-bottom-left-radius:4px;border-bottom-right-radius:4px}.visualization .leaflet-retina .leaflet-draw-toolbar a{background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 60' height='60' width='600'%3E%3Cg fill='rgb%28223, 229, 239%29'%3E%3Cg%3E%3Cpath d='M18 36v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M36 18v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M23.142 39.145l-2.285-2.29 16-15.998 2.285 2.285z'/%3E%3C/g%3E%3Cpath d='M100 24.565l-2.096 14.83L83.07 42 76 28.773 86.463 18z'/%3E%3Cpath d='M140 20h20v20h-20z'/%3E%3Cpath d='M221 30c0 6.078-4.926 11-11 11s-11-4.922-11-11c0-6.074 4.926-11 11-11s11 4.926 11 11z'/%3E%3Cpath d='M270,19c-4.971,0-9,4.029-9,9c0,4.971,5.001,12,9,14c4.001-2,9-9.029,9-14C279,23.029,274.971,19,270,19z M270,31.5c-2.484,0-4.5-2.014-4.5-4.5c0-2.484,2.016-4.5,4.5-4.5c2.485,0,4.5,2.016,4.5,4.5C274.5,29.486,272.485,31.5,270,31.5z'/%3E%3Cg%3E%3Cpath d='M337,30.156v0.407v5.604c0,1.658-1.344,3-3,3h-10c-1.655,0-3-1.342-3-3v-10c0-1.657,1.345-3,3-3h6.345 l3.19-3.17H324c-3.313,0-6,2.687-6,6v10c0,3.313,2.687,6,6,6h10c3.314,0,6-2.687,6-6v-8.809L337,30.156'/%3E%3Cpath d='M338.72 24.637l-8.892 8.892H327V30.7l8.89-8.89z'/%3E%3Cpath d='M338.697 17.826h4v4h-4z' transform='rotate(-134.99 340.703 19.817)'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M381 42h18V24h-18v18zm14-16h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26z'/%3E%3Cpath d='M395 20v-4h-10v4h-6v2h22v-2h-6zm-2 0h-6v-2h6v2z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E%0A\")}.visualization .leaflet-control-layers-expanded{padding:0;margin:0;font-size:11px;font-size:0.6875rem;font-family:var(--font-text);font-weight:500;line-height:1.5}.visualization .leaflet-control-layers-expanded label{font-weight:500;margin:0;padding:0}.visualization .leaflet-popup-content-wrapper{margin:0;padding:0;background:#000;color:#fff;border-radius:4px !important}.visualization .leaflet-popup{pointer-events:none}.visualization .leaflet-popup-content{margin:0;font-size:14px;font-size:0.875rem;line-height:1.5;font-weight:400;word-wrap:break-word;overflow:hidden;pointer-events:none}.visualization .leaflet-popup-content>*{margin:8px 8px 0}.visualization .leaflet-popup-content>:last-child{margin-bottom:8px}.visualization .leaflet-popup-content table td,.visualization .leaflet-popup-content table th{padding:4px}.visualization .leaflet-popup-tip-container,.visualization .leaflet-popup-close-button,.visualization .leaflet-draw-tooltip{display:none !important}.visualization .leaflet-container .leaflet-control-attribution{background-color:#343741;color:#98a2b3}.visualization .leaflet-container .leaflet-control-attribution p{display:inline}.visualization .leaflet-touch .leaflet-control-zoom-in,.visualization .leaflet-touch .leaflet-control-zoom-out{text-indent:-10000px;background-repeat:no-repeat;background-position:center}.visualization .leaflet-touch .leaflet-control-zoom-in{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%28223, 229, 239%29' d='M8,7 L8,3.5 C8,3.22385763 7.77614237,3 7.5,3 C7.22385763,3 7,3.22385763 7,3.5 L7,7 L3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L7,8 L7,11.5 C7,11.7761424 7.22385763,12 7.5,12 C7.77614237,12 8,11.7761424 8,11.5 L8,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L8,7 Z M7.5,15 C3.35786438,15 0,11.6421356 0,7.5 C0,3.35786438 3.35786438,0 7.5,0 C11.6421356,0 15,3.35786438 15,7.5 C15,11.6421356 11.6421356,15 7.5,15 Z' /%3E%3C/svg%3E\")}.visualization .leaflet-touch .leaflet-control-zoom-out{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%28223, 229, 239%29' d='M7.5,0 C11.6355882,0 15,3.36441176 15,7.5 C15,11.6355882 11.6355882,15 7.5,15 C3.36441176,15 0,11.6355882 0,7.5 C0,3.36441176 3.36441176,0 7.5,0 Z M3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L3.5,7 Z' /%3E%3C/svg%3E\")}.visualization img.leaflet-tile{filter:invert(1) brightness(1.75) grayscale(1)}.visMapLegend{font-size:11px;font-size:0.6875rem;box-shadow:0 6px 12px -1px rgba(0,0,0,.1),0 4px 4px -1px rgba(0,0,0,.1),0 2px 2px 0 rgba(0,0,0,.1);font-family:var(--font-text);font-weight:500;line-height:1.5;color:#98a2b3;padding:8px;background:rgba(29,30,36,.8);border-radius:4px}.visMapLegend i{width:10px;height:10px;display:inline-block;margin:3px 4px 0 0;border-radius:50%;border:1px solid #98a2b3;background:#98a2b3}.visMapLegend__title{font-weight:700}.leaflet-top.leaflet-left .visMapLegend__wrapper{position:absolute;left:40px;white-space:nowrap}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -227,9 +227,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/map/index.scss?v7light":
-/*!**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-1-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-1-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-1-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-1-4!./public/map/index.scss?v7light ***!
-  \**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-1-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-1-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-1-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-1-4!./public/map/index.scss?v7light ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -244,7 +244,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.mapButton{display:inline-block;font:normal normal normal 14px/1 FontAwesome,sans-serif;font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.visualization .leaflet-touch .leaflet-bar,.visualization .leaflet-draw-actions{box-shadow:0 6px 12px -1px rgba(65,78,101,.2),0 4px 4px -1px rgba(65,78,101,.2),0 2px 2px 0 rgba(65,78,101,.2);border:none}.visualization .leaflet-container{background:#fff;font-family:var(--font-text);min-width:1px !important;min-height:1px !important}.visualization .leaflet-clickable:hover{stroke-width:8px;stroke-opacity:.8}.visualization .leaflet-draw-actions a,.visualization .leaflet-control a{background-color:#fff;border-color:#d3dae6 !important;color:#343741 !important}.visualization .leaflet-draw-actions a:hover,.visualization .leaflet-control a:hover{background-color:#f5f7fa}.visualization .leaflet-draw-actions a{font-family:var(--font-text)}.visualization .leaflet-touch .leaflet-bar a:first-child{border-top-left-radius:4px;border-top-right-radius:4px}.visualization .leaflet-touch .leaflet-bar a:last-child{border-bottom-left-radius:4px;border-bottom-right-radius:4px}.visualization .leaflet-retina .leaflet-draw-toolbar a{background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 60' height='60' width='600'%3E%3Cg fill='rgb%2852, 55, 65%29'%3E%3Cg%3E%3Cpath d='M18 36v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M36 18v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M23.142 39.145l-2.285-2.29 16-15.998 2.285 2.285z'/%3E%3C/g%3E%3Cpath d='M100 24.565l-2.096 14.83L83.07 42 76 28.773 86.463 18z'/%3E%3Cpath d='M140 20h20v20h-20z'/%3E%3Cpath d='M221 30c0 6.078-4.926 11-11 11s-11-4.922-11-11c0-6.074 4.926-11 11-11s11 4.926 11 11z'/%3E%3Cpath d='M270,19c-4.971,0-9,4.029-9,9c0,4.971,5.001,12,9,14c4.001-2,9-9.029,9-14C279,23.029,274.971,19,270,19z M270,31.5c-2.484,0-4.5-2.014-4.5-4.5c0-2.484,2.016-4.5,4.5-4.5c2.485,0,4.5,2.016,4.5,4.5C274.5,29.486,272.485,31.5,270,31.5z'/%3E%3Cg%3E%3Cpath d='M337,30.156v0.407v5.604c0,1.658-1.344,3-3,3h-10c-1.655,0-3-1.342-3-3v-10c0-1.657,1.345-3,3-3h6.345 l3.19-3.17H324c-3.313,0-6,2.687-6,6v10c0,3.313,2.687,6,6,6h10c3.314,0,6-2.687,6-6v-8.809L337,30.156'/%3E%3Cpath d='M338.72 24.637l-8.892 8.892H327V30.7l8.89-8.89z'/%3E%3Cpath d='M338.697 17.826h4v4h-4z' transform='rotate(-134.99 340.703 19.817)'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M381 42h18V24h-18v18zm14-16h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26z'/%3E%3Cpath d='M395 20v-4h-10v4h-6v2h22v-2h-6zm-2 0h-6v-2h6v2z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E%0A\")}.visualization .leaflet-control-layers-expanded{padding:0;margin:0;font-size:11px;font-size:0.6875rem;font-family:var(--font-text);font-weight:500;line-height:1.5}.visualization .leaflet-control-layers-expanded label{font-weight:500;margin:0;padding:0}.visualization .leaflet-popup-content-wrapper{margin:0;padding:0;background:#404040;color:#fff;border-radius:4px !important}.visualization .leaflet-popup{pointer-events:none}.visualization .leaflet-popup-content{margin:0;font-size:14px;font-size:0.875rem;line-height:1.5;font-weight:400;word-wrap:break-word;overflow:hidden;pointer-events:none}.visualization .leaflet-popup-content>*{margin:8px 8px 0}.visualization .leaflet-popup-content>:last-child{margin-bottom:8px}.visualization .leaflet-popup-content table td,.visualization .leaflet-popup-content table th{padding:4px}.visualization .leaflet-popup-tip-container,.visualization .leaflet-popup-close-button,.visualization .leaflet-draw-tooltip{display:none !important}.visualization .leaflet-container .leaflet-control-attribution{background-color:#fff;color:#69707d}.visualization .leaflet-container .leaflet-control-attribution p{display:inline}.visualization .leaflet-touch .leaflet-control-zoom-in,.visualization .leaflet-touch .leaflet-control-zoom-out{text-indent:-10000px;background-repeat:no-repeat;background-position:center}.visualization .leaflet-touch .leaflet-control-zoom-in{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%2852, 55, 65%29' d='M8,7 L8,3.5 C8,3.22385763 7.77614237,3 7.5,3 C7.22385763,3 7,3.22385763 7,3.5 L7,7 L3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L7,8 L7,11.5 C7,11.7761424 7.22385763,12 7.5,12 C7.77614237,12 8,11.7761424 8,11.5 L8,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L8,7 Z M7.5,15 C3.35786438,15 0,11.6421356 0,7.5 C0,3.35786438 3.35786438,0 7.5,0 C11.6421356,0 15,3.35786438 15,7.5 C15,11.6421356 11.6421356,15 7.5,15 Z' /%3E%3C/svg%3E\")}.visualization .leaflet-touch .leaflet-control-zoom-out{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%2852, 55, 65%29' d='M7.5,0 C11.6355882,0 15,3.36441176 15,7.5 C15,11.6355882 11.6355882,15 7.5,15 C3.36441176,15 0,11.6355882 0,7.5 C0,3.36441176 3.36441176,0 7.5,0 Z M3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L3.5,7 Z' /%3E%3C/svg%3E\")}.visualization img.leaflet-tile{filter:brightness(1.03) grayscale(0.73)}.visualization img.leaflet-tile.filters-off{filter:none}.visMapLegend{font-size:11px;font-size:0.6875rem;box-shadow:0 6px 12px -1px rgba(65,78,101,.1),0 4px 4px -1px rgba(65,78,101,.1),0 2px 2px 0 rgba(65,78,101,.1);font-family:var(--font-text);font-weight:500;line-height:1.5;color:#69707d;padding:8px;background:rgba(255,255,255,.8);border-radius:4px}.visMapLegend i{width:10px;height:10px;display:inline-block;margin:3px 4px 0 0;border-radius:50%;border:1px solid #69707d;background:#69707d}.visMapLegend__title{font-weight:700}.leaflet-top.leaflet-left .visMapLegend__wrapper{position:absolute;left:40px;white-space:nowrap}\n", "",{"version":3,"sources":["webpack://./public/map/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,WAAW,oBAAoB,CAAC,uDAAuD,CAAC,iBAAiB,CAAC,mBAAmB,CAAC,kCAAkC,CAAC,iCAAiC,CAAC,gFAAgF,8GAA8G,CAAC,WAAW,CAAC,kCAAkC,eAAe,CAAC,4BAA4B,CAAC,wBAAwB,CAAC,yBAAyB,CAAC,wCAAwC,gBAAgB,CAAC,iBAAiB,CAAC,yEAAyE,qBAAqB,CAAC,+BAA+B,CAAC,wBAAwB,CAAC,qFAAqF,wBAAwB,CAAC,uCAAuC,4BAA4B,CAAC,yDAAyD,0BAA0B,CAAC,2BAA2B,CAAC,wDAAwD,6BAA6B,CAAC,8BAA8B,CAAC,uDAAuD,w1CAAw1C,CAAC,gDAAgD,SAAS,CAAC,QAAQ,CAAC,cAAc,CAAC,mBAAmB,CAAC,4BAA4B,CAAC,eAAe,CAAC,eAAe,CAAC,sDAAsD,eAAe,CAAC,QAAQ,CAAC,SAAS,CAAC,8CAA8C,QAAQ,CAAC,SAAS,CAAC,kBAAkB,CAAC,UAAU,CAAC,4BAA4B,CAAC,8BAA8B,mBAAmB,CAAC,sCAAsC,QAAQ,CAAC,cAAc,CAAC,kBAAkB,CAAC,eAAe,CAAC,eAAe,CAAC,oBAAoB,CAAC,eAAe,CAAC,mBAAmB,CAAC,wCAAwC,gBAAgB,CAAC,kDAAkD,iBAAiB,CAAC,8FAA8F,WAAW,CAAC,4HAA4H,uBAAuB,CAAC,+DAA+D,qBAAqB,CAAC,aAAa,CAAC,iEAAiE,cAAc,CAAC,+GAA+G,oBAAoB,CAAC,2BAA2B,CAAC,0BAA0B,CAAC,uDAAuD,yqBAAyqB,CAAC,wDAAwD,+fAA+f,CAAC,gCAAgC,uCAAuC,CAAC,4CAA4C,WAAW,CAAC,cAAc,cAAc,CAAC,mBAAmB,CAAC,8GAA8G,CAAC,4BAA4B,CAAC,eAAe,CAAC,eAAe,CAAC,aAAa,CAAC,WAAW,CAAC,+BAA+B,CAAC,iBAAiB,CAAC,gBAAgB,UAAU,CAAC,WAAW,CAAC,oBAAoB,CAAC,kBAAkB,CAAC,iBAAiB,CAAC,wBAAwB,CAAC,kBAAkB,CAAC,qBAAqB,eAAe,CAAC,iDAAiD,iBAAiB,CAAC,SAAS,CAAC,kBAAkB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.mapButton{display:inline-block;font:normal normal normal 14px/1 FontAwesome,sans-serif;font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.visualization .leaflet-touch .leaflet-bar,.visualization .leaflet-draw-actions{box-shadow:0 6px 12px -1px rgba(65,78,101,.2),0 4px 4px -1px rgba(65,78,101,.2),0 2px 2px 0 rgba(65,78,101,.2);border:none}.visualization .leaflet-container{background:#fff;font-family:var(--font-text);min-width:1px !important;min-height:1px !important}.visualization .leaflet-clickable:hover{stroke-width:8px;stroke-opacity:.8}.visualization .leaflet-draw-actions a,.visualization .leaflet-control a{background-color:#fff;border-color:#d3dae6 !important;color:#343741 !important}.visualization .leaflet-draw-actions a:hover,.visualization .leaflet-control a:hover{background-color:#f5f7fa}.visualization .leaflet-draw-actions a{font-family:var(--font-text)}.visualization .leaflet-touch .leaflet-bar a:first-child{border-top-left-radius:4px;border-top-right-radius:4px}.visualization .leaflet-touch .leaflet-bar a:last-child{border-bottom-left-radius:4px;border-bottom-right-radius:4px}.visualization .leaflet-retina .leaflet-draw-toolbar a{background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 60' height='60' width='600'%3E%3Cg fill='rgb%2852, 55, 65%29'%3E%3Cg%3E%3Cpath d='M18 36v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M36 18v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M23.142 39.145l-2.285-2.29 16-15.998 2.285 2.285z'/%3E%3C/g%3E%3Cpath d='M100 24.565l-2.096 14.83L83.07 42 76 28.773 86.463 18z'/%3E%3Cpath d='M140 20h20v20h-20z'/%3E%3Cpath d='M221 30c0 6.078-4.926 11-11 11s-11-4.922-11-11c0-6.074 4.926-11 11-11s11 4.926 11 11z'/%3E%3Cpath d='M270,19c-4.971,0-9,4.029-9,9c0,4.971,5.001,12,9,14c4.001-2,9-9.029,9-14C279,23.029,274.971,19,270,19z M270,31.5c-2.484,0-4.5-2.014-4.5-4.5c0-2.484,2.016-4.5,4.5-4.5c2.485,0,4.5,2.016,4.5,4.5C274.5,29.486,272.485,31.5,270,31.5z'/%3E%3Cg%3E%3Cpath d='M337,30.156v0.407v5.604c0,1.658-1.344,3-3,3h-10c-1.655,0-3-1.342-3-3v-10c0-1.657,1.345-3,3-3h6.345 l3.19-3.17H324c-3.313,0-6,2.687-6,6v10c0,3.313,2.687,6,6,6h10c3.314,0,6-2.687,6-6v-8.809L337,30.156'/%3E%3Cpath d='M338.72 24.637l-8.892 8.892H327V30.7l8.89-8.89z'/%3E%3Cpath d='M338.697 17.826h4v4h-4z' transform='rotate(-134.99 340.703 19.817)'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M381 42h18V24h-18v18zm14-16h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26z'/%3E%3Cpath d='M395 20v-4h-10v4h-6v2h22v-2h-6zm-2 0h-6v-2h6v2z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E%0A\")}.visualization .leaflet-control-layers-expanded{padding:0;margin:0;font-size:11px;font-size:0.6875rem;font-family:var(--font-text);font-weight:500;line-height:1.5}.visualization .leaflet-control-layers-expanded label{font-weight:500;margin:0;padding:0}.visualization .leaflet-popup-content-wrapper{margin:0;padding:0;background:#404040;color:#fff;border-radius:4px !important}.visualization .leaflet-popup{pointer-events:none}.visualization .leaflet-popup-content{margin:0;font-size:14px;font-size:0.875rem;line-height:1.5;font-weight:400;word-wrap:break-word;overflow:hidden;pointer-events:none}.visualization .leaflet-popup-content>*{margin:8px 8px 0}.visualization .leaflet-popup-content>:last-child{margin-bottom:8px}.visualization .leaflet-popup-content table td,.visualization .leaflet-popup-content table th{padding:4px}.visualization .leaflet-popup-tip-container,.visualization .leaflet-popup-close-button,.visualization .leaflet-draw-tooltip{display:none !important}.visualization .leaflet-container .leaflet-control-attribution{background-color:#fff;color:#69707d}.visualization .leaflet-container .leaflet-control-attribution p{display:inline}.visualization .leaflet-touch .leaflet-control-zoom-in,.visualization .leaflet-touch .leaflet-control-zoom-out{text-indent:-10000px;background-repeat:no-repeat;background-position:center}.visualization .leaflet-touch .leaflet-control-zoom-in{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%2852, 55, 65%29' d='M8,7 L8,3.5 C8,3.22385763 7.77614237,3 7.5,3 C7.22385763,3 7,3.22385763 7,3.5 L7,7 L3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L7,8 L7,11.5 C7,11.7761424 7.22385763,12 7.5,12 C7.77614237,12 8,11.7761424 8,11.5 L8,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L8,7 Z M7.5,15 C3.35786438,15 0,11.6421356 0,7.5 C0,3.35786438 3.35786438,0 7.5,0 C11.6421356,0 15,3.35786438 15,7.5 C15,11.6421356 11.6421356,15 7.5,15 Z' /%3E%3C/svg%3E\")}.visualization .leaflet-touch .leaflet-control-zoom-out{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%2852, 55, 65%29' d='M7.5,0 C11.6355882,0 15,3.36441176 15,7.5 C15,11.6355882 11.6355882,15 7.5,15 C3.36441176,15 0,11.6355882 0,7.5 C0,3.36441176 3.36441176,0 7.5,0 Z M3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L3.5,7 Z' /%3E%3C/svg%3E\")}.visualization img.leaflet-tile{filter:brightness(1.03) grayscale(0.73)}.visualization img.leaflet-tile.filters-off{filter:none}.visMapLegend{font-size:11px;font-size:0.6875rem;box-shadow:0 6px 12px -1px rgba(65,78,101,.1),0 4px 4px -1px rgba(65,78,101,.1),0 2px 2px 0 rgba(65,78,101,.1);font-family:var(--font-text);font-weight:500;line-height:1.5;color:#69707d;padding:8px;background:rgba(255,255,255,.8);border-radius:4px}.visMapLegend i{width:10px;height:10px;display:inline-block;margin:3px 4px 0 0;border-radius:50%;border:1px solid #69707d;background:#69707d}.visMapLegend__title{font-weight:700}.leaflet-top.leaflet-left .visMapLegend__wrapper{position:absolute;left:40px;white-space:nowrap}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.mapButton{display:inline-block;font:normal normal normal 14px/1 FontAwesome,sans-serif;font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.visualization .leaflet-touch .leaflet-bar,.visualization .leaflet-draw-actions{box-shadow:0 6px 12px -1px rgba(65,78,101,.2),0 4px 4px -1px rgba(65,78,101,.2),0 2px 2px 0 rgba(65,78,101,.2);border:none}.visualization .leaflet-container{background:#fff;font-family:var(--font-text);min-width:1px !important;min-height:1px !important}.visualization .leaflet-clickable:hover{stroke-width:8px;stroke-opacity:.8}.visualization .leaflet-draw-actions a,.visualization .leaflet-control a{background-color:#fff;border-color:#d3dae6 !important;color:#343741 !important}.visualization .leaflet-draw-actions a:hover,.visualization .leaflet-control a:hover{background-color:#f5f7fa}.visualization .leaflet-draw-actions a{font-family:var(--font-text)}.visualization .leaflet-touch .leaflet-bar a:first-child{border-top-left-radius:4px;border-top-right-radius:4px}.visualization .leaflet-touch .leaflet-bar a:last-child{border-bottom-left-radius:4px;border-bottom-right-radius:4px}.visualization .leaflet-retina .leaflet-draw-toolbar a{background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 60' height='60' width='600'%3E%3Cg fill='rgb%2852, 55, 65%29'%3E%3Cg%3E%3Cpath d='M18 36v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M36 18v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M23.142 39.145l-2.285-2.29 16-15.998 2.285 2.285z'/%3E%3C/g%3E%3Cpath d='M100 24.565l-2.096 14.83L83.07 42 76 28.773 86.463 18z'/%3E%3Cpath d='M140 20h20v20h-20z'/%3E%3Cpath d='M221 30c0 6.078-4.926 11-11 11s-11-4.922-11-11c0-6.074 4.926-11 11-11s11 4.926 11 11z'/%3E%3Cpath d='M270,19c-4.971,0-9,4.029-9,9c0,4.971,5.001,12,9,14c4.001-2,9-9.029,9-14C279,23.029,274.971,19,270,19z M270,31.5c-2.484,0-4.5-2.014-4.5-4.5c0-2.484,2.016-4.5,4.5-4.5c2.485,0,4.5,2.016,4.5,4.5C274.5,29.486,272.485,31.5,270,31.5z'/%3E%3Cg%3E%3Cpath d='M337,30.156v0.407v5.604c0,1.658-1.344,3-3,3h-10c-1.655,0-3-1.342-3-3v-10c0-1.657,1.345-3,3-3h6.345 l3.19-3.17H324c-3.313,0-6,2.687-6,6v10c0,3.313,2.687,6,6,6h10c3.314,0,6-2.687,6-6v-8.809L337,30.156'/%3E%3Cpath d='M338.72 24.637l-8.892 8.892H327V30.7l8.89-8.89z'/%3E%3Cpath d='M338.697 17.826h4v4h-4z' transform='rotate(-134.99 340.703 19.817)'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M381 42h18V24h-18v18zm14-16h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26z'/%3E%3Cpath d='M395 20v-4h-10v4h-6v2h22v-2h-6zm-2 0h-6v-2h6v2z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E%0A\")}.visualization .leaflet-control-layers-expanded{padding:0;margin:0;font-size:11px;font-size:0.6875rem;font-family:var(--font-text);font-weight:500;line-height:1.5}.visualization .leaflet-control-layers-expanded label{font-weight:500;margin:0;padding:0}.visualization .leaflet-popup-content-wrapper{margin:0;padding:0;background:#404040;color:#fff;border-radius:4px !important}.visualization .leaflet-popup{pointer-events:none}.visualization .leaflet-popup-content{margin:0;font-size:14px;font-size:0.875rem;line-height:1.5;font-weight:400;word-wrap:break-word;overflow:hidden;pointer-events:none}.visualization .leaflet-popup-content>*{margin:8px 8px 0}.visualization .leaflet-popup-content>:last-child{margin-bottom:8px}.visualization .leaflet-popup-content table td,.visualization .leaflet-popup-content table th{padding:4px}.visualization .leaflet-popup-tip-container,.visualization .leaflet-popup-close-button,.visualization .leaflet-draw-tooltip{display:none !important}.visualization .leaflet-container .leaflet-control-attribution{background-color:#fff;color:#69707d}.visualization .leaflet-container .leaflet-control-attribution p{display:inline}.visualization .leaflet-touch .leaflet-control-zoom-in,.visualization .leaflet-touch .leaflet-control-zoom-out{text-indent:-10000px;background-repeat:no-repeat;background-position:center}.visualization .leaflet-touch .leaflet-control-zoom-in{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%2852, 55, 65%29' d='M8,7 L8,3.5 C8,3.22385763 7.77614237,3 7.5,3 C7.22385763,3 7,3.22385763 7,3.5 L7,7 L3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L7,8 L7,11.5 C7,11.7761424 7.22385763,12 7.5,12 C7.77614237,12 8,11.7761424 8,11.5 L8,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L8,7 Z M7.5,15 C3.35786438,15 0,11.6421356 0,7.5 C0,3.35786438 3.35786438,0 7.5,0 C11.6421356,0 15,3.35786438 15,7.5 C15,11.6421356 11.6421356,15 7.5,15 Z' /%3E%3C/svg%3E\")}.visualization .leaflet-touch .leaflet-control-zoom-out{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%2852, 55, 65%29' d='M7.5,0 C11.6355882,0 15,3.36441176 15,7.5 C15,11.6355882 11.6355882,15 7.5,15 C3.36441176,15 0,11.6355882 0,7.5 C0,3.36441176 3.36441176,0 7.5,0 Z M3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L3.5,7 Z' /%3E%3C/svg%3E\")}.visualization img.leaflet-tile{filter:brightness(1.03) grayscale(0.73)}.visualization img.leaflet-tile.filters-off{filter:none}.visMapLegend{font-size:11px;font-size:0.6875rem;box-shadow:0 6px 12px -1px rgba(65,78,101,.1),0 4px 4px -1px rgba(65,78,101,.1),0 2px 2px 0 rgba(65,78,101,.1);font-family:var(--font-text);font-weight:500;line-height:1.5;color:#69707d;padding:8px;background:rgba(255,255,255,.8);border-radius:4px}.visMapLegend i{width:10px;height:10px;display:inline-block;margin:3px 4px 0 0;border-radius:50%;border:1px solid #69707d;background:#69707d}.visMapLegend__title{font-weight:700}.leaflet-top.leaflet-left .visMapLegend__wrapper{position:absolute;left:40px;white-space:nowrap}\n", "",{"version":3,"sources":["webpack://./public/map/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,WAAW,oBAAoB,CAAC,uDAAuD,CAAC,iBAAiB,CAAC,mBAAmB,CAAC,kCAAkC,CAAC,iCAAiC,CAAC,gFAAgF,8GAA8G,CAAC,WAAW,CAAC,kCAAkC,eAAe,CAAC,4BAA4B,CAAC,wBAAwB,CAAC,yBAAyB,CAAC,wCAAwC,gBAAgB,CAAC,iBAAiB,CAAC,yEAAyE,qBAAqB,CAAC,+BAA+B,CAAC,wBAAwB,CAAC,qFAAqF,wBAAwB,CAAC,uCAAuC,4BAA4B,CAAC,yDAAyD,0BAA0B,CAAC,2BAA2B,CAAC,wDAAwD,6BAA6B,CAAC,8BAA8B,CAAC,uDAAuD,w1CAAw1C,CAAC,gDAAgD,SAAS,CAAC,QAAQ,CAAC,cAAc,CAAC,mBAAmB,CAAC,4BAA4B,CAAC,eAAe,CAAC,eAAe,CAAC,sDAAsD,eAAe,CAAC,QAAQ,CAAC,SAAS,CAAC,8CAA8C,QAAQ,CAAC,SAAS,CAAC,kBAAkB,CAAC,UAAU,CAAC,4BAA4B,CAAC,8BAA8B,mBAAmB,CAAC,sCAAsC,QAAQ,CAAC,cAAc,CAAC,kBAAkB,CAAC,eAAe,CAAC,eAAe,CAAC,oBAAoB,CAAC,eAAe,CAAC,mBAAmB,CAAC,wCAAwC,gBAAgB,CAAC,kDAAkD,iBAAiB,CAAC,8FAA8F,WAAW,CAAC,4HAA4H,uBAAuB,CAAC,+DAA+D,qBAAqB,CAAC,aAAa,CAAC,iEAAiE,cAAc,CAAC,+GAA+G,oBAAoB,CAAC,2BAA2B,CAAC,0BAA0B,CAAC,uDAAuD,yqBAAyqB,CAAC,wDAAwD,+fAA+f,CAAC,gCAAgC,uCAAuC,CAAC,4CAA4C,WAAW,CAAC,cAAc,cAAc,CAAC,mBAAmB,CAAC,8GAA8G,CAAC,4BAA4B,CAAC,eAAe,CAAC,eAAe,CAAC,aAAa,CAAC,WAAW,CAAC,+BAA+B,CAAC,iBAAiB,CAAC,gBAAgB,UAAU,CAAC,WAAW,CAAC,oBAAoB,CAAC,kBAAkB,CAAC,iBAAiB,CAAC,wBAAwB,CAAC,kBAAkB,CAAC,qBAAqB,eAAe,CAAC,iDAAiD,iBAAiB,CAAC,SAAS,CAAC,kBAAkB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.mapButton{display:inline-block;font:normal normal normal 14px/1 FontAwesome,sans-serif;font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.visualization .leaflet-touch .leaflet-bar,.visualization .leaflet-draw-actions{box-shadow:0 6px 12px -1px rgba(65,78,101,.2),0 4px 4px -1px rgba(65,78,101,.2),0 2px 2px 0 rgba(65,78,101,.2);border:none}.visualization .leaflet-container{background:#fff;font-family:var(--font-text);min-width:1px !important;min-height:1px !important}.visualization .leaflet-clickable:hover{stroke-width:8px;stroke-opacity:.8}.visualization .leaflet-draw-actions a,.visualization .leaflet-control a{background-color:#fff;border-color:#d3dae6 !important;color:#343741 !important}.visualization .leaflet-draw-actions a:hover,.visualization .leaflet-control a:hover{background-color:#f5f7fa}.visualization .leaflet-draw-actions a{font-family:var(--font-text)}.visualization .leaflet-touch .leaflet-bar a:first-child{border-top-left-radius:4px;border-top-right-radius:4px}.visualization .leaflet-touch .leaflet-bar a:last-child{border-bottom-left-radius:4px;border-bottom-right-radius:4px}.visualization .leaflet-retina .leaflet-draw-toolbar a{background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 60' height='60' width='600'%3E%3Cg fill='rgb%2852, 55, 65%29'%3E%3Cg%3E%3Cpath d='M18 36v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M36 18v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M23.142 39.145l-2.285-2.29 16-15.998 2.285 2.285z'/%3E%3C/g%3E%3Cpath d='M100 24.565l-2.096 14.83L83.07 42 76 28.773 86.463 18z'/%3E%3Cpath d='M140 20h20v20h-20z'/%3E%3Cpath d='M221 30c0 6.078-4.926 11-11 11s-11-4.922-11-11c0-6.074 4.926-11 11-11s11 4.926 11 11z'/%3E%3Cpath d='M270,19c-4.971,0-9,4.029-9,9c0,4.971,5.001,12,9,14c4.001-2,9-9.029,9-14C279,23.029,274.971,19,270,19z M270,31.5c-2.484,0-4.5-2.014-4.5-4.5c0-2.484,2.016-4.5,4.5-4.5c2.485,0,4.5,2.016,4.5,4.5C274.5,29.486,272.485,31.5,270,31.5z'/%3E%3Cg%3E%3Cpath d='M337,30.156v0.407v5.604c0,1.658-1.344,3-3,3h-10c-1.655,0-3-1.342-3-3v-10c0-1.657,1.345-3,3-3h6.345 l3.19-3.17H324c-3.313,0-6,2.687-6,6v10c0,3.313,2.687,6,6,6h10c3.314,0,6-2.687,6-6v-8.809L337,30.156'/%3E%3Cpath d='M338.72 24.637l-8.892 8.892H327V30.7l8.89-8.89z'/%3E%3Cpath d='M338.697 17.826h4v4h-4z' transform='rotate(-134.99 340.703 19.817)'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M381 42h18V24h-18v18zm14-16h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26z'/%3E%3Cpath d='M395 20v-4h-10v4h-6v2h22v-2h-6zm-2 0h-6v-2h6v2z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E%0A\")}.visualization .leaflet-control-layers-expanded{padding:0;margin:0;font-size:11px;font-size:0.6875rem;font-family:var(--font-text);font-weight:500;line-height:1.5}.visualization .leaflet-control-layers-expanded label{font-weight:500;margin:0;padding:0}.visualization .leaflet-popup-content-wrapper{margin:0;padding:0;background:#404040;color:#fff;border-radius:4px !important}.visualization .leaflet-popup{pointer-events:none}.visualization .leaflet-popup-content{margin:0;font-size:14px;font-size:0.875rem;line-height:1.5;font-weight:400;word-wrap:break-word;overflow:hidden;pointer-events:none}.visualization .leaflet-popup-content>*{margin:8px 8px 0}.visualization .leaflet-popup-content>:last-child{margin-bottom:8px}.visualization .leaflet-popup-content table td,.visualization .leaflet-popup-content table th{padding:4px}.visualization .leaflet-popup-tip-container,.visualization .leaflet-popup-close-button,.visualization .leaflet-draw-tooltip{display:none !important}.visualization .leaflet-container .leaflet-control-attribution{background-color:#fff;color:#69707d}.visualization .leaflet-container .leaflet-control-attribution p{display:inline}.visualization .leaflet-touch .leaflet-control-zoom-in,.visualization .leaflet-touch .leaflet-control-zoom-out{text-indent:-10000px;background-repeat:no-repeat;background-position:center}.visualization .leaflet-touch .leaflet-control-zoom-in{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%2852, 55, 65%29' d='M8,7 L8,3.5 C8,3.22385763 7.77614237,3 7.5,3 C7.22385763,3 7,3.22385763 7,3.5 L7,7 L3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L7,8 L7,11.5 C7,11.7761424 7.22385763,12 7.5,12 C7.77614237,12 8,11.7761424 8,11.5 L8,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L8,7 Z M7.5,15 C3.35786438,15 0,11.6421356 0,7.5 C0,3.35786438 3.35786438,0 7.5,0 C11.6421356,0 15,3.35786438 15,7.5 C15,11.6421356 11.6421356,15 7.5,15 Z' /%3E%3C/svg%3E\")}.visualization .leaflet-touch .leaflet-control-zoom-out{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%2852, 55, 65%29' d='M7.5,0 C11.6355882,0 15,3.36441176 15,7.5 C15,11.6355882 11.6355882,15 7.5,15 C3.36441176,15 0,11.6355882 0,7.5 C0,3.36441176 3.36441176,0 7.5,0 Z M3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L3.5,7 Z' /%3E%3C/svg%3E\")}.visualization img.leaflet-tile{filter:brightness(1.03) grayscale(0.73)}.visualization img.leaflet-tile.filters-off{filter:none}.visMapLegend{font-size:11px;font-size:0.6875rem;box-shadow:0 6px 12px -1px rgba(65,78,101,.1),0 4px 4px -1px rgba(65,78,101,.1),0 2px 2px 0 rgba(65,78,101,.1);font-family:var(--font-text);font-weight:500;line-height:1.5;color:#69707d;padding:8px;background:rgba(255,255,255,.8);border-radius:4px}.visMapLegend i{width:10px;height:10px;display:inline-block;margin:3px 4px 0 0;border-radius:50%;border:1px solid #69707d;background:#69707d}.visMapLegend__title{font-weight:700}.leaflet-top.leaflet-left .visMapLegend__wrapper{position:absolute;left:40px;white-space:nowrap}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -252,9 +252,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/map/index.scss?v8dark":
-/*!*********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-2-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-2-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-2-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-2-4!./public/map/index.scss?v8dark ***!
-  \*********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!*********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-2-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-2-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-2-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-2-4!./public/map/index.scss?v8dark ***!
+  \*********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -269,7 +269,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.mapButton{display:inline-block;font:normal normal normal 14px/1 FontAwesome,sans-serif;font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.visualization .leaflet-touch .leaflet-bar,.visualization .leaflet-draw-actions{box-shadow:0 6px 12px -1px rgba(0,0,0,.2),0 4px 4px -1px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.2);border:none}.visualization .leaflet-container{background:#0a121a;font-family:var(--font-text);min-width:1px !important;min-height:1px !important}.visualization .leaflet-clickable:hover{stroke-width:8px;stroke-opacity:.8}.visualization .leaflet-draw-actions a,.visualization .leaflet-control a{background-color:#293847;border-color:#5b6875 !important;color:#dfe5ef !important}.visualization .leaflet-draw-actions a:hover,.visualization .leaflet-control a:hover{background-color:#101b25}.visualization .leaflet-draw-actions a{font-family:var(--font-text)}.visualization .leaflet-touch .leaflet-bar a:first-child{border-top-left-radius:4px;border-top-right-radius:4px}.visualization .leaflet-touch .leaflet-bar a:last-child{border-bottom-left-radius:4px;border-bottom-right-radius:4px}.visualization .leaflet-retina .leaflet-draw-toolbar a{background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 60' height='60' width='600'%3E%3Cg fill='rgb%28223, 229, 239%29'%3E%3Cg%3E%3Cpath d='M18 36v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M36 18v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M23.142 39.145l-2.285-2.29 16-15.998 2.285 2.285z'/%3E%3C/g%3E%3Cpath d='M100 24.565l-2.096 14.83L83.07 42 76 28.773 86.463 18z'/%3E%3Cpath d='M140 20h20v20h-20z'/%3E%3Cpath d='M221 30c0 6.078-4.926 11-11 11s-11-4.922-11-11c0-6.074 4.926-11 11-11s11 4.926 11 11z'/%3E%3Cpath d='M270,19c-4.971,0-9,4.029-9,9c0,4.971,5.001,12,9,14c4.001-2,9-9.029,9-14C279,23.029,274.971,19,270,19z M270,31.5c-2.484,0-4.5-2.014-4.5-4.5c0-2.484,2.016-4.5,4.5-4.5c2.485,0,4.5,2.016,4.5,4.5C274.5,29.486,272.485,31.5,270,31.5z'/%3E%3Cg%3E%3Cpath d='M337,30.156v0.407v5.604c0,1.658-1.344,3-3,3h-10c-1.655,0-3-1.342-3-3v-10c0-1.657,1.345-3,3-3h6.345 l3.19-3.17H324c-3.313,0-6,2.687-6,6v10c0,3.313,2.687,6,6,6h10c3.314,0,6-2.687,6-6v-8.809L337,30.156'/%3E%3Cpath d='M338.72 24.637l-8.892 8.892H327V30.7l8.89-8.89z'/%3E%3Cpath d='M338.697 17.826h4v4h-4z' transform='rotate(-134.99 340.703 19.817)'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M381 42h18V24h-18v18zm14-16h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26z'/%3E%3Cpath d='M395 20v-4h-10v4h-6v2h22v-2h-6zm-2 0h-6v-2h6v2z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E%0A\")}.visualization .leaflet-control-layers-expanded{padding:0;margin:0;font-size:11px;font-size:0.6111111111rem;font-family:var(--font-text);font-weight:500;line-height:1.333333}.visualization .leaflet-control-layers-expanded label{font-weight:500;margin:0;padding:0}.visualization .leaflet-popup-content-wrapper{margin:0;padding:0;background:#293847;color:#fcfeff;border-radius:4px !important}.visualization .leaflet-popup{pointer-events:none}.visualization .leaflet-popup-content{margin:0;font-size:15.75px;font-size:0.875rem;line-height:1.333333;font-weight:400;word-wrap:break-word;overflow:hidden;pointer-events:none}.visualization .leaflet-popup-content>*{margin:8px 8px 0}.visualization .leaflet-popup-content>:last-child{margin-bottom:8px}.visualization .leaflet-popup-content table td,.visualization .leaflet-popup-content table th{padding:4px}.visualization .leaflet-popup-tip-container,.visualization .leaflet-popup-close-button,.visualization .leaflet-draw-tooltip{display:none !important}.visualization .leaflet-container .leaflet-control-attribution{background-color:#293847;color:#8d98a3}.visualization .leaflet-container .leaflet-control-attribution p{display:inline}.visualization .leaflet-touch .leaflet-control-zoom-in,.visualization .leaflet-touch .leaflet-control-zoom-out{text-indent:-10000px;background-repeat:no-repeat;background-position:center}.visualization .leaflet-touch .leaflet-control-zoom-in{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%28223, 229, 239%29' d='M8,7 L8,3.5 C8,3.22385763 7.77614237,3 7.5,3 C7.22385763,3 7,3.22385763 7,3.5 L7,7 L3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L7,8 L7,11.5 C7,11.7761424 7.22385763,12 7.5,12 C7.77614237,12 8,11.7761424 8,11.5 L8,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L8,7 Z M7.5,15 C3.35786438,15 0,11.6421356 0,7.5 C0,3.35786438 3.35786438,0 7.5,0 C11.6421356,0 15,3.35786438 15,7.5 C15,11.6421356 11.6421356,15 7.5,15 Z' /%3E%3C/svg%3E\")}.visualization .leaflet-touch .leaflet-control-zoom-out{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%28223, 229, 239%29' d='M7.5,0 C11.6355882,0 15,3.36441176 15,7.5 C15,11.6355882 11.6355882,15 7.5,15 C3.36441176,15 0,11.6355882 0,7.5 C0,3.36441176 3.36441176,0 7.5,0 Z M3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L3.5,7 Z' /%3E%3C/svg%3E\")}.visualization img.leaflet-tile{filter:invert(1) brightness(1.75) grayscale(1)}.visMapLegend{font-size:11px;font-size:0.6111111111rem;box-shadow:0 6px 12px -1px rgba(0,0,0,.1),0 4px 4px -1px rgba(0,0,0,.1),0 2px 2px 0 rgba(0,0,0,.1);font-family:var(--font-text);font-weight:500;line-height:1.333333;color:#8d98a3;padding:8px;background:rgba(10,18,26,.8);border-radius:4px}.visMapLegend i{width:10px;height:10px;display:inline-block;margin:3px 4px 0 0;border-radius:50%;border:1px solid #8d98a3;background:#8d98a3}.visMapLegend__title{font-weight:700}.leaflet-top.leaflet-left .visMapLegend__wrapper{position:absolute;left:40px;white-space:nowrap}\n", "",{"version":3,"sources":["webpack://./public/map/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,WAAW,oBAAoB,CAAC,uDAAuD,CAAC,iBAAiB,CAAC,mBAAmB,CAAC,kCAAkC,CAAC,iCAAiC,CAAC,gFAAgF,kGAAkG,CAAC,WAAW,CAAC,kCAAkC,kBAAkB,CAAC,4BAA4B,CAAC,wBAAwB,CAAC,yBAAyB,CAAC,wCAAwC,gBAAgB,CAAC,iBAAiB,CAAC,yEAAyE,wBAAwB,CAAC,+BAA+B,CAAC,wBAAwB,CAAC,qFAAqF,wBAAwB,CAAC,uCAAuC,4BAA4B,CAAC,yDAAyD,0BAA0B,CAAC,2BAA2B,CAAC,wDAAwD,6BAA6B,CAAC,8BAA8B,CAAC,uDAAuD,21CAA21C,CAAC,gDAAgD,SAAS,CAAC,QAAQ,CAAC,cAAc,CAAC,yBAAyB,CAAC,4BAA4B,CAAC,eAAe,CAAC,oBAAoB,CAAC,sDAAsD,eAAe,CAAC,QAAQ,CAAC,SAAS,CAAC,8CAA8C,QAAQ,CAAC,SAAS,CAAC,kBAAkB,CAAC,aAAa,CAAC,4BAA4B,CAAC,8BAA8B,mBAAmB,CAAC,sCAAsC,QAAQ,CAAC,iBAAiB,CAAC,kBAAkB,CAAC,oBAAoB,CAAC,eAAe,CAAC,oBAAoB,CAAC,eAAe,CAAC,mBAAmB,CAAC,wCAAwC,gBAAgB,CAAC,kDAAkD,iBAAiB,CAAC,8FAA8F,WAAW,CAAC,4HAA4H,uBAAuB,CAAC,+DAA+D,wBAAwB,CAAC,aAAa,CAAC,iEAAiE,cAAc,CAAC,+GAA+G,oBAAoB,CAAC,2BAA2B,CAAC,0BAA0B,CAAC,uDAAuD,4qBAA4qB,CAAC,wDAAwD,kgBAAkgB,CAAC,gCAAgC,8CAA8C,CAAC,cAAc,cAAc,CAAC,yBAAyB,CAAC,kGAAkG,CAAC,4BAA4B,CAAC,eAAe,CAAC,oBAAoB,CAAC,aAAa,CAAC,WAAW,CAAC,4BAA4B,CAAC,iBAAiB,CAAC,gBAAgB,UAAU,CAAC,WAAW,CAAC,oBAAoB,CAAC,kBAAkB,CAAC,iBAAiB,CAAC,wBAAwB,CAAC,kBAAkB,CAAC,qBAAqB,eAAe,CAAC,iDAAiD,iBAAiB,CAAC,SAAS,CAAC,kBAAkB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.mapButton{display:inline-block;font:normal normal normal 14px/1 FontAwesome,sans-serif;font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.visualization .leaflet-touch .leaflet-bar,.visualization .leaflet-draw-actions{box-shadow:0 6px 12px -1px rgba(0,0,0,.2),0 4px 4px -1px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.2);border:none}.visualization .leaflet-container{background:#0a121a;font-family:var(--font-text);min-width:1px !important;min-height:1px !important}.visualization .leaflet-clickable:hover{stroke-width:8px;stroke-opacity:.8}.visualization .leaflet-draw-actions a,.visualization .leaflet-control a{background-color:#293847;border-color:#5b6875 !important;color:#dfe5ef !important}.visualization .leaflet-draw-actions a:hover,.visualization .leaflet-control a:hover{background-color:#101b25}.visualization .leaflet-draw-actions a{font-family:var(--font-text)}.visualization .leaflet-touch .leaflet-bar a:first-child{border-top-left-radius:4px;border-top-right-radius:4px}.visualization .leaflet-touch .leaflet-bar a:last-child{border-bottom-left-radius:4px;border-bottom-right-radius:4px}.visualization .leaflet-retina .leaflet-draw-toolbar a{background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 60' height='60' width='600'%3E%3Cg fill='rgb%28223, 229, 239%29'%3E%3Cg%3E%3Cpath d='M18 36v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M36 18v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M23.142 39.145l-2.285-2.29 16-15.998 2.285 2.285z'/%3E%3C/g%3E%3Cpath d='M100 24.565l-2.096 14.83L83.07 42 76 28.773 86.463 18z'/%3E%3Cpath d='M140 20h20v20h-20z'/%3E%3Cpath d='M221 30c0 6.078-4.926 11-11 11s-11-4.922-11-11c0-6.074 4.926-11 11-11s11 4.926 11 11z'/%3E%3Cpath d='M270,19c-4.971,0-9,4.029-9,9c0,4.971,5.001,12,9,14c4.001-2,9-9.029,9-14C279,23.029,274.971,19,270,19z M270,31.5c-2.484,0-4.5-2.014-4.5-4.5c0-2.484,2.016-4.5,4.5-4.5c2.485,0,4.5,2.016,4.5,4.5C274.5,29.486,272.485,31.5,270,31.5z'/%3E%3Cg%3E%3Cpath d='M337,30.156v0.407v5.604c0,1.658-1.344,3-3,3h-10c-1.655,0-3-1.342-3-3v-10c0-1.657,1.345-3,3-3h6.345 l3.19-3.17H324c-3.313,0-6,2.687-6,6v10c0,3.313,2.687,6,6,6h10c3.314,0,6-2.687,6-6v-8.809L337,30.156'/%3E%3Cpath d='M338.72 24.637l-8.892 8.892H327V30.7l8.89-8.89z'/%3E%3Cpath d='M338.697 17.826h4v4h-4z' transform='rotate(-134.99 340.703 19.817)'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M381 42h18V24h-18v18zm14-16h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26z'/%3E%3Cpath d='M395 20v-4h-10v4h-6v2h22v-2h-6zm-2 0h-6v-2h6v2z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E%0A\")}.visualization .leaflet-control-layers-expanded{padding:0;margin:0;font-size:11px;font-size:0.6111111111rem;font-family:var(--font-text);font-weight:500;line-height:1.333333}.visualization .leaflet-control-layers-expanded label{font-weight:500;margin:0;padding:0}.visualization .leaflet-popup-content-wrapper{margin:0;padding:0;background:#293847;color:#fcfeff;border-radius:4px !important}.visualization .leaflet-popup{pointer-events:none}.visualization .leaflet-popup-content{margin:0;font-size:15.75px;font-size:0.875rem;line-height:1.333333;font-weight:400;word-wrap:break-word;overflow:hidden;pointer-events:none}.visualization .leaflet-popup-content>*{margin:8px 8px 0}.visualization .leaflet-popup-content>:last-child{margin-bottom:8px}.visualization .leaflet-popup-content table td,.visualization .leaflet-popup-content table th{padding:4px}.visualization .leaflet-popup-tip-container,.visualization .leaflet-popup-close-button,.visualization .leaflet-draw-tooltip{display:none !important}.visualization .leaflet-container .leaflet-control-attribution{background-color:#293847;color:#8d98a3}.visualization .leaflet-container .leaflet-control-attribution p{display:inline}.visualization .leaflet-touch .leaflet-control-zoom-in,.visualization .leaflet-touch .leaflet-control-zoom-out{text-indent:-10000px;background-repeat:no-repeat;background-position:center}.visualization .leaflet-touch .leaflet-control-zoom-in{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%28223, 229, 239%29' d='M8,7 L8,3.5 C8,3.22385763 7.77614237,3 7.5,3 C7.22385763,3 7,3.22385763 7,3.5 L7,7 L3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L7,8 L7,11.5 C7,11.7761424 7.22385763,12 7.5,12 C7.77614237,12 8,11.7761424 8,11.5 L8,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L8,7 Z M7.5,15 C3.35786438,15 0,11.6421356 0,7.5 C0,3.35786438 3.35786438,0 7.5,0 C11.6421356,0 15,3.35786438 15,7.5 C15,11.6421356 11.6421356,15 7.5,15 Z' /%3E%3C/svg%3E\")}.visualization .leaflet-touch .leaflet-control-zoom-out{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%28223, 229, 239%29' d='M7.5,0 C11.6355882,0 15,3.36441176 15,7.5 C15,11.6355882 11.6355882,15 7.5,15 C3.36441176,15 0,11.6355882 0,7.5 C0,3.36441176 3.36441176,0 7.5,0 Z M3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L3.5,7 Z' /%3E%3C/svg%3E\")}.visualization img.leaflet-tile{filter:invert(1) brightness(1.75) grayscale(1)}.visMapLegend{font-size:11px;font-size:0.6111111111rem;box-shadow:0 6px 12px -1px rgba(0,0,0,.1),0 4px 4px -1px rgba(0,0,0,.1),0 2px 2px 0 rgba(0,0,0,.1);font-family:var(--font-text);font-weight:500;line-height:1.333333;color:#8d98a3;padding:8px;background:rgba(10,18,26,.8);border-radius:4px}.visMapLegend i{width:10px;height:10px;display:inline-block;margin:3px 4px 0 0;border-radius:50%;border:1px solid #8d98a3;background:#8d98a3}.visMapLegend__title{font-weight:700}.leaflet-top.leaflet-left .visMapLegend__wrapper{position:absolute;left:40px;white-space:nowrap}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.mapButton{display:inline-block;font:normal normal normal 14px/1 FontAwesome,sans-serif;font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.visualization .leaflet-touch .leaflet-bar,.visualization .leaflet-draw-actions{box-shadow:0 6px 12px -1px rgba(0,0,0,.2),0 4px 4px -1px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.2);border:none}.visualization .leaflet-container{background:#0a121a;font-family:var(--font-text);min-width:1px !important;min-height:1px !important}.visualization .leaflet-clickable:hover{stroke-width:8px;stroke-opacity:.8}.visualization .leaflet-draw-actions a,.visualization .leaflet-control a{background-color:#293847;border-color:#5b6875 !important;color:#dfe5ef !important}.visualization .leaflet-draw-actions a:hover,.visualization .leaflet-control a:hover{background-color:#101b25}.visualization .leaflet-draw-actions a{font-family:var(--font-text)}.visualization .leaflet-touch .leaflet-bar a:first-child{border-top-left-radius:4px;border-top-right-radius:4px}.visualization .leaflet-touch .leaflet-bar a:last-child{border-bottom-left-radius:4px;border-bottom-right-radius:4px}.visualization .leaflet-retina .leaflet-draw-toolbar a{background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 60' height='60' width='600'%3E%3Cg fill='rgb%28223, 229, 239%29'%3E%3Cg%3E%3Cpath d='M18 36v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M36 18v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M23.142 39.145l-2.285-2.29 16-15.998 2.285 2.285z'/%3E%3C/g%3E%3Cpath d='M100 24.565l-2.096 14.83L83.07 42 76 28.773 86.463 18z'/%3E%3Cpath d='M140 20h20v20h-20z'/%3E%3Cpath d='M221 30c0 6.078-4.926 11-11 11s-11-4.922-11-11c0-6.074 4.926-11 11-11s11 4.926 11 11z'/%3E%3Cpath d='M270,19c-4.971,0-9,4.029-9,9c0,4.971,5.001,12,9,14c4.001-2,9-9.029,9-14C279,23.029,274.971,19,270,19z M270,31.5c-2.484,0-4.5-2.014-4.5-4.5c0-2.484,2.016-4.5,4.5-4.5c2.485,0,4.5,2.016,4.5,4.5C274.5,29.486,272.485,31.5,270,31.5z'/%3E%3Cg%3E%3Cpath d='M337,30.156v0.407v5.604c0,1.658-1.344,3-3,3h-10c-1.655,0-3-1.342-3-3v-10c0-1.657,1.345-3,3-3h6.345 l3.19-3.17H324c-3.313,0-6,2.687-6,6v10c0,3.313,2.687,6,6,6h10c3.314,0,6-2.687,6-6v-8.809L337,30.156'/%3E%3Cpath d='M338.72 24.637l-8.892 8.892H327V30.7l8.89-8.89z'/%3E%3Cpath d='M338.697 17.826h4v4h-4z' transform='rotate(-134.99 340.703 19.817)'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M381 42h18V24h-18v18zm14-16h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26z'/%3E%3Cpath d='M395 20v-4h-10v4h-6v2h22v-2h-6zm-2 0h-6v-2h6v2z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E%0A\")}.visualization .leaflet-control-layers-expanded{padding:0;margin:0;font-size:11px;font-size:0.6111111111rem;font-family:var(--font-text);font-weight:500;line-height:1.333333}.visualization .leaflet-control-layers-expanded label{font-weight:500;margin:0;padding:0}.visualization .leaflet-popup-content-wrapper{margin:0;padding:0;background:#293847;color:#fcfeff;border-radius:4px !important}.visualization .leaflet-popup{pointer-events:none}.visualization .leaflet-popup-content{margin:0;font-size:15.75px;font-size:0.875rem;line-height:1.333333;font-weight:400;word-wrap:break-word;overflow:hidden;pointer-events:none}.visualization .leaflet-popup-content>*{margin:8px 8px 0}.visualization .leaflet-popup-content>:last-child{margin-bottom:8px}.visualization .leaflet-popup-content table td,.visualization .leaflet-popup-content table th{padding:4px}.visualization .leaflet-popup-tip-container,.visualization .leaflet-popup-close-button,.visualization .leaflet-draw-tooltip{display:none !important}.visualization .leaflet-container .leaflet-control-attribution{background-color:#293847;color:#8d98a3}.visualization .leaflet-container .leaflet-control-attribution p{display:inline}.visualization .leaflet-touch .leaflet-control-zoom-in,.visualization .leaflet-touch .leaflet-control-zoom-out{text-indent:-10000px;background-repeat:no-repeat;background-position:center}.visualization .leaflet-touch .leaflet-control-zoom-in{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%28223, 229, 239%29' d='M8,7 L8,3.5 C8,3.22385763 7.77614237,3 7.5,3 C7.22385763,3 7,3.22385763 7,3.5 L7,7 L3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L7,8 L7,11.5 C7,11.7761424 7.22385763,12 7.5,12 C7.77614237,12 8,11.7761424 8,11.5 L8,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L8,7 Z M7.5,15 C3.35786438,15 0,11.6421356 0,7.5 C0,3.35786438 3.35786438,0 7.5,0 C11.6421356,0 15,3.35786438 15,7.5 C15,11.6421356 11.6421356,15 7.5,15 Z' /%3E%3C/svg%3E\")}.visualization .leaflet-touch .leaflet-control-zoom-out{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%28223, 229, 239%29' d='M7.5,0 C11.6355882,0 15,3.36441176 15,7.5 C15,11.6355882 11.6355882,15 7.5,15 C3.36441176,15 0,11.6355882 0,7.5 C0,3.36441176 3.36441176,0 7.5,0 Z M3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L3.5,7 Z' /%3E%3C/svg%3E\")}.visualization img.leaflet-tile{filter:invert(1) brightness(1.75) grayscale(1)}.visMapLegend{font-size:11px;font-size:0.6111111111rem;box-shadow:0 6px 12px -1px rgba(0,0,0,.1),0 4px 4px -1px rgba(0,0,0,.1),0 2px 2px 0 rgba(0,0,0,.1);font-family:var(--font-text);font-weight:500;line-height:1.333333;color:#8d98a3;padding:8px;background:rgba(10,18,26,.8);border-radius:4px}.visMapLegend i{width:10px;height:10px;display:inline-block;margin:3px 4px 0 0;border-radius:50%;border:1px solid #8d98a3;background:#8d98a3}.visMapLegend__title{font-weight:700}.leaflet-top.leaflet-left .visMapLegend__wrapper{position:absolute;left:40px;white-space:nowrap}\n", "",{"version":3,"sources":["webpack://./public/map/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,WAAW,oBAAoB,CAAC,uDAAuD,CAAC,iBAAiB,CAAC,mBAAmB,CAAC,kCAAkC,CAAC,iCAAiC,CAAC,gFAAgF,kGAAkG,CAAC,WAAW,CAAC,kCAAkC,kBAAkB,CAAC,4BAA4B,CAAC,wBAAwB,CAAC,yBAAyB,CAAC,wCAAwC,gBAAgB,CAAC,iBAAiB,CAAC,yEAAyE,wBAAwB,CAAC,+BAA+B,CAAC,wBAAwB,CAAC,qFAAqF,wBAAwB,CAAC,uCAAuC,4BAA4B,CAAC,yDAAyD,0BAA0B,CAAC,2BAA2B,CAAC,wDAAwD,6BAA6B,CAAC,8BAA8B,CAAC,uDAAuD,21CAA21C,CAAC,gDAAgD,SAAS,CAAC,QAAQ,CAAC,cAAc,CAAC,yBAAyB,CAAC,4BAA4B,CAAC,eAAe,CAAC,oBAAoB,CAAC,sDAAsD,eAAe,CAAC,QAAQ,CAAC,SAAS,CAAC,8CAA8C,QAAQ,CAAC,SAAS,CAAC,kBAAkB,CAAC,aAAa,CAAC,4BAA4B,CAAC,8BAA8B,mBAAmB,CAAC,sCAAsC,QAAQ,CAAC,iBAAiB,CAAC,kBAAkB,CAAC,oBAAoB,CAAC,eAAe,CAAC,oBAAoB,CAAC,eAAe,CAAC,mBAAmB,CAAC,wCAAwC,gBAAgB,CAAC,kDAAkD,iBAAiB,CAAC,8FAA8F,WAAW,CAAC,4HAA4H,uBAAuB,CAAC,+DAA+D,wBAAwB,CAAC,aAAa,CAAC,iEAAiE,cAAc,CAAC,+GAA+G,oBAAoB,CAAC,2BAA2B,CAAC,0BAA0B,CAAC,uDAAuD,4qBAA4qB,CAAC,wDAAwD,kgBAAkgB,CAAC,gCAAgC,8CAA8C,CAAC,cAAc,cAAc,CAAC,yBAAyB,CAAC,kGAAkG,CAAC,4BAA4B,CAAC,eAAe,CAAC,oBAAoB,CAAC,aAAa,CAAC,WAAW,CAAC,4BAA4B,CAAC,iBAAiB,CAAC,gBAAgB,UAAU,CAAC,WAAW,CAAC,oBAAoB,CAAC,kBAAkB,CAAC,iBAAiB,CAAC,wBAAwB,CAAC,kBAAkB,CAAC,qBAAqB,eAAe,CAAC,iDAAiD,iBAAiB,CAAC,SAAS,CAAC,kBAAkB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.mapButton{display:inline-block;font:normal normal normal 14px/1 FontAwesome,sans-serif;font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.visualization .leaflet-touch .leaflet-bar,.visualization .leaflet-draw-actions{box-shadow:0 6px 12px -1px rgba(0,0,0,.2),0 4px 4px -1px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.2);border:none}.visualization .leaflet-container{background:#0a121a;font-family:var(--font-text);min-width:1px !important;min-height:1px !important}.visualization .leaflet-clickable:hover{stroke-width:8px;stroke-opacity:.8}.visualization .leaflet-draw-actions a,.visualization .leaflet-control a{background-color:#293847;border-color:#5b6875 !important;color:#dfe5ef !important}.visualization .leaflet-draw-actions a:hover,.visualization .leaflet-control a:hover{background-color:#101b25}.visualization .leaflet-draw-actions a{font-family:var(--font-text)}.visualization .leaflet-touch .leaflet-bar a:first-child{border-top-left-radius:4px;border-top-right-radius:4px}.visualization .leaflet-touch .leaflet-bar a:last-child{border-bottom-left-radius:4px;border-bottom-right-radius:4px}.visualization .leaflet-retina .leaflet-draw-toolbar a{background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 60' height='60' width='600'%3E%3Cg fill='rgb%28223, 229, 239%29'%3E%3Cg%3E%3Cpath d='M18 36v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M36 18v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M23.142 39.145l-2.285-2.29 16-15.998 2.285 2.285z'/%3E%3C/g%3E%3Cpath d='M100 24.565l-2.096 14.83L83.07 42 76 28.773 86.463 18z'/%3E%3Cpath d='M140 20h20v20h-20z'/%3E%3Cpath d='M221 30c0 6.078-4.926 11-11 11s-11-4.922-11-11c0-6.074 4.926-11 11-11s11 4.926 11 11z'/%3E%3Cpath d='M270,19c-4.971,0-9,4.029-9,9c0,4.971,5.001,12,9,14c4.001-2,9-9.029,9-14C279,23.029,274.971,19,270,19z M270,31.5c-2.484,0-4.5-2.014-4.5-4.5c0-2.484,2.016-4.5,4.5-4.5c2.485,0,4.5,2.016,4.5,4.5C274.5,29.486,272.485,31.5,270,31.5z'/%3E%3Cg%3E%3Cpath d='M337,30.156v0.407v5.604c0,1.658-1.344,3-3,3h-10c-1.655,0-3-1.342-3-3v-10c0-1.657,1.345-3,3-3h6.345 l3.19-3.17H324c-3.313,0-6,2.687-6,6v10c0,3.313,2.687,6,6,6h10c3.314,0,6-2.687,6-6v-8.809L337,30.156'/%3E%3Cpath d='M338.72 24.637l-8.892 8.892H327V30.7l8.89-8.89z'/%3E%3Cpath d='M338.697 17.826h4v4h-4z' transform='rotate(-134.99 340.703 19.817)'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M381 42h18V24h-18v18zm14-16h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26z'/%3E%3Cpath d='M395 20v-4h-10v4h-6v2h22v-2h-6zm-2 0h-6v-2h6v2z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E%0A\")}.visualization .leaflet-control-layers-expanded{padding:0;margin:0;font-size:11px;font-size:0.6111111111rem;font-family:var(--font-text);font-weight:500;line-height:1.333333}.visualization .leaflet-control-layers-expanded label{font-weight:500;margin:0;padding:0}.visualization .leaflet-popup-content-wrapper{margin:0;padding:0;background:#293847;color:#fcfeff;border-radius:4px !important}.visualization .leaflet-popup{pointer-events:none}.visualization .leaflet-popup-content{margin:0;font-size:15.75px;font-size:0.875rem;line-height:1.333333;font-weight:400;word-wrap:break-word;overflow:hidden;pointer-events:none}.visualization .leaflet-popup-content>*{margin:8px 8px 0}.visualization .leaflet-popup-content>:last-child{margin-bottom:8px}.visualization .leaflet-popup-content table td,.visualization .leaflet-popup-content table th{padding:4px}.visualization .leaflet-popup-tip-container,.visualization .leaflet-popup-close-button,.visualization .leaflet-draw-tooltip{display:none !important}.visualization .leaflet-container .leaflet-control-attribution{background-color:#293847;color:#8d98a3}.visualization .leaflet-container .leaflet-control-attribution p{display:inline}.visualization .leaflet-touch .leaflet-control-zoom-in,.visualization .leaflet-touch .leaflet-control-zoom-out{text-indent:-10000px;background-repeat:no-repeat;background-position:center}.visualization .leaflet-touch .leaflet-control-zoom-in{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%28223, 229, 239%29' d='M8,7 L8,3.5 C8,3.22385763 7.77614237,3 7.5,3 C7.22385763,3 7,3.22385763 7,3.5 L7,7 L3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L7,8 L7,11.5 C7,11.7761424 7.22385763,12 7.5,12 C7.77614237,12 8,11.7761424 8,11.5 L8,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L8,7 Z M7.5,15 C3.35786438,15 0,11.6421356 0,7.5 C0,3.35786438 3.35786438,0 7.5,0 C11.6421356,0 15,3.35786438 15,7.5 C15,11.6421356 11.6421356,15 7.5,15 Z' /%3E%3C/svg%3E\")}.visualization .leaflet-touch .leaflet-control-zoom-out{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%28223, 229, 239%29' d='M7.5,0 C11.6355882,0 15,3.36441176 15,7.5 C15,11.6355882 11.6355882,15 7.5,15 C3.36441176,15 0,11.6355882 0,7.5 C0,3.36441176 3.36441176,0 7.5,0 Z M3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L3.5,7 Z' /%3E%3C/svg%3E\")}.visualization img.leaflet-tile{filter:invert(1) brightness(1.75) grayscale(1)}.visMapLegend{font-size:11px;font-size:0.6111111111rem;box-shadow:0 6px 12px -1px rgba(0,0,0,.1),0 4px 4px -1px rgba(0,0,0,.1),0 2px 2px 0 rgba(0,0,0,.1);font-family:var(--font-text);font-weight:500;line-height:1.333333;color:#8d98a3;padding:8px;background:rgba(10,18,26,.8);border-radius:4px}.visMapLegend i{width:10px;height:10px;display:inline-block;margin:3px 4px 0 0;border-radius:50%;border:1px solid #8d98a3;background:#8d98a3}.visMapLegend__title{font-weight:700}.leaflet-top.leaflet-left .visMapLegend__wrapper{position:absolute;left:40px;white-space:nowrap}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -277,9 +277,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/map/index.scss?v8light":
-/*!**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-3-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-3-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-3-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-3-4!./public/map/index.scss?v8light ***!
-  \**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-3-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-3-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-3-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-3-4!./public/map/index.scss?v8light ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -294,7 +294,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.mapButton{display:inline-block;font:normal normal normal 14px/1 FontAwesome,sans-serif;font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.visualization .leaflet-touch .leaflet-bar,.visualization .leaflet-draw-actions{box-shadow:0 6px 12px -1px rgba(82,100,116,.2),0 4px 4px -1px rgba(82,100,116,.2),0 2px 2px 0 rgba(82,100,116,.2);border:none}.visualization .leaflet-container{background:#fcfeff;font-family:var(--font-text);min-width:1px !important;min-height:1px !important}.visualization .leaflet-clickable:hover{stroke-width:8px;stroke-opacity:.8}.visualization .leaflet-draw-actions a,.visualization .leaflet-control a{background-color:#fcfeff;border-color:#d6d9dd !important;color:#2a3947 !important}.visualization .leaflet-draw-actions a:hover,.visualization .leaflet-control a:hover{background-color:#e3e5e8}.visualization .leaflet-draw-actions a{font-family:var(--font-text)}.visualization .leaflet-touch .leaflet-bar a:first-child{border-top-left-radius:4px;border-top-right-radius:4px}.visualization .leaflet-touch .leaflet-bar a:last-child{border-bottom-left-radius:4px;border-bottom-right-radius:4px}.visualization .leaflet-retina .leaflet-draw-toolbar a{background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 60' height='60' width='600'%3E%3Cg fill='rgb%2842, 57, 71%29'%3E%3Cg%3E%3Cpath d='M18 36v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M36 18v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M23.142 39.145l-2.285-2.29 16-15.998 2.285 2.285z'/%3E%3C/g%3E%3Cpath d='M100 24.565l-2.096 14.83L83.07 42 76 28.773 86.463 18z'/%3E%3Cpath d='M140 20h20v20h-20z'/%3E%3Cpath d='M221 30c0 6.078-4.926 11-11 11s-11-4.922-11-11c0-6.074 4.926-11 11-11s11 4.926 11 11z'/%3E%3Cpath d='M270,19c-4.971,0-9,4.029-9,9c0,4.971,5.001,12,9,14c4.001-2,9-9.029,9-14C279,23.029,274.971,19,270,19z M270,31.5c-2.484,0-4.5-2.014-4.5-4.5c0-2.484,2.016-4.5,4.5-4.5c2.485,0,4.5,2.016,4.5,4.5C274.5,29.486,272.485,31.5,270,31.5z'/%3E%3Cg%3E%3Cpath d='M337,30.156v0.407v5.604c0,1.658-1.344,3-3,3h-10c-1.655,0-3-1.342-3-3v-10c0-1.657,1.345-3,3-3h6.345 l3.19-3.17H324c-3.313,0-6,2.687-6,6v10c0,3.313,2.687,6,6,6h10c3.314,0,6-2.687,6-6v-8.809L337,30.156'/%3E%3Cpath d='M338.72 24.637l-8.892 8.892H327V30.7l8.89-8.89z'/%3E%3Cpath d='M338.697 17.826h4v4h-4z' transform='rotate(-134.99 340.703 19.817)'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M381 42h18V24h-18v18zm14-16h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26z'/%3E%3Cpath d='M395 20v-4h-10v4h-6v2h22v-2h-6zm-2 0h-6v-2h6v2z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E%0A\")}.visualization .leaflet-control-layers-expanded{padding:0;margin:0;font-size:11px;font-size:0.6111111111rem;font-family:var(--font-text);font-weight:500;line-height:1.333333}.visualization .leaflet-control-layers-expanded label{font-weight:500;margin:0;padding:0}.visualization .leaflet-popup-content-wrapper{margin:0;padding:0;background:#293847;color:#fcfeff;border-radius:4px !important}.visualization .leaflet-popup{pointer-events:none}.visualization .leaflet-popup-content{margin:0;font-size:15.75px;font-size:0.875rem;line-height:1.333333;font-weight:400;word-wrap:break-word;overflow:hidden;pointer-events:none}.visualization .leaflet-popup-content>*{margin:8px 8px 0}.visualization .leaflet-popup-content>:last-child{margin-bottom:8px}.visualization .leaflet-popup-content table td,.visualization .leaflet-popup-content table th{padding:4px}.visualization .leaflet-popup-tip-container,.visualization .leaflet-popup-close-button,.visualization .leaflet-draw-tooltip{display:none !important}.visualization .leaflet-container .leaflet-control-attribution{background-color:#fcfeff;color:#5a6875}.visualization .leaflet-container .leaflet-control-attribution p{display:inline}.visualization .leaflet-touch .leaflet-control-zoom-in,.visualization .leaflet-touch .leaflet-control-zoom-out{text-indent:-10000px;background-repeat:no-repeat;background-position:center}.visualization .leaflet-touch .leaflet-control-zoom-in{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%2842, 57, 71%29' d='M8,7 L8,3.5 C8,3.22385763 7.77614237,3 7.5,3 C7.22385763,3 7,3.22385763 7,3.5 L7,7 L3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L7,8 L7,11.5 C7,11.7761424 7.22385763,12 7.5,12 C7.77614237,12 8,11.7761424 8,11.5 L8,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L8,7 Z M7.5,15 C3.35786438,15 0,11.6421356 0,7.5 C0,3.35786438 3.35786438,0 7.5,0 C11.6421356,0 15,3.35786438 15,7.5 C15,11.6421356 11.6421356,15 7.5,15 Z' /%3E%3C/svg%3E\")}.visualization .leaflet-touch .leaflet-control-zoom-out{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%2842, 57, 71%29' d='M7.5,0 C11.6355882,0 15,3.36441176 15,7.5 C15,11.6355882 11.6355882,15 7.5,15 C3.36441176,15 0,11.6355882 0,7.5 C0,3.36441176 3.36441176,0 7.5,0 Z M3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L3.5,7 Z' /%3E%3C/svg%3E\")}.visualization img.leaflet-tile{filter:brightness(1.03) grayscale(0.73)}.visualization img.leaflet-tile.filters-off{filter:none}.visMapLegend{font-size:11px;font-size:0.6111111111rem;box-shadow:0 6px 12px -1px rgba(82,100,116,.1),0 4px 4px -1px rgba(82,100,116,.1),0 2px 2px 0 rgba(82,100,116,.1);font-family:var(--font-text);font-weight:500;line-height:1.333333;color:#5a6875;padding:8px;background:rgba(252,254,255,.8);border-radius:4px}.visMapLegend i{width:10px;height:10px;display:inline-block;margin:3px 4px 0 0;border-radius:50%;border:1px solid #5a6875;background:#5a6875}.visMapLegend__title{font-weight:700}.leaflet-top.leaflet-left .visMapLegend__wrapper{position:absolute;left:40px;white-space:nowrap}\n", "",{"version":3,"sources":["webpack://./public/map/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,WAAW,oBAAoB,CAAC,uDAAuD,CAAC,iBAAiB,CAAC,mBAAmB,CAAC,kCAAkC,CAAC,iCAAiC,CAAC,gFAAgF,iHAAiH,CAAC,WAAW,CAAC,kCAAkC,kBAAkB,CAAC,4BAA4B,CAAC,wBAAwB,CAAC,yBAAyB,CAAC,wCAAwC,gBAAgB,CAAC,iBAAiB,CAAC,yEAAyE,wBAAwB,CAAC,+BAA+B,CAAC,wBAAwB,CAAC,qFAAqF,wBAAwB,CAAC,uCAAuC,4BAA4B,CAAC,yDAAyD,0BAA0B,CAAC,2BAA2B,CAAC,wDAAwD,6BAA6B,CAAC,8BAA8B,CAAC,uDAAuD,w1CAAw1C,CAAC,gDAAgD,SAAS,CAAC,QAAQ,CAAC,cAAc,CAAC,yBAAyB,CAAC,4BAA4B,CAAC,eAAe,CAAC,oBAAoB,CAAC,sDAAsD,eAAe,CAAC,QAAQ,CAAC,SAAS,CAAC,8CAA8C,QAAQ,CAAC,SAAS,CAAC,kBAAkB,CAAC,aAAa,CAAC,4BAA4B,CAAC,8BAA8B,mBAAmB,CAAC,sCAAsC,QAAQ,CAAC,iBAAiB,CAAC,kBAAkB,CAAC,oBAAoB,CAAC,eAAe,CAAC,oBAAoB,CAAC,eAAe,CAAC,mBAAmB,CAAC,wCAAwC,gBAAgB,CAAC,kDAAkD,iBAAiB,CAAC,8FAA8F,WAAW,CAAC,4HAA4H,uBAAuB,CAAC,+DAA+D,wBAAwB,CAAC,aAAa,CAAC,iEAAiE,cAAc,CAAC,+GAA+G,oBAAoB,CAAC,2BAA2B,CAAC,0BAA0B,CAAC,uDAAuD,yqBAAyqB,CAAC,wDAAwD,+fAA+f,CAAC,gCAAgC,uCAAuC,CAAC,4CAA4C,WAAW,CAAC,cAAc,cAAc,CAAC,yBAAyB,CAAC,iHAAiH,CAAC,4BAA4B,CAAC,eAAe,CAAC,oBAAoB,CAAC,aAAa,CAAC,WAAW,CAAC,+BAA+B,CAAC,iBAAiB,CAAC,gBAAgB,UAAU,CAAC,WAAW,CAAC,oBAAoB,CAAC,kBAAkB,CAAC,iBAAiB,CAAC,wBAAwB,CAAC,kBAAkB,CAAC,qBAAqB,eAAe,CAAC,iDAAiD,iBAAiB,CAAC,SAAS,CAAC,kBAAkB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.mapButton{display:inline-block;font:normal normal normal 14px/1 FontAwesome,sans-serif;font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.visualization .leaflet-touch .leaflet-bar,.visualization .leaflet-draw-actions{box-shadow:0 6px 12px -1px rgba(82,100,116,.2),0 4px 4px -1px rgba(82,100,116,.2),0 2px 2px 0 rgba(82,100,116,.2);border:none}.visualization .leaflet-container{background:#fcfeff;font-family:var(--font-text);min-width:1px !important;min-height:1px !important}.visualization .leaflet-clickable:hover{stroke-width:8px;stroke-opacity:.8}.visualization .leaflet-draw-actions a,.visualization .leaflet-control a{background-color:#fcfeff;border-color:#d6d9dd !important;color:#2a3947 !important}.visualization .leaflet-draw-actions a:hover,.visualization .leaflet-control a:hover{background-color:#e3e5e8}.visualization .leaflet-draw-actions a{font-family:var(--font-text)}.visualization .leaflet-touch .leaflet-bar a:first-child{border-top-left-radius:4px;border-top-right-radius:4px}.visualization .leaflet-touch .leaflet-bar a:last-child{border-bottom-left-radius:4px;border-bottom-right-radius:4px}.visualization .leaflet-retina .leaflet-draw-toolbar a{background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 60' height='60' width='600'%3E%3Cg fill='rgb%2842, 57, 71%29'%3E%3Cg%3E%3Cpath d='M18 36v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M36 18v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M23.142 39.145l-2.285-2.29 16-15.998 2.285 2.285z'/%3E%3C/g%3E%3Cpath d='M100 24.565l-2.096 14.83L83.07 42 76 28.773 86.463 18z'/%3E%3Cpath d='M140 20h20v20h-20z'/%3E%3Cpath d='M221 30c0 6.078-4.926 11-11 11s-11-4.922-11-11c0-6.074 4.926-11 11-11s11 4.926 11 11z'/%3E%3Cpath d='M270,19c-4.971,0-9,4.029-9,9c0,4.971,5.001,12,9,14c4.001-2,9-9.029,9-14C279,23.029,274.971,19,270,19z M270,31.5c-2.484,0-4.5-2.014-4.5-4.5c0-2.484,2.016-4.5,4.5-4.5c2.485,0,4.5,2.016,4.5,4.5C274.5,29.486,272.485,31.5,270,31.5z'/%3E%3Cg%3E%3Cpath d='M337,30.156v0.407v5.604c0,1.658-1.344,3-3,3h-10c-1.655,0-3-1.342-3-3v-10c0-1.657,1.345-3,3-3h6.345 l3.19-3.17H324c-3.313,0-6,2.687-6,6v10c0,3.313,2.687,6,6,6h10c3.314,0,6-2.687,6-6v-8.809L337,30.156'/%3E%3Cpath d='M338.72 24.637l-8.892 8.892H327V30.7l8.89-8.89z'/%3E%3Cpath d='M338.697 17.826h4v4h-4z' transform='rotate(-134.99 340.703 19.817)'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M381 42h18V24h-18v18zm14-16h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26z'/%3E%3Cpath d='M395 20v-4h-10v4h-6v2h22v-2h-6zm-2 0h-6v-2h6v2z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E%0A\")}.visualization .leaflet-control-layers-expanded{padding:0;margin:0;font-size:11px;font-size:0.6111111111rem;font-family:var(--font-text);font-weight:500;line-height:1.333333}.visualization .leaflet-control-layers-expanded label{font-weight:500;margin:0;padding:0}.visualization .leaflet-popup-content-wrapper{margin:0;padding:0;background:#293847;color:#fcfeff;border-radius:4px !important}.visualization .leaflet-popup{pointer-events:none}.visualization .leaflet-popup-content{margin:0;font-size:15.75px;font-size:0.875rem;line-height:1.333333;font-weight:400;word-wrap:break-word;overflow:hidden;pointer-events:none}.visualization .leaflet-popup-content>*{margin:8px 8px 0}.visualization .leaflet-popup-content>:last-child{margin-bottom:8px}.visualization .leaflet-popup-content table td,.visualization .leaflet-popup-content table th{padding:4px}.visualization .leaflet-popup-tip-container,.visualization .leaflet-popup-close-button,.visualization .leaflet-draw-tooltip{display:none !important}.visualization .leaflet-container .leaflet-control-attribution{background-color:#fcfeff;color:#5a6875}.visualization .leaflet-container .leaflet-control-attribution p{display:inline}.visualization .leaflet-touch .leaflet-control-zoom-in,.visualization .leaflet-touch .leaflet-control-zoom-out{text-indent:-10000px;background-repeat:no-repeat;background-position:center}.visualization .leaflet-touch .leaflet-control-zoom-in{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%2842, 57, 71%29' d='M8,7 L8,3.5 C8,3.22385763 7.77614237,3 7.5,3 C7.22385763,3 7,3.22385763 7,3.5 L7,7 L3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L7,8 L7,11.5 C7,11.7761424 7.22385763,12 7.5,12 C7.77614237,12 8,11.7761424 8,11.5 L8,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L8,7 Z M7.5,15 C3.35786438,15 0,11.6421356 0,7.5 C0,3.35786438 3.35786438,0 7.5,0 C11.6421356,0 15,3.35786438 15,7.5 C15,11.6421356 11.6421356,15 7.5,15 Z' /%3E%3C/svg%3E\")}.visualization .leaflet-touch .leaflet-control-zoom-out{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%2842, 57, 71%29' d='M7.5,0 C11.6355882,0 15,3.36441176 15,7.5 C15,11.6355882 11.6355882,15 7.5,15 C3.36441176,15 0,11.6355882 0,7.5 C0,3.36441176 3.36441176,0 7.5,0 Z M3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L3.5,7 Z' /%3E%3C/svg%3E\")}.visualization img.leaflet-tile{filter:brightness(1.03) grayscale(0.73)}.visualization img.leaflet-tile.filters-off{filter:none}.visMapLegend{font-size:11px;font-size:0.6111111111rem;box-shadow:0 6px 12px -1px rgba(82,100,116,.1),0 4px 4px -1px rgba(82,100,116,.1),0 2px 2px 0 rgba(82,100,116,.1);font-family:var(--font-text);font-weight:500;line-height:1.333333;color:#5a6875;padding:8px;background:rgba(252,254,255,.8);border-radius:4px}.visMapLegend i{width:10px;height:10px;display:inline-block;margin:3px 4px 0 0;border-radius:50%;border:1px solid #5a6875;background:#5a6875}.visMapLegend__title{font-weight:700}.leaflet-top.leaflet-left .visMapLegend__wrapper{position:absolute;left:40px;white-space:nowrap}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.mapButton{display:inline-block;font:normal normal normal 14px/1 FontAwesome,sans-serif;font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.visualization .leaflet-touch .leaflet-bar,.visualization .leaflet-draw-actions{box-shadow:0 6px 12px -1px rgba(82,100,116,.2),0 4px 4px -1px rgba(82,100,116,.2),0 2px 2px 0 rgba(82,100,116,.2);border:none}.visualization .leaflet-container{background:#fcfeff;font-family:var(--font-text);min-width:1px !important;min-height:1px !important}.visualization .leaflet-clickable:hover{stroke-width:8px;stroke-opacity:.8}.visualization .leaflet-draw-actions a,.visualization .leaflet-control a{background-color:#fcfeff;border-color:#d6d9dd !important;color:#2a3947 !important}.visualization .leaflet-draw-actions a:hover,.visualization .leaflet-control a:hover{background-color:#e3e5e8}.visualization .leaflet-draw-actions a{font-family:var(--font-text)}.visualization .leaflet-touch .leaflet-bar a:first-child{border-top-left-radius:4px;border-top-right-radius:4px}.visualization .leaflet-touch .leaflet-bar a:last-child{border-bottom-left-radius:4px;border-bottom-right-radius:4px}.visualization .leaflet-retina .leaflet-draw-toolbar a{background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 60' height='60' width='600'%3E%3Cg fill='rgb%2842, 57, 71%29'%3E%3Cg%3E%3Cpath d='M18 36v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M36 18v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M23.142 39.145l-2.285-2.29 16-15.998 2.285 2.285z'/%3E%3C/g%3E%3Cpath d='M100 24.565l-2.096 14.83L83.07 42 76 28.773 86.463 18z'/%3E%3Cpath d='M140 20h20v20h-20z'/%3E%3Cpath d='M221 30c0 6.078-4.926 11-11 11s-11-4.922-11-11c0-6.074 4.926-11 11-11s11 4.926 11 11z'/%3E%3Cpath d='M270,19c-4.971,0-9,4.029-9,9c0,4.971,5.001,12,9,14c4.001-2,9-9.029,9-14C279,23.029,274.971,19,270,19z M270,31.5c-2.484,0-4.5-2.014-4.5-4.5c0-2.484,2.016-4.5,4.5-4.5c2.485,0,4.5,2.016,4.5,4.5C274.5,29.486,272.485,31.5,270,31.5z'/%3E%3Cg%3E%3Cpath d='M337,30.156v0.407v5.604c0,1.658-1.344,3-3,3h-10c-1.655,0-3-1.342-3-3v-10c0-1.657,1.345-3,3-3h6.345 l3.19-3.17H324c-3.313,0-6,2.687-6,6v10c0,3.313,2.687,6,6,6h10c3.314,0,6-2.687,6-6v-8.809L337,30.156'/%3E%3Cpath d='M338.72 24.637l-8.892 8.892H327V30.7l8.89-8.89z'/%3E%3Cpath d='M338.697 17.826h4v4h-4z' transform='rotate(-134.99 340.703 19.817)'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M381 42h18V24h-18v18zm14-16h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26z'/%3E%3Cpath d='M395 20v-4h-10v4h-6v2h22v-2h-6zm-2 0h-6v-2h6v2z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E%0A\")}.visualization .leaflet-control-layers-expanded{padding:0;margin:0;font-size:11px;font-size:0.6111111111rem;font-family:var(--font-text);font-weight:500;line-height:1.333333}.visualization .leaflet-control-layers-expanded label{font-weight:500;margin:0;padding:0}.visualization .leaflet-popup-content-wrapper{margin:0;padding:0;background:#293847;color:#fcfeff;border-radius:4px !important}.visualization .leaflet-popup{pointer-events:none}.visualization .leaflet-popup-content{margin:0;font-size:15.75px;font-size:0.875rem;line-height:1.333333;font-weight:400;word-wrap:break-word;overflow:hidden;pointer-events:none}.visualization .leaflet-popup-content>*{margin:8px 8px 0}.visualization .leaflet-popup-content>:last-child{margin-bottom:8px}.visualization .leaflet-popup-content table td,.visualization .leaflet-popup-content table th{padding:4px}.visualization .leaflet-popup-tip-container,.visualization .leaflet-popup-close-button,.visualization .leaflet-draw-tooltip{display:none !important}.visualization .leaflet-container .leaflet-control-attribution{background-color:#fcfeff;color:#5a6875}.visualization .leaflet-container .leaflet-control-attribution p{display:inline}.visualization .leaflet-touch .leaflet-control-zoom-in,.visualization .leaflet-touch .leaflet-control-zoom-out{text-indent:-10000px;background-repeat:no-repeat;background-position:center}.visualization .leaflet-touch .leaflet-control-zoom-in{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%2842, 57, 71%29' d='M8,7 L8,3.5 C8,3.22385763 7.77614237,3 7.5,3 C7.22385763,3 7,3.22385763 7,3.5 L7,7 L3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L7,8 L7,11.5 C7,11.7761424 7.22385763,12 7.5,12 C7.77614237,12 8,11.7761424 8,11.5 L8,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L8,7 Z M7.5,15 C3.35786438,15 0,11.6421356 0,7.5 C0,3.35786438 3.35786438,0 7.5,0 C11.6421356,0 15,3.35786438 15,7.5 C15,11.6421356 11.6421356,15 7.5,15 Z' /%3E%3C/svg%3E\")}.visualization .leaflet-touch .leaflet-control-zoom-out{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%2842, 57, 71%29' d='M7.5,0 C11.6355882,0 15,3.36441176 15,7.5 C15,11.6355882 11.6355882,15 7.5,15 C3.36441176,15 0,11.6355882 0,7.5 C0,3.36441176 3.36441176,0 7.5,0 Z M3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L3.5,7 Z' /%3E%3C/svg%3E\")}.visualization img.leaflet-tile{filter:brightness(1.03) grayscale(0.73)}.visualization img.leaflet-tile.filters-off{filter:none}.visMapLegend{font-size:11px;font-size:0.6111111111rem;box-shadow:0 6px 12px -1px rgba(82,100,116,.1),0 4px 4px -1px rgba(82,100,116,.1),0 2px 2px 0 rgba(82,100,116,.1);font-family:var(--font-text);font-weight:500;line-height:1.333333;color:#5a6875;padding:8px;background:rgba(252,254,255,.8);border-radius:4px}.visMapLegend i{width:10px;height:10px;display:inline-block;margin:3px 4px 0 0;border-radius:50%;border:1px solid #5a6875;background:#5a6875}.visMapLegend__title{font-weight:700}.leaflet-top.leaflet-left .visMapLegend__wrapper{position:absolute;left:40px;white-space:nowrap}\n", "",{"version":3,"sources":["webpack://./public/map/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,WAAW,oBAAoB,CAAC,uDAAuD,CAAC,iBAAiB,CAAC,mBAAmB,CAAC,kCAAkC,CAAC,iCAAiC,CAAC,gFAAgF,iHAAiH,CAAC,WAAW,CAAC,kCAAkC,kBAAkB,CAAC,4BAA4B,CAAC,wBAAwB,CAAC,yBAAyB,CAAC,wCAAwC,gBAAgB,CAAC,iBAAiB,CAAC,yEAAyE,wBAAwB,CAAC,+BAA+B,CAAC,wBAAwB,CAAC,qFAAqF,wBAAwB,CAAC,uCAAuC,4BAA4B,CAAC,yDAAyD,0BAA0B,CAAC,2BAA2B,CAAC,wDAAwD,6BAA6B,CAAC,8BAA8B,CAAC,uDAAuD,w1CAAw1C,CAAC,gDAAgD,SAAS,CAAC,QAAQ,CAAC,cAAc,CAAC,yBAAyB,CAAC,4BAA4B,CAAC,eAAe,CAAC,oBAAoB,CAAC,sDAAsD,eAAe,CAAC,QAAQ,CAAC,SAAS,CAAC,8CAA8C,QAAQ,CAAC,SAAS,CAAC,kBAAkB,CAAC,aAAa,CAAC,4BAA4B,CAAC,8BAA8B,mBAAmB,CAAC,sCAAsC,QAAQ,CAAC,iBAAiB,CAAC,kBAAkB,CAAC,oBAAoB,CAAC,eAAe,CAAC,oBAAoB,CAAC,eAAe,CAAC,mBAAmB,CAAC,wCAAwC,gBAAgB,CAAC,kDAAkD,iBAAiB,CAAC,8FAA8F,WAAW,CAAC,4HAA4H,uBAAuB,CAAC,+DAA+D,wBAAwB,CAAC,aAAa,CAAC,iEAAiE,cAAc,CAAC,+GAA+G,oBAAoB,CAAC,2BAA2B,CAAC,0BAA0B,CAAC,uDAAuD,yqBAAyqB,CAAC,wDAAwD,+fAA+f,CAAC,gCAAgC,uCAAuC,CAAC,4CAA4C,WAAW,CAAC,cAAc,cAAc,CAAC,yBAAyB,CAAC,iHAAiH,CAAC,4BAA4B,CAAC,eAAe,CAAC,oBAAoB,CAAC,aAAa,CAAC,WAAW,CAAC,+BAA+B,CAAC,iBAAiB,CAAC,gBAAgB,UAAU,CAAC,WAAW,CAAC,oBAAoB,CAAC,kBAAkB,CAAC,iBAAiB,CAAC,wBAAwB,CAAC,kBAAkB,CAAC,qBAAqB,eAAe,CAAC,iDAAiD,iBAAiB,CAAC,SAAS,CAAC,kBAAkB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.mapButton{display:inline-block;font:normal normal normal 14px/1 FontAwesome,sans-serif;font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.visualization .leaflet-touch .leaflet-bar,.visualization .leaflet-draw-actions{box-shadow:0 6px 12px -1px rgba(82,100,116,.2),0 4px 4px -1px rgba(82,100,116,.2),0 2px 2px 0 rgba(82,100,116,.2);border:none}.visualization .leaflet-container{background:#fcfeff;font-family:var(--font-text);min-width:1px !important;min-height:1px !important}.visualization .leaflet-clickable:hover{stroke-width:8px;stroke-opacity:.8}.visualization .leaflet-draw-actions a,.visualization .leaflet-control a{background-color:#fcfeff;border-color:#d6d9dd !important;color:#2a3947 !important}.visualization .leaflet-draw-actions a:hover,.visualization .leaflet-control a:hover{background-color:#e3e5e8}.visualization .leaflet-draw-actions a{font-family:var(--font-text)}.visualization .leaflet-touch .leaflet-bar a:first-child{border-top-left-radius:4px;border-top-right-radius:4px}.visualization .leaflet-touch .leaflet-bar a:last-child{border-bottom-left-radius:4px;border-bottom-right-radius:4px}.visualization .leaflet-retina .leaflet-draw-toolbar a{background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 60' height='60' width='600'%3E%3Cg fill='rgb%2842, 57, 71%29'%3E%3Cg%3E%3Cpath d='M18 36v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M36 18v6h6v-6h-6zm4 4h-2v-2h2v2z'/%3E%3Cpath d='M23.142 39.145l-2.285-2.29 16-15.998 2.285 2.285z'/%3E%3C/g%3E%3Cpath d='M100 24.565l-2.096 14.83L83.07 42 76 28.773 86.463 18z'/%3E%3Cpath d='M140 20h20v20h-20z'/%3E%3Cpath d='M221 30c0 6.078-4.926 11-11 11s-11-4.922-11-11c0-6.074 4.926-11 11-11s11 4.926 11 11z'/%3E%3Cpath d='M270,19c-4.971,0-9,4.029-9,9c0,4.971,5.001,12,9,14c4.001-2,9-9.029,9-14C279,23.029,274.971,19,270,19z M270,31.5c-2.484,0-4.5-2.014-4.5-4.5c0-2.484,2.016-4.5,4.5-4.5c2.485,0,4.5,2.016,4.5,4.5C274.5,29.486,272.485,31.5,270,31.5z'/%3E%3Cg%3E%3Cpath d='M337,30.156v0.407v5.604c0,1.658-1.344,3-3,3h-10c-1.655,0-3-1.342-3-3v-10c0-1.657,1.345-3,3-3h6.345 l3.19-3.17H324c-3.313,0-6,2.687-6,6v10c0,3.313,2.687,6,6,6h10c3.314,0,6-2.687,6-6v-8.809L337,30.156'/%3E%3Cpath d='M338.72 24.637l-8.892 8.892H327V30.7l8.89-8.89z'/%3E%3Cpath d='M338.697 17.826h4v4h-4z' transform='rotate(-134.99 340.703 19.817)'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M381 42h18V24h-18v18zm14-16h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26zm-4 0h2v14h-2V26z'/%3E%3Cpath d='M395 20v-4h-10v4h-6v2h22v-2h-6zm-2 0h-6v-2h6v2z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E%0A\")}.visualization .leaflet-control-layers-expanded{padding:0;margin:0;font-size:11px;font-size:0.6111111111rem;font-family:var(--font-text);font-weight:500;line-height:1.333333}.visualization .leaflet-control-layers-expanded label{font-weight:500;margin:0;padding:0}.visualization .leaflet-popup-content-wrapper{margin:0;padding:0;background:#293847;color:#fcfeff;border-radius:4px !important}.visualization .leaflet-popup{pointer-events:none}.visualization .leaflet-popup-content{margin:0;font-size:15.75px;font-size:0.875rem;line-height:1.333333;font-weight:400;word-wrap:break-word;overflow:hidden;pointer-events:none}.visualization .leaflet-popup-content>*{margin:8px 8px 0}.visualization .leaflet-popup-content>:last-child{margin-bottom:8px}.visualization .leaflet-popup-content table td,.visualization .leaflet-popup-content table th{padding:4px}.visualization .leaflet-popup-tip-container,.visualization .leaflet-popup-close-button,.visualization .leaflet-draw-tooltip{display:none !important}.visualization .leaflet-container .leaflet-control-attribution{background-color:#fcfeff;color:#5a6875}.visualization .leaflet-container .leaflet-control-attribution p{display:inline}.visualization .leaflet-touch .leaflet-control-zoom-in,.visualization .leaflet-touch .leaflet-control-zoom-out{text-indent:-10000px;background-repeat:no-repeat;background-position:center}.visualization .leaflet-touch .leaflet-control-zoom-in{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%2842, 57, 71%29' d='M8,7 L8,3.5 C8,3.22385763 7.77614237,3 7.5,3 C7.22385763,3 7,3.22385763 7,3.5 L7,7 L3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L7,8 L7,11.5 C7,11.7761424 7.22385763,12 7.5,12 C7.77614237,12 8,11.7761424 8,11.5 L8,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L8,7 Z M7.5,15 C3.35786438,15 0,11.6421356 0,7.5 C0,3.35786438 3.35786438,0 7.5,0 C11.6421356,0 15,3.35786438 15,7.5 C15,11.6421356 11.6421356,15 7.5,15 Z' /%3E%3C/svg%3E\")}.visualization .leaflet-touch .leaflet-control-zoom-out{background-image:url(\"data:image/svg+xml,%0A%3Csvg width='15px' height='15px' viewBox='0 0 15 15' version='1.1' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='rgb%2842, 57, 71%29' d='M7.5,0 C11.6355882,0 15,3.36441176 15,7.5 C15,11.6355882 11.6355882,15 7.5,15 C3.36441176,15 0,11.6355882 0,7.5 C0,3.36441176 3.36441176,0 7.5,0 Z M3.5,7 C3.22385763,7 3,7.22385763 3,7.5 C3,7.77614237 3.22385763,8 3.5,8 L11.5,8 C11.7761424,8 12,7.77614237 12,7.5 C12,7.22385763 11.7761424,7 11.5,7 L3.5,7 Z' /%3E%3C/svg%3E\")}.visualization img.leaflet-tile{filter:brightness(1.03) grayscale(0.73)}.visualization img.leaflet-tile.filters-off{filter:none}.visMapLegend{font-size:11px;font-size:0.6111111111rem;box-shadow:0 6px 12px -1px rgba(82,100,116,.1),0 4px 4px -1px rgba(82,100,116,.1),0 2px 2px 0 rgba(82,100,116,.1);font-family:var(--font-text);font-weight:500;line-height:1.333333;color:#5a6875;padding:8px;background:rgba(252,254,255,.8);border-radius:4px}.visMapLegend i{width:10px;height:10px;display:inline-block;margin:3px 4px 0 0;border-radius:50%;border:1px solid #5a6875;background:#5a6875}.visMapLegend__title{font-weight:700}.leaflet-top.leaflet-left .visMapLegend__wrapper{position:absolute;left:40px;white-space:nowrap}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -302,9 +302,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/runtime/api.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/runtime/api.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/runtime/api.js ***!
+  \**************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -379,9 +379,9 @@ module.exports = function (cssWithMappingToString) {
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/runtime/cssWithMappingToString.js":
-/*!***************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/runtime/cssWithMappingToString.js ***!
-  \***************************************************************************************************************************/
+/*!*********************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/runtime/cssWithMappingToString.js ***!
+  \*********************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -426,9 +426,9 @@ module.exports = function cssWithMappingToString(item) {
 /***/ }),
 
 /***/ "../../../node_modules/node-libs-browser/node_modules/events/events.js":
-/*!*************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/node-libs-browser/node_modules/events/events.js ***!
-  \*************************************************************************************************************************/
+/*!*******************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/node-libs-browser/node_modules/events/events.js ***!
+  \*******************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -935,9 +935,9 @@ function eventTargetAgnosticAddListener(emitter, name, listener, flags) {
 /***/ }),
 
 /***/ "../../../node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js":
-/*!*******************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js ***!
-  \*******************************************************************************************************************************/
+/*!*************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js ***!
+  \*************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1215,9 +1215,9 @@ module.exports = function (list, options) {
 /***/ }),
 
 /***/ "../../../node_modules/val-loader/dist/cjs.js?key=mapsLegacy!../../../packages/osd-ui-shared-deps/public_path_module_creator.js":
-/*!******************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/val-loader/dist/cjs.js?key=mapsLegacy!/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
-  \******************************************************************************************************************************************************************************************************************************/
+/*!******************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/val-loader/dist/cjs.js?key=mapsLegacy!/home/openserach-123/Documents/wazuh-dashboard/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
+  \******************************************************************************************************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1226,9 +1226,9 @@ __webpack_require__.p = window.__osdPublicPath__['mapsLegacy']
 /***/ }),
 
 /***/ "../../../packages/osd-optimizer/target/worker/entry_point_creator.js":
-/*!************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
-  \************************************************************************************************************************/
+/*!******************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
+  \******************************************************************************************************************/
 /*! no exports provided */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -1280,7 +1280,7 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const ORIGIN = {
+var ORIGIN = {
   // TODO: Rename EMS
   EMS: 'elastic_maps_service',
   OPENSEARCH_DASHBOARDS_YML: 'self_hosted'
@@ -1395,7 +1395,7 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-let MapTypes = /*#__PURE__*/function (MapTypes) {
+var MapTypes = /*#__PURE__*/function (MapTypes) {
   MapTypes["ScaledCircleMarkers"] = "Scaled Circle Markers";
   MapTypes["ShadedCircleMarkers"] = "Shaded Circle Markers";
   MapTypes["ShadedGeohashGrid"] = "Shaded Geohash Grid";
@@ -1436,6 +1436,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _charts_public__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../../../charts/public */ "plugin/charts/public");
 /* harmony import */ var _charts_public__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_charts_public__WEBPACK_IMPORTED_MODULE_3__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -1470,28 +1476,26 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function WmsInternalOptions({
-  wms,
-  setValue
-}) {
-  const wmsLink = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiLink"], {
+function WmsInternalOptions(_ref) {
+  var wms = _ref.wms,
+    setValue = _ref.setValue;
+  var wmsLink = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiLink"], {
     href: "http://www.opengeospatial.org/standards/wms",
     target: "_blank"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
     id: "maps_legacy.wmsOptions.wmsLinkText",
     defaultMessage: "OGC standard"
   }));
-  const footnoteText = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("span", {
+  var footnoteText = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("span", {
     "aria-hidden": "true"
   }, "*"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
     id: "maps_legacy.wmsOptions.mapLoadFailDescription",
     defaultMessage: "If this parameter is incorrect, maps will fail to load."
   }));
-  const footnote = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiScreenReaderOnly"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, footnoteText));
-  const setOptions = (paramName, value) => setValue('options', {
-    ...wms.options,
-    [paramName]: value
-  });
+  var footnote = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiScreenReaderOnly"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, footnoteText));
+  var setOptions = function setOptions(paramName, value) {
+    return setValue('options', _objectSpread(_objectSpread({}, wms.options), {}, _defineProperty({}, paramName, value)));
+  };
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
     size: "xs"
   }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiText"], {
@@ -1500,7 +1504,7 @@ function WmsInternalOptions({
     id: "maps_legacy.wmsOptions.wmsDescription",
     defaultMessage: "WMS is an {wmsLink} for map image services.",
     values: {
-      wmsLink
+      wmsLink: wmsLink
     }
   })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
     size: "m"
@@ -1617,6 +1621,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _charts_public__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../../charts/public */ "plugin/charts/public");
 /* harmony import */ var _charts_public__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_charts_public__WEBPACK_IMPORTED_MODULE_4__);
 /* harmony import */ var _wms_internal_options__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./wms_internal_options */ "./public/components/wms_internal_options.tsx");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -1653,30 +1663,29 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const mapLayerForOption = ({
-  id
-}) => ({
-  text: id,
-  value: id
-});
-function WmsOptions({
-  stateParams,
-  setValue,
-  vis
-}) {
-  const {
-    wms
-  } = stateParams;
-  const {
-    tmsLayers
-  } = vis.type.editorConfig.collections;
-  const tmsLayerOptions = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => tmsLayers.map(mapLayerForOption), [tmsLayers]);
-  const setWmsOption = (paramName, value) => setValue('wms', {
-    ...wms,
-    [paramName]: value
-  });
-  const selectTmsLayer = id => {
-    const layer = tmsLayers.find(l => l.id === id);
+var mapLayerForOption = function mapLayerForOption(_ref) {
+  var id = _ref.id;
+  return {
+    text: id,
+    value: id
+  };
+};
+function WmsOptions(_ref2) {
+  var stateParams = _ref2.stateParams,
+    setValue = _ref2.setValue,
+    vis = _ref2.vis;
+  var wms = stateParams.wms;
+  var tmsLayers = vis.type.editorConfig.collections.tmsLayers;
+  var tmsLayerOptions = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    return tmsLayers.map(mapLayerForOption);
+  }, [tmsLayers]);
+  var setWmsOption = function setWmsOption(paramName, value) {
+    return setValue('wms', _objectSpread(_objectSpread({}, wms), {}, _defineProperty({}, paramName, value)));
+  };
+  var selectTmsLayer = function selectTmsLayer(id) {
+    var layer = tmsLayers.find(function (l) {
+      return l.id === id;
+    });
     if (layer) {
       setWmsOption('selectedTmsLayer', layer);
     }
@@ -1710,7 +1719,9 @@ function WmsOptions({
     options: tmsLayerOptions,
     paramName: "selectedTmsLayer",
     value: wms.selectedTmsLayer && wms.selectedTmsLayer.id,
-    setValue: (param, value) => selectTmsLayer(value)
+    setValue: function setValue(param, value) {
+      return selectTmsLayer(value);
+    }
   })), wms.enabled && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_wms_internal_options__WEBPACK_IMPORTED_MODULE_5__["WmsInternalOptions"], {
     wms: wms,
     setValue: setWmsOption
@@ -1732,6 +1743,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "getServiceSettings", function() { return getServiceSettings; });
 /* harmony import */ var _lazy_load_bundle__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./lazy_load_bundle */ "./public/lazy_load_bundle/index.ts");
 /* harmony import */ var _opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./opensearch_dashboards_services */ "./public/opensearch_dashboards_services.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -1765,18 +1780,51 @@ __webpack_require__.r(__webpack_exports__);
 
 // @ts-expect-error
 
-let loadPromise;
-async function getServiceSettings() {
-  if (typeof loadPromise !== 'undefined') {
-    return loadPromise;
-  }
-  loadPromise = new Promise(async resolve => {
-    const modules = await Object(_lazy_load_bundle__WEBPACK_IMPORTED_MODULE_0__["lazyLoadMapsLegacyModules"])();
-    const config = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_1__["getMapsLegacyConfig"])();
-    // @ts-expect-error
-    resolve(new modules.ServiceSettings(config, config.tilemap));
-  });
-  return loadPromise;
+var loadPromise;
+function getServiceSettings() {
+  return _getServiceSettings.apply(this, arguments);
+}
+function _getServiceSettings() {
+  _getServiceSettings = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2() {
+    return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+      while (1) switch (_context2.prev = _context2.next) {
+        case 0:
+          if (!(typeof loadPromise !== 'undefined')) {
+            _context2.next = 2;
+            break;
+          }
+          return _context2.abrupt("return", loadPromise);
+        case 2:
+          loadPromise = new Promise( /*#__PURE__*/function () {
+            var _ref = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(resolve) {
+              var modules, config;
+              return _regeneratorRuntime().wrap(function _callee$(_context) {
+                while (1) switch (_context.prev = _context.next) {
+                  case 0:
+                    _context.next = 2;
+                    return Object(_lazy_load_bundle__WEBPACK_IMPORTED_MODULE_0__["lazyLoadMapsLegacyModules"])();
+                  case 2:
+                    modules = _context.sent;
+                    config = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_1__["getMapsLegacyConfig"])(); // @ts-expect-error
+                    resolve(new modules.ServiceSettings(config, config.tilemap));
+                  case 5:
+                  case "end":
+                    return _context.stop();
+                }
+              }, _callee);
+            }));
+            return function (_x) {
+              return _ref.apply(this, arguments);
+            };
+          }());
+          return _context2.abrupt("return", loadPromise);
+        case 4:
+        case "end":
+          return _context2.stop();
+      }
+    }, _callee2);
+  }));
+  return _getServiceSettings.apply(this, arguments);
 }
 
 /***/ }),
@@ -1901,6 +1949,10 @@ function plugin(initializerContext) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "lazyLoadMapsLegacyModules", function() { return lazyLoadMapsLegacyModules; });
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -1931,24 +1983,57 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-let loadModulesPromise;
-async function lazyLoadMapsLegacyModules() {
-  if (typeof loadModulesPromise !== 'undefined') {
-    return loadModulesPromise;
-  }
-  loadModulesPromise = new Promise(async resolve => {
-    const {
-      OpenSearchDashboardsMap,
-      L,
-      ServiceSettings
-    } = await Promise.all(/*! import() */[__webpack_require__.e(0), __webpack_require__.e(1)]).then(__webpack_require__.bind(null, /*! ./lazy */ "./public/lazy_load_bundle/lazy/index.ts"));
-    resolve({
-      OpenSearchDashboardsMap,
-      L,
-      ServiceSettings
-    });
-  });
-  return loadModulesPromise;
+var loadModulesPromise;
+function lazyLoadMapsLegacyModules() {
+  return _lazyLoadMapsLegacyModules.apply(this, arguments);
+}
+function _lazyLoadMapsLegacyModules() {
+  _lazyLoadMapsLegacyModules = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2() {
+    return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+      while (1) switch (_context2.prev = _context2.next) {
+        case 0:
+          if (!(typeof loadModulesPromise !== 'undefined')) {
+            _context2.next = 2;
+            break;
+          }
+          return _context2.abrupt("return", loadModulesPromise);
+        case 2:
+          loadModulesPromise = new Promise( /*#__PURE__*/function () {
+            var _ref = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(resolve) {
+              var _yield$import, OpenSearchDashboardsMap, L, ServiceSettings;
+              return _regeneratorRuntime().wrap(function _callee$(_context) {
+                while (1) switch (_context.prev = _context.next) {
+                  case 0:
+                    _context.next = 2;
+                    return Promise.all(/*! import() */[__webpack_require__.e(0), __webpack_require__.e(1)]).then(__webpack_require__.bind(null, /*! ./lazy */ "./public/lazy_load_bundle/lazy/index.ts"));
+                  case 2:
+                    _yield$import = _context.sent;
+                    OpenSearchDashboardsMap = _yield$import.OpenSearchDashboardsMap;
+                    L = _yield$import.L;
+                    ServiceSettings = _yield$import.ServiceSettings;
+                    resolve({
+                      OpenSearchDashboardsMap: OpenSearchDashboardsMap,
+                      L: L,
+                      ServiceSettings: ServiceSettings
+                    });
+                  case 7:
+                  case "end":
+                    return _context.stop();
+                }
+              }, _callee);
+            }));
+            return function (_x) {
+              return _ref.apply(this, arguments);
+            };
+          }());
+          return _context2.abrupt("return", loadModulesPromise);
+        case 4:
+        case "end":
+          return _context2.stop();
+      }
+    }, _callee2);
+  }));
+  return _lazyLoadMapsLegacyModules.apply(this, arguments);
 }
 
 /***/ }),
@@ -1972,6 +2057,18 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../opensearch_dashboards_services */ "./public/opensearch_dashboards_services.js");
 /* harmony import */ var _lazy_load_bundle__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../lazy_load_bundle */ "./public/lazy_load_bundle/index.ts");
 /* harmony import */ var _get_service_settings__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../get_service_settings */ "./public/get_service_settings.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -2008,8 +2105,8 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const WMS_MINZOOM = 0;
-const WMS_MAXZOOM = 22; //increase this to 22. Better for WMS
+var WMS_MINZOOM = 0;
+var WMS_MAXZOOM = 22; //increase this to 22. Better for WMS
 
 function BaseMapsVisualizationProvider() {
   /**
@@ -2017,8 +2114,9 @@ function BaseMapsVisualizationProvider() {
    * @class BaseMapsVisualization
    * @constructor
    */
-  return class BaseMapsVisualization {
-    constructor(element, vis) {
+  return /*#__PURE__*/function () {
+    function BaseMapsVisualization(element, vis) {
+      _classCallCheck(this, BaseMapsVisualization);
       this.vis = vis;
       this._container = element;
       this._opensearchDashboardsMap = null;
@@ -2026,192 +2124,343 @@ function BaseMapsVisualizationProvider() {
       this._baseLayerDirty = true;
       this._mapIsLoaded = this._makeOpenSearchDashboardsMap();
     }
-    isLoaded() {
-      return this._mapIsLoaded;
-    }
-    destroy() {
-      if (this._opensearchDashboardsMap) {
-        this._opensearchDashboardsMap.destroy();
-        this._opensearchDashboardsMap = null;
+    _createClass(BaseMapsVisualization, [{
+      key: "isLoaded",
+      value: function isLoaded() {
+        return this._mapIsLoaded;
       }
-    }
-
-    /**
-     * Implementation of Visualization#render.
-     * Child-classes can extend this method if the render-complete function requires more time until rendering has completed.
-     * @param opensearchResponse
-     * @param status
-     * @return {Promise}
-     */
-    async render(opensearchResponse, visParams) {
-      if (!this._opensearchDashboardsMap) {
-        //the visualization has been destroyed;
-        return;
-      }
-      await this._mapIsLoaded;
-      this._opensearchDashboardsMap.resize();
-      this._params = visParams;
-      await this._updateParams();
-      if (this._hasOpenSearchResponseChanged(opensearchResponse)) {
-        await this._updateData(opensearchResponse);
-      }
-      this._opensearchDashboardsMap.useUiStateFromVisualization(this.vis);
-      await this._whenBaseLayerIsLoaded();
-    }
-
-    /**
-     * Creates an instance of a opensearch-dashboards-map with a single baselayer and assigns it to the this._opensearchDashboardsMap property.
-     * Clients can override this method to customize the initialization.
-     * @private
-     */
-    async _makeOpenSearchDashboardsMap() {
-      const options = {};
-      const uiState = this.vis.getUiState();
-      const zoomFromUiState = parseInt(uiState.get('mapZoom'));
-      const centerFromUIState = uiState.get('mapCenter');
-      options.zoom = !isNaN(zoomFromUiState) ? zoomFromUiState : this.vis.params.mapZoom;
-      options.center = centerFromUIState ? centerFromUIState : this.vis.params.mapCenter;
-      const modules = await Object(_lazy_load_bundle__WEBPACK_IMPORTED_MODULE_4__["lazyLoadMapsLegacyModules"])();
-      this._opensearchDashboardsMap = new modules.OpenSearchDashboardsMap(this._container, options);
-      this._opensearchDashboardsMap.setMinZoom(WMS_MINZOOM); //use a default
-      this._opensearchDashboardsMap.setMaxZoom(WMS_MAXZOOM); //use a default
-
-      this._opensearchDashboardsMap.addLegendControl();
-      this._opensearchDashboardsMap.addFitControl();
-      this._opensearchDashboardsMap.persistUiStateForVisualization(this.vis);
-      this._opensearchDashboardsMap.on('baseLayer:loaded', () => {
-        this._baseLayerDirty = false;
-      });
-      this._opensearchDashboardsMap.on('baseLayer:loading', () => {
-        this._baseLayerDirty = true;
-      });
-      await this._updateBaseLayer();
-    }
-    _tmsConfigured() {
-      const {
-        wms
-      } = this._getMapsParams();
-      const hasTmsBaseLayer = wms && !!wms.selectedTmsLayer;
-      return hasTmsBaseLayer;
-    }
-    _wmsConfigured() {
-      const {
-        wms
-      } = this._getMapsParams();
-      const hasWmsBaseLayer = wms && !!wms.enabled;
-      return hasWmsBaseLayer;
-    }
-    async _updateBaseLayer() {
-      const emsTileLayerId = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_3__["getEmsTileLayerId"])();
-      if (!this._opensearchDashboardsMap) {
-        return;
-      }
-      const mapParams = this._getMapsParams();
-      if (!this._tmsConfigured()) {
-        try {
-          const serviceSettings = await Object(_get_service_settings__WEBPACK_IMPORTED_MODULE_5__["getServiceSettings"])();
-          const tmsServices = await serviceSettings.getTMSServices();
-          const userConfiguredTmsLayer = tmsServices[0];
-          const initBasemapLayer = userConfiguredTmsLayer ? userConfiguredTmsLayer : tmsServices.find(s => s.id === emsTileLayerId.bright);
-          if (initBasemapLayer) {
-            this._setTmsLayer(initBasemapLayer);
-          }
-        } catch (e) {
-          Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_3__["getToasts"])().addWarning(e.message);
-          return;
+    }, {
+      key: "destroy",
+      value: function destroy() {
+        if (this._opensearchDashboardsMap) {
+          this._opensearchDashboardsMap.destroy();
+          this._opensearchDashboardsMap = null;
         }
-        return;
       }
-      try {
-        if (this._wmsConfigured()) {
-          const currentMaxZoomLevel = this._opensearchDashboardsMap.getMaxZoomLevel();
-          if (WMS_MINZOOM < currentMaxZoomLevel || WMS_MAXZOOM > currentMaxZoomLevel) {
-            this._opensearchDashboardsMap.setMinZoom(WMS_MINZOOM);
-            this._opensearchDashboardsMap.setMaxZoom(WMS_MAXZOOM);
-          }
-          this._opensearchDashboardsMap.setBaseLayer({
-            baseLayerType: 'wms',
-            options: {
-              minZoom: WMS_MINZOOM,
-              maxZoom: WMS_MAXZOOM,
-              url: mapParams.wms.url,
-              ...mapParams.wms.options
+
+      /**
+       * Implementation of Visualization#render.
+       * Child-classes can extend this method if the render-complete function requires more time until rendering has completed.
+       * @param opensearchResponse
+       * @param status
+       * @return {Promise}
+       */
+    }, {
+      key: "render",
+      value: function () {
+        var _render = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(opensearchResponse, visParams) {
+          return _regeneratorRuntime().wrap(function _callee$(_context) {
+            while (1) switch (_context.prev = _context.next) {
+              case 0:
+                if (this._opensearchDashboardsMap) {
+                  _context.next = 2;
+                  break;
+                }
+                return _context.abrupt("return");
+              case 2:
+                _context.next = 4;
+                return this._mapIsLoaded;
+              case 4:
+                this._opensearchDashboardsMap.resize();
+                this._params = visParams;
+                _context.next = 8;
+                return this._updateParams();
+              case 8:
+                if (!this._hasOpenSearchResponseChanged(opensearchResponse)) {
+                  _context.next = 11;
+                  break;
+                }
+                _context.next = 11;
+                return this._updateData(opensearchResponse);
+              case 11:
+                this._opensearchDashboardsMap.useUiStateFromVisualization(this.vis);
+                _context.next = 14;
+                return this._whenBaseLayerIsLoaded();
+              case 14:
+              case "end":
+                return _context.stop();
             }
-          });
-        } else if (this._tmsConfigured()) {
-          const selectedTmsLayer = mapParams.wms.selectedTmsLayer;
-          this._setTmsLayer(selectedTmsLayer);
+          }, _callee, this);
+        }));
+        function render(_x, _x2) {
+          return _render.apply(this, arguments);
         }
-      } catch (tmsLoadingError) {
-        Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_3__["getToasts"])().addWarning(tmsLoadingError.message);
-      }
-    }
-    async _setTmsLayer(tmsLayer) {
-      this._opensearchDashboardsMap.setMinZoom(tmsLayer.minZoom);
-      this._opensearchDashboardsMap.setMaxZoom(tmsLayer.maxZoom);
-      if (this._opensearchDashboardsMap.getZoomLevel() > tmsLayer.maxZoom) {
-        this._opensearchDashboardsMap.setZoomLevel(tmsLayer.maxZoom);
-      }
-      let isDesaturated = this._getMapsParams().isDesaturated;
-      if (typeof isDesaturated !== 'boolean') {
-        isDesaturated = true;
-      }
-      const isDarkMode = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_3__["getUiSettings"])().get('theme:darkMode');
-      const serviceSettings = await Object(_get_service_settings__WEBPACK_IMPORTED_MODULE_5__["getServiceSettings"])();
-      const meta = await serviceSettings.getAttributesForTMSLayer(tmsLayer, isDesaturated, isDarkMode);
-      const showZoomMessage = serviceSettings.shouldShowZoomMessage(tmsLayer);
-      const showRegionDeniedWarning = serviceSettings.shouldShowRegionDeniedWarning();
-      const options = {
-        ...tmsLayer
-      };
-      delete options.id;
-      delete options.subdomains;
-      this._opensearchDashboardsMap.setBaseLayer({
-        baseLayerType: 'tms',
-        options: {
-          ...options,
-          showZoomMessage,
-          showRegionDeniedWarning,
-          ...meta
-        }
-      });
-    }
-    async _updateData() {
-      throw new Error(_osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('maps_legacy.baseMapsVisualization.childShouldImplementMethodErrorMessage', {
-        defaultMessage: 'Child should implement this method to respond to data-update'
-      }));
-    }
-    _hasOpenSearchResponseChanged(data) {
-      return this._chartData !== data;
-    }
+        return render;
+      }()
+      /**
+       * Creates an instance of a opensearch-dashboards-map with a single baselayer and assigns it to the this._opensearchDashboardsMap property.
+       * Clients can override this method to customize the initialization.
+       * @private
+       */
+    }, {
+      key: "_makeOpenSearchDashboardsMap",
+      value: function () {
+        var _makeOpenSearchDashboardsMap2 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2() {
+          var _this = this;
+          var options, uiState, zoomFromUiState, centerFromUIState, modules;
+          return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+            while (1) switch (_context2.prev = _context2.next) {
+              case 0:
+                options = {};
+                uiState = this.vis.getUiState();
+                zoomFromUiState = parseInt(uiState.get('mapZoom'));
+                centerFromUIState = uiState.get('mapCenter');
+                options.zoom = !isNaN(zoomFromUiState) ? zoomFromUiState : this.vis.params.mapZoom;
+                options.center = centerFromUIState ? centerFromUIState : this.vis.params.mapCenter;
+                _context2.next = 8;
+                return Object(_lazy_load_bundle__WEBPACK_IMPORTED_MODULE_4__["lazyLoadMapsLegacyModules"])();
+              case 8:
+                modules = _context2.sent;
+                this._opensearchDashboardsMap = new modules.OpenSearchDashboardsMap(this._container, options);
+                this._opensearchDashboardsMap.setMinZoom(WMS_MINZOOM); //use a default
+                this._opensearchDashboardsMap.setMaxZoom(WMS_MAXZOOM); //use a default
 
-    /**
-     * called on options change (vis.params change)
-     */
-    async _updateParams() {
-      const mapParams = this._getMapsParams();
-      await this._updateBaseLayer();
-      this._opensearchDashboardsMap.setLegendPosition(mapParams.legendPosition);
-      this._opensearchDashboardsMap.setShowTooltip(mapParams.addTooltip);
-      this._opensearchDashboardsMap.useUiStateFromVisualization(this.vis);
-    }
-    _getMapsParams() {
-      return {
-        ...this.vis.type.visConfig.defaults,
-        type: this.vis.type.name,
-        ...this._params
-      };
-    }
-    _whenBaseLayerIsLoaded() {
-      if (!this._tmsConfigured()) {
-        return true;
+                this._opensearchDashboardsMap.addLegendControl();
+                this._opensearchDashboardsMap.addFitControl();
+                this._opensearchDashboardsMap.persistUiStateForVisualization(this.vis);
+                this._opensearchDashboardsMap.on('baseLayer:loaded', function () {
+                  _this._baseLayerDirty = false;
+                });
+                this._opensearchDashboardsMap.on('baseLayer:loading', function () {
+                  _this._baseLayerDirty = true;
+                });
+                _context2.next = 19;
+                return this._updateBaseLayer();
+              case 19:
+              case "end":
+                return _context2.stop();
+            }
+          }, _callee2, this);
+        }));
+        function _makeOpenSearchDashboardsMap() {
+          return _makeOpenSearchDashboardsMap2.apply(this, arguments);
+        }
+        return _makeOpenSearchDashboardsMap;
+      }()
+    }, {
+      key: "_tmsConfigured",
+      value: function _tmsConfigured() {
+        var _this$_getMapsParams = this._getMapsParams(),
+          wms = _this$_getMapsParams.wms;
+        var hasTmsBaseLayer = wms && !!wms.selectedTmsLayer;
+        return hasTmsBaseLayer;
       }
-      const maxTimeForBaseLayer = 10000;
-      const interval$ = rxjs__WEBPACK_IMPORTED_MODULE_1__["interval"](10).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["filter"])(() => !this._baseLayerDirty));
-      const timer$ = rxjs__WEBPACK_IMPORTED_MODULE_1__["timer"](maxTimeForBaseLayer);
-      return rxjs__WEBPACK_IMPORTED_MODULE_1__["race"](interval$, timer$).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["first"])()).toPromise();
-    }
-  };
+    }, {
+      key: "_wmsConfigured",
+      value: function _wmsConfigured() {
+        var _this$_getMapsParams2 = this._getMapsParams(),
+          wms = _this$_getMapsParams2.wms;
+        var hasWmsBaseLayer = wms && !!wms.enabled;
+        return hasWmsBaseLayer;
+      }
+    }, {
+      key: "_updateBaseLayer",
+      value: function () {
+        var _updateBaseLayer2 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee3() {
+          var emsTileLayerId, mapParams, serviceSettings, tmsServices, userConfiguredTmsLayer, initBasemapLayer, currentMaxZoomLevel, selectedTmsLayer;
+          return _regeneratorRuntime().wrap(function _callee3$(_context3) {
+            while (1) switch (_context3.prev = _context3.next) {
+              case 0:
+                emsTileLayerId = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_3__["getEmsTileLayerId"])();
+                if (this._opensearchDashboardsMap) {
+                  _context3.next = 3;
+                  break;
+                }
+                return _context3.abrupt("return");
+              case 3:
+                mapParams = this._getMapsParams();
+                if (this._tmsConfigured()) {
+                  _context3.next = 22;
+                  break;
+                }
+                _context3.prev = 5;
+                _context3.next = 8;
+                return Object(_get_service_settings__WEBPACK_IMPORTED_MODULE_5__["getServiceSettings"])();
+              case 8:
+                serviceSettings = _context3.sent;
+                _context3.next = 11;
+                return serviceSettings.getTMSServices();
+              case 11:
+                tmsServices = _context3.sent;
+                userConfiguredTmsLayer = tmsServices[0];
+                initBasemapLayer = userConfiguredTmsLayer ? userConfiguredTmsLayer : tmsServices.find(function (s) {
+                  return s.id === emsTileLayerId.bright;
+                });
+                if (initBasemapLayer) {
+                  this._setTmsLayer(initBasemapLayer);
+                }
+                _context3.next = 21;
+                break;
+              case 17:
+                _context3.prev = 17;
+                _context3.t0 = _context3["catch"](5);
+                Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_3__["getToasts"])().addWarning(_context3.t0.message);
+                return _context3.abrupt("return");
+              case 21:
+                return _context3.abrupt("return");
+              case 22:
+                try {
+                  if (this._wmsConfigured()) {
+                    currentMaxZoomLevel = this._opensearchDashboardsMap.getMaxZoomLevel();
+                    if (WMS_MINZOOM < currentMaxZoomLevel || WMS_MAXZOOM > currentMaxZoomLevel) {
+                      this._opensearchDashboardsMap.setMinZoom(WMS_MINZOOM);
+                      this._opensearchDashboardsMap.setMaxZoom(WMS_MAXZOOM);
+                    }
+                    this._opensearchDashboardsMap.setBaseLayer({
+                      baseLayerType: 'wms',
+                      options: _objectSpread({
+                        minZoom: WMS_MINZOOM,
+                        maxZoom: WMS_MAXZOOM,
+                        url: mapParams.wms.url
+                      }, mapParams.wms.options)
+                    });
+                  } else if (this._tmsConfigured()) {
+                    selectedTmsLayer = mapParams.wms.selectedTmsLayer;
+                    this._setTmsLayer(selectedTmsLayer);
+                  }
+                } catch (tmsLoadingError) {
+                  Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_3__["getToasts"])().addWarning(tmsLoadingError.message);
+                }
+              case 23:
+              case "end":
+                return _context3.stop();
+            }
+          }, _callee3, this, [[5, 17]]);
+        }));
+        function _updateBaseLayer() {
+          return _updateBaseLayer2.apply(this, arguments);
+        }
+        return _updateBaseLayer;
+      }()
+    }, {
+      key: "_setTmsLayer",
+      value: function () {
+        var _setTmsLayer2 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee4(tmsLayer) {
+          var isDesaturated, isDarkMode, serviceSettings, meta, showZoomMessage, showRegionDeniedWarning, options;
+          return _regeneratorRuntime().wrap(function _callee4$(_context4) {
+            while (1) switch (_context4.prev = _context4.next) {
+              case 0:
+                this._opensearchDashboardsMap.setMinZoom(tmsLayer.minZoom);
+                this._opensearchDashboardsMap.setMaxZoom(tmsLayer.maxZoom);
+                if (this._opensearchDashboardsMap.getZoomLevel() > tmsLayer.maxZoom) {
+                  this._opensearchDashboardsMap.setZoomLevel(tmsLayer.maxZoom);
+                }
+                isDesaturated = this._getMapsParams().isDesaturated;
+                if (typeof isDesaturated !== 'boolean') {
+                  isDesaturated = true;
+                }
+                isDarkMode = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_3__["getUiSettings"])().get('theme:darkMode');
+                _context4.next = 8;
+                return Object(_get_service_settings__WEBPACK_IMPORTED_MODULE_5__["getServiceSettings"])();
+              case 8:
+                serviceSettings = _context4.sent;
+                _context4.next = 11;
+                return serviceSettings.getAttributesForTMSLayer(tmsLayer, isDesaturated, isDarkMode);
+              case 11:
+                meta = _context4.sent;
+                showZoomMessage = serviceSettings.shouldShowZoomMessage(tmsLayer);
+                showRegionDeniedWarning = serviceSettings.shouldShowRegionDeniedWarning();
+                options = _objectSpread({}, tmsLayer);
+                delete options.id;
+                delete options.subdomains;
+                this._opensearchDashboardsMap.setBaseLayer({
+                  baseLayerType: 'tms',
+                  options: _objectSpread(_objectSpread({}, options), {}, {
+                    showZoomMessage: showZoomMessage,
+                    showRegionDeniedWarning: showRegionDeniedWarning
+                  }, meta)
+                });
+              case 18:
+              case "end":
+                return _context4.stop();
+            }
+          }, _callee4, this);
+        }));
+        function _setTmsLayer(_x3) {
+          return _setTmsLayer2.apply(this, arguments);
+        }
+        return _setTmsLayer;
+      }()
+    }, {
+      key: "_updateData",
+      value: function () {
+        var _updateData2 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee5() {
+          return _regeneratorRuntime().wrap(function _callee5$(_context5) {
+            while (1) switch (_context5.prev = _context5.next) {
+              case 0:
+                throw new Error(_osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('maps_legacy.baseMapsVisualization.childShouldImplementMethodErrorMessage', {
+                  defaultMessage: 'Child should implement this method to respond to data-update'
+                }));
+              case 1:
+              case "end":
+                return _context5.stop();
+            }
+          }, _callee5);
+        }));
+        function _updateData() {
+          return _updateData2.apply(this, arguments);
+        }
+        return _updateData;
+      }()
+    }, {
+      key: "_hasOpenSearchResponseChanged",
+      value: function _hasOpenSearchResponseChanged(data) {
+        return this._chartData !== data;
+      }
+
+      /**
+       * called on options change (vis.params change)
+       */
+    }, {
+      key: "_updateParams",
+      value: function () {
+        var _updateParams2 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee6() {
+          var mapParams;
+          return _regeneratorRuntime().wrap(function _callee6$(_context6) {
+            while (1) switch (_context6.prev = _context6.next) {
+              case 0:
+                mapParams = this._getMapsParams();
+                _context6.next = 3;
+                return this._updateBaseLayer();
+              case 3:
+                this._opensearchDashboardsMap.setLegendPosition(mapParams.legendPosition);
+                this._opensearchDashboardsMap.setShowTooltip(mapParams.addTooltip);
+                this._opensearchDashboardsMap.useUiStateFromVisualization(this.vis);
+              case 6:
+              case "end":
+                return _context6.stop();
+            }
+          }, _callee6, this);
+        }));
+        function _updateParams() {
+          return _updateParams2.apply(this, arguments);
+        }
+        return _updateParams;
+      }()
+    }, {
+      key: "_getMapsParams",
+      value: function _getMapsParams() {
+        return _objectSpread(_objectSpread({}, this.vis.type.visConfig.defaults), {}, {
+          type: this.vis.type.name
+        }, this._params);
+      }
+    }, {
+      key: "_whenBaseLayerIsLoaded",
+      value: function _whenBaseLayerIsLoaded() {
+        var _this2 = this;
+        if (!this._tmsConfigured()) {
+          return true;
+        }
+        var maxTimeForBaseLayer = 10000;
+        var interval$ = rxjs__WEBPACK_IMPORTED_MODULE_1__["interval"](10).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["filter"])(function () {
+          return !_this2._baseLayerDirty;
+        }));
+        var timer$ = rxjs__WEBPACK_IMPORTED_MODULE_1__["timer"](maxTimeForBaseLayer);
+        return rxjs__WEBPACK_IMPORTED_MODULE_1__["race"](interval$, timer$).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["first"])()).toPromise();
+      }
+    }]);
+    return BaseMapsVisualization;
+  }();
 }
 
 /***/ }),
@@ -2257,21 +2506,22 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-function getLegendColors(colorRamp, numLegendColors = 4) {
-  const colors = [];
+function getLegendColors(colorRamp) {
+  var numLegendColors = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 4;
+  var colors = [];
   colors[0] = getColor(colorRamp, 0);
-  for (let i = 1; i < numLegendColors - 1; i++) {
+  for (var i = 1; i < numLegendColors - 1; i++) {
     colors[i] = getColor(colorRamp, Math.floor(colorRamp.length * i / numLegendColors));
   }
   colors[numLegendColors - 1] = getColor(colorRamp, colorRamp.length - 1);
   return colors;
 }
 function getColor(colorRamp, i) {
-  const color = colorRamp[i][1];
-  const red = Math.floor(color[0] * 255);
-  const green = Math.floor(color[1] * 255);
-  const blue = Math.floor(color[2] * 255);
-  return `rgb(${red},${green},${blue})`;
+  var color = colorRamp[i][1];
+  var red = Math.floor(color[0] * 255);
+  var green = Math.floor(color[1] * 255);
+  var blue = Math.floor(color[2] * 255);
+  return "rgb(".concat(red, ",").concat(green, ",").concat(blue, ")");
 }
 
 /***/ }),
@@ -2320,41 +2570,40 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function convertToGeoJson(tabifiedResponse, {
-  geohash,
-  geocentroid,
-  metric
-}) {
-  let features;
-  let min = Infinity;
-  let max = -Infinity;
+function convertToGeoJson(tabifiedResponse, _ref) {
+  var geohash = _ref.geohash,
+    geocentroid = _ref.geocentroid,
+    metric = _ref.metric;
+  var features;
+  var min = Infinity;
+  var max = -Infinity;
   if (tabifiedResponse && tabifiedResponse.rows) {
-    const table = tabifiedResponse;
-    const geohashColumn = geohash ? table.columns[geohash.accessor] : null;
+    var table = tabifiedResponse;
+    var geohashColumn = geohash ? table.columns[geohash.accessor] : null;
     if (!geohashColumn) {
       features = [];
     } else {
-      const metricColumn = table.columns[metric.accessor];
-      const geocentroidColumn = geocentroid ? table.columns[geocentroid.accessor] : null;
-      features = table.rows.map(row => {
-        const geohashValue = row[geohashColumn.id];
+      var metricColumn = table.columns[metric.accessor];
+      var geocentroidColumn = geocentroid ? table.columns[geocentroid.accessor] : null;
+      features = table.rows.map(function (row) {
+        var geohashValue = row[geohashColumn.id];
         if (!geohashValue) return false;
-        const geohashLocation = Object(_decode_geo_hash__WEBPACK_IMPORTED_MODULE_0__["decodeGeoHash"])(geohashValue);
-        let pointCoordinates;
+        var geohashLocation = Object(_decode_geo_hash__WEBPACK_IMPORTED_MODULE_0__["decodeGeoHash"])(geohashValue);
+        var pointCoordinates;
         if (geocentroidColumn) {
-          const location = row[geocentroidColumn.id];
+          var location = row[geocentroidColumn.id];
           pointCoordinates = [location.lon, location.lat];
         } else {
           pointCoordinates = [geohashLocation.longitude[2], geohashLocation.latitude[2]];
         }
-        const rectangle = [[geohashLocation.latitude[0], geohashLocation.longitude[0]], [geohashLocation.latitude[0], geohashLocation.longitude[1]], [geohashLocation.latitude[1], geohashLocation.longitude[1]], [geohashLocation.latitude[1], geohashLocation.longitude[0]]];
-        const centerLatLng = [geohashLocation.latitude[2], geohashLocation.longitude[2]];
+        var rectangle = [[geohashLocation.latitude[0], geohashLocation.longitude[0]], [geohashLocation.latitude[0], geohashLocation.longitude[1]], [geohashLocation.latitude[1], geohashLocation.longitude[1]], [geohashLocation.latitude[1], geohashLocation.longitude[0]]];
+        var centerLatLng = [geohashLocation.latitude[2], geohashLocation.longitude[2]];
         if (geohash.params.useGeocentroid) {
           // see https://github.com/elastic/elasticsearch/issues/24694 for why clampGrid is used
           pointCoordinates[0] = clampGrid(pointCoordinates[0], geohashLocation.longitude[0], geohashLocation.longitude[1]);
           pointCoordinates[1] = clampGrid(pointCoordinates[1], geohashLocation.latitude[0], geohashLocation.latitude[1]);
         }
-        const value = row[metricColumn.id];
+        var value = row[metricColumn.id];
         min = Math.min(min, value);
         max = Math.max(max, value);
         return {
@@ -2372,12 +2621,14 @@ function convertToGeoJson(tabifiedResponse, {
             value: value
           }
         };
-      }).filter(row => row);
+      }).filter(function (row) {
+        return row;
+      });
     }
   } else {
     features = [];
   }
-  const featureCollection = {
+  var featureCollection = {
     type: 'FeatureCollection',
     features: features
   };
@@ -2410,6 +2661,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "decodeGeoHash", function() { return decodeGeoHash; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "geohashColumns", function() { return geohashColumns; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "geoContains", function() { return geoContains; });
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -2446,21 +2703,21 @@ __webpack_require__.r(__webpack_exports__);
  * rectangle and center point.
  */
 function decodeGeoHash(geohash) {
-  const BITS = [16, 8, 4, 2, 1];
-  const BASE32 = '0123456789bcdefghjkmnpqrstuvwxyz';
-  let isEven = true;
-  const lat = [];
-  const lon = [];
+  var BITS = [16, 8, 4, 2, 1];
+  var BASE32 = '0123456789bcdefghjkmnpqrstuvwxyz';
+  var isEven = true;
+  var lat = [];
+  var lon = [];
   lat[0] = -90.0;
   lat[1] = 90.0;
   lon[0] = -180.0;
   lon[1] = 180.0;
-  let latErr = 90.0;
-  let lonErr = 180.0;
-  [...geohash].forEach(nextChar => {
-    const cd = BASE32.indexOf(nextChar);
-    for (let j = 0; j < 5; j++) {
-      const mask = BITS[j];
+  var latErr = 90.0;
+  var lonErr = 180.0;
+  _toConsumableArray(geohash).forEach(function (nextChar) {
+    var cd = BASE32.indexOf(nextChar);
+    for (var j = 0; j < 5; j++) {
+      var mask = BITS[j];
       if (isEven) {
         lonErr = lonErr /= 2;
         refineInterval(lon, cd, mask);
@@ -2498,8 +2755,8 @@ function geohashColumns(precision) {
  * @returns {number} Number of geohash cells (rows or columns) at that precision
  */
 function geohashCells(precision, axis) {
-  let cells = 1;
-  for (let i = 1; i <= precision; i += 1) {
+  var cells = 1;
+  for (var i = 1; i <= precision; i += 1) {
     /* On odd precisions, rows divide by 4 and columns by 8. Vice-versa on even precisions */
     cells *= i % 2 === axis ? 4 : 8;
   }
@@ -2565,7 +2822,7 @@ __webpack_require__.r(__webpack_exports__);
 
 // geohash precision mapping of geohash grid cell dimensions (width x height, in meters) at equator.
 // https://opensearch.org/docs/latest/opensearch/bucket-agg/#geo_distance-geohash_grid
-const gridAtEquator = {
+var gridAtEquator = {
   1: [5009400, 4992600],
   2: [1252300, 624100],
   3: [156500, 156000],
@@ -2737,6 +2994,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "OpenSearchDashboardsMapLayer", function() { return OpenSearchDashboardsMapLayer; });
 /* harmony import */ var events__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! events */ "../../../node_modules/node-libs-browser/node_modules/events/events.js");
 /* harmony import */ var events__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(events__WEBPACK_IMPORTED_MODULE_0__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -2768,27 +3041,62 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-class OpenSearchDashboardsMapLayer extends events__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"] {
-  constructor() {
-    super();
-    this._leafletLayer = null;
+var OpenSearchDashboardsMapLayer = /*#__PURE__*/function (_EventEmitter) {
+  _inherits(OpenSearchDashboardsMapLayer, _EventEmitter);
+  var _super = _createSuper(OpenSearchDashboardsMapLayer);
+  function OpenSearchDashboardsMapLayer() {
+    var _this;
+    _classCallCheck(this, OpenSearchDashboardsMapLayer);
+    _this = _super.call(this);
+    _this._leafletLayer = null;
+    return _this;
   }
-  async getBounds() {
-    return this._leafletLayer.getBounds();
-  }
-  addToLeafletMap(leafletMap) {
-    this._leafletLayer.addTo(leafletMap);
-  }
-  removeFromLeafletMap(leafletMap) {
-    leafletMap.removeLayer(this._leafletLayer);
-  }
-  appendLegendContents() {}
-  updateExtent() {}
-  movePointer() {}
-  getAttributions() {
-    return this._attribution;
-  }
-}
+  _createClass(OpenSearchDashboardsMapLayer, [{
+    key: "getBounds",
+    value: function () {
+      var _getBounds = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee() {
+        return _regeneratorRuntime().wrap(function _callee$(_context) {
+          while (1) switch (_context.prev = _context.next) {
+            case 0:
+              return _context.abrupt("return", this._leafletLayer.getBounds());
+            case 1:
+            case "end":
+              return _context.stop();
+          }
+        }, _callee, this);
+      }));
+      function getBounds() {
+        return _getBounds.apply(this, arguments);
+      }
+      return getBounds;
+    }()
+  }, {
+    key: "addToLeafletMap",
+    value: function addToLeafletMap(leafletMap) {
+      this._leafletLayer.addTo(leafletMap);
+    }
+  }, {
+    key: "removeFromLeafletMap",
+    value: function removeFromLeafletMap(leafletMap) {
+      leafletMap.removeLayer(this._leafletLayer);
+    }
+  }, {
+    key: "appendLegendContents",
+    value: function appendLegendContents() {}
+  }, {
+    key: "updateExtent",
+    value: function updateExtent() {}
+  }, {
+    key: "movePointer",
+    value: function movePointer() {}
+  }, {
+    key: "getAttributions",
+    value: function getAttributions() {
+      return this._attribution;
+    }
+  }]);
+  return OpenSearchDashboardsMapLayer;
+}(events__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]);
 
 /***/ }),
 
@@ -2845,9 +3153,9 @@ __webpack_require__.r(__webpack_exports__);
  * @returns {number} the number of columns
  */
 
-const DEFAULT_PRECISION = 2;
+var DEFAULT_PRECISION = 2;
 function getMaxPrecision() {
-  const config = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_0__["getUiSettings"])();
+  var config = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_0__["getUiSettings"])();
   return parseInt(config.get('visualization:tileMap:maxPrecision'), 10) || 12;
 }
 function getZoomPrecision() {
@@ -2855,14 +3163,14 @@ function getZoomPrecision() {
    * Map Leaflet zoom levels to geohash precision levels.
    * The size of a geohash column-width on the map should be at least `minGeohashPixels` pixels wide.
    */
-  const zoomPrecision = {};
-  const minGeohashPixels = 16;
-  const maxPrecision = getMaxPrecision();
-  for (let zoom = 0; zoom <= 21; zoom += 1) {
-    const worldPixels = 256 * Math.pow(2, zoom);
+  var zoomPrecision = {};
+  var minGeohashPixels = 16;
+  var maxPrecision = getMaxPrecision();
+  for (var zoom = 0; zoom <= 21; zoom += 1) {
+    var worldPixels = 256 * Math.pow(2, zoom);
     zoomPrecision[zoom] = 1;
-    for (let precision = 2; precision <= maxPrecision; precision += 1) {
-      const columns = Object(_decode_geo_hash__WEBPACK_IMPORTED_MODULE_1__["geohashColumns"])(precision);
+    for (var precision = 2; precision <= maxPrecision; precision += 1) {
+      var columns = Object(_decode_geo_hash__WEBPACK_IMPORTED_MODULE_1__["geohashColumns"])(precision);
       if (worldPixels / columns >= minGeohashPixels) {
         zoomPrecision[zoom] = precision;
       } else {
@@ -2873,8 +3181,8 @@ function getZoomPrecision() {
   return zoomPrecision;
 }
 function getPrecision(val) {
-  let precision = parseInt(val, 10);
-  const maxPrecision = getMaxPrecision();
+  var precision = parseInt(val, 10);
+  var maxPrecision = getMaxPrecision();
   if (Number.isNaN(precision)) {
     precision = DEFAULT_PRECISION;
   }
@@ -2947,19 +3255,37 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-let toast;
-const setToasts = notificationToast => toast = notificationToast;
-const getToasts = () => toast;
-let uiSettings;
-const setUiSettings = coreUiSettings => uiSettings = coreUiSettings;
-const getUiSettings = () => uiSettings;
-let opensearchDashboards;
-const setOpenSearchDashboardsVersion = version => opensearchDashboards = version;
-const getOpenSearchDashboardsVersion = () => opensearchDashboards;
-let mapsLegacyConfig;
-const setMapsLegacyConfig = config => mapsLegacyConfig = config;
-const getMapsLegacyConfig = () => mapsLegacyConfig;
-const getEmsTileLayerId = () => getMapsLegacyConfig().emsTileLayerId;
+var toast;
+var setToasts = function setToasts(notificationToast) {
+  return toast = notificationToast;
+};
+var getToasts = function getToasts() {
+  return toast;
+};
+var uiSettings;
+var setUiSettings = function setUiSettings(coreUiSettings) {
+  return uiSettings = coreUiSettings;
+};
+var getUiSettings = function getUiSettings() {
+  return uiSettings;
+};
+var opensearchDashboards;
+var setOpenSearchDashboardsVersion = function setOpenSearchDashboardsVersion(version) {
+  return opensearchDashboards = version;
+};
+var getOpenSearchDashboardsVersion = function getOpenSearchDashboardsVersion() {
+  return opensearchDashboards;
+};
+var mapsLegacyConfig;
+var setMapsLegacyConfig = function setMapsLegacyConfig(config) {
+  return mapsLegacyConfig = config;
+};
+var getMapsLegacyConfig = function getMapsLegacyConfig() {
+  return mapsLegacyConfig;
+};
+var getEmsTileLayerId = function getEmsTileLayerId() {
+  return getMapsLegacyConfig().emsTileLayerId;
+};
 
 /***/ }),
 
@@ -2978,9 +3304,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _map_precision__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./map/precision */ "./public/map/precision.ts");
 /* harmony import */ var _map_base_maps_visualization__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./map/base_maps_visualization */ "./public/map/base_maps_visualization.js");
 /* harmony import */ var _get_service_settings__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./get_service_settings */ "./public/get_service_settings.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -3027,7 +3357,7 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
  * @public
  */
 
-const bindSetupCoreAndPlugins = (core, config, opensearchDashboards) => {
+var bindSetupCoreAndPlugins = function bindSetupCoreAndPlugins(core, config, opensearchDashboards) {
   Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_0__["setToasts"])(core.notifications.toasts);
   Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_0__["setUiSettings"])(core.uiSettings);
   Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_0__["setOpenSearchDashboardsVersion"])(opensearchDashboards);
@@ -3038,26 +3368,35 @@ const bindSetupCoreAndPlugins = (core, config, opensearchDashboards) => {
 
 // eslint-disable-next-line @typescript-eslint/no-empty-interface
 
-class MapsLegacyPlugin {
-  constructor(initializerContext) {
+var MapsLegacyPlugin = /*#__PURE__*/function () {
+  function MapsLegacyPlugin(initializerContext) {
+    _classCallCheck(this, MapsLegacyPlugin);
     _defineProperty(this, "_initializerContext", void 0);
     this._initializerContext = initializerContext;
   }
-  setup(core, plugins) {
-    const config = this._initializerContext.config.get();
-    const opensearchDashboards = this._initializerContext.env.packageInfo.version;
-    bindSetupCoreAndPlugins(core, config, opensearchDashboards);
-    const getBaseMapsVis = () => new _map_base_maps_visualization__WEBPACK_IMPORTED_MODULE_2__["BaseMapsVisualizationProvider"]();
-    return {
-      getServiceSettings: _get_service_settings__WEBPACK_IMPORTED_MODULE_3__["getServiceSettings"],
-      getZoomPrecision: _map_precision__WEBPACK_IMPORTED_MODULE_1__["getZoomPrecision"],
-      getPrecision: _map_precision__WEBPACK_IMPORTED_MODULE_1__["getPrecision"],
-      config,
-      getBaseMapsVis
-    };
-  }
-  start(core, plugins) {}
-}
+  _createClass(MapsLegacyPlugin, [{
+    key: "setup",
+    value: function setup(core, plugins) {
+      var config = this._initializerContext.config.get();
+      var opensearchDashboards = this._initializerContext.env.packageInfo.version;
+      bindSetupCoreAndPlugins(core, config, opensearchDashboards);
+      var getBaseMapsVis = function getBaseMapsVis() {
+        return new _map_base_maps_visualization__WEBPACK_IMPORTED_MODULE_2__["BaseMapsVisualizationProvider"]();
+      };
+      return {
+        getServiceSettings: _get_service_settings__WEBPACK_IMPORTED_MODULE_3__["getServiceSettings"],
+        getZoomPrecision: _map_precision__WEBPACK_IMPORTED_MODULE_1__["getZoomPrecision"],
+        getPrecision: _map_precision__WEBPACK_IMPORTED_MODULE_1__["getPrecision"],
+        config: config,
+        getBaseMapsVis: getBaseMapsVis
+      };
+    }
+  }, {
+    key: "start",
+    value: function start(core, plugins) {}
+  }]);
+  return MapsLegacyPlugin;
+}();
 
 /***/ }),
 
@@ -3108,17 +3447,19 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function getToolTipContent(details) {
-  return react_dom_server__WEBPACK_IMPORTED_MODULE_1___default.a.renderToStaticMarkup( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("table", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("tbody", null, details.map((detail, i) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("tr", {
-    key: i
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("td", {
-    className: "visTooltip__label"
-  }, detail.label), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("td", {
-    className: "visTooltip__value"
-  }, detail.value))))));
+  return react_dom_server__WEBPACK_IMPORTED_MODULE_1___default.a.renderToStaticMarkup( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("table", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("tbody", null, details.map(function (detail, i) {
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("tr", {
+      key: i
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("td", {
+      className: "visTooltip__label"
+    }, detail.label), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("td", {
+      className: "visTooltip__value"
+    }, detail.value));
+  }))));
 }
 function mapTooltipProvider(element, formatter) {
-  return (...args) => {
-    const details = formatter(...args);
+  return function () {
+    var details = formatter.apply(void 0, arguments);
     return details && getToolTipContent(details);
   };
 }

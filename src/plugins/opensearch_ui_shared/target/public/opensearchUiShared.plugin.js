@@ -87,9 +87,9 @@
 /******/ ({
 
 /***/ "../../../node_modules/brace/mode/json.js":
-/*!********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/brace/mode/json.js ***!
-  \********************************************************************************************/
+/*!**************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/brace/mode/json.js ***!
+  \**************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -417,9 +417,9 @@ exports.Mode = Mode;
 /***/ }),
 
 /***/ "../../../node_modules/brace/worker/json.js":
-/*!**********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/brace/worker/json.js ***!
-  \**********************************************************************************************/
+/*!****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/brace/worker/json.js ***!
+  \****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -429,9 +429,9 @@ module.exports.src = "\"no use strict\";!function(window){function resolveModule
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./__packages_do_not_import__/ace/_ui_ace_keyboard_mode.scss?v7dark":
-/*!*********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-0-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-0-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-0-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-0-4!./__packages_do_not_import__/ace/_ui_ace_keyboard_mode.scss?v7dark ***!
-  \*********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!*********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-0-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-0-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-0-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-0-4!./__packages_do_not_import__/ace/_ui_ace_keyboard_mode.scss?v7dark ***!
+  \*********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -446,7 +446,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdUiAceKeyboardHint{position:absolute;top:0;bottom:0;right:0;left:0;background:rgba(29,30,36,.7);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;opacity:0}.osdUiAceKeyboardHint:focus{opacity:1;border:2px solid #1ba9f5;z-index:1000}.osdUiAceKeyboardHint.osdUiAceKeyboardHint-isInactive{display:none}\n", "",{"version":3,"sources":["webpack://./__packages_do_not_import__/ace/_ui_ace_keyboard_mode.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,sBAAsB,iBAAiB,CAAC,KAAK,CAAC,QAAQ,CAAC,OAAO,CAAC,MAAM,CAAC,4BAA4B,CAAC,YAAY,CAAC,qBAAqB,CAAC,sBAAsB,CAAC,kBAAkB,CAAC,iBAAiB,CAAC,SAAS,CAAC,4BAA4B,SAAS,CAAC,wBAAwB,CAAC,YAAY,CAAC,sDAAsD,YAAY","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdUiAceKeyboardHint{position:absolute;top:0;bottom:0;right:0;left:0;background:rgba(29,30,36,.7);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;opacity:0}.osdUiAceKeyboardHint:focus{opacity:1;border:2px solid #1ba9f5;z-index:1000}.osdUiAceKeyboardHint.osdUiAceKeyboardHint-isInactive{display:none}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdUiAceKeyboardHint{position:absolute;top:0;bottom:0;right:0;left:0;background:rgba(29,30,36,.7);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;opacity:0}.osdUiAceKeyboardHint:focus{opacity:1;border:2px solid #1ba9f5;z-index:1000}.osdUiAceKeyboardHint.osdUiAceKeyboardHint-isInactive{display:none}\n", "",{"version":3,"sources":["webpack://./__packages_do_not_import__/ace/_ui_ace_keyboard_mode.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,sBAAsB,iBAAiB,CAAC,KAAK,CAAC,QAAQ,CAAC,OAAO,CAAC,MAAM,CAAC,4BAA4B,CAAC,YAAY,CAAC,qBAAqB,CAAC,sBAAsB,CAAC,kBAAkB,CAAC,iBAAiB,CAAC,SAAS,CAAC,4BAA4B,SAAS,CAAC,wBAAwB,CAAC,YAAY,CAAC,sDAAsD,YAAY","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdUiAceKeyboardHint{position:absolute;top:0;bottom:0;right:0;left:0;background:rgba(29,30,36,.7);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;opacity:0}.osdUiAceKeyboardHint:focus{opacity:1;border:2px solid #1ba9f5;z-index:1000}.osdUiAceKeyboardHint.osdUiAceKeyboardHint-isInactive{display:none}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -454,9 +454,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./__packages_do_not_import__/ace/_ui_ace_keyboard_mode.scss?v7light":
-/*!**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-1-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-1-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-1-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-1-4!./__packages_do_not_import__/ace/_ui_ace_keyboard_mode.scss?v7light ***!
-  \**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-1-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-1-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-1-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-1-4!./__packages_do_not_import__/ace/_ui_ace_keyboard_mode.scss?v7light ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -471,7 +471,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdUiAceKeyboardHint{position:absolute;top:0;bottom:0;right:0;left:0;background:rgba(255,255,255,.7);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;opacity:0}.osdUiAceKeyboardHint:focus{opacity:1;border:2px solid #006bb4;z-index:1000}.osdUiAceKeyboardHint.osdUiAceKeyboardHint-isInactive{display:none}\n", "",{"version":3,"sources":["webpack://./__packages_do_not_import__/ace/_ui_ace_keyboard_mode.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,sBAAsB,iBAAiB,CAAC,KAAK,CAAC,QAAQ,CAAC,OAAO,CAAC,MAAM,CAAC,+BAA+B,CAAC,YAAY,CAAC,qBAAqB,CAAC,sBAAsB,CAAC,kBAAkB,CAAC,iBAAiB,CAAC,SAAS,CAAC,4BAA4B,SAAS,CAAC,wBAAwB,CAAC,YAAY,CAAC,sDAAsD,YAAY","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdUiAceKeyboardHint{position:absolute;top:0;bottom:0;right:0;left:0;background:rgba(255,255,255,.7);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;opacity:0}.osdUiAceKeyboardHint:focus{opacity:1;border:2px solid #006bb4;z-index:1000}.osdUiAceKeyboardHint.osdUiAceKeyboardHint-isInactive{display:none}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdUiAceKeyboardHint{position:absolute;top:0;bottom:0;right:0;left:0;background:rgba(255,255,255,.7);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;opacity:0}.osdUiAceKeyboardHint:focus{opacity:1;border:2px solid #006bb4;z-index:1000}.osdUiAceKeyboardHint.osdUiAceKeyboardHint-isInactive{display:none}\n", "",{"version":3,"sources":["webpack://./__packages_do_not_import__/ace/_ui_ace_keyboard_mode.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,sBAAsB,iBAAiB,CAAC,KAAK,CAAC,QAAQ,CAAC,OAAO,CAAC,MAAM,CAAC,+BAA+B,CAAC,YAAY,CAAC,qBAAqB,CAAC,sBAAsB,CAAC,kBAAkB,CAAC,iBAAiB,CAAC,SAAS,CAAC,4BAA4B,SAAS,CAAC,wBAAwB,CAAC,YAAY,CAAC,sDAAsD,YAAY","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdUiAceKeyboardHint{position:absolute;top:0;bottom:0;right:0;left:0;background:rgba(255,255,255,.7);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;opacity:0}.osdUiAceKeyboardHint:focus{opacity:1;border:2px solid #006bb4;z-index:1000}.osdUiAceKeyboardHint.osdUiAceKeyboardHint-isInactive{display:none}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -479,9 +479,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./__packages_do_not_import__/ace/_ui_ace_keyboard_mode.scss?v8dark":
-/*!*********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-2-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-2-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-2-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-2-4!./__packages_do_not_import__/ace/_ui_ace_keyboard_mode.scss?v8dark ***!
-  \*********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!*********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-2-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-2-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-2-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-2-4!./__packages_do_not_import__/ace/_ui_ace_keyboard_mode.scss?v8dark ***!
+  \*********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -496,7 +496,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdUiAceKeyboardHint{position:absolute;top:0;bottom:0;right:0;left:0;background:rgba(10,18,26,.7);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;opacity:0}.osdUiAceKeyboardHint:focus{opacity:1;border:2px solid #159d8d;z-index:1000}.osdUiAceKeyboardHint.osdUiAceKeyboardHint-isInactive{display:none}\n", "",{"version":3,"sources":["webpack://./__packages_do_not_import__/ace/_ui_ace_keyboard_mode.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,sBAAsB,iBAAiB,CAAC,KAAK,CAAC,QAAQ,CAAC,OAAO,CAAC,MAAM,CAAC,4BAA4B,CAAC,YAAY,CAAC,qBAAqB,CAAC,sBAAsB,CAAC,kBAAkB,CAAC,iBAAiB,CAAC,SAAS,CAAC,4BAA4B,SAAS,CAAC,wBAAwB,CAAC,YAAY,CAAC,sDAAsD,YAAY","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdUiAceKeyboardHint{position:absolute;top:0;bottom:0;right:0;left:0;background:rgba(10,18,26,.7);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;opacity:0}.osdUiAceKeyboardHint:focus{opacity:1;border:2px solid #159d8d;z-index:1000}.osdUiAceKeyboardHint.osdUiAceKeyboardHint-isInactive{display:none}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdUiAceKeyboardHint{position:absolute;top:0;bottom:0;right:0;left:0;background:rgba(10,18,26,.7);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;opacity:0}.osdUiAceKeyboardHint:focus{opacity:1;border:2px solid #159d8d;z-index:1000}.osdUiAceKeyboardHint.osdUiAceKeyboardHint-isInactive{display:none}\n", "",{"version":3,"sources":["webpack://./__packages_do_not_import__/ace/_ui_ace_keyboard_mode.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,sBAAsB,iBAAiB,CAAC,KAAK,CAAC,QAAQ,CAAC,OAAO,CAAC,MAAM,CAAC,4BAA4B,CAAC,YAAY,CAAC,qBAAqB,CAAC,sBAAsB,CAAC,kBAAkB,CAAC,iBAAiB,CAAC,SAAS,CAAC,4BAA4B,SAAS,CAAC,wBAAwB,CAAC,YAAY,CAAC,sDAAsD,YAAY","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdUiAceKeyboardHint{position:absolute;top:0;bottom:0;right:0;left:0;background:rgba(10,18,26,.7);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;opacity:0}.osdUiAceKeyboardHint:focus{opacity:1;border:2px solid #159d8d;z-index:1000}.osdUiAceKeyboardHint.osdUiAceKeyboardHint-isInactive{display:none}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -504,9 +504,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./__packages_do_not_import__/ace/_ui_ace_keyboard_mode.scss?v8light":
-/*!**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-3-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-3-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-3-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-3-4!./__packages_do_not_import__/ace/_ui_ace_keyboard_mode.scss?v8light ***!
-  \**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-3-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-3-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-3-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-3-4!./__packages_do_not_import__/ace/_ui_ace_keyboard_mode.scss?v8light ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -521,7 +521,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdUiAceKeyboardHint{position:absolute;top:0;bottom:0;right:0;left:0;background:rgba(252,254,255,.7);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;opacity:0}.osdUiAceKeyboardHint:focus{opacity:1;border:2px solid #07827e;z-index:1000}.osdUiAceKeyboardHint.osdUiAceKeyboardHint-isInactive{display:none}\n", "",{"version":3,"sources":["webpack://./__packages_do_not_import__/ace/_ui_ace_keyboard_mode.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,sBAAsB,iBAAiB,CAAC,KAAK,CAAC,QAAQ,CAAC,OAAO,CAAC,MAAM,CAAC,+BAA+B,CAAC,YAAY,CAAC,qBAAqB,CAAC,sBAAsB,CAAC,kBAAkB,CAAC,iBAAiB,CAAC,SAAS,CAAC,4BAA4B,SAAS,CAAC,wBAAwB,CAAC,YAAY,CAAC,sDAAsD,YAAY","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdUiAceKeyboardHint{position:absolute;top:0;bottom:0;right:0;left:0;background:rgba(252,254,255,.7);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;opacity:0}.osdUiAceKeyboardHint:focus{opacity:1;border:2px solid #07827e;z-index:1000}.osdUiAceKeyboardHint.osdUiAceKeyboardHint-isInactive{display:none}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdUiAceKeyboardHint{position:absolute;top:0;bottom:0;right:0;left:0;background:rgba(252,254,255,.7);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;opacity:0}.osdUiAceKeyboardHint:focus{opacity:1;border:2px solid #07827e;z-index:1000}.osdUiAceKeyboardHint.osdUiAceKeyboardHint-isInactive{display:none}\n", "",{"version":3,"sources":["webpack://./__packages_do_not_import__/ace/_ui_ace_keyboard_mode.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,sBAAsB,iBAAiB,CAAC,KAAK,CAAC,QAAQ,CAAC,OAAO,CAAC,MAAM,CAAC,+BAA+B,CAAC,YAAY,CAAC,qBAAqB,CAAC,sBAAsB,CAAC,kBAAkB,CAAC,iBAAiB,CAAC,SAAS,CAAC,4BAA4B,SAAS,CAAC,wBAAwB,CAAC,YAAY,CAAC,sDAAsD,YAAY","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.osdUiAceKeyboardHint{position:absolute;top:0;bottom:0;right:0;left:0;background:rgba(252,254,255,.7);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;opacity:0}.osdUiAceKeyboardHint:focus{opacity:1;border:2px solid #07827e;z-index:1000}.osdUiAceKeyboardHint.osdUiAceKeyboardHint-isInactive{display:none}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -529,9 +529,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/runtime/api.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/runtime/api.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/runtime/api.js ***!
+  \**************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -606,9 +606,9 @@ module.exports = function (cssWithMappingToString) {
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/runtime/cssWithMappingToString.js":
-/*!***************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/runtime/cssWithMappingToString.js ***!
-  \***************************************************************************************************************************/
+/*!*********************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/runtime/cssWithMappingToString.js ***!
+  \*********************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -653,9 +653,9 @@ module.exports = function cssWithMappingToString(item) {
 /***/ }),
 
 /***/ "../../../node_modules/decode-uri-component/index.js":
-/*!*******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/decode-uri-component/index.js ***!
-  \*******************************************************************************************************/
+/*!*************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/decode-uri-component/index.js ***!
+  \*************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -759,9 +759,9 @@ module.exports = function (encodedURI) {
 /***/ }),
 
 /***/ "../../../node_modules/filter-obj/index.js":
-/*!*********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/filter-obj/index.js ***!
-  \*********************************************************************************************/
+/*!***************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/filter-obj/index.js ***!
+  \***************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -788,9 +788,9 @@ module.exports = function (obj, predicate) {
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_Hash.js":
-/*!*****************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_Hash.js ***!
-  \*****************************************************************************************/
+/*!***********************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_Hash.js ***!
+  \***********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -831,9 +831,9 @@ module.exports = Hash;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_ListCache.js":
-/*!**********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_ListCache.js ***!
-  \**********************************************************************************************/
+/*!****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_ListCache.js ***!
+  \****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -874,9 +874,9 @@ module.exports = ListCache;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_Map.js":
-/*!****************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_Map.js ***!
-  \****************************************************************************************/
+/*!**********************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_Map.js ***!
+  \**********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -892,9 +892,9 @@ module.exports = Map;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_MapCache.js":
-/*!*********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_MapCache.js ***!
-  \*********************************************************************************************/
+/*!***************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_MapCache.js ***!
+  \***************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -935,9 +935,9 @@ module.exports = MapCache;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_Symbol.js":
-/*!*******************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_Symbol.js ***!
-  \*******************************************************************************************/
+/*!*************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_Symbol.js ***!
+  \*************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -952,9 +952,9 @@ module.exports = Symbol;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_arrayMap.js":
-/*!*********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_arrayMap.js ***!
-  \*********************************************************************************************/
+/*!***************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_arrayMap.js ***!
+  \***************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -984,9 +984,9 @@ module.exports = arrayMap;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_assignValue.js":
-/*!************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_assignValue.js ***!
-  \************************************************************************************************/
+/*!******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_assignValue.js ***!
+  \******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1023,9 +1023,9 @@ module.exports = assignValue;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_assocIndexOf.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_assocIndexOf.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_assocIndexOf.js ***!
+  \*******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1055,9 +1055,9 @@ module.exports = assocIndexOf;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_baseAssignValue.js":
-/*!****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_baseAssignValue.js ***!
-  \****************************************************************************************************/
+/*!**********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_baseAssignValue.js ***!
+  \**********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1091,9 +1091,9 @@ module.exports = baseAssignValue;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_baseGetTag.js":
-/*!***********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_baseGetTag.js ***!
-  \***********************************************************************************************/
+/*!*****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_baseGetTag.js ***!
+  \*****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1130,9 +1130,9 @@ module.exports = baseGetTag;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_baseIsNative.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_baseIsNative.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_baseIsNative.js ***!
+  \*******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1188,9 +1188,9 @@ module.exports = baseIsNative;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_baseToString.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_baseToString.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_baseToString.js ***!
+  \*******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1236,9 +1236,9 @@ module.exports = baseToString;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_castPath.js":
-/*!*********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_castPath.js ***!
-  \*********************************************************************************************/
+/*!***************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_castPath.js ***!
+  \***************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1268,9 +1268,9 @@ module.exports = castPath;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_coreJsData.js":
-/*!***********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_coreJsData.js ***!
-  \***********************************************************************************************/
+/*!*****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_coreJsData.js ***!
+  \*****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1285,9 +1285,9 @@ module.exports = coreJsData;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_defineProperty.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_defineProperty.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_defineProperty.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1307,9 +1307,9 @@ module.exports = defineProperty;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_freeGlobal.js":
-/*!***********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_freeGlobal.js ***!
-  \***********************************************************************************************/
+/*!*****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_freeGlobal.js ***!
+  \*****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1323,9 +1323,9 @@ module.exports = freeGlobal;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_getMapData.js":
-/*!***********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_getMapData.js ***!
-  \***********************************************************************************************/
+/*!*****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_getMapData.js ***!
+  \*****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1352,9 +1352,9 @@ module.exports = getMapData;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_getNative.js":
-/*!**********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_getNative.js ***!
-  \**********************************************************************************************/
+/*!****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_getNative.js ***!
+  \****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1380,9 +1380,9 @@ module.exports = getNative;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_getRawTag.js":
-/*!**********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_getRawTag.js ***!
-  \**********************************************************************************************/
+/*!****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_getRawTag.js ***!
+  \****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1437,9 +1437,9 @@ module.exports = getRawTag;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_getValue.js":
-/*!*********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_getValue.js ***!
-  \*********************************************************************************************/
+/*!***************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_getValue.js ***!
+  \***************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -1461,9 +1461,9 @@ module.exports = getValue;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_hashClear.js":
-/*!**********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_hashClear.js ***!
-  \**********************************************************************************************/
+/*!****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_hashClear.js ***!
+  \****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1487,9 +1487,9 @@ module.exports = hashClear;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_hashDelete.js":
-/*!***********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_hashDelete.js ***!
-  \***********************************************************************************************/
+/*!*****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_hashDelete.js ***!
+  \*****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -1515,9 +1515,9 @@ module.exports = hashDelete;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_hashGet.js":
-/*!********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_hashGet.js ***!
-  \********************************************************************************************/
+/*!**************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_hashGet.js ***!
+  \**************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1556,9 +1556,9 @@ module.exports = hashGet;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_hashHas.js":
-/*!********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_hashHas.js ***!
-  \********************************************************************************************/
+/*!**************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_hashHas.js ***!
+  \**************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1590,9 +1590,9 @@ module.exports = hashHas;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_hashSet.js":
-/*!********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_hashSet.js ***!
-  \********************************************************************************************/
+/*!**************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_hashSet.js ***!
+  \**************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1624,9 +1624,9 @@ module.exports = hashSet;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_isIndex.js":
-/*!********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_isIndex.js ***!
-  \********************************************************************************************/
+/*!**************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_isIndex.js ***!
+  \**************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -1660,9 +1660,9 @@ module.exports = isIndex;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_isKey.js":
-/*!******************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_isKey.js ***!
-  \******************************************************************************************/
+/*!************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_isKey.js ***!
+  \************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1700,9 +1700,9 @@ module.exports = isKey;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_isKeyable.js":
-/*!**********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_isKeyable.js ***!
-  \**********************************************************************************************/
+/*!****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_isKeyable.js ***!
+  \****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -1726,9 +1726,9 @@ module.exports = isKeyable;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_isMasked.js":
-/*!*********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_isMasked.js ***!
-  \*********************************************************************************************/
+/*!***************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_isMasked.js ***!
+  \***************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1757,9 +1757,9 @@ module.exports = isMasked;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_listCacheClear.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_listCacheClear.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_listCacheClear.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -1781,9 +1781,9 @@ module.exports = listCacheClear;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_listCacheDelete.js":
-/*!****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_listCacheDelete.js ***!
-  \****************************************************************************************************/
+/*!**********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_listCacheDelete.js ***!
+  \**********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1827,9 +1827,9 @@ module.exports = listCacheDelete;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_listCacheGet.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_listCacheGet.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_listCacheGet.js ***!
+  \*******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1857,9 +1857,9 @@ module.exports = listCacheGet;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_listCacheHas.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_listCacheHas.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_listCacheHas.js ***!
+  \*******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1884,9 +1884,9 @@ module.exports = listCacheHas;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_listCacheSet.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_listCacheSet.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_listCacheSet.js ***!
+  \*******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1921,9 +1921,9 @@ module.exports = listCacheSet;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_mapCacheClear.js":
-/*!**************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_mapCacheClear.js ***!
-  \**************************************************************************************************/
+/*!********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_mapCacheClear.js ***!
+  \********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1953,9 +1953,9 @@ module.exports = mapCacheClear;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_mapCacheDelete.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_mapCacheDelete.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_mapCacheDelete.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1982,9 +1982,9 @@ module.exports = mapCacheDelete;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_mapCacheGet.js":
-/*!************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_mapCacheGet.js ***!
-  \************************************************************************************************/
+/*!******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_mapCacheGet.js ***!
+  \******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2009,9 +2009,9 @@ module.exports = mapCacheGet;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_mapCacheHas.js":
-/*!************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_mapCacheHas.js ***!
-  \************************************************************************************************/
+/*!******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_mapCacheHas.js ***!
+  \******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2036,9 +2036,9 @@ module.exports = mapCacheHas;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_mapCacheSet.js":
-/*!************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_mapCacheSet.js ***!
-  \************************************************************************************************/
+/*!******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_mapCacheSet.js ***!
+  \******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2069,9 +2069,9 @@ module.exports = mapCacheSet;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_memoizeCapped.js":
-/*!**************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_memoizeCapped.js ***!
-  \**************************************************************************************************/
+/*!********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_memoizeCapped.js ***!
+  \********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2106,9 +2106,9 @@ module.exports = memoizeCapped;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_nativeCreate.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_nativeCreate.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_nativeCreate.js ***!
+  \*******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2123,9 +2123,9 @@ module.exports = nativeCreate;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_objectToString.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_objectToString.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_objectToString.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -2156,9 +2156,9 @@ module.exports = objectToString;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_root.js":
-/*!*****************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_root.js ***!
-  \*****************************************************************************************/
+/*!***********************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_root.js ***!
+  \***********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2176,9 +2176,9 @@ module.exports = root;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_stringToPath.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_stringToPath.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_stringToPath.js ***!
+  \*******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2214,9 +2214,9 @@ module.exports = stringToPath;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_toKey.js":
-/*!******************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_toKey.js ***!
-  \******************************************************************************************/
+/*!************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_toKey.js ***!
+  \************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2246,9 +2246,9 @@ module.exports = toKey;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/_toSource.js":
-/*!*********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/_toSource.js ***!
-  \*********************************************************************************************/
+/*!***************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/_toSource.js ***!
+  \***************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -2283,9 +2283,9 @@ module.exports = toSource;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/eq.js":
-/*!**************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/eq.js ***!
-  \**************************************************************************************/
+/*!********************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/eq.js ***!
+  \********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -2331,9 +2331,9 @@ module.exports = eq;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/isArray.js":
-/*!*******************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/isArray.js ***!
-  \*******************************************************************************************/
+/*!*************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/isArray.js ***!
+  \*************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -2368,9 +2368,9 @@ module.exports = isArray;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/isFunction.js":
-/*!**********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/isFunction.js ***!
-  \**********************************************************************************************/
+/*!****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/isFunction.js ***!
+  \****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2416,9 +2416,9 @@ module.exports = isFunction;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/isObject.js":
-/*!********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/isObject.js ***!
-  \********************************************************************************************/
+/*!**************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/isObject.js ***!
+  \**************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -2458,9 +2458,9 @@ module.exports = isObject;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/isObjectLike.js":
-/*!************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/isObjectLike.js ***!
-  \************************************************************************************************/
+/*!******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/isObjectLike.js ***!
+  \******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -2498,9 +2498,9 @@ module.exports = isObjectLike;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/isSymbol.js":
-/*!********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/isSymbol.js ***!
-  \********************************************************************************************/
+/*!**************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/isSymbol.js ***!
+  \**************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2538,9 +2538,9 @@ module.exports = isSymbol;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/memoize.js":
-/*!*******************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/memoize.js ***!
-  \*******************************************************************************************/
+/*!*************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/memoize.js ***!
+  \*************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2622,9 +2622,9 @@ module.exports = memoize;
 /***/ }),
 
 /***/ "../../../node_modules/lodash/toString.js":
-/*!********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/lodash/toString.js ***!
-  \********************************************************************************************/
+/*!**************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/lodash/toString.js ***!
+  \**************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2661,9 +2661,9 @@ module.exports = toString;
 /***/ }),
 
 /***/ "../../../node_modules/node-libs-browser/node_modules/punycode/punycode.js":
-/*!*****************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/node-libs-browser/node_modules/punycode/punycode.js ***!
-  \*****************************************************************************************************************************/
+/*!***********************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/node-libs-browser/node_modules/punycode/punycode.js ***!
+  \***********************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3192,9 +3192,9 @@ module.exports = toString;
 /***/ }),
 
 /***/ "../../../node_modules/node-libs-browser/node_modules/url/url.js":
-/*!*******************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/node-libs-browser/node_modules/url/url.js ***!
-  \*******************************************************************************************************************/
+/*!*************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/node-libs-browser/node_modules/url/url.js ***!
+  \*************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3936,9 +3936,9 @@ Url.prototype.parseHost = function() {
 /***/ }),
 
 /***/ "../../../node_modules/node-libs-browser/node_modules/url/util.js":
-/*!********************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/node-libs-browser/node_modules/url/util.js ***!
-  \********************************************************************************************************************/
+/*!**************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/node-libs-browser/node_modules/url/util.js ***!
+  \**************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3964,9 +3964,9 @@ module.exports = {
 /***/ }),
 
 /***/ "../../../node_modules/object-assign/index.js":
-/*!************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/object-assign/index.js ***!
-  \************************************************************************************************/
+/*!******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/object-assign/index.js ***!
+  \******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4066,9 +4066,9 @@ module.exports = shouldUseNative() ? Object.assign : function (target, source) {
 /***/ }),
 
 /***/ "../../../node_modules/prop-types/checkPropTypes.js":
-/*!******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/prop-types/checkPropTypes.js ***!
-  \******************************************************************************************************/
+/*!************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/prop-types/checkPropTypes.js ***!
+  \************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4181,9 +4181,9 @@ module.exports = checkPropTypes;
 /***/ }),
 
 /***/ "../../../node_modules/prop-types/factoryWithTypeCheckers.js":
-/*!***************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/prop-types/factoryWithTypeCheckers.js ***!
-  \***************************************************************************************************************/
+/*!*********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/prop-types/factoryWithTypeCheckers.js ***!
+  \*********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4803,9 +4803,9 @@ module.exports = function(isValidElement, throwOnDirectAccess) {
 /***/ }),
 
 /***/ "../../../node_modules/prop-types/index.js":
-/*!*********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/prop-types/index.js ***!
-  \*********************************************************************************************/
+/*!***************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/prop-types/index.js ***!
+  \***************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4829,9 +4829,9 @@ if (true) {
 /***/ }),
 
 /***/ "../../../node_modules/prop-types/lib/ReactPropTypesSecret.js":
-/*!****************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/prop-types/lib/ReactPropTypesSecret.js ***!
-  \****************************************************************************************************************/
+/*!**********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/prop-types/lib/ReactPropTypesSecret.js ***!
+  \**********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4853,9 +4853,9 @@ module.exports = ReactPropTypesSecret;
 /***/ }),
 
 /***/ "../../../node_modules/prop-types/lib/has.js":
-/*!***********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/prop-types/lib/has.js ***!
-  \***********************************************************************************************/
+/*!*****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/prop-types/lib/has.js ***!
+  \*****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -4865,9 +4865,9 @@ module.exports = Function.call.bind(Object.prototype.hasOwnProperty);
 /***/ }),
 
 /***/ "../../../node_modules/query-string/index.js":
-/*!***********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/query-string/index.js ***!
-  \***********************************************************************************************/
+/*!*****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/query-string/index.js ***!
+  \*****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5281,9 +5281,9 @@ exports.exclude = (input, filter, options) => {
 /***/ }),
 
 /***/ "../../../node_modules/querystring-es3/decode.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/querystring-es3/decode.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/querystring-es3/decode.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5377,9 +5377,9 @@ var isArray = Array.isArray || function (xs) {
 /***/ }),
 
 /***/ "../../../node_modules/querystring-es3/encode.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/querystring-es3/encode.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/querystring-es3/encode.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5474,9 +5474,9 @@ var objectKeys = Object.keys || function (obj) {
 /***/ }),
 
 /***/ "../../../node_modules/querystring-es3/index.js":
-/*!**************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/querystring-es3/index.js ***!
-  \**************************************************************************************************/
+/*!********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/querystring-es3/index.js ***!
+  \********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5490,9 +5490,9 @@ exports.encode = exports.stringify = __webpack_require__(/*! ./encode */ "../../
 /***/ }),
 
 /***/ "../../../node_modules/react-is/cjs/react-is.development.js":
-/*!**************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-is/cjs/react-is.development.js ***!
-  \**************************************************************************************************************/
+/*!********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-is/cjs/react-is.development.js ***!
+  \********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5683,9 +5683,9 @@ exports.typeOf = typeOf;
 /***/ }),
 
 /***/ "../../../node_modules/react-is/index.js":
-/*!*******************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/react-is/index.js ***!
-  \*******************************************************************************************/
+/*!*************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/react-is/index.js ***!
+  \*************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5700,9 +5700,9 @@ if (false) {} else {
 /***/ }),
 
 /***/ "../../../node_modules/split-on-first/index.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/split-on-first/index.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/split-on-first/index.js ***!
+  \*******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5734,9 +5734,9 @@ module.exports = (string, separator) => {
 /***/ }),
 
 /***/ "../../../node_modules/strict-uri-encode/index.js":
-/*!****************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/strict-uri-encode/index.js ***!
-  \****************************************************************************************************/
+/*!**********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/strict-uri-encode/index.js ***!
+  \**********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5748,9 +5748,9 @@ module.exports = str => encodeURIComponent(str).replace(/[!'()*]/g, x => `%${x.c
 /***/ }),
 
 /***/ "../../../node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js":
-/*!*******************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js ***!
-  \*******************************************************************************************************************************/
+/*!*************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js ***!
+  \*************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6028,9 +6028,9 @@ module.exports = function (list, options) {
 /***/ }),
 
 /***/ "../../../node_modules/uuid/index.js":
-/*!***************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/uuid/index.js ***!
-  \***************************************************************************************/
+/*!*********************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/uuid/index.js ***!
+  \*********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6047,9 +6047,9 @@ module.exports = uuid;
 /***/ }),
 
 /***/ "../../../node_modules/uuid/lib/bytesToUuid.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/uuid/lib/bytesToUuid.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/uuid/lib/bytesToUuid.js ***!
+  \*******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -6082,9 +6082,9 @@ module.exports = bytesToUuid;
 /***/ }),
 
 /***/ "../../../node_modules/uuid/lib/rng-browser.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/uuid/lib/rng-browser.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/uuid/lib/rng-browser.js ***!
+  \*******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -6127,9 +6127,9 @@ if (getRandomValues) {
 /***/ }),
 
 /***/ "../../../node_modules/uuid/v1.js":
-/*!************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/uuid/v1.js ***!
-  \************************************************************************************/
+/*!******************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/uuid/v1.js ***!
+  \******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6247,9 +6247,9 @@ module.exports = v1;
 /***/ }),
 
 /***/ "../../../node_modules/uuid/v4.js":
-/*!************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/uuid/v4.js ***!
-  \************************************************************************************/
+/*!******************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/uuid/v4.js ***!
+  \******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6287,9 +6287,9 @@ module.exports = v4;
 /***/ }),
 
 /***/ "../../../node_modules/val-loader/dist/cjs.js?key=opensearchUiShared!../../../packages/osd-ui-shared-deps/public_path_module_creator.js":
-/*!**************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/val-loader/dist/cjs.js?key=opensearchUiShared!/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
-  \**************************************************************************************************************************************************************************************************************************************/
+/*!**************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/val-loader/dist/cjs.js?key=opensearchUiShared!/home/openserach-123/Documents/wazuh-dashboard/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
+  \**************************************************************************************************************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6362,9 +6362,9 @@ module.exports = function(module) {
 /***/ }),
 
 /***/ "../../../packages/opensearch-safer-lodash-set/index.js":
-/*!**********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/opensearch-safer-lodash-set/index.js ***!
-  \**********************************************************************************************************/
+/*!****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/opensearch-safer-lodash-set/index.js ***!
+  \****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6404,9 +6404,9 @@ exports.setWith = __webpack_require__(/*! ./lodash/setWith */ "../../../packages
 /***/ }),
 
 /***/ "../../../packages/opensearch-safer-lodash-set/lodash/_baseSet.js":
-/*!********************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/opensearch-safer-lodash-set/lodash/_baseSet.js ***!
-  \********************************************************************************************************************/
+/*!**************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/opensearch-safer-lodash-set/lodash/_baseSet.js ***!
+  \**************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6491,9 +6491,9 @@ module.exports = baseSet;
 /***/ }),
 
 /***/ "../../../packages/opensearch-safer-lodash-set/lodash/set.js":
-/*!***************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/opensearch-safer-lodash-set/lodash/set.js ***!
-  \***************************************************************************************************************/
+/*!*********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/opensearch-safer-lodash-set/lodash/set.js ***!
+  \*********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6567,9 +6567,9 @@ module.exports = set;
 /***/ }),
 
 /***/ "../../../packages/opensearch-safer-lodash-set/lodash/setWith.js":
-/*!*******************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/opensearch-safer-lodash-set/lodash/setWith.js ***!
-  \*******************************************************************************************************************/
+/*!*************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/opensearch-safer-lodash-set/lodash/setWith.js ***!
+  \*************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6640,9 +6640,9 @@ module.exports = setWith;
 /***/ }),
 
 /***/ "../../../packages/osd-optimizer/target/worker/entry_point_creator.js":
-/*!************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
-  \************************************************************************************************************************/
+/*!******************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
+  \******************************************************************************************************************/
 /*! no exports provided */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -6660,9 +6660,9 @@ __osdBundles__.define('plugin/opensearchUiShared/static/forms/helpers/field_vali
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/assert_never.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/assert_never.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/assert_never.js ***!
+  \**************************************************************************************************/
 /*! exports provided: assertNever */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -6712,15 +6712,24 @@ function assertNever(x) {
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/deep_freeze.js":
-/*!*******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/deep_freeze.js ***!
-  \*******************************************************************************************************/
+/*!*************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/deep_freeze.js ***!
+  \*************************************************************************************************/
 /*! exports provided: deepFreeze */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "deepFreeze", function() { return deepFreeze; });
+function _typeof(o) {
+  "@babel/helpers - typeof";
+
+  return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) {
+    return typeof o;
+  } : function (o) {
+    return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o;
+  }, _typeof(o);
+}
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -6762,8 +6771,9 @@ __webpack_require__.r(__webpack_exports__);
 function deepFreeze(object) {
   // for any properties that reference an object, makes sure that object is
   // recursively frozen as well
-  for (const value of Object.values(object)) {
-    if (value !== null && typeof value === 'object') {
+  for (var _i = 0, _Object$values = Object.values(object); _i < _Object$values.length; _i++) {
+    var value = _Object$values[_i];
+    if (value !== null && _typeof(value) === 'object') {
       deepFreeze(value);
     }
   }
@@ -6773,15 +6783,79 @@ function deepFreeze(object) {
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/get.js":
-/*!***********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/get.js ***!
-  \***********************************************************************************************/
+/*!*****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/get.js ***!
+  \*****************************************************************************************/
 /*! exports provided: get */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "get", function() { return get; });
+function _createForOfIteratorHelper(o, allowArrayLike) {
+  var it = typeof Symbol !== "undefined" && o[Symbol.iterator] || o["@@iterator"];
+  if (!it) {
+    if (Array.isArray(o) || (it = _unsupportedIterableToArray(o)) || allowArrayLike && o && typeof o.length === "number") {
+      if (it) o = it;
+      var i = 0;
+      var F = function F() {};
+      return {
+        s: F,
+        n: function n() {
+          if (i >= o.length) return {
+            done: true
+          };
+          return {
+            done: false,
+            value: o[i++]
+          };
+        },
+        e: function e(_e) {
+          throw _e;
+        },
+        f: F
+      };
+    }
+    throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.");
+  }
+  var normalCompletion = true,
+    didErr = false,
+    err;
+  return {
+    s: function s() {
+      it = it.call(o);
+    },
+    n: function n() {
+      var step = it.next();
+      normalCompletion = step.done;
+      return step;
+    },
+    e: function e(_e2) {
+      didErr = true;
+      err = _e2;
+    },
+    f: function f() {
+      try {
+        if (!normalCompletion && it["return"] != null) it["return"]();
+      } finally {
+        if (didErr) throw err;
+      }
+    }
+  };
+}
+function _unsupportedIterableToArray(o, minLen) {
+  if (!o) return;
+  if (typeof o === "string") return _arrayLikeToArray(o, minLen);
+  var n = Object.prototype.toString.call(o).slice(8, -1);
+  if (n === "Object" && o.constructor) n = o.constructor.name;
+  if (n === "Map" || n === "Set") return Array.from(o);
+  if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen);
+}
+function _arrayLikeToArray(arr, len) {
+  if (len == null || len > arr.length) len = arr.length;
+  for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i];
+  return arr2;
+}
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -6826,8 +6900,17 @@ function get(obj, path) {
     }
     return obj[path];
   }
-  for (const key of path) {
-    obj = obj[key];
+  var _iterator = _createForOfIteratorHelper(path),
+    _step;
+  try {
+    for (_iterator.s(); !(_step = _iterator.n()).done;) {
+      var key = _step.value;
+      obj = obj[key];
+    }
+  } catch (err) {
+    _iterator.e(err);
+  } finally {
+    _iterator.f();
   }
   return obj;
 }
@@ -6835,15 +6918,73 @@ function get(obj, path) {
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/get_flattened_object.js":
-/*!****************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/get_flattened_object.js ***!
-  \****************************************************************************************************************/
+/*!**********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/get_flattened_object.js ***!
+  \**********************************************************************************************************/
 /*! exports provided: getFlattenedObject */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "getFlattenedObject", function() { return getFlattenedObject; });
+function _slicedToArray(arr, i) {
+  return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest();
+}
+function _nonIterableRest() {
+  throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.");
+}
+function _unsupportedIterableToArray(o, minLen) {
+  if (!o) return;
+  if (typeof o === "string") return _arrayLikeToArray(o, minLen);
+  var n = Object.prototype.toString.call(o).slice(8, -1);
+  if (n === "Object" && o.constructor) n = o.constructor.name;
+  if (n === "Map" || n === "Set") return Array.from(o);
+  if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen);
+}
+function _arrayLikeToArray(arr, len) {
+  if (len == null || len > arr.length) len = arr.length;
+  for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i];
+  return arr2;
+}
+function _iterableToArrayLimit(r, l) {
+  var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"];
+  if (null != t) {
+    var e,
+      n,
+      i,
+      u,
+      a = [],
+      f = !0,
+      o = !1;
+    try {
+      if (i = (t = t.call(r)).next, 0 === l) {
+        if (Object(t) !== t) return;
+        f = !1;
+      } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0);
+    } catch (r) {
+      o = !0, n = r;
+    } finally {
+      try {
+        if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return;
+      } finally {
+        if (o) throw n;
+      }
+    }
+    return a;
+  }
+}
+function _arrayWithHoles(arr) {
+  if (Array.isArray(arr)) return arr;
+}
+function _typeof(o) {
+  "@babel/helpers - typeof";
+
+  return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) {
+    return typeof o;
+  } : function (o) {
+    return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o;
+  }, _typeof(o);
+}
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -6875,7 +7016,7 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 function shouldReadKeys(value) {
-  return typeof value === 'object' && value !== null && !Array.isArray(value);
+  return _typeof(value) === 'object' && value !== null && !Array.isArray(value);
 }
 
 /**
@@ -6893,10 +7034,13 @@ function getFlattenedObject(rootValue) {
   if (!shouldReadKeys(rootValue)) {
     throw new TypeError("Root value is not flatten-able, received ".concat(rootValue));
   }
-  const result = {};
+  var result = {};
   (function flatten(prefix, object) {
-    for (const [key, value] of Object.entries(object)) {
-      const path = prefix ? "".concat(prefix, ".").concat(key) : key;
+    for (var _i = 0, _Object$entries = Object.entries(object); _i < _Object$entries.length; _i++) {
+      var _Object$entries$_i = _slicedToArray(_Object$entries[_i], 2),
+        _key = _Object$entries$_i[0],
+        value = _Object$entries$_i[1];
+      var path = prefix ? "".concat(prefix, ".").concat(_key) : _key;
       if (shouldReadKeys(value)) {
         flatten(path, value);
       } else {
@@ -6910,9 +7054,9 @@ function getFlattenedObject(rootValue) {
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/index.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/index.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/index.js ***!
+  \*******************************************************************************************/
 /*! exports provided: assertNever, deepFreeze, get, mapToObject, merge, pick, withTimeout, isRelativeUrl, modifyUrl, getUrlOrigin, unset, getFlattenedObject, validateObject, firstValueFrom, lastValueFrom, parse, stringify */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -7012,9 +7156,9 @@ __webpack_require__.r(__webpack_exports__);
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/json.js":
-/*!************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/json.js ***!
-  \************************************************************************************************/
+/*!******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/json.js ***!
+  \******************************************************************************************/
 /*! exports provided: stringify, parse */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -7055,11 +7199,11 @@ __webpack_require__.r(__webpack_exports__);
  * Note: A better solution would use AST but considering its performance penalty, RegExp is the next
  * best thing.
  */
-const maxIntAsString = String(Number.MAX_SAFE_INTEGER);
-const maxIntLength = maxIntAsString.length;
+var maxIntAsString = String(Number.MAX_SAFE_INTEGER);
+var maxIntLength = maxIntAsString.length;
 // Sub-patterns for each digit
-const longNumeralMatcherTokens = ["\\d{".concat(maxIntAsString.length + 1, ",}")];
-for (let i = 0; i < maxIntLength; i++) {
+var longNumeralMatcherTokens = ["\\d{".concat(maxIntAsString.length + 1, ",}")];
+for (var i = 0; i < maxIntLength; i++) {
   if (maxIntAsString[i] !== '9') {
     longNumeralMatcherTokens.push(maxIntAsString.substring(0, i) + "[".concat(parseInt(maxIntAsString[i], 10) + 1, "-9]") + "\\d{".concat(maxIntLength - i - 1, "}"));
   }
@@ -7074,27 +7218,27 @@ for (let i = 0; i < maxIntLength; i++) {
  * Note: This RegExp can result in false-positive hits on the likes of `{"key": "[ <numeral> ]"}` and
  * those are cleaned out during parsing.
  */
-const longNumeralMatcher = new RegExp("((?:\\[|,|(?<!\\\\)\"\\s*:)\\s*)(-?(?:".concat(longNumeralMatcherTokens.join('|'), "))(\\s*)(?=,|}|]|$)"), 'g');
+var longNumeralMatcher = new RegExp("((?:\\[|,|(?<!\\\\)\"\\s*:)\\s*)(-?(?:".concat(longNumeralMatcherTokens.join('|'), "))(\\s*)(?=,|}|]|$)"), 'g');
 
 /* The characters with a highly unlikely chance of occurrence in strings, alone or in combination.
  * These will be combined in various orders and lengths, to find a specific "marker" that is not
  * present in the JSON string.
  */
-const markerChars = ['෴', '߷', '֍'];
+var markerChars = ['෴', '߷', '֍'];
 
 /* Generates an array of all combinations of `markerChars` with the requested length. */
-const getMarkerChoices = length => {
+var getMarkerChoices = function getMarkerChoices(length) {
   // coverage:ignore-line
   if (!length || length < 0) return [];
-  const choices = [];
-  const arr = markerChars;
-  const arrLength = arr.length;
-  const temp = Array(length);
+  var choices = [];
+  var arr = markerChars;
+  var arrLength = arr.length;
+  var temp = Array(length);
   (function fill(pos, start) {
     if (pos === length) return choices.push(temp.join(''));
-    for (let i = start; i < arrLength; i++) {
-      temp[pos] = arr[i];
-      fill(pos + 1, i);
+    for (var _i = start; _i < arrLength; _i++) {
+      temp[pos] = arr[_i];
+      fill(pos + 1, _i);
     }
   })(0, 0);
   return choices;
@@ -7103,12 +7247,12 @@ const getMarkerChoices = length => {
 /* Experiments with different combinations of various lengths, until one is found to not be in
  * the input string.
  */
-const getMarker = text => {
-  let marker;
-  let length = 0;
+var getMarker = function getMarker(text) {
+  var marker;
+  var length = 0;
   do {
     length++;
-    getMarkerChoices(length).some(markerChoice => {
+    getMarkerChoices(length).some(function (markerChoice) {
       if (text.indexOf(markerChoice) === -1) {
         marker = markerChoice;
         return true;
@@ -7116,31 +7260,38 @@ const getMarker = text => {
     });
   } while (!marker);
   return {
-    marker,
-    length
+    marker: marker,
+    length: length
   };
 };
-const parseStringWithLongNumerals = (text, reviver) => {
-  const {
-    marker,
-    length
-  } = getMarker(text);
-  let hadException;
-  let obj;
-  let markedJSON = text.replace(longNumeralMatcher, "$1\"".concat(marker, "$2\"$3"));
-  const markedValueMatcher = new RegExp("^".concat(marker, "-?\\d+$"));
+var parseStringWithLongNumerals = function parseStringWithLongNumerals(text, reviver) {
+  var _getMarker = getMarker(text),
+    marker = _getMarker.marker,
+    length = _getMarker.length;
+  var hadException;
+  var obj;
+  var markedJSON = text.replace(longNumeralMatcher, "$1\"".concat(marker, "$2\"$3"));
+  var markedValueMatcher = new RegExp("^".concat(marker, "-?\\d+$"));
 
   /* Convert marked values to BigInt values.
    * The `startsWith` is purely for performance, to avoid running `test` if not needed.
    */
-  const convertMarkedValues = val => typeof val === 'string' && val.startsWith(marker) && markedValueMatcher.test(val) ? BigInt(val.substring(length)) : val;
+  var convertMarkedValues = function convertMarkedValues(val) {
+    return typeof val === 'string' && val.startsWith(marker) && markedValueMatcher.test(val) ? BigInt(val.substring(length)) : val;
+  };
 
   /* For better performance, instead of testing for existence of `reviver` on each value, two almost
    * identical functions are used.
    */
-  const parseMarkedText = reviver ? markedText => JSON.parse(markedText, function (key, val) {
-    return reviver.call(this, key, convertMarkedValues(val));
-  }) : markedText => JSON.parse(markedText, (key, val) => convertMarkedValues(val));
+  var parseMarkedText = reviver ? function (markedText) {
+    return JSON.parse(markedText, function (key, val) {
+      return reviver.call(this, key, convertMarkedValues(val));
+    });
+  } : function (markedText) {
+    return JSON.parse(markedText, function (key, val) {
+      return convertMarkedValues(val);
+    });
+  };
 
   /* RegExp cannot replace AST and the process of marking adds quotes. So, any false-positive hit
    * will make the JSON string unparseable.
@@ -7165,16 +7316,14 @@ const parseStringWithLongNumerals = (text, reviver) => {
          *          we will try it anyway; the regex is specific enough to not produce
          *          false-positives.
          */
-        let {
-          lineNumber,
-          columnNumber
-        } = e;
+        var lineNumber = e.lineNumber,
+          columnNumber = e.columnNumber;
         if (typeof (e === null || e === void 0 ? void 0 : e.message) === 'string') {
           /* Check for 1-i and 1-ii
            * Finding "..."෴1111"..." inside a string value, the extra quotes throw a syntax error
            * and the position points to " that is assumed to be the begining of a value.
            */
-          let match = e.message.match(/^(?:Un)?expected .*at position (\d+)(\D|$)/i);
+          var match = e.message.match(/^(?:Un)?expected .*at position (\d+)(\D|$)/i);
           if (match) {
             lineNumber = 1;
             // Add 1 to reach the marker
@@ -7206,7 +7355,7 @@ const parseStringWithLongNumerals = (text, reviver) => {
          * Then, we need to go to e.columnNumber - 2 to look for `"<mark>\d+"`; we need to `-1` to
          * account for the quote but an additional `-1` is needed because columnNumber starts from 1.
          */
-        const re = new RegExp("^((?:.*\\n){".concat(lineNumber - 1, "}[^\\n]{").concat(columnNumber - 2, "})\"").concat(marker, "(-?\\d+)\""));
+        var re = new RegExp("^((?:.*\\n){".concat(lineNumber - 1, "}[^\\n]{").concat(columnNumber - 2, "})\"").concat(marker, "(-?\\d+)\""));
         if (!re.test(markedJSON)) {
           /* The exception is not caused by adding the marker.
            * Note: This will never happen because the outer parse would have already thrown.
@@ -7225,16 +7374,15 @@ const parseStringWithLongNumerals = (text, reviver) => {
   }
   return obj;
 };
-const stringifyObjectWithBigInts = (obj, candidate, replacer, space) => {
-  const {
-    marker
-  } = getMarker(candidate);
+var stringifyObjectWithBigInts = function stringifyObjectWithBigInts(obj, candidate, replacer, space) {
+  var _getMarker2 = getMarker(candidate),
+    marker = _getMarker2.marker;
 
   /* The matcher that looks for "<marker><numerals>"
    * Because we have made sure that `marker` was never present in the original object, we can
    * carelessly assume every "<marker><numerals>" is due to our marking.
    */
-  const markedBigIntMatcher = new RegExp("\"".concat(marker, "(-?\\d+)\""), 'g');
+  var markedBigIntMatcher = new RegExp("\"".concat(marker, "(-?\\d+)\""), 'g');
 
   /* Convert BigInt values to a string and mark them.
    * Can't be bothered with Number values outside the safe range because they are already corrupted.
@@ -7242,31 +7390,33 @@ const stringifyObjectWithBigInts = (obj, candidate, replacer, space) => {
    * For better performance, instead of testing for existence of `replacer` on each value, two almost
    * identical functions are used.
    */
-  const addMarkerToBigInts = replacer ? function (key, val) {
+  var addMarkerToBigInts = replacer ? function (key, val) {
     // replacer is called before marking because marking changes the type
-    const newVal = replacer.call(this, key, val);
+    var newVal = replacer.call(this, key, val);
     return typeof newVal === 'bigint' ? "".concat(marker).concat(newVal.toString()) : newVal;
-  } : (key, val) => typeof val === 'bigint' ? "".concat(marker).concat(val.toString()) : val;
+  } : function (key, val) {
+    return typeof val === 'bigint' ? "".concat(marker).concat(val.toString()) : val;
+  };
   return JSON.stringify(obj, addMarkerToBigInts, space)
   // Replace marked substrings with just the numerals
   .replace(markedBigIntMatcher, '$1');
 };
-const stringify = (obj, replacer, space) => {
-  let text;
-  let numeralsAreNumbers = true;
+var stringify = function stringify(obj, replacer, space) {
+  var text;
+  var numeralsAreNumbers = true;
   /* For better performance, instead of testing for existence of `replacer` on each value, two almost
    * identical functions are used.
    *
    * Note: Converting BigInt values to numbers, `Number()` is much faster that `parseInt()`. Since we
    * check the `type`, it is safe to just use `Number()`.
    */
-  const checkForBigInts = replacer ? function (key, val) {
+  var checkForBigInts = replacer ? function (key, val) {
     if (typeof val === 'bigint') {
       numeralsAreNumbers = false;
       return replacer.call(this, key, Number(val));
     }
     return replacer.call(this, key, val);
-  } : (key, val) => {
+  } : function (key, val) {
     if (typeof val === 'bigint') {
       numeralsAreNumbers = false;
       return Number(val);
@@ -7288,10 +7438,10 @@ const stringify = (obj, replacer, space) => {
   }
   return text;
 };
-const parse = (text, reviver) => {
-  let obj;
-  let numeralsAreNumbers = true;
-  const inspectValueForLargeNumerals = val => {
+var parse = function parse(text, reviver) {
+  var obj;
+  var numeralsAreNumbers = true;
+  var inspectValueForLargeNumerals = function inspectValueForLargeNumerals(val) {
     if (numeralsAreNumbers && typeof val === 'number' && isFinite(val) && (val < Number.MAX_SAFE_INTEGER || val > Number.MAX_SAFE_INTEGER)) {
       numeralsAreNumbers = false;
     }
@@ -7303,9 +7453,11 @@ const parse = (text, reviver) => {
   /* For better performance, instead of testing for existence of `reviver` on each value, two almost
    * identical functions are used.
    */
-  const checkForLargeNumerals = reviver ? function (key, val) {
+  var checkForLargeNumerals = reviver ? function (key, val) {
     return inspectValueForLargeNumerals(reviver.call(this, key, val));
-  } : (key, val) => inspectValueForLargeNumerals(val);
+  } : function (key, val) {
+    return inspectValueForLargeNumerals(val);
+  };
 
   /* While this is a check for possibly having BigInt values, if none were found, the results is
    * sufficient to fulfill the purpose of the function. However, if BigInt values were found, we will
@@ -7325,15 +7477,115 @@ const parse = (text, reviver) => {
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/map_to_object.js":
-/*!*********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/map_to_object.js ***!
-  \*********************************************************************************************************/
+/*!***************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/map_to_object.js ***!
+  \***************************************************************************************************/
 /*! exports provided: mapToObject */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "mapToObject", function() { return mapToObject; });
+function _slicedToArray(arr, i) {
+  return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest();
+}
+function _nonIterableRest() {
+  throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.");
+}
+function _iterableToArrayLimit(r, l) {
+  var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"];
+  if (null != t) {
+    var e,
+      n,
+      i,
+      u,
+      a = [],
+      f = !0,
+      o = !1;
+    try {
+      if (i = (t = t.call(r)).next, 0 === l) {
+        if (Object(t) !== t) return;
+        f = !1;
+      } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0);
+    } catch (r) {
+      o = !0, n = r;
+    } finally {
+      try {
+        if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return;
+      } finally {
+        if (o) throw n;
+      }
+    }
+    return a;
+  }
+}
+function _arrayWithHoles(arr) {
+  if (Array.isArray(arr)) return arr;
+}
+function _createForOfIteratorHelper(o, allowArrayLike) {
+  var it = typeof Symbol !== "undefined" && o[Symbol.iterator] || o["@@iterator"];
+  if (!it) {
+    if (Array.isArray(o) || (it = _unsupportedIterableToArray(o)) || allowArrayLike && o && typeof o.length === "number") {
+      if (it) o = it;
+      var i = 0;
+      var F = function F() {};
+      return {
+        s: F,
+        n: function n() {
+          if (i >= o.length) return {
+            done: true
+          };
+          return {
+            done: false,
+            value: o[i++]
+          };
+        },
+        e: function e(_e) {
+          throw _e;
+        },
+        f: F
+      };
+    }
+    throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.");
+  }
+  var normalCompletion = true,
+    didErr = false,
+    err;
+  return {
+    s: function s() {
+      it = it.call(o);
+    },
+    n: function n() {
+      var step = it.next();
+      normalCompletion = step.done;
+      return step;
+    },
+    e: function e(_e2) {
+      didErr = true;
+      err = _e2;
+    },
+    f: function f() {
+      try {
+        if (!normalCompletion && it["return"] != null) it["return"]();
+      } finally {
+        if (didErr) throw err;
+      }
+    }
+  };
+}
+function _unsupportedIterableToArray(o, minLen) {
+  if (!o) return;
+  if (typeof o === "string") return _arrayLikeToArray(o, minLen);
+  var n = Object.prototype.toString.call(o).slice(8, -1);
+  if (n === "Object" && o.constructor) n = o.constructor.name;
+  if (n === "Map" || n === "Set") return Array.from(o);
+  if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen);
+}
+function _arrayLikeToArray(arr, len) {
+  if (len == null || len > arr.length) len = arr.length;
+  for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i];
+  return arr2;
+}
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -7365,9 +7617,20 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 function mapToObject(map) {
-  const result = Object.create(null);
-  for (const [key, value] of map) {
-    result[key] = value;
+  var result = Object.create(null);
+  var _iterator = _createForOfIteratorHelper(map),
+    _step;
+  try {
+    for (_iterator.s(); !(_step = _iterator.n()).done;) {
+      var _step$value = _slicedToArray(_step.value, 2),
+        key = _step$value[0],
+        value = _step$value[1];
+      result[key] = value;
+    }
+  } catch (err) {
+    _iterator.e(err);
+  } finally {
+    _iterator.f();
   }
   return result;
 }
@@ -7375,9 +7638,9 @@ function mapToObject(map) {
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/merge.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/merge.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/merge.js ***!
+  \*******************************************************************************************/
 /*! exports provided: merge */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -7386,6 +7649,31 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "merge", function() { return merge; });
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! lodash */ "lodash");
 /* harmony import */ var lodash__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(lodash__WEBPACK_IMPORTED_MODULE_0__);
+function _toConsumableArray(arr) {
+  return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread();
+}
+function _nonIterableSpread() {
+  throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.");
+}
+function _unsupportedIterableToArray(o, minLen) {
+  if (!o) return;
+  if (typeof o === "string") return _arrayLikeToArray(o, minLen);
+  var n = Object.prototype.toString.call(o).slice(8, -1);
+  if (n === "Object" && o.constructor) n = o.constructor.name;
+  if (n === "Map" || n === "Set") return Array.from(o);
+  if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen);
+}
+function _iterableToArray(iter) {
+  if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter);
+}
+function _arrayWithoutHoles(arr) {
+  if (Array.isArray(arr)) return _arrayLikeToArray(arr);
+}
+function _arrayLikeToArray(arr, len) {
+  if (len == null || len > arr.length) len = arr.length;
+  for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i];
+  return arr2;
+}
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -7429,32 +7717,38 @@ function merge(baseObj) {
   for (var _len = arguments.length, sources = new Array(_len > 1 ? _len - 1 : 0), _key = 1; _key < _len; _key++) {
     sources[_key - 1] = arguments[_key];
   }
-  const firstSource = sources[0];
+  var firstSource = sources[0];
   if (firstSource === undefined) {
     return baseObj;
   }
-  return sources.slice(1).reduce((merged, nextSource) => mergeObjects(merged, nextSource), mergeObjects(baseObj, firstSource));
+  return sources.slice(1).reduce(function (merged, nextSource) {
+    return mergeObjects(merged, nextSource);
+  }, mergeObjects(baseObj, firstSource));
 }
-const isMergable = obj => Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isPlainObject"])(obj);
-const mergeObjects = (baseObj, overrideObj) => [...new Set([...Object.keys(baseObj), ...Object.keys(overrideObj)])].reduce((merged, key) => {
-  const baseVal = baseObj[key];
-  const overrideVal = overrideObj[key];
-  if (isMergable(baseVal) && isMergable(overrideVal)) {
-    merged[key] = mergeObjects(baseVal, overrideVal);
-  } else if (overrideVal !== undefined) {
-    merged[key] = overrideVal;
-  } else if (baseVal !== undefined) {
-    merged[key] = baseVal;
-  }
-  return merged;
-}, {});
+var isMergable = function isMergable(obj) {
+  return Object(lodash__WEBPACK_IMPORTED_MODULE_0__["isPlainObject"])(obj);
+};
+var mergeObjects = function mergeObjects(baseObj, overrideObj) {
+  return _toConsumableArray(new Set([].concat(_toConsumableArray(Object.keys(baseObj)), _toConsumableArray(Object.keys(overrideObj))))).reduce(function (merged, key) {
+    var baseVal = baseObj[key];
+    var overrideVal = overrideObj[key];
+    if (isMergable(baseVal) && isMergable(overrideVal)) {
+      merged[key] = mergeObjects(baseVal, overrideVal);
+    } else if (overrideVal !== undefined) {
+      merged[key] = overrideVal;
+    } else if (baseVal !== undefined) {
+      merged[key] = baseVal;
+    }
+    return merged;
+  }, {});
+};
 
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/pick.js":
-/*!************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/pick.js ***!
-  \************************************************************************************************/
+/*!******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/pick.js ***!
+  \******************************************************************************************/
 /*! exports provided: pick */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -7492,7 +7786,7 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 function pick(obj, keys) {
-  return keys.reduce((acc, key) => {
+  return keys.reduce(function (acc, key) {
     if (obj.hasOwnProperty(key)) {
       acc[key] = obj[key];
     }
@@ -7503,9 +7797,9 @@ function pick(obj, keys) {
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/promise.js":
-/*!***************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/promise.js ***!
-  \***************************************************************************************************/
+/*!*********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/promise.js ***!
+  \*********************************************************************************************/
 /*! exports provided: withTimeout */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -7543,20 +7837,22 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 function withTimeout(_ref) {
-  let {
-    promise,
-    timeout,
-    errorMessage
-  } = _ref;
-  return Promise.race([promise, new Promise((resolve, reject) => setTimeout(() => reject(new Error(errorMessage)), timeout))]);
+  var promise = _ref.promise,
+    timeout = _ref.timeout,
+    errorMessage = _ref.errorMessage;
+  return Promise.race([promise, new Promise(function (resolve, reject) {
+    return setTimeout(function () {
+      return reject(new Error(errorMessage));
+    }, timeout);
+  })]);
 }
 
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/rxjs_7.js":
-/*!**************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/rxjs_7.js ***!
-  \**************************************************************************************************/
+/*!********************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/rxjs_7.js ***!
+  \********************************************************************************************/
 /*! exports provided: firstValueFrom, lastValueFrom */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -7608,9 +7904,9 @@ function lastValueFrom(source) {
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/unset.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/unset.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/unset.js ***!
+  \*******************************************************************************************/
 /*! exports provided: unset */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -7661,7 +7957,11 @@ __webpack_require__.r(__webpack_exports__);
  * ```
  */
 function unset(obj, atPath) {
-  const paths = atPath.split('.').map(s => s.trim()).filter(v => v !== '');
+  var paths = atPath.split('.').map(function (s) {
+    return s.trim();
+  }).filter(function (v) {
+    return v !== '';
+  });
   if (paths.length === 0) {
     return;
   }
@@ -7669,8 +7969,8 @@ function unset(obj, atPath) {
     delete obj[paths[0]];
     return;
   }
-  const property = paths.pop();
-  const parent = Object(_get__WEBPACK_IMPORTED_MODULE_0__["get"])(obj, paths);
+  var property = paths.pop();
+  var parent = Object(_get__WEBPACK_IMPORTED_MODULE_0__["get"])(obj, paths);
   if (parent !== undefined) {
     delete parent[property];
   }
@@ -7679,9 +7979,9 @@ function unset(obj, atPath) {
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/url.js":
-/*!***********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/url.js ***!
-  \***********************************************************************************************/
+/*!*****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/url.js ***!
+  \*****************************************************************************************/
 /*! exports provided: modifyUrl, isRelativeUrl, getUrlOrigin */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -7763,12 +8063,12 @@ __webpack_require__.r(__webpack_exports__);
  *  @public
  */
 function modifyUrl(url, urlModifier) {
-  const parsed = Object(url__WEBPACK_IMPORTED_MODULE_0__["parse"])(url, true);
+  var parsed = Object(url__WEBPACK_IMPORTED_MODULE_0__["parse"])(url, true);
 
   // Copy over the most specific version of each property. By default, the parsed url includes several
   // conflicting properties (like path and pathname + search, or search and query) and keeping track
   // of which property is actually used when they are formatted is harder than necessary.
-  const meaningfulParts = {
+  var meaningfulParts = {
     auth: parsed.auth,
     hash: parsed.hash,
     hostname: parsed.hostname,
@@ -7780,7 +8080,7 @@ function modifyUrl(url, urlModifier) {
   };
 
   // The urlModifier modifies the meaningfulParts object, or returns a new one.
-  const modifiedParts = urlModifier(meaningfulParts) || meaningfulParts;
+  var modifiedParts = urlModifier(meaningfulParts) || meaningfulParts;
 
   // Format the modified/replaced meaningfulParts back into a url.
   return Object(url__WEBPACK_IMPORTED_MODULE_0__["format"])({
@@ -7804,12 +8104,10 @@ function modifyUrl(url, urlModifier) {
 function isRelativeUrl(candidatePath) {
   // validate that `candidatePath` is not attempting a redirect to somewhere
   // outside of this OpenSearch Dashboards install
-  const all = Object(url__WEBPACK_IMPORTED_MODULE_0__["parse"])(candidatePath, false /* parseQueryString */, true /* slashesDenoteHost */);
-  const {
-    protocol,
-    hostname,
-    port
-  } = all;
+  var all = Object(url__WEBPACK_IMPORTED_MODULE_0__["parse"])(candidatePath, false /* parseQueryString */, true /* slashesDenoteHost */);
+  var protocol = all.protocol,
+    hostname = all.hostname,
+    port = all.port;
   // We should explicitly compare `protocol`, `port` and `hostname` to null to make sure these are not
   // detected in the URL at all. For example `hostname` can be empty string for Node URL parser, but
   // browser (because of various bwc reasons) processes URL differently (e.g. `///abc.com` - for browser
@@ -7825,7 +8123,7 @@ function isRelativeUrl(candidatePath) {
  * Returns the origin (protocol + host + port) from given `url` if `url` is a valid absolute url, or null otherwise
  */
 function getUrlOrigin(url) {
-  const obj = Object(url__WEBPACK_IMPORTED_MODULE_0__["parse"])(url);
+  var obj = Object(url__WEBPACK_IMPORTED_MODULE_0__["parse"])(url);
   if (!obj.protocol && !obj.hostname) {
     return null;
   }
@@ -7835,15 +8133,73 @@ function getUrlOrigin(url) {
 /***/ }),
 
 /***/ "../../../packages/osd-std/target/web/validate_object.js":
-/*!***********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-std/target/web/validate_object.js ***!
-  \***********************************************************************************************************/
+/*!*****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-std/target/web/validate_object.js ***!
+  \*****************************************************************************************************/
 /*! exports provided: validateObject */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "validateObject", function() { return validateObject; });
+function _slicedToArray(arr, i) {
+  return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest();
+}
+function _nonIterableRest() {
+  throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.");
+}
+function _unsupportedIterableToArray(o, minLen) {
+  if (!o) return;
+  if (typeof o === "string") return _arrayLikeToArray(o, minLen);
+  var n = Object.prototype.toString.call(o).slice(8, -1);
+  if (n === "Object" && o.constructor) n = o.constructor.name;
+  if (n === "Map" || n === "Set") return Array.from(o);
+  if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen);
+}
+function _arrayLikeToArray(arr, len) {
+  if (len == null || len > arr.length) len = arr.length;
+  for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i];
+  return arr2;
+}
+function _iterableToArrayLimit(r, l) {
+  var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"];
+  if (null != t) {
+    var e,
+      n,
+      i,
+      u,
+      a = [],
+      f = !0,
+      o = !1;
+    try {
+      if (i = (t = t.call(r)).next, 0 === l) {
+        if (Object(t) !== t) return;
+        f = !1;
+      } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0);
+    } catch (r) {
+      o = !0, n = r;
+    } finally {
+      try {
+        if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return;
+      } finally {
+        if (o) throw n;
+      }
+    }
+    return a;
+  }
+}
+function _arrayWithHoles(arr) {
+  if (Array.isArray(arr)) return arr;
+}
+function _typeof(o) {
+  "@babel/helpers - typeof";
+
+  return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) {
+    return typeof o;
+  } : function (o) {
+    return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o;
+  }, _typeof(o);
+}
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -7852,24 +8208,27 @@ __webpack_require__.r(__webpack_exports__);
 // we have to do Object.prototype.hasOwnProperty because when you create an object using
 // Object.create(null), and I assume other methods, you get an object without a prototype,
 // so you can't use current.hasOwnProperty
-const hasOwnProperty = (obj, property) => Object.prototype.hasOwnProperty.call(obj, property);
-const isObject = obj => typeof obj === 'object' && obj !== null;
+var hasOwnProperty = function hasOwnProperty(obj, property) {
+  return Object.prototype.hasOwnProperty.call(obj, property);
+};
+var isObject = function isObject(obj) {
+  return _typeof(obj) === 'object' && obj !== null;
+};
 
 // we're using a stack instead of recursion so we aren't limited by the call stack
 function validateObject(obj) {
   if (!isObject(obj)) {
     return;
   }
-  const stack = [{
+  var stack = [{
     value: obj,
     previousKey: null
   }];
-  const seen = new WeakSet([obj]);
+  var seen = new WeakSet([obj]);
   while (stack.length > 0) {
-    const {
-      value,
-      previousKey
-    } = stack.pop();
+    var _ref = stack.pop(),
+      value = _ref.value,
+      previousKey = _ref.previousKey;
     if (!isObject(value)) {
       continue;
     }
@@ -7881,9 +8240,11 @@ function validateObject(obj) {
     }
 
     // iterating backwards through an array is reportedly more performant
-    const entries = Object.entries(value);
-    for (let i = entries.length - 1; i >= 0; --i) {
-      const [key, childValue] = entries[i];
+    var entries = Object.entries(value);
+    for (var i = entries.length - 1; i >= 0; --i) {
+      var _entries$i = _slicedToArray(entries[i], 2),
+        key = _entries$i[0],
+        childValue = _entries$i[1];
       if (isObject(childValue)) {
         if (seen.has(childValue)) {
           throw new Error('circular reference detected');
@@ -8138,20 +8499,23 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const OverlayText = () =>
-/*#__PURE__*/
-// The point of this element is for accessibility purposes, so ignore eslint error
-// in this case
-//
-react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiText"], {
-  size: "s"
-}, "Press Enter to start editing."), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiText"], {
-  size: "s"
-}, "When you\u2019re done, press Escape to stop editing."));
+var OverlayText = function OverlayText() {
+  return (
+    /*#__PURE__*/
+    // The point of this element is for accessibility purposes, so ignore eslint error
+    // in this case
+    //
+    react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiText"], {
+      size: "s"
+    }, "Press Enter to start editing."), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiText"], {
+      size: "s"
+    }, "When you\u2019re done, press Escape to stop editing."))
+  );
+};
 function useUIAceKeyboardMode(aceTextAreaElement) {
-  const overlayMountNode = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(null);
-  const autoCompleteVisibleRef = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(false);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  var overlayMountNode = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(null);
+  var autoCompleteVisibleRef = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(false);
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     function onDismissOverlay(event) {
       if (event.key === _elastic_eui__WEBPACK_IMPORTED_MODULE_2__["keys"].ENTER) {
         event.preventDefault();
@@ -8163,18 +8527,18 @@ function useUIAceKeyboardMode(aceTextAreaElement) {
         overlayMountNode.current.focus();
       }
     }
-    const isAutoCompleteVisible = () => {
-      const autoCompleter = document.querySelector('.ace_autocomplete');
+    var isAutoCompleteVisible = function isAutoCompleteVisible() {
+      var autoCompleter = document.querySelector('.ace_autocomplete');
       if (!autoCompleter) {
         return false;
       }
       // The autoComplete is just hidden when it's closed, not removed from the DOM.
       return autoCompleter.style.display !== 'none';
     };
-    const documentKeyDownListener = () => {
+    var documentKeyDownListener = function documentKeyDownListener() {
       autoCompleteVisibleRef.current = isAutoCompleteVisible();
     };
-    const aceKeydownListener = event => {
+    var aceKeydownListener = function aceKeydownListener(event) {
       if (event.key === _elastic_eui__WEBPACK_IMPORTED_MODULE_2__["keys"].ESCAPE && !autoCompleteVisibleRef.current) {
         event.preventDefault();
         event.stopPropagation();
@@ -8206,13 +8570,13 @@ function useUIAceKeyboardMode(aceTextAreaElement) {
       });
       aceTextAreaElement.addEventListener('keydown', aceKeydownListener);
     }
-    return () => {
+    return function () {
       if (aceTextAreaElement) {
         document.removeEventListener('keydown', documentKeyDownListener, {
           capture: true
         });
         aceTextAreaElement.removeEventListener('keydown', aceKeydownListener);
-        const textAreaContainer = aceTextAreaElement.parentElement;
+        var textAreaContainer = aceTextAreaElement.parentElement;
         if (textAreaContainer && textAreaContainer.contains(overlayMountNode.current)) {
           textAreaContainer.removeChild(overlayMountNode.current);
         }
@@ -8270,7 +8634,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const initialValue = {
+var initialValue = {
   isLoading: true,
   apiError: null,
   privileges: {
@@ -8278,29 +8642,27 @@ const initialValue = {
     missingPrivileges: {}
   }
 };
-const AuthorizationContext = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["createContext"])(initialValue);
-const useAuthorizationContext = () => {
-  const ctx = Object(react__WEBPACK_IMPORTED_MODULE_0__["useContext"])(AuthorizationContext);
+var AuthorizationContext = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["createContext"])(initialValue);
+var useAuthorizationContext = function useAuthorizationContext() {
+  var ctx = Object(react__WEBPACK_IMPORTED_MODULE_0__["useContext"])(AuthorizationContext);
   if (!ctx) {
     throw new Error('AuthorizationContext can only be used inside of AuthorizationProvider!');
   }
   return ctx;
 };
-const AuthorizationProvider = ({
-  privilegesEndpoint,
-  httpClient,
-  children
-}) => {
-  const {
-    isLoading,
-    error,
-    data: privilegesData
-  } = Object(_public__WEBPACK_IMPORTED_MODULE_1__["useRequest"])(httpClient, {
-    path: privilegesEndpoint,
-    method: 'get'
-  });
-  const value = {
-    isLoading,
+var AuthorizationProvider = function AuthorizationProvider(_ref) {
+  var privilegesEndpoint = _ref.privilegesEndpoint,
+    httpClient = _ref.httpClient,
+    children = _ref.children;
+  var _useRequest = Object(_public__WEBPACK_IMPORTED_MODULE_1__["useRequest"])(httpClient, {
+      path: privilegesEndpoint,
+      method: 'get'
+    }),
+    isLoading = _useRequest.isLoading,
+    error = _useRequest.error,
+    privilegesData = _useRequest.data;
+  var value = {
+    isLoading: isLoading,
     privileges: isLoading ? {
       hasAllPrivileges: true,
       missingPrivileges: {}
@@ -8424,14 +8786,15 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const NotAuthorizedSection = ({
-  title,
-  message
-}) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiEmptyPrompt"], {
-  iconType: "securityApp",
-  title: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h2", null, title),
-  body: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, message)
-});
+var NotAuthorizedSection = function NotAuthorizedSection(_ref) {
+  var title = _ref.title,
+    message = _ref.message;
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiEmptyPrompt"], {
+    iconType: "securityApp",
+    title: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h2", null, title),
+    body: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, message)
+  });
+};
 
 /***/ }),
 
@@ -8449,7 +8812,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! react */ "react");
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_1__);
+var _excluded = ["title", "error", "actions"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -8482,27 +8848,25 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const SectionError = ({
-  title,
-  error,
-  actions,
-  ...rest
-}) => {
-  const {
-    error: errorString,
-    cause,
-    // wrapOpenSearchError() on the server adds a "cause" array
-    message
-  } = error;
+var SectionError = function SectionError(_ref) {
+  var title = _ref.title,
+    error = _ref.error,
+    actions = _ref.actions,
+    rest = _objectWithoutProperties(_ref, _excluded);
+  var errorString = error.error,
+    cause = error.cause,
+    message = error.message;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_0__["EuiCallOut"], _extends({
     title: title,
     color: "danger",
     iconType: "alert"
   }, rest), cause ? message || errorString : /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", null, message || errorString), cause && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1__["Fragment"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_0__["EuiSpacer"], {
     size: "s"
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("ul", null, cause.map((causeMsg, i) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("li", {
-    key: i
-  }, causeMsg)))), actions ? actions : null);
+  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("ul", null, cause.map(function (causeMsg, i) {
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("li", {
+      key: i
+    }, causeMsg);
+  }))), actions ? actions : null);
 };
 
 /***/ }),
@@ -8518,6 +8882,16 @@ const SectionError = ({
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "WithPrivileges", function() { return WithPrivileges; });
 /* harmony import */ var _authorization_provider__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./authorization_provider */ "./__packages_do_not_import__/authorization/components/authorization_provider.tsx");
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -8549,25 +8923,30 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const toArray = value => Array.isArray(value) ? value : [value];
-const WithPrivileges = ({
-  privileges: requiredPrivileges,
-  children
-}) => {
-  const {
-    isLoading,
-    privileges
-  } = Object(_authorization_provider__WEBPACK_IMPORTED_MODULE_0__["useAuthorizationContext"])();
-  const privilegesToArray = toArray(requiredPrivileges).map(p => {
-    const [section, privilege] = p.split('.');
+var toArray = function toArray(value) {
+  return Array.isArray(value) ? value : [value];
+};
+var WithPrivileges = function WithPrivileges(_ref) {
+  var requiredPrivileges = _ref.privileges,
+    children = _ref.children;
+  var _useAuthorizationCont = Object(_authorization_provider__WEBPACK_IMPORTED_MODULE_0__["useAuthorizationContext"])(),
+    isLoading = _useAuthorizationCont.isLoading,
+    privileges = _useAuthorizationCont.privileges;
+  var privilegesToArray = toArray(requiredPrivileges).map(function (p) {
+    var _p$split = p.split('.'),
+      _p$split2 = _slicedToArray(_p$split, 2),
+      section = _p$split2[0],
+      privilege = _p$split2[1];
     if (!privilege) {
       // Oh! we forgot to use the dot "." notation.
       throw new Error('Required privilege must have the format "section.privilege"');
     }
     return [section, privilege];
   });
-  const hasPrivileges = isLoading ? false : privilegesToArray.every(privilege => {
-    const [section, requiredPrivilege] = privilege;
+  var hasPrivileges = isLoading ? false : privilegesToArray.every(function (privilege) {
+    var _privilege = _slicedToArray(privilege, 2),
+      section = _privilege[0],
+      requiredPrivilege = _privilege[1];
     if (!privileges.missingPrivileges[section]) {
       // if the section does not exist in our missingPriviledges, everything is OK
       return true;
@@ -8583,19 +8962,22 @@ const WithPrivileges = ({
     // we require is *not* in the missingPrivilege array
     return !privileges.missingPrivileges[section].includes(requiredPrivilege);
   });
-  const privilegesMissing = privilegesToArray.reduce((acc, [section, privilege]) => {
+  var privilegesMissing = privilegesToArray.reduce(function (acc, _ref2) {
+    var _ref3 = _slicedToArray(_ref2, 2),
+      section = _ref3[0],
+      privilege = _ref3[1];
     if (privilege === '*') {
       acc[section] = privileges.missingPrivileges[section] || [];
     } else if (privileges.missingPrivileges[section] && privileges.missingPrivileges[section].includes(privilege)) {
-      const missing = acc[section] || [];
-      acc[section] = [...missing, privilege];
+      var missing = acc[section] || [];
+      acc[section] = [].concat(_toConsumableArray(missing), [privilege]);
     }
     return acc;
   }, {});
   return children({
-    isLoading,
-    hasPrivileges,
-    privilegesMissing
+    isLoading: isLoading,
+    hasPrivileges: hasPrivileges,
+    privilegesMissing: privilegesMissing
   });
 };
 
@@ -8693,6 +9075,18 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -8725,25 +9119,29 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const FlyoutMultiContentContext = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["createContext"])(undefined);
-const DEFAULT_FLYOUT_PROPS = {
+var FlyoutMultiContentContext = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["createContext"])(undefined);
+var DEFAULT_FLYOUT_PROPS = {
   'data-test-subj': 'flyout',
   size: 'm',
   maxWidth: 500
 };
-const GlobalFlyoutProvider = ({
-  children
-}) => {
-  const [showFlyout, setShowFlyout] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false);
-  const [activeContent, setActiveContent] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(undefined);
-  const {
-    id,
-    Component,
-    props,
-    flyoutProps
-  } = activeContent !== null && activeContent !== void 0 ? activeContent : {};
-  const addContent = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(content => {
-    setActiveContent(prev => {
+var GlobalFlyoutProvider = function GlobalFlyoutProvider(_ref) {
+  var children = _ref.children;
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false),
+    _useState2 = _slicedToArray(_useState, 2),
+    showFlyout = _useState2[0],
+    setShowFlyout = _useState2[1];
+  var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(undefined),
+    _useState4 = _slicedToArray(_useState3, 2),
+    activeContent = _useState4[0],
+    setActiveContent = _useState4[1];
+  var _ref2 = activeContent !== null && activeContent !== void 0 ? activeContent : {},
+    id = _ref2.id,
+    Component = _ref2.Component,
+    props = _ref2.props,
+    flyoutProps = _ref2.flyoutProps;
+  var addContent = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (content) {
+    setActiveContent(function (prev) {
       if (prev !== undefined) {
         if (prev.id !== content.id && prev.cleanUpFunc) {
           // Clean up anything from the content about to be removed
@@ -8754,76 +9152,71 @@ const GlobalFlyoutProvider = ({
     });
     setShowFlyout(true);
   }, []);
-  const closeFlyout = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => {
+  var closeFlyout = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
     setActiveContent(undefined);
     setShowFlyout(false);
   }, []);
-  const removeContent = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(contentId => {
+  var removeContent = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (contentId) {
     if (contentId === id) {
       closeFlyout();
     }
   }, [id, closeFlyout]);
-  const mergedFlyoutProps = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => {
-    return {
-      ...DEFAULT_FLYOUT_PROPS,
-      onClose: closeFlyout,
-      ...flyoutProps
-    };
+  var mergedFlyoutProps = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    return _objectSpread(_objectSpread({}, DEFAULT_FLYOUT_PROPS), {}, {
+      onClose: closeFlyout
+    }, flyoutProps);
   }, [flyoutProps, closeFlyout]);
-  const context = {
-    addContent,
-    removeContent,
-    closeFlyout
+  var context = {
+    addContent: addContent,
+    removeContent: removeContent,
+    closeFlyout: closeFlyout
   };
-  const ContentFlyout = showFlyout && Component !== undefined ? Component : null;
+  var ContentFlyout = showFlyout && Component !== undefined ? Component : null;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(FlyoutMultiContentContext.Provider, {
     value: context
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, children, ContentFlyout && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlyout"], mergedFlyoutProps, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(ContentFlyout, props))));
 };
-const useGlobalFlyout = () => {
-  const ctx = Object(react__WEBPACK_IMPORTED_MODULE_0__["useContext"])(FlyoutMultiContentContext);
+var useGlobalFlyout = function useGlobalFlyout() {
+  var ctx = Object(react__WEBPACK_IMPORTED_MODULE_0__["useContext"])(FlyoutMultiContentContext);
   if (ctx === undefined) {
     throw new Error('useGlobalFlyout must be used within a <GlobalFlyoutProvider />');
   }
-  const isMounted = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(false);
+  var isMounted = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(false);
   /**
    * A component can add one or multiple content to the flyout
    * during its lifecycle. When it unmounts, we will remove
    * all those content added to the flyout.
    */
-  const contents = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(undefined);
-  const {
-    removeContent,
-    addContent: addContentToContext
-  } = ctx;
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  var contents = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(undefined);
+  var removeContent = ctx.removeContent,
+    addContentToContext = ctx.addContent;
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     isMounted.current = true;
-    return () => {
+    return function () {
       isMounted.current = false;
     };
   }, []);
-  const getContents = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => {
+  var getContents = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
     if (contents.current === undefined) {
       contents.current = new Set();
     }
     return contents.current;
   }, []);
-  const addContent = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(content => {
+  var addContent = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (content) {
     getContents().add(content.id);
     return addContentToContext(content);
   }, [getContents, addContentToContext]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
-    return () => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
+    return function () {
       if (!isMounted.current) {
         // When the component unmounts, remove all the content it has added to the flyout
         Array.from(getContents()).forEach(removeContent);
       }
     };
   }, [removeContent, getContents]);
-  return {
-    ...ctx,
-    addContent
-  };
+  return _objectSpread(_objectSpread({}, ctx), {}, {
+    addContent: addContent
+  });
 };
 
 /***/ }),
@@ -8974,15 +9367,15 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function collapseLiteralStrings(data) {
-  const splitData = data.split(`"""`);
-  for (let idx = 1; idx < splitData.length - 1; idx += 2) {
+  var splitData = data.split("\"\"\"");
+  for (var idx = 1; idx < splitData.length - 1; idx += 2) {
     splitData[idx] = Object(_osd_std__WEBPACK_IMPORTED_MODULE_0__["stringify"])(splitData[idx]);
   }
   return splitData.join('');
 }
 
 // 5 megabytes
-const MAX_EXPANDABLE_JSON_SIZE = 5 * 1024 * 1024;
+var MAX_EXPANDABLE_JSON_SIZE = 5 * 1024 * 1024;
 
 /**
  * Takes in a string representing some JSON data and expands strings,
@@ -9000,28 +9393,26 @@ function expandLiteralStrings(data) {
   if (data.length > MAX_EXPANDABLE_JSON_SIZE) {
     return data;
   }
-  const {
-    stringValues
-  } = Object(_parser__WEBPACK_IMPORTED_MODULE_1__["extractJSONStringValues"])(data);
+  var _extractJSONStringVal = Object(_parser__WEBPACK_IMPORTED_MODULE_1__["extractJSONStringValues"])(data),
+    stringValues = _extractJSONStringVal.stringValues;
   if (stringValues.length === 0) {
     return data;
   }
 
   // Include JSON before our first string value
-  let result = data.substring(0, stringValues[0].startIndex);
-  for (let x = 0; x < stringValues.length; x++) {
-    const {
-      startIndex,
-      endIndex
-    } = stringValues[x];
-    const candidate = data.substring(startIndex, endIndex + 1);
+  var result = data.substring(0, stringValues[0].startIndex);
+  for (var x = 0; x < stringValues.length; x++) {
+    var _stringValues$x = stringValues[x],
+      startIndex = _stringValues$x.startIndex,
+      endIndex = _stringValues$x.endIndex;
+    var candidate = data.substring(startIndex, endIndex + 1);
 
     // Handle a special case where we may have a value like "\"test\"". We don't
     // want to expand this to """"test"""" - so we terminate before processing the string
     // further if we detect this either at the start or end of the double quote section.
-    const skip = candidate[1] === '\\' && candidate[2] === '"' || candidate[candidate.length - 2] === '"' && candidate[candidate.length - 3] === '\\';
+    var skip = candidate[1] === '\\' && candidate[2] === '"' || candidate[candidate.length - 2] === '"' && candidate[candidate.length - 3] === '\\';
     if (!skip && candidate.match(/\\./)) {
-      result += `"""${Object(_osd_std__WEBPACK_IMPORTED_MODULE_0__["parse"])(candidate)}"""`;
+      result += "\"\"\"".concat(Object(_osd_std__WEBPACK_IMPORTED_MODULE_0__["parse"])(candidate), "\"\"\"");
     } else {
       result += candidate;
     }
@@ -9078,9 +9469,9 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const JSON_COLON = ':';
-const JSON_STRING_DELIMITER = '"';
-const JSON_STRING_ESCAPE = '\\';
+var JSON_COLON = ':';
+var JSON_STRING_DELIMITER = '"';
+var JSON_STRING_ESCAPE = '\\';
 
 /**
  * Accepts JSON (as a string) and extracts the positions of all JSON string
@@ -9097,18 +9488,18 @@ const JSON_STRING_ESCAPE = '\\';
  * This result maps to `"is this"` from the example JSON.
  *
  */
-const extractJSONStringValues = input => {
-  let position = 0;
-  let currentStringStartPos;
-  let isInsideString = false;
-  const stringValues = [];
+var extractJSONStringValues = function extractJSONStringValues(input) {
+  var position = 0;
+  var currentStringStartPos;
+  var isInsideString = false;
+  var stringValues = [];
   function read() {
     return input[position];
   }
   function peekNextNonWhitespace() {
-    let peekPosition = position + 1;
+    var peekPosition = position + 1;
     while (peekPosition < input.length) {
-      const peekChar = input[peekPosition];
+      var peekChar = input[peekPosition];
       if (peekChar.match(/[^\s\r\n]/)) {
         return peekChar;
       }
@@ -9119,18 +9510,18 @@ const extractJSONStringValues = input => {
     ++position;
   }
   while (position < input.length) {
-    const char = read();
+    var _char = read();
     if (!isInsideString) {
-      if (char === JSON_STRING_DELIMITER) {
+      if (_char === JSON_STRING_DELIMITER) {
         currentStringStartPos = position;
         isInsideString = true;
       }
       // else continue scanning for JSON_STRING_DELIMITER
     } else {
-      if (char === JSON_STRING_ESCAPE) {
+      if (_char === JSON_STRING_ESCAPE) {
         // skip ahead - we are still inside of a string
         advance();
-      } else if (char === JSON_STRING_DELIMITER) {
+      } else if (_char === JSON_STRING_DELIMITER) {
         if (peekNextNonWhitespace() !== JSON_COLON) {
           stringValues.push({
             startIndex: currentStringStartPos,
@@ -9143,7 +9534,7 @@ const extractJSONStringValues = input => {
     advance();
   }
   return {
-    stringValues
+    stringValues: stringValues
   };
 };
 
@@ -9162,6 +9553,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "react");
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _json_xjson_translation_tools__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./json_xjson_translation_tools */ "./__packages_do_not_import__/xjson/json_xjson_translation_tools/index.ts");
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -9194,11 +9591,16 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const useXJsonMode = json => {
-  const [xJson, setXJson] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(() => json === null ? '' : Object(_json_xjson_translation_tools__WEBPACK_IMPORTED_MODULE_1__["expandLiteralStrings"])(typeof json === 'string' ? json : JSON.stringify(json, null, 2)));
+var useXJsonMode = function useXJsonMode(json) {
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(function () {
+      return json === null ? '' : Object(_json_xjson_translation_tools__WEBPACK_IMPORTED_MODULE_1__["expandLiteralStrings"])(typeof json === 'string' ? json : JSON.stringify(json, null, 2));
+    }),
+    _useState2 = _slicedToArray(_useState, 2),
+    xJson = _useState2[0],
+    setXJson = _useState2[1];
   return {
-    xJson,
-    setXJson,
+    xJson: xJson,
+    setXJson: setXJson,
     convertToJson: _json_xjson_translation_tools__WEBPACK_IMPORTED_MODULE_1__["collapseLiteralStrings"]
   };
 };
@@ -9368,50 +9770,55 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const CronDaily = ({
-  minute,
-  minuteOptions,
-  hour,
-  hourOptions,
-  onChange
-}) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFormRow"], {
-  label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
-    id: "opensearchUi.cronEditor.cronDaily.fieldTimeLabel",
-    defaultMessage: "Time"
-  }),
-  fullWidth: true,
-  "data-test-subj": "cronFrequencyConfiguration"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexGroup"], {
-  gutterSize: "xs"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexItem"], {
-  grow: false
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
-  options: hourOptions,
-  value: hour,
-  "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronDaily.hourSelectLabel', {
-    defaultMessage: 'Hour'
-  }),
-  onChange: e => onChange({
-    hour: e.target.value
-  }),
-  fullWidth: true,
-  prepend: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronDaily.fieldHour.textAtLabel', {
-    defaultMessage: 'At'
-  }),
-  "data-test-subj": "cronFrequencyDailyHourSelect"
-})), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
-  options: minuteOptions,
-  value: minute,
-  "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronDaily.minuteSelectLabel', {
-    defaultMessage: 'Minute'
-  }),
-  onChange: e => onChange({
-    minute: e.target.value
-  }),
-  fullWidth: true,
-  prepend: ":",
-  "data-test-subj": "cronFrequencyDailyMinuteSelect"
-})))));
+var CronDaily = function CronDaily(_ref) {
+  var minute = _ref.minute,
+    minuteOptions = _ref.minuteOptions,
+    hour = _ref.hour,
+    hourOptions = _ref.hourOptions,
+    _onChange = _ref.onChange;
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFormRow"], {
+    label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
+      id: "opensearchUi.cronEditor.cronDaily.fieldTimeLabel",
+      defaultMessage: "Time"
+    }),
+    fullWidth: true,
+    "data-test-subj": "cronFrequencyConfiguration"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexGroup"], {
+    gutterSize: "xs"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexItem"], {
+    grow: false
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
+    options: hourOptions,
+    value: hour,
+    "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronDaily.hourSelectLabel', {
+      defaultMessage: 'Hour'
+    }),
+    onChange: function onChange(e) {
+      return _onChange({
+        hour: e.target.value
+      });
+    },
+    fullWidth: true,
+    prepend: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronDaily.fieldHour.textAtLabel', {
+      defaultMessage: 'At'
+    }),
+    "data-test-subj": "cronFrequencyDailyHourSelect"
+  })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
+    options: minuteOptions,
+    value: minute,
+    "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronDaily.minuteSelectLabel', {
+      defaultMessage: 'Minute'
+    }),
+    onChange: function onChange(e) {
+      return _onChange({
+        minute: e.target.value
+      });
+    },
+    fullWidth: true,
+    prepend: ":",
+    "data-test-subj": "cronFrequencyDailyMinuteSelect"
+  })))));
+};
 CronDaily.propTypes = {
   minute: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string.isRequired,
   minuteOptions: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.array.isRequired,
@@ -9450,9 +9857,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _cron_weekly__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./cron_weekly */ "./public/components/cron_editor/cron_weekly.js");
 /* harmony import */ var _cron_monthly__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./cron_monthly */ "./public/components/cron_editor/cron_monthly.js");
 /* harmony import */ var _cron_yearly__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./cron_yearly */ "./public/components/cron_editor/cron_yearly.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -9496,33 +9916,43 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 function makeSequence(min, max) {
-  const values = [];
-  for (let i = min; i <= max; i++) {
+  var values = [];
+  for (var i = min; i <= max; i++) {
     values.push(i);
   }
   return values;
 }
-const MINUTE_OPTIONS = makeSequence(0, 59).map(value => ({
-  value: value.toString(),
-  text: Object(lodash__WEBPACK_IMPORTED_MODULE_2__["padStart"])(value, 2, '0')
-}));
-const HOUR_OPTIONS = makeSequence(0, 23).map(value => ({
-  value: value.toString(),
-  text: Object(lodash__WEBPACK_IMPORTED_MODULE_2__["padStart"])(value, 2, '0')
-}));
-const DAY_OPTIONS = makeSequence(1, 7).map(value => ({
-  value: value.toString(),
-  text: Object(_services__WEBPACK_IMPORTED_MODULE_6__["getDayName"])(value - 1)
-}));
-const DATE_OPTIONS = makeSequence(1, 31).map(value => ({
-  value: value.toString(),
-  text: Object(_services__WEBPACK_IMPORTED_MODULE_6__["getOrdinalValue"])(value)
-}));
-const MONTH_OPTIONS = makeSequence(1, 12).map(value => ({
-  value: value.toString(),
-  text: Object(_services__WEBPACK_IMPORTED_MODULE_6__["getMonthName"])(value - 1)
-}));
-const UNITS = [{
+var MINUTE_OPTIONS = makeSequence(0, 59).map(function (value) {
+  return {
+    value: value.toString(),
+    text: Object(lodash__WEBPACK_IMPORTED_MODULE_2__["padStart"])(value, 2, '0')
+  };
+});
+var HOUR_OPTIONS = makeSequence(0, 23).map(function (value) {
+  return {
+    value: value.toString(),
+    text: Object(lodash__WEBPACK_IMPORTED_MODULE_2__["padStart"])(value, 2, '0')
+  };
+});
+var DAY_OPTIONS = makeSequence(1, 7).map(function (value) {
+  return {
+    value: value.toString(),
+    text: Object(_services__WEBPACK_IMPORTED_MODULE_6__["getDayName"])(value - 1)
+  };
+});
+var DATE_OPTIONS = makeSequence(1, 31).map(function (value) {
+  return {
+    value: value.toString(),
+    text: Object(_services__WEBPACK_IMPORTED_MODULE_6__["getOrdinalValue"])(value)
+  };
+});
+var MONTH_OPTIONS = makeSequence(1, 12).map(function (value) {
+  return {
+    value: value.toString(),
+    text: Object(_services__WEBPACK_IMPORTED_MODULE_6__["getMonthName"])(value - 1)
+  };
+});
+var UNITS = [{
   value: _services__WEBPACK_IMPORTED_MODULE_6__["MINUTE"],
   text: 'minute'
 }, {
@@ -9541,239 +9971,221 @@ const UNITS = [{
   value: _services__WEBPACK_IMPORTED_MODULE_6__["YEAR"],
   text: 'year'
 }];
-const frequencyToFieldsMap = {
-  [_services__WEBPACK_IMPORTED_MODULE_6__["MINUTE"]]: {},
-  [_services__WEBPACK_IMPORTED_MODULE_6__["HOUR"]]: {
-    minute: true
-  },
-  [_services__WEBPACK_IMPORTED_MODULE_6__["DAY"]]: {
-    hour: true,
-    minute: true
-  },
-  [_services__WEBPACK_IMPORTED_MODULE_6__["WEEK"]]: {
-    day: true,
-    hour: true,
-    minute: true
-  },
-  [_services__WEBPACK_IMPORTED_MODULE_6__["MONTH"]]: {
-    date: true,
-    hour: true,
-    minute: true
-  },
-  [_services__WEBPACK_IMPORTED_MODULE_6__["YEAR"]]: {
-    month: true,
-    date: true,
-    hour: true,
-    minute: true
-  }
-};
-const frequencyToBaselineFieldsMap = {
-  [_services__WEBPACK_IMPORTED_MODULE_6__["MINUTE"]]: {
-    second: '0',
-    minute: '*',
-    hour: '*',
-    date: '*',
-    month: '*',
-    day: '?'
-  },
-  [_services__WEBPACK_IMPORTED_MODULE_6__["HOUR"]]: {
-    second: '0',
-    minute: '0',
-    hour: '*',
-    date: '*',
-    month: '*',
-    day: '?'
-  },
-  [_services__WEBPACK_IMPORTED_MODULE_6__["DAY"]]: {
-    second: '0',
-    minute: '0',
-    hour: '0',
-    date: '*',
-    month: '*',
-    day: '?'
-  },
-  [_services__WEBPACK_IMPORTED_MODULE_6__["WEEK"]]: {
-    second: '0',
-    minute: '0',
-    hour: '0',
-    date: '?',
-    month: '*',
-    day: '7'
-  },
-  [_services__WEBPACK_IMPORTED_MODULE_6__["MONTH"]]: {
-    second: '0',
-    minute: '0',
-    hour: '0',
-    date: '1',
-    month: '*',
-    day: '?'
-  },
-  [_services__WEBPACK_IMPORTED_MODULE_6__["YEAR"]]: {
-    second: '0',
-    minute: '0',
-    hour: '0',
-    date: '1',
-    month: '1',
-    day: '?'
-  }
-};
-class CronEditor extends react__WEBPACK_IMPORTED_MODULE_0__["Component"] {
-  static getDerivedStateFromProps(props) {
-    const {
-      cronExpression
-    } = props;
-    return Object(_services__WEBPACK_IMPORTED_MODULE_6__["cronExpressionToParts"])(cronExpression);
-  }
-  constructor(props) {
-    super(props);
-    _defineProperty(this, "onChangeFrequency", frequency => {
-      const {
-        onChange,
-        fieldToPreferredValueMap
-      } = this.props;
+var frequencyToFieldsMap = _defineProperty(_defineProperty(_defineProperty(_defineProperty(_defineProperty(_defineProperty({}, _services__WEBPACK_IMPORTED_MODULE_6__["MINUTE"], {}), _services__WEBPACK_IMPORTED_MODULE_6__["HOUR"], {
+  minute: true
+}), _services__WEBPACK_IMPORTED_MODULE_6__["DAY"], {
+  hour: true,
+  minute: true
+}), _services__WEBPACK_IMPORTED_MODULE_6__["WEEK"], {
+  day: true,
+  hour: true,
+  minute: true
+}), _services__WEBPACK_IMPORTED_MODULE_6__["MONTH"], {
+  date: true,
+  hour: true,
+  minute: true
+}), _services__WEBPACK_IMPORTED_MODULE_6__["YEAR"], {
+  month: true,
+  date: true,
+  hour: true,
+  minute: true
+});
+var frequencyToBaselineFieldsMap = _defineProperty(_defineProperty(_defineProperty(_defineProperty(_defineProperty(_defineProperty({}, _services__WEBPACK_IMPORTED_MODULE_6__["MINUTE"], {
+  second: '0',
+  minute: '*',
+  hour: '*',
+  date: '*',
+  month: '*',
+  day: '?'
+}), _services__WEBPACK_IMPORTED_MODULE_6__["HOUR"], {
+  second: '0',
+  minute: '0',
+  hour: '*',
+  date: '*',
+  month: '*',
+  day: '?'
+}), _services__WEBPACK_IMPORTED_MODULE_6__["DAY"], {
+  second: '0',
+  minute: '0',
+  hour: '0',
+  date: '*',
+  month: '*',
+  day: '?'
+}), _services__WEBPACK_IMPORTED_MODULE_6__["WEEK"], {
+  second: '0',
+  minute: '0',
+  hour: '0',
+  date: '?',
+  month: '*',
+  day: '7'
+}), _services__WEBPACK_IMPORTED_MODULE_6__["MONTH"], {
+  second: '0',
+  minute: '0',
+  hour: '0',
+  date: '1',
+  month: '*',
+  day: '?'
+}), _services__WEBPACK_IMPORTED_MODULE_6__["YEAR"], {
+  second: '0',
+  minute: '0',
+  hour: '0',
+  date: '1',
+  month: '1',
+  day: '?'
+});
+var CronEditor = /*#__PURE__*/function (_Component) {
+  _inherits(CronEditor, _Component);
+  var _super = _createSuper(CronEditor);
+  function CronEditor(props) {
+    var _this;
+    _classCallCheck(this, CronEditor);
+    _this = _super.call(this, props);
+    _defineProperty(_assertThisInitialized(_this), "onChangeFrequency", function (frequency) {
+      var _this$props = _this.props,
+        onChange = _this$props.onChange,
+        fieldToPreferredValueMap = _this$props.fieldToPreferredValueMap;
 
       // Update fields which aren't editable with acceptable baseline values.
-      const editableFields = Object.keys(frequencyToFieldsMap[frequency]);
-      const inheritedFields = editableFields.reduce((baselineFields, field) => {
+      var editableFields = Object.keys(frequencyToFieldsMap[frequency]);
+      var inheritedFields = editableFields.reduce(function (baselineFields, field) {
         if (fieldToPreferredValueMap[field] != null) {
           baselineFields[field] = fieldToPreferredValueMap[field];
         }
         return baselineFields;
-      }, {
-        ...frequencyToBaselineFieldsMap[frequency]
-      });
-      const newCronExpression = Object(_services__WEBPACK_IMPORTED_MODULE_6__["cronPartsToExpression"])(inheritedFields);
+      }, _objectSpread({}, frequencyToBaselineFieldsMap[frequency]));
+      var newCronExpression = Object(_services__WEBPACK_IMPORTED_MODULE_6__["cronPartsToExpression"])(inheritedFields);
       onChange({
-        frequency,
+        frequency: frequency,
         cronExpression: newCronExpression,
-        fieldToPreferredValueMap
+        fieldToPreferredValueMap: fieldToPreferredValueMap
       });
     });
-    _defineProperty(this, "onChangeFields", fields => {
-      const {
-        onChange,
-        frequency,
-        fieldToPreferredValueMap
-      } = this.props;
-      const editableFields = Object.keys(frequencyToFieldsMap[frequency]);
-      const newFieldToPreferredValueMap = {};
-      const editedFields = editableFields.reduce((accumFields, field) => {
+    _defineProperty(_assertThisInitialized(_this), "onChangeFields", function (fields) {
+      var _this$props2 = _this.props,
+        onChange = _this$props2.onChange,
+        frequency = _this$props2.frequency,
+        fieldToPreferredValueMap = _this$props2.fieldToPreferredValueMap;
+      var editableFields = Object.keys(frequencyToFieldsMap[frequency]);
+      var newFieldToPreferredValueMap = {};
+      var editedFields = editableFields.reduce(function (accumFields, field) {
         if (fields[field] !== undefined) {
           accumFields[field] = fields[field];
           // Once the user touches a field, we want to persist its value as the user changes
           // the cron frequency.
           newFieldToPreferredValueMap[field] = fields[field];
         } else {
-          accumFields[field] = this.state[field];
+          accumFields[field] = _this.state[field];
         }
         return accumFields;
-      }, {
-        ...frequencyToBaselineFieldsMap[frequency]
-      });
-      const newCronExpression = Object(_services__WEBPACK_IMPORTED_MODULE_6__["cronPartsToExpression"])(editedFields);
+      }, _objectSpread({}, frequencyToBaselineFieldsMap[frequency]));
+      var newCronExpression = Object(_services__WEBPACK_IMPORTED_MODULE_6__["cronPartsToExpression"])(editedFields);
       onChange({
-        frequency,
+        frequency: frequency,
         cronExpression: newCronExpression,
-        fieldToPreferredValueMap: {
-          ...fieldToPreferredValueMap,
-          ...newFieldToPreferredValueMap
-        }
+        fieldToPreferredValueMap: _objectSpread(_objectSpread({}, fieldToPreferredValueMap), newFieldToPreferredValueMap)
       });
     });
-    const {
-      cronExpression
-    } = props;
-    const parsedCron = Object(_services__WEBPACK_IMPORTED_MODULE_6__["cronExpressionToParts"])(cronExpression);
-    this.state = {
-      ...parsedCron
-    };
+    var cronExpression = props.cronExpression;
+    var parsedCron = Object(_services__WEBPACK_IMPORTED_MODULE_6__["cronExpressionToParts"])(cronExpression);
+    _this.state = _objectSpread({}, parsedCron);
+    return _this;
   }
-  renderForm() {
-    const {
-      frequency
-    } = this.props;
-    const {
-      minute,
-      hour,
-      day,
-      date,
-      month
-    } = this.state;
-    switch (frequency) {
-      case _services__WEBPACK_IMPORTED_MODULE_6__["MINUTE"]:
-        return;
-      case _services__WEBPACK_IMPORTED_MODULE_6__["HOUR"]:
-        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_cron_hourly__WEBPACK_IMPORTED_MODULE_7__["CronHourly"], {
-          minute: minute,
-          minuteOptions: MINUTE_OPTIONS,
-          onChange: this.onChangeFields
-        });
-      case _services__WEBPACK_IMPORTED_MODULE_6__["DAY"]:
-        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_cron_daily__WEBPACK_IMPORTED_MODULE_8__["CronDaily"], {
-          minute: minute,
-          minuteOptions: MINUTE_OPTIONS,
-          hour: hour,
-          hourOptions: HOUR_OPTIONS,
-          onChange: this.onChangeFields
-        });
-      case _services__WEBPACK_IMPORTED_MODULE_6__["WEEK"]:
-        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_cron_weekly__WEBPACK_IMPORTED_MODULE_9__["CronWeekly"], {
-          minute: minute,
-          minuteOptions: MINUTE_OPTIONS,
-          hour: hour,
-          hourOptions: HOUR_OPTIONS,
-          day: day,
-          dayOptions: DAY_OPTIONS,
-          onChange: this.onChangeFields
-        });
-      case _services__WEBPACK_IMPORTED_MODULE_6__["MONTH"]:
-        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_cron_monthly__WEBPACK_IMPORTED_MODULE_10__["CronMonthly"], {
-          minute: minute,
-          minuteOptions: MINUTE_OPTIONS,
-          hour: hour,
-          hourOptions: HOUR_OPTIONS,
-          date: date,
-          dateOptions: DATE_OPTIONS,
-          onChange: this.onChangeFields
-        });
-      case _services__WEBPACK_IMPORTED_MODULE_6__["YEAR"]:
-        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_cron_yearly__WEBPACK_IMPORTED_MODULE_11__["CronYearly"], {
-          minute: minute,
-          minuteOptions: MINUTE_OPTIONS,
-          hour: hour,
-          hourOptions: HOUR_OPTIONS,
-          date: date,
-          dateOptions: DATE_OPTIONS,
-          month: month,
-          monthOptions: MONTH_OPTIONS,
-          onChange: this.onChangeFields
-        });
-      default:
-        return;
+  _createClass(CronEditor, [{
+    key: "renderForm",
+    value: function renderForm() {
+      var frequency = this.props.frequency;
+      var _this$state = this.state,
+        minute = _this$state.minute,
+        hour = _this$state.hour,
+        day = _this$state.day,
+        date = _this$state.date,
+        month = _this$state.month;
+      switch (frequency) {
+        case _services__WEBPACK_IMPORTED_MODULE_6__["MINUTE"]:
+          return;
+        case _services__WEBPACK_IMPORTED_MODULE_6__["HOUR"]:
+          return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_cron_hourly__WEBPACK_IMPORTED_MODULE_7__["CronHourly"], {
+            minute: minute,
+            minuteOptions: MINUTE_OPTIONS,
+            onChange: this.onChangeFields
+          });
+        case _services__WEBPACK_IMPORTED_MODULE_6__["DAY"]:
+          return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_cron_daily__WEBPACK_IMPORTED_MODULE_8__["CronDaily"], {
+            minute: minute,
+            minuteOptions: MINUTE_OPTIONS,
+            hour: hour,
+            hourOptions: HOUR_OPTIONS,
+            onChange: this.onChangeFields
+          });
+        case _services__WEBPACK_IMPORTED_MODULE_6__["WEEK"]:
+          return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_cron_weekly__WEBPACK_IMPORTED_MODULE_9__["CronWeekly"], {
+            minute: minute,
+            minuteOptions: MINUTE_OPTIONS,
+            hour: hour,
+            hourOptions: HOUR_OPTIONS,
+            day: day,
+            dayOptions: DAY_OPTIONS,
+            onChange: this.onChangeFields
+          });
+        case _services__WEBPACK_IMPORTED_MODULE_6__["MONTH"]:
+          return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_cron_monthly__WEBPACK_IMPORTED_MODULE_10__["CronMonthly"], {
+            minute: minute,
+            minuteOptions: MINUTE_OPTIONS,
+            hour: hour,
+            hourOptions: HOUR_OPTIONS,
+            date: date,
+            dateOptions: DATE_OPTIONS,
+            onChange: this.onChangeFields
+          });
+        case _services__WEBPACK_IMPORTED_MODULE_6__["YEAR"]:
+          return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_cron_yearly__WEBPACK_IMPORTED_MODULE_11__["CronYearly"], {
+            minute: minute,
+            minuteOptions: MINUTE_OPTIONS,
+            hour: hour,
+            hourOptions: HOUR_OPTIONS,
+            date: date,
+            dateOptions: DATE_OPTIONS,
+            month: month,
+            monthOptions: MONTH_OPTIONS,
+            onChange: this.onChangeFields
+          });
+        default:
+          return;
+      }
     }
-  }
-  render() {
-    const {
-      frequency
-    } = this.props;
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_5__["EuiFormRow"], {
-      label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
-        id: "opensearchUi.cronEditor.fieldFrequencyLabel",
-        defaultMessage: "Frequency"
-      }),
-      fullWidth: true
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_5__["EuiSelect"], {
-      options: UNITS,
-      value: frequency,
-      onChange: e => this.onChangeFrequency(e.target.value),
-      fullWidth: true,
-      prepend: _osd_i18n__WEBPACK_IMPORTED_MODULE_4__["i18n"].translate('opensearchUi.cronEditor.textEveryLabel', {
-        defaultMessage: 'Every'
-      }),
-      "data-test-subj": "cronFrequencySelect"
-    })), this.renderForm());
-  }
-}
+  }, {
+    key: "render",
+    value: function render() {
+      var _this2 = this;
+      var frequency = this.props.frequency;
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_5__["EuiFormRow"], {
+        label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
+          id: "opensearchUi.cronEditor.fieldFrequencyLabel",
+          defaultMessage: "Frequency"
+        }),
+        fullWidth: true
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_5__["EuiSelect"], {
+        options: UNITS,
+        value: frequency,
+        onChange: function onChange(e) {
+          return _this2.onChangeFrequency(e.target.value);
+        },
+        fullWidth: true,
+        prepend: _osd_i18n__WEBPACK_IMPORTED_MODULE_4__["i18n"].translate('opensearchUi.cronEditor.textEveryLabel', {
+          defaultMessage: 'Every'
+        }),
+        "data-test-subj": "cronFrequencySelect"
+      })), this.renderForm());
+    }
+  }], [{
+    key: "getDerivedStateFromProps",
+    value: function getDerivedStateFromProps(props) {
+      var cronExpression = props.cronExpression;
+      return Object(_services__WEBPACK_IMPORTED_MODULE_6__["cronExpressionToParts"])(cronExpression);
+    }
+  }]);
+  return CronEditor;
+}(react__WEBPACK_IMPORTED_MODULE_0__["Component"]);
 _defineProperty(CronEditor, "propTypes", {
   fieldToPreferredValueMap: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.object.isRequired,
   frequency: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string.isRequired,
@@ -9838,29 +10250,32 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const CronHourly = ({
-  minute,
-  minuteOptions,
-  onChange
-}) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFormRow"], {
-  label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
-    id: "opensearchUi.cronEditor.cronHourly.fieldTimeLabel",
-    defaultMessage: "Minute"
-  }),
-  fullWidth: true,
-  "data-test-subj": "cronFrequencyConfiguration"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
-  options: minuteOptions,
-  value: minute,
-  onChange: e => onChange({
-    minute: e.target.value
-  }),
-  fullWidth: true,
-  prepend: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronHourly.fieldMinute.textAtLabel', {
-    defaultMessage: 'At'
-  }),
-  "data-test-subj": "cronFrequencyHourlyMinuteSelect"
-})));
+var CronHourly = function CronHourly(_ref) {
+  var minute = _ref.minute,
+    minuteOptions = _ref.minuteOptions,
+    _onChange = _ref.onChange;
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFormRow"], {
+    label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
+      id: "opensearchUi.cronEditor.cronHourly.fieldTimeLabel",
+      defaultMessage: "Minute"
+    }),
+    fullWidth: true,
+    "data-test-subj": "cronFrequencyConfiguration"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
+    options: minuteOptions,
+    value: minute,
+    onChange: function onChange(e) {
+      return _onChange({
+        minute: e.target.value
+      });
+    },
+    fullWidth: true,
+    prepend: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronHourly.fieldMinute.textAtLabel', {
+      defaultMessage: 'At'
+    }),
+    "data-test-subj": "cronFrequencyHourlyMinuteSelect"
+  })));
+};
 CronHourly.propTypes = {
   minute: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string.isRequired,
   minuteOptions: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.array.isRequired,
@@ -9924,70 +10339,77 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const CronMonthly = ({
-  minute,
-  minuteOptions,
-  hour,
-  hourOptions,
-  date,
-  dateOptions,
-  onChange
-}) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFormRow"], {
-  label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
-    id: "opensearchUi.cronEditor.cronMonthly.fieldDateLabel",
-    defaultMessage: "Date"
-  }),
-  fullWidth: true,
-  "data-test-subj": "cronFrequencyConfiguration"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
-  options: dateOptions,
-  value: date,
-  onChange: e => onChange({
-    date: e.target.value
-  }),
-  fullWidth: true,
-  prepend: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronMonthly.textOnTheLabel', {
-    defaultMessage: 'On the'
-  }),
-  "data-test-subj": "cronFrequencyMonthlyDateSelect"
-})), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFormRow"], {
-  label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
-    id: "opensearchUi.cronEditor.cronMonthly.fieldTimeLabel",
-    defaultMessage: "Time"
-  }),
-  fullWidth: true,
-  "data-test-subj": "cronFrequencyConfiguration"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexGroup"], {
-  gutterSize: "xs"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexItem"], {
-  grow: false
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
-  options: hourOptions,
-  value: hour,
-  "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronMonthly.hourSelectLabel', {
-    defaultMessage: 'Hour'
-  }),
-  onChange: e => onChange({
-    hour: e.target.value
-  }),
-  fullWidth: true,
-  prepend: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronMonthly.fieldHour.textAtLabel', {
-    defaultMessage: 'At'
-  }),
-  "data-test-subj": "cronFrequencyMonthlyHourSelect"
-})), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
-  options: minuteOptions,
-  value: minute,
-  "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronMonthly.minuteSelectLabel', {
-    defaultMessage: 'Minute'
-  }),
-  onChange: e => onChange({
-    minute: e.target.value
-  }),
-  fullWidth: true,
-  prepend: ":",
-  "data-test-subj": "cronFrequencyMonthlyMinuteSelect"
-})))));
+var CronMonthly = function CronMonthly(_ref) {
+  var minute = _ref.minute,
+    minuteOptions = _ref.minuteOptions,
+    hour = _ref.hour,
+    hourOptions = _ref.hourOptions,
+    date = _ref.date,
+    dateOptions = _ref.dateOptions,
+    _onChange = _ref.onChange;
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFormRow"], {
+    label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
+      id: "opensearchUi.cronEditor.cronMonthly.fieldDateLabel",
+      defaultMessage: "Date"
+    }),
+    fullWidth: true,
+    "data-test-subj": "cronFrequencyConfiguration"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
+    options: dateOptions,
+    value: date,
+    onChange: function onChange(e) {
+      return _onChange({
+        date: e.target.value
+      });
+    },
+    fullWidth: true,
+    prepend: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronMonthly.textOnTheLabel', {
+      defaultMessage: 'On the'
+    }),
+    "data-test-subj": "cronFrequencyMonthlyDateSelect"
+  })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFormRow"], {
+    label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
+      id: "opensearchUi.cronEditor.cronMonthly.fieldTimeLabel",
+      defaultMessage: "Time"
+    }),
+    fullWidth: true,
+    "data-test-subj": "cronFrequencyConfiguration"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexGroup"], {
+    gutterSize: "xs"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexItem"], {
+    grow: false
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
+    options: hourOptions,
+    value: hour,
+    "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronMonthly.hourSelectLabel', {
+      defaultMessage: 'Hour'
+    }),
+    onChange: function onChange(e) {
+      return _onChange({
+        hour: e.target.value
+      });
+    },
+    fullWidth: true,
+    prepend: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronMonthly.fieldHour.textAtLabel', {
+      defaultMessage: 'At'
+    }),
+    "data-test-subj": "cronFrequencyMonthlyHourSelect"
+  })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
+    options: minuteOptions,
+    value: minute,
+    "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronMonthly.minuteSelectLabel', {
+      defaultMessage: 'Minute'
+    }),
+    onChange: function onChange(e) {
+      return _onChange({
+        minute: e.target.value
+      });
+    },
+    fullWidth: true,
+    prepend: ":",
+    "data-test-subj": "cronFrequencyMonthlyMinuteSelect"
+  })))));
+};
 CronMonthly.propTypes = {
   minute: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string.isRequired,
   minuteOptions: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.array.isRequired,
@@ -10055,70 +10477,77 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const CronWeekly = ({
-  minute,
-  minuteOptions,
-  hour,
-  hourOptions,
-  day,
-  dayOptions,
-  onChange
-}) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFormRow"], {
-  label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
-    id: "opensearchUi.cronEditor.cronWeekly.fieldDateLabel",
-    defaultMessage: "Day"
-  }),
-  fullWidth: true,
-  "data-test-subj": "cronFrequencyConfiguration"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
-  options: dayOptions,
-  value: day,
-  onChange: e => onChange({
-    day: e.target.value
-  }),
-  fullWidth: true,
-  prepend: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronWeekly.textOnLabel', {
-    defaultMessage: 'On'
-  }),
-  "data-test-subj": "cronFrequencyWeeklyDaySelect"
-})), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFormRow"], {
-  label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
-    id: "opensearchUi.cronEditor.cronWeekly.fieldTimeLabel",
-    defaultMessage: "Time"
-  }),
-  fullWidth: true,
-  "data-test-subj": "cronFrequencyConfiguration"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexGroup"], {
-  gutterSize: "xs"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexItem"], {
-  grow: false
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
-  options: hourOptions,
-  value: hour,
-  "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronWeekly.hourSelectLabel', {
-    defaultMessage: 'Hour'
-  }),
-  onChange: e => onChange({
-    hour: e.target.value
-  }),
-  fullWidth: true,
-  prepend: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronWeekly.fieldHour.textAtLabel', {
-    defaultMessage: 'At'
-  }),
-  "data-test-subj": "cronFrequencyWeeklyHourSelect"
-})), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
-  options: minuteOptions,
-  value: minute,
-  onChange: e => onChange({
-    minute: e.target.value
-  }),
-  "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronWeekly.minuteSelectLabel', {
-    defaultMessage: 'Minute'
-  }),
-  fullWidth: true,
-  prepend: ":",
-  "data-test-subj": "cronFrequencyWeeklyMinuteSelect"
-})))));
+var CronWeekly = function CronWeekly(_ref) {
+  var minute = _ref.minute,
+    minuteOptions = _ref.minuteOptions,
+    hour = _ref.hour,
+    hourOptions = _ref.hourOptions,
+    day = _ref.day,
+    dayOptions = _ref.dayOptions,
+    _onChange = _ref.onChange;
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFormRow"], {
+    label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
+      id: "opensearchUi.cronEditor.cronWeekly.fieldDateLabel",
+      defaultMessage: "Day"
+    }),
+    fullWidth: true,
+    "data-test-subj": "cronFrequencyConfiguration"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
+    options: dayOptions,
+    value: day,
+    onChange: function onChange(e) {
+      return _onChange({
+        day: e.target.value
+      });
+    },
+    fullWidth: true,
+    prepend: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronWeekly.textOnLabel', {
+      defaultMessage: 'On'
+    }),
+    "data-test-subj": "cronFrequencyWeeklyDaySelect"
+  })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFormRow"], {
+    label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
+      id: "opensearchUi.cronEditor.cronWeekly.fieldTimeLabel",
+      defaultMessage: "Time"
+    }),
+    fullWidth: true,
+    "data-test-subj": "cronFrequencyConfiguration"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexGroup"], {
+    gutterSize: "xs"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexItem"], {
+    grow: false
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
+    options: hourOptions,
+    value: hour,
+    "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronWeekly.hourSelectLabel', {
+      defaultMessage: 'Hour'
+    }),
+    onChange: function onChange(e) {
+      return _onChange({
+        hour: e.target.value
+      });
+    },
+    fullWidth: true,
+    prepend: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronWeekly.fieldHour.textAtLabel', {
+      defaultMessage: 'At'
+    }),
+    "data-test-subj": "cronFrequencyWeeklyHourSelect"
+  })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
+    options: minuteOptions,
+    value: minute,
+    onChange: function onChange(e) {
+      return _onChange({
+        minute: e.target.value
+      });
+    },
+    "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronWeekly.minuteSelectLabel', {
+      defaultMessage: 'Minute'
+    }),
+    fullWidth: true,
+    prepend: ":",
+    "data-test-subj": "cronFrequencyWeeklyMinuteSelect"
+  })))));
+};
 CronWeekly.propTypes = {
   minute: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string.isRequired,
   minuteOptions: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.array.isRequired,
@@ -10186,90 +10615,99 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const CronYearly = ({
-  minute,
-  minuteOptions,
-  hour,
-  hourOptions,
-  date,
-  dateOptions,
-  month,
-  monthOptions,
-  onChange
-}) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFormRow"], {
-  label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
-    id: "opensearchUi.cronEditor.cronYearly.fieldMonthLabel",
-    defaultMessage: "Month"
-  }),
-  fullWidth: true,
-  "data-test-subj": "cronFrequencyConfiguration"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
-  options: monthOptions,
-  value: month,
-  onChange: e => onChange({
-    month: e.target.value
-  }),
-  fullWidth: true,
-  prepend: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronYearly.fieldMonth.textInLabel', {
-    defaultMessage: 'In'
-  }),
-  "data-test-subj": "cronFrequencyYearlyMonthSelect"
-})), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFormRow"], {
-  label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
-    id: "opensearchUi.cronEditor.cronYearly.fieldDateLabel",
-    defaultMessage: "Date"
-  }),
-  fullWidth: true,
-  "data-test-subj": "cronFrequencyConfiguration"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
-  options: dateOptions,
-  value: date,
-  onChange: e => onChange({
-    date: e.target.value
-  }),
-  fullWidth: true,
-  prepend: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronYearly.fieldDate.textOnTheLabel', {
-    defaultMessage: 'On the'
-  }),
-  "data-test-subj": "cronFrequencyYearlyDateSelect"
-})), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFormRow"], {
-  label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
-    id: "opensearchUi.cronEditor.cronYearly.fieldTimeLabel",
-    defaultMessage: "Time"
-  }),
-  fullWidth: true,
-  "data-test-subj": "cronFrequencyConfiguration"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexGroup"], {
-  gutterSize: "xs"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexItem"], {
-  grow: false
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
-  options: hourOptions,
-  value: hour,
-  "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronYearly.hourSelectLabel', {
-    defaultMessage: 'Hour'
-  }),
-  onChange: e => onChange({
-    hour: e.target.value
-  }),
-  fullWidth: true,
-  prepend: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronYearly.fieldHour.textAtLabel', {
-    defaultMessage: 'At'
-  }),
-  "data-test-subj": "cronFrequencyYearlyHourSelect"
-})), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
-  options: minuteOptions,
-  value: minute,
-  "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronYearly.minuteSelectLabel', {
-    defaultMessage: 'Minute'
-  }),
-  onChange: e => onChange({
-    minute: e.target.value
-  }),
-  fullWidth: true,
-  prepend: ":",
-  "data-test-subj": "cronFrequencyYearlyMinuteSelect"
-})))));
+var CronYearly = function CronYearly(_ref) {
+  var minute = _ref.minute,
+    minuteOptions = _ref.minuteOptions,
+    hour = _ref.hour,
+    hourOptions = _ref.hourOptions,
+    date = _ref.date,
+    dateOptions = _ref.dateOptions,
+    month = _ref.month,
+    monthOptions = _ref.monthOptions,
+    _onChange = _ref.onChange;
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFormRow"], {
+    label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
+      id: "opensearchUi.cronEditor.cronYearly.fieldMonthLabel",
+      defaultMessage: "Month"
+    }),
+    fullWidth: true,
+    "data-test-subj": "cronFrequencyConfiguration"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
+    options: monthOptions,
+    value: month,
+    onChange: function onChange(e) {
+      return _onChange({
+        month: e.target.value
+      });
+    },
+    fullWidth: true,
+    prepend: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronYearly.fieldMonth.textInLabel', {
+      defaultMessage: 'In'
+    }),
+    "data-test-subj": "cronFrequencyYearlyMonthSelect"
+  })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFormRow"], {
+    label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
+      id: "opensearchUi.cronEditor.cronYearly.fieldDateLabel",
+      defaultMessage: "Date"
+    }),
+    fullWidth: true,
+    "data-test-subj": "cronFrequencyConfiguration"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
+    options: dateOptions,
+    value: date,
+    onChange: function onChange(e) {
+      return _onChange({
+        date: e.target.value
+      });
+    },
+    fullWidth: true,
+    prepend: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronYearly.fieldDate.textOnTheLabel', {
+      defaultMessage: 'On the'
+    }),
+    "data-test-subj": "cronFrequencyYearlyDateSelect"
+  })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFormRow"], {
+    label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
+      id: "opensearchUi.cronEditor.cronYearly.fieldTimeLabel",
+      defaultMessage: "Time"
+    }),
+    fullWidth: true,
+    "data-test-subj": "cronFrequencyConfiguration"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexGroup"], {
+    gutterSize: "xs"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexItem"], {
+    grow: false
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
+    options: hourOptions,
+    value: hour,
+    "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronYearly.hourSelectLabel', {
+      defaultMessage: 'Hour'
+    }),
+    onChange: function onChange(e) {
+      return _onChange({
+        hour: e.target.value
+      });
+    },
+    fullWidth: true,
+    prepend: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronYearly.fieldHour.textAtLabel', {
+      defaultMessage: 'At'
+    }),
+    "data-test-subj": "cronFrequencyYearlyHourSelect"
+  })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiSelect"], {
+    options: minuteOptions,
+    value: minute,
+    "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('opensearchUi.cronEditor.cronYearly.minuteSelectLabel', {
+      defaultMessage: 'Minute'
+    }),
+    onChange: function onChange(e) {
+      return _onChange({
+        minute: e.target.value
+      });
+    },
+    fullWidth: true,
+    prepend: ":",
+    "data-test-subj": "cronFrequencyYearlyMinuteSelect"
+  })))));
+};
 CronYearly.propTypes = {
   minute: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string.isRequired,
   minuteOptions: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.array.isRequired,
@@ -10391,14 +10829,14 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const MINUTE = 'MINUTE';
-const HOUR = 'HOUR';
-const DAY = 'DAY';
-const WEEK = 'WEEK';
-const MONTH = 'MONTH';
-const YEAR = 'YEAR';
+var MINUTE = 'MINUTE';
+var HOUR = 'HOUR';
+var DAY = 'DAY';
+var WEEK = 'WEEK';
+var MONTH = 'MONTH';
+var YEAR = 'YEAR';
 function cronExpressionToParts(expression) {
-  const parsedCron = {
+  var parsedCron = {
     second: undefined,
     minute: undefined,
     hour: undefined,
@@ -10406,7 +10844,7 @@ function cronExpressionToParts(expression) {
     date: undefined,
     month: undefined
   };
-  const parts = expression.split(' ');
+  var parts = expression.split(' ');
   if (parts.length >= 1) {
     parsedCron.second = parts[0];
   }
@@ -10427,15 +10865,14 @@ function cronExpressionToParts(expression) {
   }
   return parsedCron;
 }
-function cronPartsToExpression({
-  second,
-  minute,
-  hour,
-  day,
-  date,
-  month
-}) {
-  return `${second} ${minute} ${hour} ${date} ${month} ${day}`;
+function cronPartsToExpression(_ref) {
+  var second = _ref.second,
+    minute = _ref.minute,
+    hour = _ref.hour,
+    day = _ref.day,
+    date = _ref.date,
+    month = _ref.month;
+  return "".concat(second, " ").concat(minute, " ").concat(hour, " ").concat(date, " ").concat(month, " ").concat(day);
 }
 
 /***/ }),
@@ -10488,7 +10925,7 @@ __webpack_require__.r(__webpack_exports__);
 
 // The international ISO standard dictates Monday as the first day of the week, but cron patterns
 // use Sunday as the first day, so we're going with the cron way.
-const dayOrdinalToDayNameMap = {
+var dayOrdinalToDayNameMap = {
   0: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('opensearchUi.cronEditor.day.sunday', {
     defaultMessage: 'Sunday'
   }),
@@ -10511,7 +10948,7 @@ const dayOrdinalToDayNameMap = {
     defaultMessage: 'Saturday'
   })
 };
-const monthOrdinalToMonthNameMap = {
+var monthOrdinalToMonthNameMap = {
   0: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('opensearchUi.cronEditor.month.january', {
     defaultMessage: 'January'
   }),
@@ -10559,9 +10996,9 @@ function getOrdinalValue(number) {
   // TODO: https://github.com/elastic/kibana/issues/27136
 
   // Protects against falsey (including 0) values
-  const num = number && number.toString();
-  let lastDigit = num && num.substr(-1);
-  let ordinal;
+  var num = number && number.toString();
+  var lastDigit = num && num.substr(-1);
+  var ordinal;
   if (!lastDigit) {
     return number;
   }
@@ -10579,7 +11016,7 @@ function getOrdinalValue(number) {
     default:
       ordinal = 'th';
   }
-  return `${num}${ordinal}`;
+  return "".concat(num).concat(ordinal);
 }
 function getDayName(dayOrdinal) {
   return dayOrdinalToDayNameMap[dayOrdinal];
@@ -10762,39 +11199,39 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-function JsonEditorComp({
-  label,
-  helpText,
-  onUpdate,
-  value,
-  defaultValue,
-  euiCodeEditorProps,
-  error: propsError
-}) {
-  const {
-    content,
-    setContent,
-    error: internalError,
-    isControlled
-  } = Object(_use_json__WEBPACK_IMPORTED_MODULE_3__["useJson"])({
-    defaultValue,
-    onUpdate,
-    value
-  });
-  const debouncedSetContent = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => {
+function JsonEditorComp(_ref) {
+  var label = _ref.label,
+    helpText = _ref.helpText,
+    onUpdate = _ref.onUpdate,
+    value = _ref.value,
+    defaultValue = _ref.defaultValue,
+    euiCodeEditorProps = _ref.euiCodeEditorProps,
+    propsError = _ref.error;
+  var _useJson = Object(_use_json__WEBPACK_IMPORTED_MODULE_3__["useJson"])({
+      defaultValue: defaultValue,
+      onUpdate: onUpdate,
+      value: value
+    }),
+    content = _useJson.content,
+    setContent = _useJson.setContent,
+    internalError = _useJson.error,
+    isControlled = _useJson.isControlled;
+  var debouncedSetContent = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
     return Object(lodash__WEBPACK_IMPORTED_MODULE_2__["debounce"])(setContent, 300);
   }, [setContent]);
 
   // We let the consumer control the validation and the error message.
-  const error = isControlled ? propsError : internalError;
-  const onEuiCodeEditorChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(updated => {
+  var error = isControlled ? propsError : internalError;
+  var onEuiCodeEditorChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (updated) {
     if (isControlled) {
       onUpdate({
         data: {
           raw: updated,
-          format: () => JSON.parse(updated)
+          format: function format() {
+            return JSON.parse(updated);
+          }
         },
-        validate: () => {
+        validate: function validate() {
           try {
             JSON.parse(updated);
             return true;
@@ -10832,7 +11269,7 @@ function JsonEditorComp({
     onChange: onEuiCodeEditorChange
   }, euiCodeEditorProps)));
 }
-const JsonEditor = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.memo(JsonEditorComp);
+var JsonEditor = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.memo(JsonEditorComp);
 
 /***/ }),
 
@@ -10851,6 +11288,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _static_validators_string__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../../static/validators/string */ "./static/validators/string/index.ts");
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -10884,19 +11327,27 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const stringifyJson = json => Object.keys(json).length ? JSON.stringify(json, null, 2) : '{\n\n}';
-const useJson = ({
-  defaultValue = {},
-  onUpdate,
-  value
-}) => {
-  const isControlled = value !== undefined;
-  const isMounted = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(false);
-  const [content, setContent] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(isControlled ? value : stringifyJson(defaultValue));
-  const [error, setError] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(null);
-  const validate = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => {
+var stringifyJson = function stringifyJson(json) {
+  return Object.keys(json).length ? JSON.stringify(json, null, 2) : '{\n\n}';
+};
+var useJson = function useJson(_ref) {
+  var _ref$defaultValue = _ref.defaultValue,
+    defaultValue = _ref$defaultValue === void 0 ? {} : _ref$defaultValue,
+    onUpdate = _ref.onUpdate,
+    value = _ref.value;
+  var isControlled = value !== undefined;
+  var isMounted = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(false);
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(isControlled ? value : stringifyJson(defaultValue)),
+    _useState2 = _slicedToArray(_useState, 2),
+    content = _useState2[0],
+    setContent = _useState2[1];
+  var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(null),
+    _useState4 = _slicedToArray(_useState3, 2),
+    error = _useState4[0],
+    setError = _useState4[1];
+  var validate = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
     // We allow empty string as it will be converted to "{}""
-    const isValid = content.trim() === '' ? true : Object(_static_validators_string__WEBPACK_IMPORTED_MODULE_2__["isJSON"])(content);
+    var isValid = content.trim() === '' ? true : Object(_static_validators_string__WEBPACK_IMPORTED_MODULE_2__["isJSON"])(content);
     if (!isValid) {
       setError(_osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('opensearchUi.validation.string.invalidJSONError', {
         defaultMessage: 'Invalid JSON'
@@ -10906,36 +11357,36 @@ const useJson = ({
     }
     return isValid;
   }, [content]);
-  const formatContent = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => {
-    const isValid = validate();
-    const data = isValid && content.trim() !== '' ? JSON.parse(content) : {};
+  var formatContent = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    var isValid = validate();
+    var data = isValid && content.trim() !== '' ? JSON.parse(content) : {};
     return data;
   }, [validate, content]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     if (!isMounted.current || isControlled) {
       return;
     }
-    const isValid = validate();
+    var isValid = validate();
     onUpdate({
       data: {
         raw: content,
         format: formatContent
       },
-      validate,
-      isValid
+      validate: validate,
+      isValid: isValid
     });
   }, [onUpdate, content, formatContent, validate, isControlled]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     isMounted.current = true;
-    return () => {
+    return function () {
       isMounted.current = false;
     };
   }, []);
   return {
-    content,
-    setContent,
-    error,
-    isControlled
+    content: content,
+    setContent: setContent,
+    error: error,
+    isControlled: isControlled
   };
 };
 
@@ -11001,6 +11452,9 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__);
+var _excluded = ["inline", "children"];
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -11033,11 +11487,10 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const SectionLoading = ({
-  inline,
-  children,
-  ...rest
-}) => {
+var SectionLoading = function SectionLoading(_ref) {
+  var inline = _ref.inline,
+    children = _ref.children,
+    rest = _objectWithoutProperties(_ref, _excluded);
   if (inline) {
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexGroup"], {
       justifyContent: "flexStart",
@@ -11116,39 +11569,39 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function FormWizard({
-  texts,
-  defaultActiveStep,
-  defaultValue,
-  apiError,
-  isEditing,
-  isSaving,
-  onSave,
-  onChange,
-  children,
-  rightContentNav
-}) {
+function FormWizard(_ref) {
+  var texts = _ref.texts,
+    defaultActiveStep = _ref.defaultActiveStep,
+    defaultValue = _ref.defaultValue,
+    apiError = _ref.apiError,
+    isEditing = _ref.isEditing,
+    isSaving = _ref.isSaving,
+    onSave = _ref.onSave,
+    onChange = _ref.onChange,
+    children = _ref.children,
+    rightContentNav = _ref.rightContentNav;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_form_wizard_context__WEBPACK_IMPORTED_MODULE_2__["FormWizardProvider"], {
     defaultValue: defaultValue,
     isEditing: isEditing,
     onSave: onSave,
     onChange: onChange,
     defaultActiveStep: defaultActiveStep
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_form_wizard_context__WEBPACK_IMPORTED_MODULE_2__["FormWizardConsumer"], null, ({
-    activeStepIndex,
-    lastStep,
-    steps,
-    isCurrentStepValid,
-    navigateToStep,
-    activeStepId
-  }) => {
-    const stepsRequiredArray = Object.values(steps).map(step => Boolean(step.isRequired) && step.isComplete === false);
-    const getIsStepDisabled = stepIndex => {
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_form_wizard_context__WEBPACK_IMPORTED_MODULE_2__["FormWizardConsumer"], null, function (_ref2) {
+    var activeStepIndex = _ref2.activeStepIndex,
+      lastStep = _ref2.lastStep,
+      steps = _ref2.steps,
+      isCurrentStepValid = _ref2.isCurrentStepValid,
+      navigateToStep = _ref2.navigateToStep,
+      activeStepId = _ref2.activeStepId;
+    var stepsRequiredArray = Object.values(steps).map(function (step) {
+      return Boolean(step.isRequired) && step.isComplete === false;
+    });
+    var getIsStepDisabled = function getIsStepDisabled(stepIndex) {
       // Disable all steps when the current step is invalid
       if (stepIndex !== activeStepIndex && isCurrentStepValid === false) {
         return true;
       }
-      let isDisabled = false;
+      var isDisabled = false;
       if (stepIndex > activeStepIndex + 1) {
         /**
          * Rule explained:
@@ -11157,7 +11610,7 @@ function FormWizard({
          * - for the rest, the step is disabled if any of the previous step (_greater_ than the current
          * active step), is marked as isRequired **AND** has not been completed.
          */
-        isDisabled = stepsRequiredArray.reduce((acc, isRequired, i) => {
+        isDisabled = stepsRequiredArray.reduce(function (acc, isRequired, i) {
           if (acc === true || i <= activeStepIndex || i >= stepIndex) {
             return acc;
           }
@@ -11166,30 +11619,31 @@ function FormWizard({
       }
       return isDisabled;
     };
-    const euiSteps = Object.values(steps).map(({
-      index,
-      label
-    }) => {
+    var euiSteps = Object.values(steps).map(function (_ref3) {
+      var index = _ref3.index,
+        label = _ref3.label;
       return {
         title: label,
         isComplete: activeStepIndex > index,
         isSelected: activeStepIndex === index,
         disabled: getIsStepDisabled(index),
-        onClick: () => navigateToStep(index)
+        onClick: function onClick() {
+          return navigateToStep(index);
+        }
       };
     });
-    const getRightContentNav = () => {
+    var getRightContentNav = function getRightContentNav() {
       if (typeof rightContentNav === 'function') {
         return rightContentNav(activeStepId);
       }
       return rightContentNav;
     };
-    const onBack = () => {
-      const prevStep = activeStepIndex - 1;
+    var onBack = function onBack() {
+      var prevStep = activeStepIndex - 1;
       navigateToStep(prevStep);
     };
-    const onNext = () => {
-      const nextStep = activeStepIndex + 1;
+    var onNext = function onNext() {
+      var nextStep = activeStepIndex + 1;
       navigateToStep(nextStep);
     };
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiStepsHorizontal"], {
@@ -11228,6 +11682,21 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "react");
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _multi_content__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../multi_content */ "./public/forms/multi_content/index.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -11260,107 +11729,124 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const formWizardContext = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["createContext"])({});
-const FormWizardProvider = Object(_multi_content__WEBPACK_IMPORTED_MODULE_1__["WithMultiContent"])(function FormWizardProvider({
-  children,
-  defaultActiveStep = 0,
-  isEditing,
-  onSave
-}) {
+var formWizardContext = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["createContext"])({});
+var FormWizardProvider = Object(_multi_content__WEBPACK_IMPORTED_MODULE_1__["WithMultiContent"])(function FormWizardProvider(_ref) {
   var _state$steps$state$ac;
-  const {
-    getData,
-    validate,
-    validation
-  } = Object(_multi_content__WEBPACK_IMPORTED_MODULE_1__["useMultiContentContext"])();
-  const [state, setState] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])({
-    activeStepIndex: defaultActiveStep,
-    steps: {}
-  });
-  const activeStepId = (_state$steps$state$ac = state.steps[state.activeStepIndex]) === null || _state$steps$state$ac === void 0 ? void 0 : _state$steps$state$ac.id;
-  const lastStep = Object.keys(state.steps).length - 1;
-  const isCurrentStepValid = validation.contents[activeStepId];
-  const addStep = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])((id, label, isRequired = false) => {
-    setState(prev => {
-      const index = Object.keys(prev.steps).length;
-      return {
-        ...prev,
-        steps: {
-          ...prev.steps,
-          [index]: {
-            id,
-            index,
-            label,
-            isRequired,
-            isComplete: isEditing !== null && isEditing !== void 0 ? isEditing : false
-          }
-        }
-      };
+  var children = _ref.children,
+    _ref$defaultActiveSte = _ref.defaultActiveStep,
+    defaultActiveStep = _ref$defaultActiveSte === void 0 ? 0 : _ref$defaultActiveSte,
+    isEditing = _ref.isEditing,
+    onSave = _ref.onSave;
+  var _useMultiContentConte = Object(_multi_content__WEBPACK_IMPORTED_MODULE_1__["useMultiContentContext"])(),
+    getData = _useMultiContentConte.getData,
+    validate = _useMultiContentConte.validate,
+    validation = _useMultiContentConte.validation;
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])({
+      activeStepIndex: defaultActiveStep,
+      steps: {}
+    }),
+    _useState2 = _slicedToArray(_useState, 2),
+    state = _useState2[0],
+    setState = _useState2[1];
+  var activeStepId = (_state$steps$state$ac = state.steps[state.activeStepIndex]) === null || _state$steps$state$ac === void 0 ? void 0 : _state$steps$state$ac.id;
+  var lastStep = Object.keys(state.steps).length - 1;
+  var isCurrentStepValid = validation.contents[activeStepId];
+  var addStep = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (id, label) {
+    var isRequired = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : false;
+    setState(function (prev) {
+      var index = Object.keys(prev.steps).length;
+      return _objectSpread(_objectSpread({}, prev), {}, {
+        steps: _objectSpread(_objectSpread({}, prev.steps), {}, _defineProperty({}, index, {
+          id: id,
+          index: index,
+          label: label,
+          isRequired: isRequired,
+          isComplete: isEditing !== null && isEditing !== void 0 ? isEditing : false
+        }))
+      });
     });
   }, [isEditing]);
 
   /**
    * Get the step index from a step id.
    */
-  const getStepIndex = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(stepId => {
+  var getStepIndex = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (stepId) {
     if (typeof stepId === 'number') {
       return stepId;
     }
 
     // We provided a string stepId, we need to find the corresponding index
-    const targetStep = Object.values(state.steps).find(_step => _step.id === stepId);
+    var targetStep = Object.values(state.steps).find(function (_step) {
+      return _step.id === stepId;
+    });
     if (!targetStep) {
-      throw new Error(`Can't navigate to step "${stepId}" as there are no step with that ID.`);
+      throw new Error("Can't navigate to step \"".concat(stepId, "\" as there are no step with that ID."));
     }
     return targetStep.index;
   }, [state.steps]);
-  const navigateToStep = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(async stepId => {
-    // Before navigating away we validate the active content in the DOM
-    const isValid = await validate();
-
-    // If step is not valid do not go any further
-    if (!isValid) {
-      return;
-    }
-    const nextStepIndex = getStepIndex(stepId);
-    if (nextStepIndex > lastStep) {
-      // We are on the last step, save the data and don't go any further
-      onSave(getData());
-      return;
-    }
-
-    // Update the active step
-    setState(prev => {
-      const currentStep = prev.steps[prev.activeStepIndex];
-      const nextState = {
-        ...prev,
-        activeStepIndex: nextStepIndex
-      };
-      if (nextStepIndex > prev.activeStepIndex && !currentStep.isComplete) {
-        // Mark the current step as completed
-        nextState.steps[prev.activeStepIndex] = {
-          ...currentStep,
-          isComplete: true
-        };
-      }
-      return nextState;
-    });
-  }, [getStepIndex, validate, onSave, getData, lastStep]);
-  const value = {
-    ...state,
-    activeStepId,
-    lastStep,
-    isCurrentStepValid,
-    addStep,
-    navigateToStep
-  };
+  var navigateToStep = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])( /*#__PURE__*/function () {
+    var _ref2 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(stepId) {
+      var isValid, nextStepIndex;
+      return _regeneratorRuntime().wrap(function _callee$(_context) {
+        while (1) switch (_context.prev = _context.next) {
+          case 0:
+            _context.next = 2;
+            return validate();
+          case 2:
+            isValid = _context.sent;
+            if (isValid) {
+              _context.next = 5;
+              break;
+            }
+            return _context.abrupt("return");
+          case 5:
+            nextStepIndex = getStepIndex(stepId);
+            if (!(nextStepIndex > lastStep)) {
+              _context.next = 9;
+              break;
+            }
+            // We are on the last step, save the data and don't go any further
+            onSave(getData());
+            return _context.abrupt("return");
+          case 9:
+            // Update the active step
+            setState(function (prev) {
+              var currentStep = prev.steps[prev.activeStepIndex];
+              var nextState = _objectSpread(_objectSpread({}, prev), {}, {
+                activeStepIndex: nextStepIndex
+              });
+              if (nextStepIndex > prev.activeStepIndex && !currentStep.isComplete) {
+                // Mark the current step as completed
+                nextState.steps[prev.activeStepIndex] = _objectSpread(_objectSpread({}, currentStep), {}, {
+                  isComplete: true
+                });
+              }
+              return nextState;
+            });
+          case 10:
+          case "end":
+            return _context.stop();
+        }
+      }, _callee);
+    }));
+    return function (_x) {
+      return _ref2.apply(this, arguments);
+    };
+  }(), [getStepIndex, validate, onSave, getData, lastStep]);
+  var value = _objectSpread(_objectSpread({}, state), {}, {
+    activeStepId: activeStepId,
+    lastStep: lastStep,
+    isCurrentStepValid: isCurrentStepValid,
+    addStep: addStep,
+    navigateToStep: navigateToStep
+  });
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(formWizardContext.Provider, {
     value: value
   }, children);
 });
-const FormWizardConsumer = formWizardContext.Consumer;
+var FormWizardConsumer = formWizardContext.Consumer;
 function useFormWizardContext() {
-  const ctx = Object(react__WEBPACK_IMPORTED_MODULE_0__["useContext"])(formWizardContext);
+  var ctx = Object(react__WEBPACK_IMPORTED_MODULE_0__["useContext"])(formWizardContext);
   if (ctx === undefined) {
     throw new Error('useFormWizardContext() must be called within a <FormWizardProvider />');
   }
@@ -11385,6 +11871,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -11418,7 +11910,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const DEFAULT_TEXTS = {
+var DEFAULT_TEXTS = {
   back: _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('opensearchUi.formWizard.backButtonLabel', {
     defaultMessage: 'Back'
   }),
@@ -11432,23 +11924,19 @@ const DEFAULT_TEXTS = {
     defaultMessage: 'Saving...'
   })
 };
-const FormWizardNav = ({
-  activeStepIndex,
-  lastStep,
-  isStepValid,
-  isSaving,
-  onBack,
-  onNext,
-  texts,
-  getRightContent
-}) => {
-  const isLastStep = activeStepIndex === lastStep;
-  const labels = {
-    ...DEFAULT_TEXTS,
-    ...texts
-  };
-  const nextButtonLabel = isLastStep ? Boolean(isSaving) ? labels.saving : labels.save : labels.next;
-  const rightContent = getRightContent !== undefined ? getRightContent() : undefined;
+var FormWizardNav = function FormWizardNav(_ref) {
+  var activeStepIndex = _ref.activeStepIndex,
+    lastStep = _ref.lastStep,
+    isStepValid = _ref.isStepValid,
+    isSaving = _ref.isSaving,
+    onBack = _ref.onBack,
+    onNext = _ref.onNext,
+    texts = _ref.texts,
+    getRightContent = _ref.getRightContent;
+  var isLastStep = activeStepIndex === lastStep;
+  var labels = _objectSpread(_objectSpread({}, DEFAULT_TEXTS), texts);
+  var nextButtonLabel = isLastStep ? Boolean(isSaving) ? labels.saving : labels.save : labels.next;
+  var rightContent = getRightContent !== undefined ? getRightContent() : undefined;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexGroup"], {
     justifyContent: "spaceBetween"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], {
@@ -11522,17 +12010,15 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const FormWizardStep = ({
-  id,
-  label,
-  isRequired,
-  children
-}) => {
-  const {
-    activeStepId,
-    addStep
-  } = Object(_form_wizard_context__WEBPACK_IMPORTED_MODULE_1__["useFormWizardContext"])();
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+var FormWizardStep = function FormWizardStep(_ref) {
+  var id = _ref.id,
+    label = _ref.label,
+    isRequired = _ref.isRequired,
+    children = _ref.children;
+  var _useFormWizardContext = Object(_form_wizard_context__WEBPACK_IMPORTED_MODULE_1__["useFormWizardContext"])(),
+    activeStepId = _useFormWizardContext.activeStepId,
+    addStep = _useFormWizardContext.addStep;
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     addStep(id, label, isRequired);
   }, [id, label, isRequired, addStep]);
   return activeStepId === id ? children : null;
@@ -11804,23 +12290,22 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const multiContentContext = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["createContext"])({});
-function MultiContentProvider({
-  defaultValue,
-  onChange,
-  children
-}) {
-  const multiContent = Object(_use_multi_content__WEBPACK_IMPORTED_MODULE_1__["useMultiContent"])({
-    defaultValue,
-    onChange
+var multiContentContext = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["createContext"])({});
+function MultiContentProvider(_ref) {
+  var defaultValue = _ref.defaultValue,
+    onChange = _ref.onChange,
+    children = _ref.children;
+  var multiContent = Object(_use_multi_content__WEBPACK_IMPORTED_MODULE_1__["useMultiContent"])({
+    defaultValue: defaultValue,
+    onChange: onChange
   });
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(multiContentContext.Provider, {
     value: multiContent
   }, children);
 }
-const MultiContentConsumer = multiContentContext.Consumer;
+var MultiContentConsumer = multiContentContext.Consumer;
 function useMultiContentContext() {
-  const ctx = Object(react__WEBPACK_IMPORTED_MODULE_0__["useContext"])(multiContentContext);
+  var ctx = Object(react__WEBPACK_IMPORTED_MODULE_0__["useContext"])(multiContentContext);
   if (Object.keys(ctx).length === 0) {
     throw new Error('useMultiContentContext must be used within a <MultiContentProvider />');
   }
@@ -11833,24 +12318,23 @@ function useMultiContentContext() {
  * @param contentId The content id to be added to the "contents" map
  */
 function useContent(contentId) {
-  const isMounted = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(false);
-  const defaultValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(undefined);
-  const {
-    updateContentAt,
-    saveSnapshotAndRemoveContent,
-    getData,
-    getSingleContentData
-  } = useMultiContentContext();
-  const updateContent = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(content => {
+  var isMounted = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(false);
+  var defaultValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(undefined);
+  var _useMultiContentConte = useMultiContentContext(),
+    updateContentAt = _useMultiContentConte.updateContentAt,
+    saveSnapshotAndRemoveContent = _useMultiContentConte.saveSnapshotAndRemoveContent,
+    getData = _useMultiContentConte.getData,
+    getSingleContentData = _useMultiContentConte.getSingleContentData;
+  var updateContent = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (content) {
     updateContentAt(contentId, content);
   }, [contentId, updateContentAt]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
-    return () => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
+    return function () {
       // On unmount: save a snapshot of the data and remove content from our contents map
       saveSnapshotAndRemoveContent(contentId);
     };
   }, [contentId, saveSnapshotAndRemoveContent]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     if (isMounted.current === false) {
       isMounted.current = true;
     }
@@ -11862,9 +12346,9 @@ function useContent(contentId) {
   }
   return {
     defaultValue: defaultValue.current,
-    updateContent,
-    getData,
-    getSingleContentData
+    updateContent: updateContent,
+    getData: getData,
+    getSingleContentData: getSingleContentData
   };
 }
 
@@ -11882,6 +12366,21 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "useMultiContent", function() { return useMultiContent; });
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "react");
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -11913,23 +12412,28 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-function useMultiContent({
-  defaultValue,
-  onChange
-}) {
+function useMultiContent(_ref) {
+  var defaultValue = _ref.defaultValue,
+    onChange = _ref.onChange;
   /**
    * Each content validity is kept in this state. When updating a content with "updateContentAt()", we
    * update the state validity and trigger a re-render.
    */
-  const [validation, setValidation] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])({
-    isValid: true,
-    contents: {}
-  });
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])({
+      isValid: true,
+      contents: {}
+    }),
+    _useState2 = _slicedToArray(_useState, 2),
+    validation = _useState2[0],
+    setValidation = _useState2[1];
 
   /**
    * The updated data where a content current data is merged when it unmounts
    */
-  const [stateData, setStateData] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(defaultValue !== null && defaultValue !== void 0 ? defaultValue : {});
+  var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(defaultValue !== null && defaultValue !== void 0 ? defaultValue : {}),
+    _useState4 = _slicedToArray(_useState3, 2),
+    stateData = _useState4[0],
+    setStateData = _useState4[1];
 
   /**
    * A map object of all the active content(s) present in the DOM. In a multi step
@@ -11937,60 +12441,68 @@ function useMultiContent({
    * flow content, multiple content could be present.
    * When a content unmounts it will remove itself from this map.
    */
-  const contents = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])({});
-  const updateContentDataAt = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (updatedData) {
-    setStateData(prev => ({
-      ...prev,
-      ...updatedData
-    }));
+  var contents = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])({});
+  var updateContentDataAt = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (updatedData) {
+    setStateData(function (prev) {
+      return _objectSpread(_objectSpread({}, prev), updatedData);
+    });
   }, []);
 
   /**
    * Read the multi content data.
    */
-  const getData = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => {
+  var getData = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
     /**
      * If there is one or more active content(s) in the DOM, and it is valid,
      * we read its data and merge it into our stateData before returning it.
      */
-    const activeContentData = {};
-    for (const [id, _content] of Object.entries(contents.current)) {
+    var activeContentData = {};
+    var _loop = function _loop() {
+      var _Object$entries$_i = _slicedToArray(_Object$entries[_i], 2),
+        id = _Object$entries$_i[0],
+        _content = _Object$entries$_i[1];
       if (validation.contents[id] !== false) {
-        const contentData = _content.getData();
+        var contentData = _content.getData();
 
         // Replace the getData() handler with the cached value
-        _content.getData = () => contentData;
+        _content.getData = function () {
+          return contentData;
+        };
         activeContentData[id] = contentData;
       }
-    }
-    return {
-      ...stateData,
-      ...activeContentData
     };
+    for (var _i = 0, _Object$entries = Object.entries(contents.current); _i < _Object$entries.length; _i++) {
+      _loop();
+    }
+    return _objectSpread(_objectSpread({}, stateData), activeContentData);
   }, [stateData, validation]);
 
   /**
    * Read a single content data.
    */
-  const getSingleContentData = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(contentId => {
+  var getSingleContentData = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (contentId) {
     if (contents.current[contentId]) {
       return contents.current[contentId].getData();
     }
     return stateData[contentId];
   }, [stateData]);
-  const updateContentValidity = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(updatedData => {
-    let isAllContentValid = validation.isValid;
-    setValidation(prev => {
-      if (Object.entries(updatedData).every(([contentId, isValid]) => prev.contents[contentId] === isValid)) {
+  var updateContentValidity = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (updatedData) {
+    var isAllContentValid = validation.isValid;
+    setValidation(function (prev) {
+      if (Object.entries(updatedData).every(function (_ref2) {
+        var _ref3 = _slicedToArray(_ref2, 2),
+          contentId = _ref3[0],
+          isValid = _ref3[1];
+        return prev.contents[contentId] === isValid;
+      })) {
         // No change in validation, nothing to update
         isAllContentValid = prev.isValid;
         return prev;
       }
-      const nextContentsValidityState = {
-        ...prev.contents,
-        ...updatedData
-      };
-      isAllContentValid = Object.values(nextContentsValidityState).some(_isValid => _isValid === undefined) ? undefined : Object.values(nextContentsValidityState).every(Boolean);
+      var nextContentsValidityState = _objectSpread(_objectSpread({}, prev.contents), updatedData);
+      isAllContentValid = Object.values(nextContentsValidityState).some(function (_isValid) {
+        return _isValid === undefined;
+      }) ? undefined : Object.values(nextContentsValidityState).every(Boolean);
       return {
         isValid: isAllContentValid,
         contents: nextContentsValidityState
@@ -12002,34 +12514,79 @@ function useMultiContent({
   /**
    * Validate the content(s) currently in the DOM
    */
-  const validate = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(async () => {
-    if (Object.keys(contents.current).length === 0) {
-      return Boolean(validation.isValid);
-    }
-    const updatedValidation = {};
-    for (const [id, _content] of Object.entries(contents.current)) {
-      const isValid = await _content.validate();
-      _content.validate = async () => isValid;
-      updatedValidation[id] = isValid;
-    }
-    return Boolean(updateContentValidity(updatedValidation));
-  }, [validation.isValid, updateContentValidity]);
+  var validate = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])( /*#__PURE__*/_asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2() {
+    var updatedValidation, _loop2, _i2, _Object$entries2;
+    return _regeneratorRuntime().wrap(function _callee2$(_context3) {
+      while (1) switch (_context3.prev = _context3.next) {
+        case 0:
+          if (!(Object.keys(contents.current).length === 0)) {
+            _context3.next = 2;
+            break;
+          }
+          return _context3.abrupt("return", Boolean(validation.isValid));
+        case 2:
+          updatedValidation = {};
+          _loop2 = /*#__PURE__*/_regeneratorRuntime().mark(function _loop2() {
+            var _Object$entries2$_i, id, _content, isValid;
+            return _regeneratorRuntime().wrap(function _loop2$(_context2) {
+              while (1) switch (_context2.prev = _context2.next) {
+                case 0:
+                  _Object$entries2$_i = _slicedToArray(_Object$entries2[_i2], 2), id = _Object$entries2$_i[0], _content = _Object$entries2$_i[1];
+                  _context2.next = 3;
+                  return _content.validate();
+                case 3:
+                  isValid = _context2.sent;
+                  _content.validate = /*#__PURE__*/_asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee() {
+                    return _regeneratorRuntime().wrap(function _callee$(_context) {
+                      while (1) switch (_context.prev = _context.next) {
+                        case 0:
+                          return _context.abrupt("return", isValid);
+                        case 1:
+                        case "end":
+                          return _context.stop();
+                      }
+                    }, _callee);
+                  }));
+                  updatedValidation[id] = isValid;
+                case 6:
+                case "end":
+                  return _context2.stop();
+              }
+            }, _loop2);
+          });
+          _i2 = 0, _Object$entries2 = Object.entries(contents.current);
+        case 5:
+          if (!(_i2 < _Object$entries2.length)) {
+            _context3.next = 10;
+            break;
+          }
+          return _context3.delegateYield(_loop2(), "t0", 7);
+        case 7:
+          _i2++;
+          _context3.next = 5;
+          break;
+        case 10:
+          return _context3.abrupt("return", Boolean(updateContentValidity(updatedValidation)));
+        case 11:
+        case "end":
+          return _context3.stop();
+      }
+    }, _callee2);
+  })), [validation.isValid, updateContentValidity]);
 
   /**
    * Update a content. It replaces the content in our "contents" map and update
    * the state validation object.
    */
-  const updateContentAt = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (contentId, content) {
+  var updateContentAt = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (contentId, content) {
     contents.current[contentId] = content;
-    const updatedValidity = {
-      [contentId]: content.isValid
-    };
-    const isValid = updateContentValidity(updatedValidity);
+    var updatedValidity = _defineProperty({}, contentId, content.isValid);
+    var isValid = updateContentValidity(updatedValidity);
     if (onChange !== undefined) {
       onChange({
-        isValid,
-        validate,
-        getData
+        isValid: isValid,
+        validate: validate,
+        getData: getData
       });
     }
   }, [updateContentValidity, onChange, getData, validate]);
@@ -12038,12 +12595,10 @@ function useMultiContent({
    * When a content unmounts we want to save its current data state so we will be able
    * to provide it as "defaultValue" the next time the component is mounted.
    */
-  const saveSnapshotAndRemoveContent = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (contentId) {
+  var saveSnapshotAndRemoveContent = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (contentId) {
     if (contents.current[contentId]) {
       // Merge the data in our stateData
-      const updatedData = {
-        [contentId]: contents.current[contentId].getData()
-      };
+      var updatedData = _defineProperty({}, contentId, contents.current[contentId].getData());
       updateContentDataAt(updatedData);
 
       // Remove the content from our map
@@ -12051,12 +12606,12 @@ function useMultiContent({
     }
   }, [updateContentDataAt]);
   return {
-    getData,
-    getSingleContentData,
-    validate,
-    validation,
-    updateContentAt,
-    saveSnapshotAndRemoveContent
+    getData: getData,
+    getSingleContentData: getSingleContentData,
+    validate: validate,
+    validation: validation,
+    updateContentAt: updateContentAt,
+    saveSnapshotAndRemoveContent: saveSnapshotAndRemoveContent
   };
 }
 
@@ -12075,6 +12630,9 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "react");
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _multi_content_context__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./multi_content_context */ "./public/forms/multi_content/multi_content_context.tsx");
+var _excluded = ["defaultValue", "onChange"];
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -12114,11 +12672,9 @@ __webpack_require__.r(__webpack_exports__);
  */
 function WithMultiContent(Component) {
   return function (props) {
-    const {
-      defaultValue,
-      onChange,
-      ...rest
-    } = props;
+    var defaultValue = props.defaultValue,
+      onChange = props.onChange,
+      rest = _objectWithoutProperties(props, _excluded);
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_multi_content_context__WEBPACK_IMPORTED_MODULE_1__["MultiContentProvider"], {
       defaultValue: defaultValue,
       onChange: onChange
@@ -12257,6 +12813,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _url__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./url */ "./public/url/index.ts");
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "extractQueryParams", function() { return _url__WEBPACK_IMPORTED_MODULE_10__["extractQueryParams"]; });
 
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -12306,10 +12868,19 @@ __webpack_require__.r(__webpack_exports__);
 
 /** dummy plugin, we just want opensearchUiShared to have its own bundle */
 function plugin() {
-  return new class OpenSearchUiSharedPlugin {
-    setup() {}
-    start() {}
-  }();
+  return new ( /*#__PURE__*/function () {
+    function OpenSearchUiSharedPlugin() {
+      _classCallCheck(this, OpenSearchUiSharedPlugin);
+    }
+    _createClass(OpenSearchUiSharedPlugin, [{
+      key: "setup",
+      value: function setup() {}
+    }, {
+      key: "start",
+      value: function start() {}
+    }]);
+    return OpenSearchUiSharedPlugin;
+  }())();
 }
 
 /***/ }),
@@ -12326,6 +12897,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "INDEX_ILLEGAL_CHARACTERS_VISIBLE", function() { return INDEX_ILLEGAL_CHARACTERS_VISIBLE; });
 /* harmony import */ var _data_public__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../../../data/public */ "plugin/data/public");
 /* harmony import */ var _data_public__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_data_public__WEBPACK_IMPORTED_MODULE_0__);
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -12357,11 +12934,11 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const INDEX_ILLEGAL_CHARACTERS_VISIBLE = [..._data_public__WEBPACK_IMPORTED_MODULE_0__["indexPatterns"].ILLEGAL_CHARACTERS_VISIBLE, '*'];
+var INDEX_ILLEGAL_CHARACTERS_VISIBLE = [].concat(_toConsumableArray(_data_public__WEBPACK_IMPORTED_MODULE_0__["indexPatterns"].ILLEGAL_CHARACTERS_VISIBLE), ['*']);
 
 // Insert the comma into the middle, so it doesn't look as if it has grammatical meaning when
 // these characters are rendered in the UI.
-const insertionIndex = Math.floor(_data_public__WEBPACK_IMPORTED_MODULE_0__["indexPatterns"].ILLEGAL_CHARACTERS_VISIBLE.length / 2);
+var insertionIndex = Math.floor(_data_public__WEBPACK_IMPORTED_MODULE_0__["indexPatterns"].ILLEGAL_CHARACTERS_VISIBLE.length / 2);
 INDEX_ILLEGAL_CHARACTERS_VISIBLE.splice(insertionIndex, 0, ',');
 
 /***/ }),
@@ -12410,7 +12987,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const indices = {
+var indices = {
   INDEX_ILLEGAL_CHARACTERS_VISIBLE: _constants__WEBPACK_IMPORTED_MODULE_0__["INDEX_ILLEGAL_CHARACTERS_VISIBLE"],
   indexNameBeginsWithPeriod: _validate__WEBPACK_IMPORTED_MODULE_1__["indexNameBeginsWithPeriod"],
   findIllegalCharactersInIndexName: _validate__WEBPACK_IMPORTED_MODULE_1__["findIllegalCharactersInIndexName"],
@@ -12522,9 +13099,9 @@ function indexNameBeginsWithPeriod(indexName) {
   return indexName[0] === '.';
 }
 function findIllegalCharactersInIndexName(indexName) {
-  const illegalCharacters = _constants__WEBPACK_IMPORTED_MODULE_0__["INDEX_ILLEGAL_CHARACTERS_VISIBLE"].reduce((chars, char) => {
-    if (indexName.includes(char)) {
-      chars.push(char);
+  var illegalCharacters = _constants__WEBPACK_IMPORTED_MODULE_0__["INDEX_ILLEGAL_CHARACTERS_VISIBLE"].reduce(function (chars, _char) {
+    if (indexName.includes(_char)) {
+      chars.push(_char);
     }
     return chars;
   }, []);
@@ -12604,6 +13181,10 @@ __webpack_require__.r(__webpack_exports__);
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "sendRequest", function() { return sendRequest; });
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -12634,30 +13215,43 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const sendRequest = async (httpClient, {
-  path,
-  method,
-  body,
-  query
-}) => {
-  try {
-    const stringifiedBody = typeof body === 'string' ? body : JSON.stringify(body);
-    const response = await httpClient[method](path, {
-      body: stringifiedBody,
-      query
-    });
-    return {
-      data: response.data ? response.data : response,
-      error: null
-    };
-  } catch (e) {
-    var _e$response$data, _e$response;
-    return {
-      data: null,
-      error: (_e$response$data = (_e$response = e.response) === null || _e$response === void 0 ? void 0 : _e$response.data) !== null && _e$response$data !== void 0 ? _e$response$data : e.body
-    };
-  }
-};
+var sendRequest = /*#__PURE__*/function () {
+  var _ref2 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(httpClient, _ref) {
+    var path, method, body, query, stringifiedBody, response, _e$response$data, _e$response;
+    return _regeneratorRuntime().wrap(function _callee$(_context) {
+      while (1) switch (_context.prev = _context.next) {
+        case 0:
+          path = _ref.path, method = _ref.method, body = _ref.body, query = _ref.query;
+          _context.prev = 1;
+          stringifiedBody = typeof body === 'string' ? body : JSON.stringify(body);
+          _context.next = 5;
+          return httpClient[method](path, {
+            body: stringifiedBody,
+            query: query
+          });
+        case 5:
+          response = _context.sent;
+          return _context.abrupt("return", {
+            data: response.data ? response.data : response,
+            error: null
+          });
+        case 9:
+          _context.prev = 9;
+          _context.t0 = _context["catch"](1);
+          return _context.abrupt("return", {
+            data: null,
+            error: (_e$response$data = (_e$response = _context.t0.response) === null || _e$response === void 0 ? void 0 : _e$response.data) !== null && _e$response$data !== void 0 ? _e$response$data : _context.t0.body
+          });
+        case 12:
+        case "end":
+          return _context.stop();
+      }
+    }, _callee, null, [[1, 9]]);
+  }));
+  return function sendRequest(_x, _x2) {
+    return _ref2.apply(this, arguments);
+  };
+}();
 
 /***/ }),
 
@@ -12674,6 +13268,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "react");
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _send_request__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./send_request */ "./public/request/send_request.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -12706,27 +13310,35 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const useRequest = (httpClient, {
-  path,
-  method,
-  query,
-  body,
-  pollIntervalMs,
-  initialData,
-  deserializer
-}) => {
-  const isMounted = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(false);
+var useRequest = function useRequest(httpClient, _ref) {
+  var path = _ref.path,
+    method = _ref.method,
+    query = _ref.query,
+    body = _ref.body,
+    pollIntervalMs = _ref.pollIntervalMs,
+    initialData = _ref.initialData,
+    deserializer = _ref.deserializer;
+  var isMounted = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(false);
 
   // Main states for tracking request status and data
-  const [error, setError] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(null);
-  const [isLoading, setIsLoading] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(true);
-  const [data, setData] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(initialData);
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(null),
+    _useState2 = _slicedToArray(_useState, 2),
+    error = _useState2[0],
+    setError = _useState2[1];
+  var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(true),
+    _useState4 = _slicedToArray(_useState3, 2),
+    isLoading = _useState4[0],
+    setIsLoading = _useState4[1];
+  var _useState5 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(initialData),
+    _useState6 = _slicedToArray(_useState5, 2),
+    data = _useState6[0],
+    setData = _useState6[1];
 
   // Consumers can use isInitialRequest to implement a polling UX.
-  const requestCountRef = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(0);
-  const isInitialRequestRef = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(true);
-  const pollIntervalIdRef = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(null);
-  const clearPollInterval = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => {
+  var requestCountRef = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(0);
+  var isInitialRequestRef = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(true);
+  var pollIntervalIdRef = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(null);
+  var clearPollInterval = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
     if (pollIntervalIdRef.current) {
       clearTimeout(pollIntervalIdRef.current);
       pollIntervalIdRef.current = null;
@@ -12736,52 +13348,59 @@ const useRequest = (httpClient, {
   // Convert our object to string to be able to compare them in our useMemo,
   // allowing the consumer to freely passed new objects to the hook on each
   // render without requiring them to be memoized.
-  const queryStringified = query ? JSON.stringify(query) : undefined;
-  const bodyStringified = body ? JSON.stringify(body) : undefined;
-  const requestBody = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => {
+  var queryStringified = query ? JSON.stringify(query) : undefined;
+  var bodyStringified = body ? JSON.stringify(body) : undefined;
+  var requestBody = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
     return {
-      path,
-      method,
+      path: path,
+      method: method,
       query: queryStringified ? query : undefined,
       body: bodyStringified ? body : undefined
     };
     // queryStringified and bodyStringified stand in for query and body as dependencies.
     /* eslint-disable-next-line react-hooks/exhaustive-deps */
   }, [path, method, queryStringified, bodyStringified]);
-  const resendRequest = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(async () => {
-    // If we're on an interval, this allows us to reset it if the user has manually requested the
-    // data, to avoid doubled-up requests.
-    clearPollInterval();
-    const requestId = ++requestCountRef.current;
-
-    // We don't clear error or data, so it's up to the consumer to decide whether to display the
-    // "old" error/data or loading state when a new request is in-flight.
-    setIsLoading(true);
-    const response = await Object(_send_request__WEBPACK_IMPORTED_MODULE_1__["sendRequest"])(httpClient, requestBody);
-    const {
-      data: serializedResponseData,
-      error: responseError
-    } = response;
-    const isOutdatedRequest = requestId !== requestCountRef.current;
-    const isUnmounted = isMounted.current === false;
-
-    // Ignore outdated or irrelevant data.
-    if (isOutdatedRequest || isUnmounted) {
-      return;
-    }
-
-    // Surface to consumers that at least one request has resolved.
-    isInitialRequestRef.current = false;
-    setError(responseError);
-    // If there's an error, keep the data from the last request in case it's still useful to the user.
-    if (!responseError) {
-      const responseData = deserializer ? deserializer(serializedResponseData) : serializedResponseData;
-      setData(responseData);
-    }
-    // Setting isLoading to false also acts as a signal for scheduling the next poll request.
-    setIsLoading(false);
-  }, [requestBody, httpClient, deserializer, clearPollInterval]);
-  const scheduleRequest = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => {
+  var resendRequest = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])( /*#__PURE__*/_asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee() {
+    var requestId, response, serializedResponseData, responseError, isOutdatedRequest, isUnmounted, responseData;
+    return _regeneratorRuntime().wrap(function _callee$(_context) {
+      while (1) switch (_context.prev = _context.next) {
+        case 0:
+          // If we're on an interval, this allows us to reset it if the user has manually requested the
+          // data, to avoid doubled-up requests.
+          clearPollInterval();
+          requestId = ++requestCountRef.current; // We don't clear error or data, so it's up to the consumer to decide whether to display the
+          // "old" error/data or loading state when a new request is in-flight.
+          setIsLoading(true);
+          _context.next = 5;
+          return Object(_send_request__WEBPACK_IMPORTED_MODULE_1__["sendRequest"])(httpClient, requestBody);
+        case 5:
+          response = _context.sent;
+          serializedResponseData = response.data, responseError = response.error;
+          isOutdatedRequest = requestId !== requestCountRef.current;
+          isUnmounted = isMounted.current === false; // Ignore outdated or irrelevant data.
+          if (!(isOutdatedRequest || isUnmounted)) {
+            _context.next = 11;
+            break;
+          }
+          return _context.abrupt("return");
+        case 11:
+          // Surface to consumers that at least one request has resolved.
+          isInitialRequestRef.current = false;
+          setError(responseError);
+          // If there's an error, keep the data from the last request in case it's still useful to the user.
+          if (!responseError) {
+            responseData = deserializer ? deserializer(serializedResponseData) : serializedResponseData;
+            setData(responseData);
+          }
+          // Setting isLoading to false also acts as a signal for scheduling the next poll request.
+          setIsLoading(false);
+        case 15:
+        case "end":
+          return _context.stop();
+      }
+    }, _callee);
+  })), [requestBody, httpClient, deserializer, clearPollInterval]);
+  var scheduleRequest = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
     // If there's a scheduled poll request, this new one will supersede it.
     clearPollInterval();
     if (pollIntervalMs) {
@@ -12790,12 +13409,12 @@ const useRequest = (httpClient, {
   }, [pollIntervalMs, resendRequest, clearPollInterval]);
 
   // Send the request on component mount and whenever the dependencies of resendRequest() change.
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     resendRequest();
   }, [resendRequest]);
 
   // Schedule the next poll request when the previous one completes.
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     // When a request completes, attempt to schedule the next one. Note that we aren't re-scheduling
     // a request whenever resendRequest's dependencies change. isLoading isn't set to false until the
     // initial request has completed, so we won't schedule a request on mount.
@@ -12803,9 +13422,9 @@ const useRequest = (httpClient, {
       scheduleRequest();
     }
   }, [isLoading, scheduleRequest]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     isMounted.current = true;
-    return () => {
+    return function () {
       isMounted.current = false;
 
       // Clean up on unmount.
@@ -12814,10 +13433,10 @@ const useRequest = (httpClient, {
   }, [clearPollInterval]);
   return {
     isInitialRequest: isInitialRequestRef.current,
-    isLoading,
-    error,
-    data,
-    resendRequest // Gives the user the ability to manually request data
+    isLoading: isLoading,
+    error: error,
+    data: data,
+    resendRequest: resendRequest // Gives the user the ability to manually request data
   };
 };
 
@@ -12866,8 +13485,9 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-function extractQueryParams(queryString = '') {
-  const hrefSplit = queryString.split('?');
+function extractQueryParams() {
+  var queryString = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : '';
+  var hrefSplit = queryString.split('?');
   if (!hrefSplit.length) {
     return {};
   }
@@ -12988,6 +13608,11 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _hook_form_lib__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../hook_form_lib */ "./static/forms/hook_form_lib/index.ts");
 /* harmony import */ var _fields__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./fields */ "./static/forms/components/fields/index.ts");
+var _mapTypeToFieldCompon;
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -13021,22 +13646,9 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const mapTypeToFieldComponent = {
-  [_hook_form_lib__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].TEXT]: _fields__WEBPACK_IMPORTED_MODULE_2__["TextField"],
-  [_hook_form_lib__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].TEXTAREA]: _fields__WEBPACK_IMPORTED_MODULE_2__["TextAreaField"],
-  [_hook_form_lib__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].NUMBER]: _fields__WEBPACK_IMPORTED_MODULE_2__["NumericField"],
-  [_hook_form_lib__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].CHECKBOX]: _fields__WEBPACK_IMPORTED_MODULE_2__["CheckBoxField"],
-  [_hook_form_lib__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].COMBO_BOX]: _fields__WEBPACK_IMPORTED_MODULE_2__["ComboBoxField"],
-  [_hook_form_lib__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].MULTI_SELECT]: _fields__WEBPACK_IMPORTED_MODULE_2__["MultiSelectField"],
-  [_hook_form_lib__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].RADIO_GROUP]: _fields__WEBPACK_IMPORTED_MODULE_2__["RadioGroupField"],
-  [_hook_form_lib__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].RANGE]: _fields__WEBPACK_IMPORTED_MODULE_2__["RangeField"],
-  [_hook_form_lib__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].SELECT]: _fields__WEBPACK_IMPORTED_MODULE_2__["SelectField"],
-  [_hook_form_lib__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].SUPER_SELECT]: _fields__WEBPACK_IMPORTED_MODULE_2__["SuperSelectField"],
-  [_hook_form_lib__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].TOGGLE]: _fields__WEBPACK_IMPORTED_MODULE_2__["ToggleField"],
-  [_hook_form_lib__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].JSON]: _fields__WEBPACK_IMPORTED_MODULE_2__["JsonEditorField"]
-};
-const Field = props => {
-  const FieldComponent = mapTypeToFieldComponent[props.field.type] || _fields__WEBPACK_IMPORTED_MODULE_2__["TextField"];
+var mapTypeToFieldComponent = (_mapTypeToFieldCompon = {}, _defineProperty(_defineProperty(_defineProperty(_defineProperty(_defineProperty(_defineProperty(_defineProperty(_defineProperty(_defineProperty(_defineProperty(_mapTypeToFieldCompon, _hook_form_lib__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].TEXT, _fields__WEBPACK_IMPORTED_MODULE_2__["TextField"]), _hook_form_lib__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].TEXTAREA, _fields__WEBPACK_IMPORTED_MODULE_2__["TextAreaField"]), _hook_form_lib__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].NUMBER, _fields__WEBPACK_IMPORTED_MODULE_2__["NumericField"]), _hook_form_lib__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].CHECKBOX, _fields__WEBPACK_IMPORTED_MODULE_2__["CheckBoxField"]), _hook_form_lib__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].COMBO_BOX, _fields__WEBPACK_IMPORTED_MODULE_2__["ComboBoxField"]), _hook_form_lib__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].MULTI_SELECT, _fields__WEBPACK_IMPORTED_MODULE_2__["MultiSelectField"]), _hook_form_lib__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].RADIO_GROUP, _fields__WEBPACK_IMPORTED_MODULE_2__["RadioGroupField"]), _hook_form_lib__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].RANGE, _fields__WEBPACK_IMPORTED_MODULE_2__["RangeField"]), _hook_form_lib__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].SELECT, _fields__WEBPACK_IMPORTED_MODULE_2__["SelectField"]), _hook_form_lib__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].SUPER_SELECT, _fields__WEBPACK_IMPORTED_MODULE_2__["SuperSelectField"]), _defineProperty(_defineProperty(_mapTypeToFieldCompon, _hook_form_lib__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].TOGGLE, _fields__WEBPACK_IMPORTED_MODULE_2__["ToggleField"]), _hook_form_lib__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].JSON, _fields__WEBPACK_IMPORTED_MODULE_2__["JsonEditorField"]));
+var Field = function Field(props) {
+  var FieldComponent = mapTypeToFieldComponent[props.field.type] || _fields__WEBPACK_IMPORTED_MODULE_2__["TextField"];
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(FieldComponent, props);
 };
 
@@ -13059,7 +13671,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var uuid__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! uuid */ "../../../node_modules/uuid/index.js");
 /* harmony import */ var uuid__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(uuid__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _hook_form_lib__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../../hook_form_lib */ "./static/forms/hook_form_lib/index.ts");
+var _excluded = ["field", "euiFieldProps"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -13094,15 +13709,14 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const CheckBoxField = ({
-  field,
-  euiFieldProps = {},
-  ...rest
-}) => {
-  const {
-    isInvalid,
-    errorMessage
-  } = Object(_hook_form_lib__WEBPACK_IMPORTED_MODULE_3__["getFieldValidityAndErrorMessage"])(field);
+var CheckBoxField = function CheckBoxField(_ref) {
+  var field = _ref.field,
+    _ref$euiFieldProps = _ref.euiFieldProps,
+    euiFieldProps = _ref$euiFieldProps === void 0 ? {} : _ref$euiFieldProps,
+    rest = _objectWithoutProperties(_ref, _excluded);
+  var _getFieldValidityAndE = Object(_hook_form_lib__WEBPACK_IMPORTED_MODULE_3__["getFieldValidityAndErrorMessage"])(field),
+    isInvalid = _getFieldValidityAndE.isInvalid,
+    errorMessage = _getFieldValidityAndE.errorMessage;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
     helpText: typeof field.helpText === 'function' ? field.helpText() : field.helpText,
     error: errorMessage,
@@ -13138,7 +13752,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _hook_form_lib__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../../hook_form_lib */ "./static/forms/hook_form_lib/index.ts");
+var _excluded = ["field", "euiFieldProps"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -13173,42 +13796,43 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const ComboBoxField = ({
-  field,
-  euiFieldProps = {},
-  ...rest
-}) => {
+var ComboBoxField = function ComboBoxField(_ref) {
+  var field = _ref.field,
+    _ref$euiFieldProps = _ref.euiFieldProps,
+    euiFieldProps = _ref$euiFieldProps === void 0 ? {} : _ref$euiFieldProps,
+    rest = _objectWithoutProperties(_ref, _excluded);
   // Errors for the comboBox value (the "array")
-  const errorMessageField = field.getErrorsMessages();
+  var errorMessageField = field.getErrorsMessages();
 
   // Errors for comboBox option added (the array "item")
-  const errorMessageArrayItem = field.getErrorsMessages({
+  var errorMessageArrayItem = field.getErrorsMessages({
     validationType: _hook_form_lib__WEBPACK_IMPORTED_MODULE_3__["VALIDATION_TYPES"].ARRAY_ITEM
   });
-  const isInvalid = field.errors.length ? errorMessageField !== null || errorMessageArrayItem !== null : false;
+  var isInvalid = field.errors.length ? errorMessageField !== null || errorMessageArrayItem !== null : false;
 
   // Concatenate error messages.
-  const errorMessage = errorMessageField && errorMessageArrayItem ? `${errorMessageField}, ${errorMessageArrayItem}` : errorMessageField ? errorMessageField : errorMessageArrayItem;
-  const onCreateComboOption = value => {
+  var errorMessage = errorMessageField && errorMessageArrayItem ? "".concat(errorMessageField, ", ").concat(errorMessageArrayItem) : errorMessageField ? errorMessageField : errorMessageArrayItem;
+  var onCreateComboOption = function onCreateComboOption(value) {
     // Note: for now, all validations for a comboBox array item have to be synchronous
     // If there is a need to support asynchronous validation, we'll work on it (and will need to update the <EuiComboBox /> logic).
-    const {
-      isValid
-    } = field.validate({
-      value,
-      validationType: _hook_form_lib__WEBPACK_IMPORTED_MODULE_3__["VALIDATION_TYPES"].ARRAY_ITEM
-    });
+    var _ref2 = field.validate({
+        value: value,
+        validationType: _hook_form_lib__WEBPACK_IMPORTED_MODULE_3__["VALIDATION_TYPES"].ARRAY_ITEM
+      }),
+      isValid = _ref2.isValid;
     if (!isValid) {
       // Return false to explicitly reject the user's input.
       return false;
     }
-    const newValue = [...field.value, value];
+    var newValue = [].concat(_toConsumableArray(field.value), [value]);
     field.setValue(newValue);
   };
-  const onComboChange = options => {
-    field.setValue(options.map(option => option.label));
+  var onComboChange = function onComboChange(options) {
+    field.setValue(options.map(function (option) {
+      return option.label;
+    }));
   };
-  const onSearchComboChange = value => {
+  var onSearchComboChange = function onSearchComboChange(value) {
     if (value !== undefined) {
       field.clearErrors(_hook_form_lib__WEBPACK_IMPORTED_MODULE_3__["VALIDATION_TYPES"].ARRAY_ITEM);
     }
@@ -13227,9 +13851,11 @@ const ComboBoxField = ({
     placeholder: _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('opensearchUi.forms.comboBoxField.placeHolderText', {
       defaultMessage: 'Type and then hit "ENTER"'
     }),
-    selectedOptions: field.value.map(v => ({
-      label: v
-    })),
+    selectedOptions: field.value.map(function (v) {
+      return {
+        label: v
+      };
+    }),
     onCreateOption: onCreateComboOption,
     onChange: onComboChange,
     onSearchChange: onSearchComboChange,
@@ -13344,7 +13970,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _public__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../../../../public */ "./public/index.ts");
 /* harmony import */ var _hook_form_lib__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../hook_form_lib */ "./static/forms/hook_form_lib/index.ts");
+var _excluded = ["field"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -13378,20 +14007,16 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const JsonEditorField = ({
-  field,
-  ...rest
-}) => {
-  const {
-    errorMessage
-  } = Object(_hook_form_lib__WEBPACK_IMPORTED_MODULE_2__["getFieldValidityAndErrorMessage"])(field);
-  const {
-    label,
-    helpText,
-    value,
-    setValue
-  } = field;
-  const onJsonUpdate = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(updatedJson => {
+var JsonEditorField = function JsonEditorField(_ref) {
+  var field = _ref.field,
+    rest = _objectWithoutProperties(_ref, _excluded);
+  var _getFieldValidityAndE = Object(_hook_form_lib__WEBPACK_IMPORTED_MODULE_2__["getFieldValidityAndErrorMessage"])(field),
+    errorMessage = _getFieldValidityAndE.errorMessage;
+  var label = field.label,
+    helpText = field.helpText,
+    value = field.value,
+    setValue = field.setValue;
+  var onJsonUpdate = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (updatedJson) {
     setValue(updatedJson.data.raw);
   }, [setValue]);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_public__WEBPACK_IMPORTED_MODULE_1__["JsonEditor"], _extends({
@@ -13420,7 +14045,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _hook_form_lib__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../hook_form_lib */ "./static/forms/hook_form_lib/index.ts");
+var _excluded = ["field", "euiFieldProps"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -13454,15 +14082,14 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const MultiSelectField = ({
-  field,
-  euiFieldProps = {},
-  ...rest
-}) => {
-  const {
-    isInvalid,
-    errorMessage
-  } = Object(_hook_form_lib__WEBPACK_IMPORTED_MODULE_2__["getFieldValidityAndErrorMessage"])(field);
+var MultiSelectField = function MultiSelectField(_ref) {
+  var field = _ref.field,
+    _ref$euiFieldProps = _ref.euiFieldProps,
+    euiFieldProps = _ref$euiFieldProps === void 0 ? {} : _ref$euiFieldProps,
+    rest = _objectWithoutProperties(_ref, _excluded);
+  var _getFieldValidityAndE = Object(_hook_form_lib__WEBPACK_IMPORTED_MODULE_2__["getFieldValidityAndErrorMessage"])(field),
+    isInvalid = _getFieldValidityAndE.isInvalid,
+    errorMessage = _getFieldValidityAndE.errorMessage;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
     label: field.label,
     helpText: typeof field.helpText === 'function' ? field.helpText() : field.helpText,
@@ -13474,15 +14101,17 @@ const MultiSelectField = ({
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSelectable"], _extends({
     allowExclusions: false,
     height: 300,
-    onChange: options => {
+    onChange: function onChange(options) {
       field.setValue(options);
     },
     options: field.value,
     "data-test-subj": "select"
-  }, euiFieldProps), (list, search) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiPanel"], {
-    paddingSize: "s",
-    hasShadow: false
-  }, search, list)));
+  }, euiFieldProps), function (list, search) {
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiPanel"], {
+      paddingSize: "s",
+      hasShadow: false
+    }, search, list);
+  }));
 };
 
 /***/ }),
@@ -13502,7 +14131,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _hook_form_lib__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../hook_form_lib */ "./static/forms/hook_form_lib/index.ts");
+var _excluded = ["field", "euiFieldProps"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -13536,15 +14168,14 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const NumericField = ({
-  field,
-  euiFieldProps = {},
-  ...rest
-}) => {
-  const {
-    isInvalid,
-    errorMessage
-  } = Object(_hook_form_lib__WEBPACK_IMPORTED_MODULE_2__["getFieldValidityAndErrorMessage"])(field);
+var NumericField = function NumericField(_ref) {
+  var field = _ref.field,
+    _ref$euiFieldProps = _ref.euiFieldProps,
+    euiFieldProps = _ref$euiFieldProps === void 0 ? {} : _ref$euiFieldProps,
+    rest = _objectWithoutProperties(_ref, _excluded);
+  var _getFieldValidityAndE = Object(_hook_form_lib__WEBPACK_IMPORTED_MODULE_2__["getFieldValidityAndErrorMessage"])(field),
+    isInvalid = _getFieldValidityAndE.isInvalid,
+    errorMessage = _getFieldValidityAndE.errorMessage;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
     label: field.label,
     helpText: typeof field.helpText === 'function' ? field.helpText() : field.helpText,
@@ -13580,7 +14211,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _hook_form_lib__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../hook_form_lib */ "./static/forms/hook_form_lib/index.ts");
+var _excluded = ["field", "euiFieldProps"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -13614,15 +14248,14 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const RadioGroupField = ({
-  field,
-  euiFieldProps = {},
-  ...rest
-}) => {
-  const {
-    isInvalid,
-    errorMessage
-  } = Object(_hook_form_lib__WEBPACK_IMPORTED_MODULE_2__["getFieldValidityAndErrorMessage"])(field);
+var RadioGroupField = function RadioGroupField(_ref) {
+  var field = _ref.field,
+    _ref$euiFieldProps = _ref.euiFieldProps,
+    euiFieldProps = _ref$euiFieldProps === void 0 ? {} : _ref$euiFieldProps,
+    rest = _objectWithoutProperties(_ref, _excluded);
+  var _getFieldValidityAndE = Object(_hook_form_lib__WEBPACK_IMPORTED_MODULE_2__["getFieldValidityAndErrorMessage"])(field),
+    isInvalid = _getFieldValidityAndE.isInvalid,
+    errorMessage = _getFieldValidityAndE.errorMessage;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
     label: field.label,
     helpText: typeof field.helpText === 'function' ? field.helpText() : field.helpText,
@@ -13656,7 +14289,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _hook_form_lib__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../hook_form_lib */ "./static/forms/hook_form_lib/index.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+var _excluded = ["field", "euiFieldProps"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -13690,23 +14332,19 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const RangeField = ({
-  field,
-  euiFieldProps = {},
-  ...rest
-}) => {
-  const {
-    isInvalid,
-    errorMessage
-  } = Object(_hook_form_lib__WEBPACK_IMPORTED_MODULE_2__["getFieldValidityAndErrorMessage"])(field);
-  const {
-    onChange: onFieldChange
-  } = field;
-  const onChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(e => {
-    const event = {
-      ...e,
-      value: `${e.currentTarget.value}`
-    };
+var RangeField = function RangeField(_ref) {
+  var field = _ref.field,
+    _ref$euiFieldProps = _ref.euiFieldProps,
+    euiFieldProps = _ref$euiFieldProps === void 0 ? {} : _ref$euiFieldProps,
+    rest = _objectWithoutProperties(_ref, _excluded);
+  var _getFieldValidityAndE = Object(_hook_form_lib__WEBPACK_IMPORTED_MODULE_2__["getFieldValidityAndErrorMessage"])(field),
+    isInvalid = _getFieldValidityAndE.isInvalid,
+    errorMessage = _getFieldValidityAndE.errorMessage;
+  var onFieldChange = field.onChange;
+  var onChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (e) {
+    var event = _objectSpread(_objectSpread({}, e), {}, {
+      value: "".concat(e.currentTarget.value)
+    });
     onFieldChange(event);
   }, [onFieldChange]);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
@@ -13746,7 +14384,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _hook_form_lib__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../hook_form_lib */ "./static/forms/hook_form_lib/index.ts");
+var _excluded = ["field", "euiFieldProps"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -13780,15 +14421,13 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const SelectField = ({
-  field,
-  euiFieldProps,
-  ...rest
-}) => {
-  const {
-    isInvalid,
-    errorMessage
-  } = Object(_hook_form_lib__WEBPACK_IMPORTED_MODULE_2__["getFieldValidityAndErrorMessage"])(field);
+var SelectField = function SelectField(_ref) {
+  var field = _ref.field,
+    euiFieldProps = _ref.euiFieldProps,
+    rest = _objectWithoutProperties(_ref, _excluded);
+  var _getFieldValidityAndE = Object(_hook_form_lib__WEBPACK_IMPORTED_MODULE_2__["getFieldValidityAndErrorMessage"])(field),
+    isInvalid = _getFieldValidityAndE.isInvalid,
+    errorMessage = _getFieldValidityAndE.errorMessage;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
     label: field.label,
     helpText: typeof field.helpText === 'function' ? field.helpText() : field.helpText,
@@ -13800,7 +14439,7 @@ const SelectField = ({
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSelect"], _extends({
     fullWidth: true,
     value: field.value,
-    onChange: e => {
+    onChange: function onChange(e) {
       field.setValue(e.target.value);
     },
     hasNoInitialSelection: true,
@@ -13826,7 +14465,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _hook_form_lib__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../hook_form_lib */ "./static/forms/hook_form_lib/index.ts");
+var _excluded = ["field", "euiFieldProps"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -13860,17 +14502,16 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const SuperSelectField = ({
-  field,
-  euiFieldProps = {
-    options: []
-  },
-  ...rest
-}) => {
-  const {
-    isInvalid,
-    errorMessage
-  } = Object(_hook_form_lib__WEBPACK_IMPORTED_MODULE_2__["getFieldValidityAndErrorMessage"])(field);
+var SuperSelectField = function SuperSelectField(_ref) {
+  var field = _ref.field,
+    _ref$euiFieldProps = _ref.euiFieldProps,
+    euiFieldProps = _ref$euiFieldProps === void 0 ? {
+      options: []
+    } : _ref$euiFieldProps,
+    rest = _objectWithoutProperties(_ref, _excluded);
+  var _getFieldValidityAndE = Object(_hook_form_lib__WEBPACK_IMPORTED_MODULE_2__["getFieldValidityAndErrorMessage"])(field),
+    isInvalid = _getFieldValidityAndE.isInvalid,
+    errorMessage = _getFieldValidityAndE.errorMessage;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
     label: field.label,
     helpText: typeof field.helpText === 'function' ? field.helpText() : field.helpText,
@@ -13882,7 +14523,7 @@ const SuperSelectField = ({
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSuperSelect"], _extends({
     fullWidth: true,
     valueOfSelected: field.value,
-    onChange: value => {
+    onChange: function onChange(value) {
       field.setValue(value);
     },
     isInvalid: isInvalid,
@@ -13907,7 +14548,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _hook_form_lib__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../hook_form_lib */ "./static/forms/hook_form_lib/index.ts");
+var _excluded = ["field", "euiFieldProps"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -13941,15 +14585,14 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const TextAreaField = ({
-  field,
-  euiFieldProps = {},
-  ...rest
-}) => {
-  const {
-    isInvalid,
-    errorMessage
-  } = Object(_hook_form_lib__WEBPACK_IMPORTED_MODULE_2__["getFieldValidityAndErrorMessage"])(field);
+var TextAreaField = function TextAreaField(_ref) {
+  var field = _ref.field,
+    _ref$euiFieldProps = _ref.euiFieldProps,
+    euiFieldProps = _ref$euiFieldProps === void 0 ? {} : _ref$euiFieldProps,
+    rest = _objectWithoutProperties(_ref, _excluded);
+  var _getFieldValidityAndE = Object(_hook_form_lib__WEBPACK_IMPORTED_MODULE_2__["getFieldValidityAndErrorMessage"])(field),
+    isInvalid = _getFieldValidityAndE.isInvalid,
+    errorMessage = _getFieldValidityAndE.errorMessage;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
     label: field.label,
     helpText: typeof field.helpText === 'function' ? field.helpText() : field.helpText,
@@ -13984,7 +14627,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _hook_form_lib__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../hook_form_lib */ "./static/forms/hook_form_lib/index.ts");
+var _excluded = ["field", "euiFieldProps"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -14018,15 +14664,14 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const TextField = ({
-  field,
-  euiFieldProps = {},
-  ...rest
-}) => {
-  const {
-    isInvalid,
-    errorMessage
-  } = Object(_hook_form_lib__WEBPACK_IMPORTED_MODULE_2__["getFieldValidityAndErrorMessage"])(field);
+var TextField = function TextField(_ref) {
+  var field = _ref.field,
+    _ref$euiFieldProps = _ref.euiFieldProps,
+    euiFieldProps = _ref$euiFieldProps === void 0 ? {} : _ref$euiFieldProps,
+    rest = _objectWithoutProperties(_ref, _excluded);
+  var _getFieldValidityAndE = Object(_hook_form_lib__WEBPACK_IMPORTED_MODULE_2__["getFieldValidityAndErrorMessage"])(field),
+    isInvalid = _getFieldValidityAndE.isInvalid,
+    errorMessage = _getFieldValidityAndE.errorMessage;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
     label: field.label,
     helpText: typeof field.helpText === 'function' ? field.helpText() : field.helpText,
@@ -14062,7 +14707,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _hook_form_lib__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../hook_form_lib */ "./static/forms/hook_form_lib/index.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+var _excluded = ["field", "euiFieldProps"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -14096,22 +14750,20 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const ToggleField = ({
-  field,
-  euiFieldProps = {},
-  ...rest
-}) => {
-  const {
-    isInvalid,
-    errorMessage
-  } = Object(_hook_form_lib__WEBPACK_IMPORTED_MODULE_2__["getFieldValidityAndErrorMessage"])(field);
+var ToggleField = function ToggleField(_ref) {
+  var field = _ref.field,
+    _ref$euiFieldProps = _ref.euiFieldProps,
+    euiFieldProps = _ref$euiFieldProps === void 0 ? {} : _ref$euiFieldProps,
+    rest = _objectWithoutProperties(_ref, _excluded);
+  var _getFieldValidityAndE = Object(_hook_form_lib__WEBPACK_IMPORTED_MODULE_2__["getFieldValidityAndErrorMessage"])(field),
+    isInvalid = _getFieldValidityAndE.isInvalid,
+    errorMessage = _getFieldValidityAndE.errorMessage;
 
   // Shim for sufficient overlap between EuiSwitchEvent and FieldHook[onChange] event
-  const onChange = e => {
-    const event = {
-      ...e,
-      value: `${e.target.checked}`
-    };
+  var onChange = function onChange(e) {
+    var event = _objectSpread(_objectSpread({}, e), {}, {
+      value: "".concat(e.target.checked)
+    });
     field.onChange(event);
   };
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
@@ -14147,7 +14799,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _field__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./field */ "./static/forms/components/field.tsx");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+var _excluded = ["title", "idAria", "description", "field", "children", "titleTag"];
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -14184,21 +14845,21 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 function isTitleString(title) {
   return typeof title === 'string' || title.type.name === 'FormattedMessage';
 }
-const FormRow = ({
-  title,
-  idAria,
-  description,
-  field,
-  children,
-  titleTag = 'h4',
-  ...rest
-}) => {
-  let titleWrapped;
+var FormRow = function FormRow(_ref) {
+  var title = _ref.title,
+    idAria = _ref.idAria,
+    description = _ref.description,
+    field = _ref.field,
+    children = _ref.children,
+    _ref$titleTag = _ref.titleTag,
+    titleTag = _ref$titleTag === void 0 ? 'h4' : _ref$titleTag,
+    rest = _objectWithoutProperties(_ref, _excluded);
+  var titleWrapped;
 
   // If a string is provided, create a default Euititle of size "m"
   if (isTitleString(title)) {
     // Create the correct title tag
-    const titleWithHTag = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(titleTag, undefined, title);
+    var titleWithHTag = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(titleTag, undefined, title);
     titleWrapped = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiTitle"], {
       size: "s"
     }, titleWithHTag);
@@ -14218,12 +14879,11 @@ const FormRow = ({
  * Get a <FormRow /> component providing some common props for all instances.
  * @param partialProps Partial props to apply to all <FormRow /> instances
  */
-const getFormRow = partialProps => props => {
-  const componentProps = {
-    ...partialProps,
-    ...props
+var getFormRow = function getFormRow(partialProps) {
+  return function (props) {
+    var componentProps = _objectSpread(_objectSpread({}, partialProps), props);
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(FormRow, componentProps);
   };
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(FormRow, componentProps);
 };
 
 /***/ }),
@@ -14332,6 +14992,12 @@ migrate all code editors over to Monaco. Once that is done, we should remove thi
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "multiSelectComponent", function() { return multiSelectComponent; });
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -14362,19 +15028,20 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const multiSelectComponent = {
+var multiSelectComponent = {
   // This deSerializer takes the previously selected options and map them
   // against the default select options values.
-  selectedValueToOptions(selectOptions) {
-    return defaultFormValue => {
+  selectedValueToOptions: function selectedValueToOptions(selectOptions) {
+    return function (defaultFormValue) {
       // If there are no default form value, it means that no previous value has been selected.
       if (!defaultFormValue) {
         return selectOptions;
       }
-      return selectOptions.map(option => ({
-        ...option,
-        checked: defaultFormValue.includes(option.label) ? 'on' : undefined
-      }));
+      return selectOptions.map(function (option) {
+        return _objectSpread(_objectSpread({}, option), {}, {
+          checked: defaultFormValue.includes(option.label) ? 'on' : undefined
+        });
+      });
     };
   }
 };
@@ -14429,7 +15096,9 @@ __webpack_require__.r(__webpack_exports__);
  *
  * @param value The string value to convert to number
  */
-const toInt = value => parseFloat(value);
+var toInt = function toInt(value) {
+  return parseFloat(value);
+};
 
 /***/ }),
 
@@ -14475,29 +15144,30 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const containsCharsField = ({
-  message,
-  chars
-}) => (...args) => {
-  const [{
-    value
-  }] = args;
-  if (typeof value !== 'string') {
-    return;
-  }
-  const {
-    doesContain,
-    charsFound
-  } = Object(_validators_string__WEBPACK_IMPORTED_MODULE_0__["containsChars"])(chars)(value);
-  if (doesContain) {
-    return {
-      code: 'ERR_INVALID_CHARS',
-      charsFound,
-      message: typeof message === 'function' ? message({
-        charsFound
-      }) : message
-    };
-  }
+var containsCharsField = function containsCharsField(_ref) {
+  var message = _ref.message,
+    chars = _ref.chars;
+  return function () {
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    var value = args[0].value;
+    if (typeof value !== 'string') {
+      return;
+    }
+    var _containsChars = Object(_validators_string__WEBPACK_IMPORTED_MODULE_0__["containsChars"])(chars)(value),
+      doesContain = _containsChars.doesContain,
+      charsFound = _containsChars.charsFound;
+    if (doesContain) {
+      return {
+        code: 'ERR_INVALID_CHARS',
+        charsFound: charsFound,
+        message: typeof message === 'function' ? message({
+          charsFound: charsFound
+        }) : message
+      };
+    }
+  };
 };
 
 /***/ }),
@@ -14546,25 +15216,29 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const emptyField = message => (...args) => {
-  const [{
-    value,
-    path
-  }] = args;
-  if (typeof value === 'string') {
-    return Object(_validators_string__WEBPACK_IMPORTED_MODULE_0__["isEmptyString"])(value) ? {
-      code: 'ERR_FIELD_MISSING',
-      path,
-      message
-    } : undefined;
-  }
-  if (Array.isArray(value)) {
-    return Object(_validators_array__WEBPACK_IMPORTED_MODULE_1__["isEmptyArray"])(value) ? {
-      code: 'ERR_FIELD_MISSING',
-      path,
-      message
-    } : undefined;
-  }
+var emptyField = function emptyField(message) {
+  return function () {
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    var _args$ = args[0],
+      value = _args$.value,
+      path = _args$.path;
+    if (typeof value === 'string') {
+      return Object(_validators_string__WEBPACK_IMPORTED_MODULE_0__["isEmptyString"])(value) ? {
+        code: 'ERR_FIELD_MISSING',
+        path: path,
+        message: message
+      } : undefined;
+    }
+    if (Array.isArray(value)) {
+      return Object(_validators_array__WEBPACK_IMPORTED_MODULE_1__["isEmptyArray"])(value) ? {
+        code: 'ERR_FIELD_MISSING',
+        path: path,
+        message: message
+      } : undefined;
+    }
+  };
 };
 
 /***/ }),
@@ -14703,46 +15377,47 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const indexNameField = i18n => (...args) => {
-  const [{
-    value
-  }] = args;
-  if (Object(_validators_string__WEBPACK_IMPORTED_MODULE_1__["startsWith"])('.')(value)) {
-    return {
-      code: 'ERR_FIELD_FORMAT',
-      formatType: 'INDEX_NAME',
-      message: i18n.translate('opensearchUi.forms.fieldValidation.indexNameStartsWithDotError', {
-        defaultMessage: 'The index name cannot start with a dot (.).'
-      })
-    };
-  }
-  const {
-    doesContain: doesContainSpaces
-  } = Object(_validators_string__WEBPACK_IMPORTED_MODULE_1__["containsChars"])(' ')(value);
-  if (doesContainSpaces) {
-    return {
-      code: 'ERR_FIELD_FORMAT',
-      formatType: 'INDEX_NAME',
-      message: i18n.translate('opensearchUi.forms.fieldValidation.indexNameSpacesError', {
-        defaultMessage: 'The index name cannot contain spaces.'
-      })
-    };
-  }
-  const {
-    charsFound,
-    doesContain
-  } = Object(_validators_string__WEBPACK_IMPORTED_MODULE_1__["containsChars"])(_public__WEBPACK_IMPORTED_MODULE_0__["indices"].INDEX_ILLEGAL_CHARACTERS_VISIBLE)(value);
-  if (doesContain) {
-    return {
-      message: i18n.translate('opensearchUi.forms.fieldValidation.indexNameInvalidCharactersError', {
-        defaultMessage: 'The index name contains the invalid {characterListLength, plural, one {character} other {characters}} { characterList }.',
-        values: {
-          characterList: charsFound.join(' '),
-          characterListLength: charsFound.length
-        }
-      })
-    };
-  }
+var indexNameField = function indexNameField(i18n) {
+  return function () {
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    var value = args[0].value;
+    if (Object(_validators_string__WEBPACK_IMPORTED_MODULE_1__["startsWith"])('.')(value)) {
+      return {
+        code: 'ERR_FIELD_FORMAT',
+        formatType: 'INDEX_NAME',
+        message: i18n.translate('opensearchUi.forms.fieldValidation.indexNameStartsWithDotError', {
+          defaultMessage: 'The index name cannot start with a dot (.).'
+        })
+      };
+    }
+    var _containsChars = Object(_validators_string__WEBPACK_IMPORTED_MODULE_1__["containsChars"])(' ')(value),
+      doesContainSpaces = _containsChars.doesContain;
+    if (doesContainSpaces) {
+      return {
+        code: 'ERR_FIELD_FORMAT',
+        formatType: 'INDEX_NAME',
+        message: i18n.translate('opensearchUi.forms.fieldValidation.indexNameSpacesError', {
+          defaultMessage: 'The index name cannot contain spaces.'
+        })
+      };
+    }
+    var _containsChars2 = Object(_validators_string__WEBPACK_IMPORTED_MODULE_1__["containsChars"])(_public__WEBPACK_IMPORTED_MODULE_0__["indices"].INDEX_ILLEGAL_CHARACTERS_VISIBLE)(value),
+      charsFound = _containsChars2.charsFound,
+      doesContain = _containsChars2.doesContain;
+    if (doesContain) {
+      return {
+        message: i18n.translate('opensearchUi.forms.fieldValidation.indexNameInvalidCharactersError', {
+          defaultMessage: 'The index name contains the invalid {characterListLength, plural, one {character} other {characters}} { characterList }.',
+          values: {
+            characterList: charsFound.join(' '),
+            characterListLength: charsFound.length
+          }
+        })
+      };
+    }
+  };
 };
 
 /***/ }),
@@ -14792,43 +15467,45 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const indexPatternField = i18n => (...args) => {
-  const [{
-    value
-  }] = args;
-  if (typeof value !== 'string') {
-    return;
-  }
+var indexPatternField = function indexPatternField(i18n) {
+  return function () {
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    var value = args[0].value;
+    if (typeof value !== 'string') {
+      return;
+    }
 
-  // Validate it does not contain spaces
-  const {
-    doesContain
-  } = Object(_validators_string__WEBPACK_IMPORTED_MODULE_0__["containsChars"])(' ')(value);
-  if (doesContain) {
-    return {
-      code: 'ERR_FIELD_FORMAT',
-      formatType: 'INDEX_PATTERN',
-      message: i18n.translate('opensearchUi.forms.fieldValidation.indexPatternSpacesError', {
-        defaultMessage: 'The index pattern cannot contain spaces.'
-      })
-    };
-  }
+    // Validate it does not contain spaces
+    var _containsChars = Object(_validators_string__WEBPACK_IMPORTED_MODULE_0__["containsChars"])(' ')(value),
+      doesContain = _containsChars.doesContain;
+    if (doesContain) {
+      return {
+        code: 'ERR_FIELD_FORMAT',
+        formatType: 'INDEX_PATTERN',
+        message: i18n.translate('opensearchUi.forms.fieldValidation.indexPatternSpacesError', {
+          defaultMessage: 'The index pattern cannot contain spaces.'
+        })
+      };
+    }
 
-  // Validate illegal characters
-  const errors = _data_public__WEBPACK_IMPORTED_MODULE_1__["indexPatterns"].validate(value);
-  if (errors[_data_public__WEBPACK_IMPORTED_MODULE_1__["indexPatterns"].ILLEGAL_CHARACTERS_KEY]) {
-    return {
-      code: 'ERR_FIELD_FORMAT',
-      formatType: 'INDEX_PATTERN',
-      message: i18n.translate('opensearchUi.forms.fieldValidation.indexPatternInvalidCharactersError', {
-        defaultMessage: 'The index pattern contains the invalid {characterListLength, plural, one {character} other {characters}} { characterList }.',
-        values: {
-          characterList: errors[_data_public__WEBPACK_IMPORTED_MODULE_1__["indexPatterns"].ILLEGAL_CHARACTERS_KEY].join(' '),
-          characterListLength: errors[_data_public__WEBPACK_IMPORTED_MODULE_1__["indexPatterns"].ILLEGAL_CHARACTERS_KEY].length
-        }
-      })
-    };
-  }
+    // Validate illegal characters
+    var errors = _data_public__WEBPACK_IMPORTED_MODULE_1__["indexPatterns"].validate(value);
+    if (errors[_data_public__WEBPACK_IMPORTED_MODULE_1__["indexPatterns"].ILLEGAL_CHARACTERS_KEY]) {
+      return {
+        code: 'ERR_FIELD_FORMAT',
+        formatType: 'INDEX_PATTERN',
+        message: i18n.translate('opensearchUi.forms.fieldValidation.indexPatternInvalidCharactersError', {
+          defaultMessage: 'The index pattern contains the invalid {characterListLength, plural, one {character} other {characters}} { characterList }.',
+          values: {
+            characterList: errors[_data_public__WEBPACK_IMPORTED_MODULE_1__["indexPatterns"].ILLEGAL_CHARACTERS_KEY].join(' '),
+            characterListLength: errors[_data_public__WEBPACK_IMPORTED_MODULE_1__["indexPatterns"].ILLEGAL_CHARACTERS_KEY].length
+          }
+        })
+      };
+    }
+  };
 };
 
 /***/ }),
@@ -14875,21 +15552,25 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const isJsonField = (message, {
-  allowEmptyString = false
-} = {}) => (...args) => {
-  const [{
-    value
-  }] = args;
-  if (typeof value !== 'string' || allowEmptyString && value.trim() === '') {
-    return;
-  }
-  if (!Object(_validators_string__WEBPACK_IMPORTED_MODULE_0__["isJSON"])(value)) {
-    return {
-      code: 'ERR_JSON_FORMAT',
-      message
-    };
-  }
+var isJsonField = function isJsonField(message) {
+  var _ref = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {},
+    _ref$allowEmptyString = _ref.allowEmptyString,
+    allowEmptyString = _ref$allowEmptyString === void 0 ? false : _ref$allowEmptyString;
+  return function () {
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    var value = args[0].value;
+    if (typeof value !== 'string' || allowEmptyString && value.trim() === '') {
+      return;
+    }
+    if (!Object(_validators_string__WEBPACK_IMPORTED_MODULE_0__["isJSON"])(value)) {
+      return {
+        code: 'ERR_JSON_FORMAT',
+        message: message
+      };
+    }
+  };
 };
 
 /***/ }),
@@ -14936,19 +15617,22 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const lowerCaseStringField = message => (...args) => {
-  const [{
-    value
-  }] = args;
-  if (typeof value !== 'string') {
-    return;
-  }
-  if (!Object(_validators_string__WEBPACK_IMPORTED_MODULE_0__["isLowerCaseString"])(value)) {
-    return {
-      code: 'ERR_LOWERCASE_STRING',
-      message
-    };
-  }
+var lowerCaseStringField = function lowerCaseStringField(message) {
+  return function () {
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    var value = args[0].value;
+    if (typeof value !== 'string') {
+      return;
+    }
+    if (!Object(_validators_string__WEBPACK_IMPORTED_MODULE_0__["isLowerCaseString"])(value)) {
+      return {
+        code: 'ERR_LOWERCASE_STRING',
+        message: message
+      };
+    }
+  };
 };
 
 /***/ }),
@@ -14997,32 +15681,35 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const minLengthField = ({
-  length = 0,
-  message
-}) => (...args) => {
-  const [{
-    value
-  }] = args;
+var minLengthField = function minLengthField(_ref) {
+  var _ref$length = _ref.length,
+    length = _ref$length === void 0 ? 0 : _ref$length,
+    message = _ref.message;
+  return function () {
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    var value = args[0].value;
 
-  // Validate for Arrays
-  if (Array.isArray(value)) {
-    return Object(_validators_array__WEBPACK_IMPORTED_MODULE_1__["hasMinLengthArray"])(length)(value) ? undefined : {
+    // Validate for Arrays
+    if (Array.isArray(value)) {
+      return Object(_validators_array__WEBPACK_IMPORTED_MODULE_1__["hasMinLengthArray"])(length)(value) ? undefined : {
+        code: 'ERR_MIN_LENGTH',
+        length: length,
+        message: typeof message === 'function' ? message({
+          length: length
+        }) : message
+      };
+    }
+
+    // Validate for Strings
+    return Object(_validators_string__WEBPACK_IMPORTED_MODULE_0__["hasMinLengthString"])(length)(value.trim()) ? undefined : {
       code: 'ERR_MIN_LENGTH',
-      length,
+      length: length,
       message: typeof message === 'function' ? message({
-        length
+        length: length
       }) : message
     };
-  }
-
-  // Validate for Strings
-  return Object(_validators_string__WEBPACK_IMPORTED_MODULE_0__["hasMinLengthString"])(length)(value.trim()) ? undefined : {
-    code: 'ERR_MIN_LENGTH',
-    length,
-    message: typeof message === 'function' ? message({
-      length
-    }) : message
   };
 };
 
@@ -15072,31 +15759,32 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const {
-  optionsToSelectedValue
-} = _serializers__WEBPACK_IMPORTED_MODULE_1__["multiSelectComponent"];
+var optionsToSelectedValue = _serializers__WEBPACK_IMPORTED_MODULE_1__["multiSelectComponent"].optionsToSelectedValue;
 
 /**
  * Validator to validate that a EuiSelectable has a minimum number
  * of items selected.
  * @param total Minimum number of items
  */
-const minSelectableSelectionField = ({
-  total = 0,
-  message
-}) => (...args) => {
-  const [{
-    value
-  }] = args;
+var minSelectableSelectionField = function minSelectableSelectionField(_ref) {
+  var _ref$total = _ref.total,
+    total = _ref$total === void 0 ? 0 : _ref$total,
+    message = _ref.message;
+  return function () {
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    var value = args[0].value;
 
-  // We need to convert all the options from the multi selectable component, to the
-  // an actual Array of selection _before_ validating the Array length.
-  return Object(_validators_array__WEBPACK_IMPORTED_MODULE_0__["hasMinLengthArray"])(total)(optionsToSelectedValue(value)) ? undefined : {
-    code: 'ERR_MIN_SELECTION',
-    total,
-    message: typeof message === 'function' ? message({
-      length
-    }) : message
+    // We need to convert all the options from the multi selectable component, to the
+    // an actual Array of selection _before_ validating the Array length.
+    return Object(_validators_array__WEBPACK_IMPORTED_MODULE_0__["hasMinLengthArray"])(total)(optionsToSelectedValue(value)) ? undefined : {
+      code: 'ERR_MIN_SELECTION',
+      total: total,
+      message: typeof message === 'function' ? message({
+        length: length
+      }) : message
+    };
   };
 };
 
@@ -15144,20 +15832,23 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const numberGreaterThanField = ({
-  than,
-  message,
-  allowEquality = false
-}) => (...args) => {
-  const [{
-    value
-  }] = args;
-  return Object(_validators_number__WEBPACK_IMPORTED_MODULE_0__["isNumberGreaterThan"])(than, allowEquality)(value) ? undefined : {
-    code: 'ERR_GREATER_THAN_NUMBER',
-    than,
-    message: typeof message === 'function' ? message({
-      than
-    }) : message
+var numberGreaterThanField = function numberGreaterThanField(_ref) {
+  var than = _ref.than,
+    message = _ref.message,
+    _ref$allowEquality = _ref.allowEquality,
+    allowEquality = _ref$allowEquality === void 0 ? false : _ref$allowEquality;
+  return function () {
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    var value = args[0].value;
+    return Object(_validators_number__WEBPACK_IMPORTED_MODULE_0__["isNumberGreaterThan"])(than, allowEquality)(value) ? undefined : {
+      code: 'ERR_GREATER_THAN_NUMBER',
+      than: than,
+      message: typeof message === 'function' ? message({
+        than: than
+      }) : message
+    };
   };
 };
 
@@ -15205,20 +15896,23 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const numberSmallerThanField = ({
-  than,
-  message,
-  allowEquality = false
-}) => (...args) => {
-  const [{
-    value
-  }] = args;
-  return Object(_validators_number__WEBPACK_IMPORTED_MODULE_0__["isNumberSmallerThan"])(than, allowEquality)(value) ? undefined : {
-    code: 'ERR_SMALLER_THAN_NUMBER',
-    than,
-    message: typeof message === 'function' ? message({
-      than
-    }) : message
+var numberSmallerThanField = function numberSmallerThanField(_ref) {
+  var than = _ref.than,
+    message = _ref.message,
+    _ref$allowEquality = _ref.allowEquality,
+    allowEquality = _ref$allowEquality === void 0 ? false : _ref$allowEquality;
+  return function () {
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    var value = args[0].value;
+    return Object(_validators_number__WEBPACK_IMPORTED_MODULE_0__["isNumberSmallerThan"])(than, allowEquality)(value) ? undefined : {
+      code: 'ERR_SMALLER_THAN_NUMBER',
+      than: than,
+      message: typeof message === 'function' ? message({
+        than: than
+      }) : message
+    };
   };
 };
 
@@ -15266,23 +15960,25 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const startsWithField = ({
-  message,
-  char
-}) => (...args) => {
-  const [{
-    value
-  }] = args;
-  if (typeof value !== 'string') {
-    return;
-  }
-  if (Object(_validators_string__WEBPACK_IMPORTED_MODULE_0__["startsWith"])(char)(value)) {
-    return {
-      code: 'ERR_FIRST_CHAR',
-      char,
-      message
-    };
-  }
+var startsWithField = function startsWithField(_ref) {
+  var message = _ref.message,
+    _char = _ref["char"];
+  return function () {
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    var value = args[0].value;
+    if (typeof value !== 'string') {
+      return;
+    }
+    if (Object(_validators_string__WEBPACK_IMPORTED_MODULE_0__["startsWith"])(_char)(value)) {
+      return {
+        code: 'ERR_FIRST_CHAR',
+        "char": _char,
+        message: message
+      };
+    }
+  };
 };
 
 /***/ }),
@@ -15342,19 +16038,22 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const urlField = message => (...args) => {
-  const [{
-    value
-  }] = args;
-  const error = {
-    code: 'ERR_FIELD_FORMAT',
-    formatType: 'URL',
-    message
+var urlField = function urlField(message) {
+  return function () {
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    var value = args[0].value;
+    var error = {
+      code: 'ERR_FIELD_FORMAT',
+      formatType: 'URL',
+      message: message
+    };
+    if (typeof value !== 'string') {
+      return error;
+    }
+    return Object(_validators_string__WEBPACK_IMPORTED_MODULE_0__["isUrl"])(value) ? undefined : error;
   };
-  if (typeof value !== 'string') {
-    return error;
-  }
-  return Object(_validators_string__WEBPACK_IMPORTED_MODULE_0__["isUrl"])(value) ? undefined : error;
 };
 
 /***/ }),
@@ -15410,10 +16109,10 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const fieldValidators = _field_validators__WEBPACK_IMPORTED_MODULE_0__;
-const fieldFormatters = _field_formatters__WEBPACK_IMPORTED_MODULE_1__;
-const deserializers = _de_serializers__WEBPACK_IMPORTED_MODULE_3__;
-const serializers = _serializers__WEBPACK_IMPORTED_MODULE_2__;
+var fieldValidators = _field_validators__WEBPACK_IMPORTED_MODULE_0__;
+var fieldFormatters = _field_formatters__WEBPACK_IMPORTED_MODULE_1__;
+var deserializers = _de_serializers__WEBPACK_IMPORTED_MODULE_3__;
+var serializers = _serializers__WEBPACK_IMPORTED_MODULE_2__;
 
 /***/ }),
 
@@ -15428,6 +16127,18 @@ const serializers = _serializers__WEBPACK_IMPORTED_MODULE_2__;
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "multiSelectComponent", function() { return multiSelectComponent; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "stripEmptyFields", function() { return stripEmptyFields; });
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -15477,14 +16188,18 @@ __webpack_require__.r(__webpack_exports__);
  * ````
  */
 
-const multiSelectComponent = {
+var multiSelectComponent = {
   /**
    * Return an array of labels of all the options that are selected
    *
    * @param value The Eui Selectable options array
    */
-  optionsToSelectedValue(options) {
-    return options.filter(option => option.checked === 'on').map(option => option.label);
+  optionsToSelectedValue: function optionsToSelectedValue(options) {
+    return options.filter(function (option) {
+      return option.checked === 'on';
+    }).map(function (option) {
+      return option.label;
+    });
   }
 };
 /**
@@ -15495,26 +16210,28 @@ const multiSelectComponent = {
  * @param types An array of types to strip. Types can be "string" or "object". Defaults to ["string", "object"]
  * @param options An optional configuration object. By default recursive it turned on.
  */
-const stripEmptyFields = (object, options) => {
+var stripEmptyFields = function stripEmptyFields(object, options) {
   if (object === undefined) {
     return {};
   }
-  const {
-    types = ['string', 'object'],
-    recursive = false
-  } = options || {};
-  return Object.entries(object).reduce((acc, [key, value]) => {
-    const type = typeof value;
-    const shouldStrip = types.includes(type);
+  var _ref = options || {},
+    _ref$types = _ref.types,
+    types = _ref$types === void 0 ? ['string', 'object'] : _ref$types,
+    _ref$recursive = _ref.recursive,
+    recursive = _ref$recursive === void 0 ? false : _ref$recursive;
+  return Object.entries(object).reduce(function (acc, _ref2) {
+    var _ref3 = _slicedToArray(_ref2, 2),
+      key = _ref3[0],
+      value = _ref3[1];
+    var type = _typeof(value);
+    var shouldStrip = types.includes(type);
     if (shouldStrip && type === 'string' && value.trim() === '') {
       return acc;
     } else if (type === 'object' && !Array.isArray(value) && value !== null) {
       if (Object.keys(value).length === 0 && shouldStrip) {
         return acc;
       } else if (recursive) {
-        value = stripEmptyFields({
-          ...value
-        }, options);
+        value = stripEmptyFields(_objectSpread({}, value), options);
       }
     }
     acc[key] = value;
@@ -15540,6 +16257,9 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _form_context__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../form_context */ "./static/forms/hook_form_lib/form_context.tsx");
 /* harmony import */ var _form_data_context__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../form_data_context */ "./static/forms/hook_form_lib/form_data_context.tsx");
+var _excluded = ["form", "FormWrapper"];
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -15574,15 +16294,13 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const Form = ({
-  form,
-  FormWrapper = _elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiForm"],
-  ...rest
-}) => {
-  const {
-    getFormData,
-    __getFormData$
-  } = form;
+var Form = function Form(_ref) {
+  var form = _ref.form,
+    _ref$FormWrapper = _ref.FormWrapper,
+    FormWrapper = _ref$FormWrapper === void 0 ? _elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiForm"] : _ref$FormWrapper,
+    rest = _objectWithoutProperties(_ref, _excluded);
+  var getFormData = form.getFormData,
+    __getFormData$ = form.__getFormData$;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_form_data_context__WEBPACK_IMPORTED_MODULE_3__["FormDataContextProvider"], {
     getFormData: getFormData,
     getFormData$: __getFormData$
@@ -15638,16 +16356,14 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const FormDataProvider = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.memo(({
-  children,
-  pathsToWatch
-}) => {
-  const {
-    0: formData,
-    2: isReady
-  } = Object(_hooks__WEBPACK_IMPORTED_MODULE_1__["useFormData"])({
-    watch: pathsToWatch
-  });
+var FormDataProvider = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.memo(function (_ref) {
+  var children = _ref.children,
+    pathsToWatch = _ref.pathsToWatch;
+  var _useFormData = Object(_hooks__WEBPACK_IMPORTED_MODULE_1__["useFormData"])({
+      watch: pathsToWatch
+    }),
+    formData = _useFormData[0],
+    isReady = _useFormData[2];
   if (!isReady) {
     // No field has mounted yet, don't render anything
     return null;
@@ -15736,6 +16452,18 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _helpers__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../helpers */ "./static/forms/hook_form_lib/helpers.ts");
 /* harmony import */ var _form_context__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../form_context */ "./static/forms/hook_form_lib/form_context.tsx");
 /* harmony import */ var _hooks__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../hooks */ "./static/forms/hook_form_lib/hooks/index.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -15785,110 +16513,115 @@ __webpack_require__.r(__webpack_exports__);
  *
  * Look at the README.md for some examples.
  */
-const UseArray = ({
-  path,
-  initialNumberOfItems,
-  validations,
-  readDefaultValueOnForm = true,
-  children
-}) => {
-  const isMounted = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(false);
-  const uniqueId = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(0);
-  const form = Object(_form_context__WEBPACK_IMPORTED_MODULE_2__["useFormContext"])();
-  const {
-    __getFieldDefaultValue
-  } = form;
-  const getNewItemAtIndex = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(index => ({
-    id: uniqueId.current++,
-    path: `${path}[${index}]`,
-    isNew: true
-  }), [path]);
-  const fieldDefaultValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => {
-    const defaultValues = readDefaultValueOnForm ? __getFieldDefaultValue(path) : undefined;
-    const getInitialItemsFromValues = values => values.map((_, index) => ({
+var UseArray = function UseArray(_ref) {
+  var path = _ref.path,
+    initialNumberOfItems = _ref.initialNumberOfItems,
+    validations = _ref.validations,
+    _ref$readDefaultValue = _ref.readDefaultValueOnForm,
+    readDefaultValueOnForm = _ref$readDefaultValue === void 0 ? true : _ref$readDefaultValue,
+    children = _ref.children;
+  var isMounted = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(false);
+  var uniqueId = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(0);
+  var form = Object(_form_context__WEBPACK_IMPORTED_MODULE_2__["useFormContext"])();
+  var __getFieldDefaultValue = form.__getFieldDefaultValue;
+  var getNewItemAtIndex = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (index) {
+    return {
       id: uniqueId.current++,
-      path: `${path}[${index}]`,
-      isNew: false
-    }));
-    return defaultValues ? getInitialItemsFromValues(defaultValues) : new Array(initialNumberOfItems).fill('').map((_, i) => getNewItemAtIndex(i));
+      path: "".concat(path, "[").concat(index, "]"),
+      isNew: true
+    };
+  }, [path]);
+  var fieldDefaultValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    var defaultValues = readDefaultValueOnForm ? __getFieldDefaultValue(path) : undefined;
+    var getInitialItemsFromValues = function getInitialItemsFromValues(values) {
+      return values.map(function (_, index) {
+        return {
+          id: uniqueId.current++,
+          path: "".concat(path, "[").concat(index, "]"),
+          isNew: false
+        };
+      });
+    };
+    return defaultValues ? getInitialItemsFromValues(defaultValues) : new Array(initialNumberOfItems).fill('').map(function (_, i) {
+      return getNewItemAtIndex(i);
+    });
   }, [path, initialNumberOfItems, readDefaultValueOnForm, __getFieldDefaultValue, getNewItemAtIndex]);
 
   // Create a new hook field with the "hasValue" set to false so we don't use its value to build the final form data.
   // Apart from that the field behaves like a normal field and is hooked into the form validation lifecycle.
-  const fieldConfigBase = {
+  var fieldConfigBase = {
     defaultValue: fieldDefaultValue,
     valueChangeDebounceTime: 0,
     isIncludedInOutput: false
   };
-  const fieldConfig = validations ? {
-    validations,
-    ...fieldConfigBase
-  } : fieldConfigBase;
-  const field = Object(_hooks__WEBPACK_IMPORTED_MODULE_3__["useField"])(form, path, fieldConfig);
-  const {
-    setValue,
-    value,
-    isChangingValue,
-    errors
-  } = field;
+  var fieldConfig = validations ? _objectSpread({
+    validations: validations
+  }, fieldConfigBase) : fieldConfigBase;
+  var field = Object(_hooks__WEBPACK_IMPORTED_MODULE_3__["useField"])(form, path, fieldConfig);
+  var setValue = field.setValue,
+    value = field.value,
+    isChangingValue = field.isChangingValue,
+    errors = field.errors;
 
   // Derived state from the field
-  const error = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => {
-    const {
-      errorMessage
-    } = Object(_helpers__WEBPACK_IMPORTED_MODULE_1__["getFieldValidityAndErrorMessage"])({
-      isChangingValue,
-      errors
-    });
+  var error = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    var _getFieldValidityAndE = Object(_helpers__WEBPACK_IMPORTED_MODULE_1__["getFieldValidityAndErrorMessage"])({
+        isChangingValue: isChangingValue,
+        errors: errors
+      }),
+      errorMessage = _getFieldValidityAndE.errorMessage;
     return errorMessage;
   }, [isChangingValue, errors]);
-  const updatePaths = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(_rows => {
-    return _rows.map((row, index) => ({
-      ...row,
-      path: `${path}[${index}]`
-    }));
+  var updatePaths = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (_rows) {
+    return _rows.map(function (row, index) {
+      return _objectSpread(_objectSpread({}, row), {}, {
+        path: "".concat(path, "[").concat(index, "]")
+      });
+    });
   }, [path]);
-  const addItem = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => {
-    setValue(previousItems => {
-      const itemIndex = previousItems.length;
-      return [...previousItems, getNewItemAtIndex(itemIndex)];
+  var addItem = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    setValue(function (previousItems) {
+      var itemIndex = previousItems.length;
+      return [].concat(_toConsumableArray(previousItems), [getNewItemAtIndex(itemIndex)]);
     });
   }, [setValue, getNewItemAtIndex]);
-  const removeItem = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(id => {
-    setValue(previousItems => {
-      const updatedItems = previousItems.filter(item => item.id !== id);
+  var removeItem = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (id) {
+    setValue(function (previousItems) {
+      var updatedItems = previousItems.filter(function (item) {
+        return item.id !== id;
+      });
       return updatePaths(updatedItems);
     });
   }, [setValue, updatePaths]);
-  const moveItem = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])((sourceIdx, destinationIdx) => {
-    setValue(previousItems => {
-      const nextItems = [...previousItems];
-      const removed = nextItems.splice(sourceIdx, 1)[0];
+  var moveItem = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (sourceIdx, destinationIdx) {
+    setValue(function (previousItems) {
+      var nextItems = _toConsumableArray(previousItems);
+      var removed = nextItems.splice(sourceIdx, 1)[0];
       nextItems.splice(destinationIdx, 0, removed);
       return updatePaths(nextItems);
     });
   }, [setValue, updatePaths]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     if (!isMounted.current) {
       return;
     }
-    setValue(prev => {
+    setValue(function (prev) {
       return updatePaths(prev);
     });
   }, [path, updatePaths, setValue]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     isMounted.current = true;
-    return () => {
+    return function () {
       isMounted.current = false;
     };
   }, []);
   return children({
     items: value,
-    error,
-    form,
-    addItem,
-    removeItem,
-    moveItem
+    error: error,
+    form: form,
+    addItem: addItem,
+    removeItem: removeItem,
+    moveItem: moveItem
   });
 };
 
@@ -15909,7 +16642,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _hooks__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../hooks */ "./static/forms/hook_form_lib/hooks/index.ts");
 /* harmony import */ var _form_context__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../form_context */ "./static/forms/hook_form_lib/form_context.tsx");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+var _excluded = ["path", "config", "defaultValue", "component", "componentProps", "readDefaultValueOnForm", "onChange", "children"];
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -15944,28 +16686,20 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 function UseFieldComp(props) {
-  const {
-    path,
-    config,
-    defaultValue,
-    component,
-    componentProps,
-    readDefaultValueOnForm = true,
-    onChange,
-    children,
-    ...rest
-  } = props;
-  const form = Object(_form_context__WEBPACK_IMPORTED_MODULE_2__["useFormContext"])();
-  const ComponentToRender = component !== null && component !== void 0 ? component : 'input';
-  const propsToForward = {
-    ...componentProps,
-    ...rest
-  };
-  const fieldConfig = config !== undefined ? {
-    ...config
-  } : {
-    ...form.__readFieldConfigFromSchema(path)
-  };
+  var path = props.path,
+    config = props.config,
+    defaultValue = props.defaultValue,
+    component = props.component,
+    componentProps = props.componentProps,
+    _props$readDefaultVal = props.readDefaultValueOnForm,
+    readDefaultValueOnForm = _props$readDefaultVal === void 0 ? true : _props$readDefaultVal,
+    onChange = props.onChange,
+    children = props.children,
+    rest = _objectWithoutProperties(props, _excluded);
+  var form = Object(_form_context__WEBPACK_IMPORTED_MODULE_2__["useFormContext"])();
+  var ComponentToRender = component !== null && component !== void 0 ? component : 'input';
+  var propsToForward = _objectSpread(_objectSpread({}, componentProps), rest);
+  var fieldConfig = config !== undefined ? _objectSpread({}, config) : _objectSpread({}, form.__readFieldConfigFromSchema(path));
   if (defaultValue !== undefined) {
     // update the form "defaultValue" ref object so when/if we reset the form we can go back to this value
     form.__updateDefaultValueAt(path, defaultValue);
@@ -15979,7 +16713,7 @@ function UseFieldComp(props) {
       fieldConfig.initialValue = (_ref = form.__getFieldDefaultValue(path)) !== null && _ref !== void 0 ? _ref : fieldConfig.defaultValue;
     }
   }
-  const field = Object(_hooks__WEBPACK_IMPORTED_MODULE_1__["useField"])(form, path, fieldConfig, onChange);
+  var field = Object(_hooks__WEBPACK_IMPORTED_MODULE_1__["useField"])(form, path, fieldConfig, onChange);
 
   // Children prevails over anything else provided.
   if (children) {
@@ -15992,11 +16726,11 @@ function UseFieldComp(props) {
       value: field.value
     }, propsToForward));
   }
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(ComponentToRender, _extends({
-    field
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(ComponentToRender, _objectSpread({
+    field: field
   }, propsToForward));
 }
-const UseField = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.memo(UseFieldComp);
+var UseField = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.memo(UseFieldComp);
 
 /**
  * Get a <UseField /> component providing some common props for all instances.
@@ -16004,10 +16738,7 @@ const UseField = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.memo(
  */
 function getUseField(partialProps) {
   return function (props) {
-    const componentProps = {
-      ...partialProps,
-      ...props
-    };
+    var componentProps = _objectSpread(_objectSpread({}, partialProps), props);
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(UseField, componentProps);
   };
 }
@@ -16027,6 +16758,22 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "react");
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _use_field__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./use_field */ "./static/forms/hook_form_lib/components/use_field.tsx");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -16059,20 +16806,21 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function UseMultiFields({
-  fields,
-  children
-}) {
-  const fieldsArray = Object.entries(fields).reduce((acc, [fieldId, field]) => [...acc, {
-    id: fieldId,
-    ...field
-  }], []);
-  const hookFields = {};
-  const renderField = index => {
-    const {
-      id
-    } = fieldsArray[index];
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_use_field__WEBPACK_IMPORTED_MODULE_1__["UseField"], fields[id], field => {
+function UseMultiFields(_ref) {
+  var fields = _ref.fields,
+    children = _ref.children;
+  var fieldsArray = Object.entries(fields).reduce(function (acc, _ref2) {
+    var _ref3 = _slicedToArray(_ref2, 2),
+      fieldId = _ref3[0],
+      field = _ref3[1];
+    return [].concat(_toConsumableArray(acc), [_objectSpread({
+      id: fieldId
+    }, field)]);
+  }, []);
+  var hookFields = {};
+  var renderField = function renderField(index) {
+    var id = fieldsArray[index].id;
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_use_field__WEBPACK_IMPORTED_MODULE_1__["UseField"], fields[id], function (field) {
       hookFields[id] = field;
       return index === fieldsArray.length - 1 ? children(hookFields) : renderField(index + 1);
     });
@@ -16127,7 +16875,7 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 // Field types
-const FIELD_TYPES = {
+var FIELD_TYPES = {
   TEXT: 'text',
   TEXTAREA: 'textarea',
   NUMBER: 'number',
@@ -16143,7 +16891,7 @@ const FIELD_TYPES = {
 };
 
 // Validation types
-const VALIDATION_TYPES = {
+var VALIDATION_TYPES = {
   /** Default validation error (on the field value) */
   FIELD: 'field',
   /** Returned from asynchronous validations */
@@ -16198,15 +16946,16 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const FormContext = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["createContext"])(undefined);
-const FormProvider = ({
-  children,
-  form
-}) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(FormContext.Provider, {
-  value: form
-}, children);
-const useFormContext = function () {
-  const context = Object(react__WEBPACK_IMPORTED_MODULE_0__["useContext"])(FormContext);
+var FormContext = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["createContext"])(undefined);
+var FormProvider = function FormProvider(_ref) {
+  var children = _ref.children,
+    form = _ref.form;
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(FormContext.Provider, {
+    value: form
+  }, children);
+};
+var useFormContext = function useFormContext() {
+  var context = Object(react__WEBPACK_IMPORTED_MODULE_0__["useContext"])(FormContext);
   if (context === undefined) {
     throw new Error('useFormContext must be used within a <FormProvider />');
   }
@@ -16259,16 +17008,17 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const FormDataContext = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["createContext"])(undefined);
-const FormDataContextProvider = ({
-  children,
-  getFormData$,
-  getFormData
-}) => {
-  const value = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => ({
-    getFormData,
-    getFormData$
-  }), [getFormData, getFormData$]);
+var FormDataContext = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["createContext"])(undefined);
+var FormDataContextProvider = function FormDataContextProvider(_ref) {
+  var children = _ref.children,
+    getFormData$ = _ref.getFormData$,
+    getFormData = _ref.getFormData;
+  var value = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    return {
+      getFormData: getFormData,
+      getFormData$: getFormData$
+    };
+  }, [getFormData, getFormData$]);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(FormDataContext.Provider, {
     value: value
   }, children);
@@ -16319,12 +17069,12 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const getFieldValidityAndErrorMessage = field => {
-  const isInvalid = !field.isChangingValue && field.errors.length > 0;
-  const errorMessage = !field.isChangingValue && field.errors.length ? field.errors[0].message : null;
+var getFieldValidityAndErrorMessage = function getFieldValidityAndErrorMessage(field) {
+  var isInvalid = !field.isChangingValue && field.errors.length > 0;
+  var errorMessage = !field.isChangingValue && field.errors.length ? field.errors[0].message : null;
   return {
-    isInvalid,
-    errorMessage
+    isInvalid: isInvalid,
+    errorMessage: errorMessage
   };
 };
 
@@ -16399,6 +17149,26 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "react");
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _constants__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../constants */ "./static/forms/hook_form_lib/constants.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _createForOfIteratorHelper(o, allowArrayLike) { var it = typeof Symbol !== "undefined" && o[Symbol.iterator] || o["@@iterator"]; if (!it) { if (Array.isArray(o) || (it = _unsupportedIterableToArray(o)) || allowArrayLike && o && typeof o.length === "number") { if (it) o = it; var i = 0; var F = function F() {}; return { s: F, n: function n() { if (i >= o.length) return { done: true }; return { done: false, value: o[i++] }; }, e: function e(_e) { throw _e; }, f: F }; } throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); } var normalCompletion = true, didErr = false, err; return { s: function s() { it = it.call(o); }, n: function n() { var step = it.next(); normalCompletion = step.done; return step; }, e: function e(_e2) { didErr = true; err = _e2; }, f: function f() { try { if (!normalCompletion && it["return"] != null) it["return"](); } finally { if (didErr) throw err; } } }; }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -16431,55 +17201,79 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const useField = (form, path, config = {}, valueChangeListener) => {
-  var _config$defaultValue;
-  const {
-    type = _constants__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].TEXT,
-    defaultValue = '',
-    // The value to use a fallback mecanism when no initial value is passed
-    initialValue = (_config$defaultValue = config.defaultValue) !== null && _config$defaultValue !== void 0 ? _config$defaultValue : '',
-    // The value explicitly passed
-    isIncludedInOutput = true,
-    label = '',
-    labelAppend = '',
-    helpText = '',
-    validations,
-    formatters,
-    fieldsToValidateOnChange,
-    valueChangeDebounceTime = form.__options.valueChangeDebounceTime,
-    serializer,
-    deserializer
-  } = config;
-  const {
-    getFormData,
-    getFields,
-    __addField,
-    __removeField,
-    __updateFormDataAt,
-    __validateFields
-  } = form;
-  const deserializeValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])((rawValue = initialValue) => {
+var useField = function useField(form, path) {
+  var _config$defaultValue2;
+  var config = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : {};
+  var valueChangeListener = arguments.length > 3 ? arguments[3] : undefined;
+  var _config$type = config.type,
+    type = _config$type === void 0 ? _constants__WEBPACK_IMPORTED_MODULE_1__["FIELD_TYPES"].TEXT : _config$type,
+    _config$defaultValue = config.defaultValue,
+    defaultValue = _config$defaultValue === void 0 ? '' : _config$defaultValue,
+    _config$initialValue = config.initialValue,
+    initialValue = _config$initialValue === void 0 ? (_config$defaultValue2 = config.defaultValue) !== null && _config$defaultValue2 !== void 0 ? _config$defaultValue2 : '' : _config$initialValue,
+    _config$isIncludedInO = config.isIncludedInOutput,
+    isIncludedInOutput = _config$isIncludedInO === void 0 ? true : _config$isIncludedInO,
+    _config$label = config.label,
+    label = _config$label === void 0 ? '' : _config$label,
+    _config$labelAppend = config.labelAppend,
+    labelAppend = _config$labelAppend === void 0 ? '' : _config$labelAppend,
+    _config$helpText = config.helpText,
+    helpText = _config$helpText === void 0 ? '' : _config$helpText,
+    validations = config.validations,
+    formatters = config.formatters,
+    fieldsToValidateOnChange = config.fieldsToValidateOnChange,
+    _config$valueChangeDe = config.valueChangeDebounceTime,
+    valueChangeDebounceTime = _config$valueChangeDe === void 0 ? form.__options.valueChangeDebounceTime : _config$valueChangeDe,
+    serializer = config.serializer,
+    deserializer = config.deserializer;
+  var getFormData = form.getFormData,
+    getFields = form.getFields,
+    __addField = form.__addField,
+    __removeField = form.__removeField,
+    __updateFormDataAt = form.__updateFormDataAt,
+    __validateFields = form.__validateFields;
+  var deserializeValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    var rawValue = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : initialValue;
     if (typeof rawValue === 'function') {
       return deserializer ? deserializer(rawValue()) : rawValue();
     }
     return deserializer ? deserializer(rawValue) : rawValue;
   }, [initialValue, deserializer]);
-  const [value, setStateValue] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(deserializeValue);
-  const [errors, setErrors] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])([]);
-  const [isPristine, setPristine] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(true);
-  const [isValidating, setValidating] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false);
-  const [isChangingValue, setIsChangingValue] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false);
-  const [isValidated, setIsValidated] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false);
-  const isMounted = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(false);
-  const validateCounter = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(0);
-  const changeCounter = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(0);
-  const hasBeenReset = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(false);
-  const inflightValidation = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(null);
-  const debounceTimeout = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(null);
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(deserializeValue),
+    _useState2 = _slicedToArray(_useState, 2),
+    value = _useState2[0],
+    setStateValue = _useState2[1];
+  var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])([]),
+    _useState4 = _slicedToArray(_useState3, 2),
+    errors = _useState4[0],
+    setErrors = _useState4[1];
+  var _useState5 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(true),
+    _useState6 = _slicedToArray(_useState5, 2),
+    isPristine = _useState6[0],
+    setPristine = _useState6[1];
+  var _useState7 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false),
+    _useState8 = _slicedToArray(_useState7, 2),
+    isValidating = _useState8[0],
+    setValidating = _useState8[1];
+  var _useState9 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false),
+    _useState10 = _slicedToArray(_useState9, 2),
+    isChangingValue = _useState10[0],
+    setIsChangingValue = _useState10[1];
+  var _useState11 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false),
+    _useState12 = _slicedToArray(_useState11, 2),
+    isValidated = _useState12[0],
+    setIsValidated = _useState12[1];
+  var isMounted = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(false);
+  var validateCounter = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(0);
+  var changeCounter = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(0);
+  var hasBeenReset = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(false);
+  var inflightValidation = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(null);
+  var debounceTimeout = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(null);
 
   // -- HELPERS
   // ----------------------------------
-  const serializeValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])((internalValue = value) => {
+  var serializeValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    var internalValue = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : value;
     return serializer ? serializer(internalValue) : internalValue;
   }, [serializer, value]);
 
@@ -16489,75 +17283,98 @@ const useField = (form, path, config = {}, valueChangeListener) => {
    * @param _errors The array of errors to filter
    * @param validationType The validation type to filter out
    */
-  const filterErrors = (_errors, validationTypeToFilterOut = _constants__WEBPACK_IMPORTED_MODULE_1__["VALIDATION_TYPES"].FIELD) => {
-    const validationTypeToArray = Array.isArray(validationTypeToFilterOut) ? validationTypeToFilterOut : [validationTypeToFilterOut];
-    return _errors.filter(error => validationTypeToArray.every(_type => error.validationType !== _type));
+  var filterErrors = function filterErrors(_errors) {
+    var validationTypeToFilterOut = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : _constants__WEBPACK_IMPORTED_MODULE_1__["VALIDATION_TYPES"].FIELD;
+    var validationTypeToArray = Array.isArray(validationTypeToFilterOut) ? validationTypeToFilterOut : [validationTypeToFilterOut];
+    return _errors.filter(function (error) {
+      return validationTypeToArray.every(function (_type) {
+        return error.validationType !== _type;
+      });
+    });
   };
-  const formatInputValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(inputValue => {
-    const isEmptyString = typeof inputValue === 'string' && inputValue.trim() === '';
+  var formatInputValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (inputValue) {
+    var isEmptyString = typeof inputValue === 'string' && inputValue.trim() === '';
     if (isEmptyString || !formatters) {
       return inputValue;
     }
-    const formData = getFormData({
+    var formData = getFormData({
       unflatten: false
     });
-    return formatters.reduce((output, formatter) => formatter(output, formData), inputValue);
+    return formatters.reduce(function (output, formatter) {
+      return formatter(output, formData);
+    }, inputValue);
   }, [formatters, getFormData]);
-  const onValueChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(async () => {
-    const changeIteration = ++changeCounter.current;
-    const startTime = Date.now();
-    setPristine(false);
-    setIsChangingValue(true);
+  var onValueChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])( /*#__PURE__*/_asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee() {
+    var changeIteration, startTime, delta;
+    return _regeneratorRuntime().wrap(function _callee$(_context) {
+      while (1) switch (_context.prev = _context.next) {
+        case 0:
+          changeIteration = ++changeCounter.current;
+          startTime = Date.now();
+          setPristine(false);
+          setIsChangingValue(true);
 
-    // Notify listener
-    if (valueChangeListener) {
-      valueChangeListener(value);
-    }
+          // Notify listener
+          if (valueChangeListener) {
+            valueChangeListener(value);
+          }
 
-    // Update the form data observable
-    __updateFormDataAt(path, value);
+          // Update the form data observable
+          __updateFormDataAt(path, value);
 
-    // Validate field(s) (that will update form.isValid state)
-    await __validateFields(fieldsToValidateOnChange !== null && fieldsToValidateOnChange !== void 0 ? fieldsToValidateOnChange : [path]);
-    if (isMounted.current === false) {
-      return;
-    }
-
-    /**
-     * If we have set a delay to display the error message after the field value has changed,
-     * we first check that this is the last "change iteration" (=== the last keystroke from the user)
-     * and then, we verify how long we've already waited for as form.__validateFields() is asynchronous
-     * and might already have taken more than the specified delay)
-     */
-    if (changeIteration === changeCounter.current) {
-      if (valueChangeDebounceTime > 0) {
-        const delta = Date.now() - startTime;
-        if (delta < valueChangeDebounceTime) {
-          debounceTimeout.current = setTimeout(() => {
+          // Validate field(s) (that will update form.isValid state)
+          _context.next = 8;
+          return __validateFields(fieldsToValidateOnChange !== null && fieldsToValidateOnChange !== void 0 ? fieldsToValidateOnChange : [path]);
+        case 8:
+          if (!(isMounted.current === false)) {
+            _context.next = 10;
+            break;
+          }
+          return _context.abrupt("return");
+        case 10:
+          if (!(changeIteration === changeCounter.current)) {
+            _context.next = 17;
+            break;
+          }
+          if (!(valueChangeDebounceTime > 0)) {
+            _context.next = 16;
+            break;
+          }
+          delta = Date.now() - startTime;
+          if (!(delta < valueChangeDebounceTime)) {
+            _context.next = 16;
+            break;
+          }
+          debounceTimeout.current = setTimeout(function () {
             debounceTimeout.current = null;
             setIsChangingValue(false);
           }, valueChangeDebounceTime - delta);
-          return;
-        }
+          return _context.abrupt("return");
+        case 16:
+          setIsChangingValue(false);
+        case 17:
+        case "end":
+          return _context.stop();
       }
-      setIsChangingValue(false);
-    }
-  }, [path, value, valueChangeListener, valueChangeDebounceTime, fieldsToValidateOnChange, __updateFormDataAt, __validateFields]);
-  const cancelInflightValidation = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => {
+    }, _callee);
+  })), [path, value, valueChangeListener, valueChangeDebounceTime, fieldsToValidateOnChange, __updateFormDataAt, __validateFields]);
+  var cancelInflightValidation = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
     // Cancel any inflight validation (like an HTTP Request)
     if (inflightValidation.current && typeof inflightValidation.current.cancel === 'function') {
       inflightValidation.current.cancel();
       inflightValidation.current = null;
     }
   }, []);
-  const clearErrors = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])((validationType = _constants__WEBPACK_IMPORTED_MODULE_1__["VALIDATION_TYPES"].FIELD) => {
-    setErrors(previousErrors => filterErrors(previousErrors, validationType));
+  var clearErrors = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    var validationType = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : _constants__WEBPACK_IMPORTED_MODULE_1__["VALIDATION_TYPES"].FIELD;
+    setErrors(function (previousErrors) {
+      return filterErrors(previousErrors, validationType);
+    });
   }, []);
-  const runValidations = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(({
-    formData,
-    value: valueToValidate,
-    validationTypeToValidate
-  }) => {
+  var runValidations = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (_ref2) {
+    var formData = _ref2.formData,
+      valueToValidate = _ref2.value,
+      validationTypeToValidate = _ref2.validationTypeToValidate;
     if (!validations) {
       return [];
     }
@@ -16566,90 +17383,139 @@ const useField = (form, path, config = {}, valueChangeListener) => {
     // we will clear the errors as soon as the field value changes.
     clearErrors([_constants__WEBPACK_IMPORTED_MODULE_1__["VALIDATION_TYPES"].FIELD, _constants__WEBPACK_IMPORTED_MODULE_1__["VALIDATION_TYPES"].ASYNC]);
     cancelInflightValidation();
-    const runAsync = async () => {
-      const validationErrors = [];
-      for (const validation of validations) {
-        var _validationResult$__i;
-        inflightValidation.current = null;
-        const {
-          validator,
-          exitOnFail = true,
-          type: validationType = _constants__WEBPACK_IMPORTED_MODULE_1__["VALIDATION_TYPES"].FIELD
-        } = validation;
-        if (typeof validationTypeToValidate !== 'undefined' && validationType !== validationTypeToValidate) {
-          continue;
-        }
-        inflightValidation.current = validator({
-          value: valueToValidate,
-          errors: validationErrors,
-          form: {
-            getFormData,
-            getFields
-          },
-          formData,
-          path
-        });
-        const validationResult = await inflightValidation.current;
-        if (!validationResult) {
-          continue;
-        }
-        validationErrors.push({
-          ...validationResult,
-          // See comment below that explains why we add "__isBlocking__".
-          __isBlocking__: (_validationResult$__i = validationResult.__isBlocking__) !== null && _validationResult$__i !== void 0 ? _validationResult$__i : validation.isBlocking,
-          validationType: validationType || _constants__WEBPACK_IMPORTED_MODULE_1__["VALIDATION_TYPES"].FIELD
-        });
-        if (exitOnFail) {
-          break;
-        }
-      }
-      return validationErrors;
-    };
-    const runSync = () => {
-      const validationErrors = [];
+    var runAsync = /*#__PURE__*/function () {
+      var _ref3 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2() {
+        var validationErrors, _iterator, _step, _validationResult$__i, validation, validator, _validation$exitOnFai, exitOnFail, _validation$type, validationType, validationResult;
+        return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+          while (1) switch (_context2.prev = _context2.next) {
+            case 0:
+              validationErrors = [];
+              _iterator = _createForOfIteratorHelper(validations);
+              _context2.prev = 2;
+              _iterator.s();
+            case 4:
+              if ((_step = _iterator.n()).done) {
+                _context2.next = 21;
+                break;
+              }
+              validation = _step.value;
+              inflightValidation.current = null;
+              validator = validation.validator, _validation$exitOnFai = validation.exitOnFail, exitOnFail = _validation$exitOnFai === void 0 ? true : _validation$exitOnFai, _validation$type = validation.type, validationType = _validation$type === void 0 ? _constants__WEBPACK_IMPORTED_MODULE_1__["VALIDATION_TYPES"].FIELD : _validation$type;
+              if (!(typeof validationTypeToValidate !== 'undefined' && validationType !== validationTypeToValidate)) {
+                _context2.next = 10;
+                break;
+              }
+              return _context2.abrupt("continue", 19);
+            case 10:
+              inflightValidation.current = validator({
+                value: valueToValidate,
+                errors: validationErrors,
+                form: {
+                  getFormData: getFormData,
+                  getFields: getFields
+                },
+                formData: formData,
+                path: path
+              });
+              _context2.next = 13;
+              return inflightValidation.current;
+            case 13:
+              validationResult = _context2.sent;
+              if (validationResult) {
+                _context2.next = 16;
+                break;
+              }
+              return _context2.abrupt("continue", 19);
+            case 16:
+              validationErrors.push(_objectSpread(_objectSpread({}, validationResult), {}, {
+                // See comment below that explains why we add "__isBlocking__".
+                __isBlocking__: (_validationResult$__i = validationResult.__isBlocking__) !== null && _validationResult$__i !== void 0 ? _validationResult$__i : validation.isBlocking,
+                validationType: validationType || _constants__WEBPACK_IMPORTED_MODULE_1__["VALIDATION_TYPES"].FIELD
+              }));
+              if (!exitOnFail) {
+                _context2.next = 19;
+                break;
+              }
+              return _context2.abrupt("break", 21);
+            case 19:
+              _context2.next = 4;
+              break;
+            case 21:
+              _context2.next = 26;
+              break;
+            case 23:
+              _context2.prev = 23;
+              _context2.t0 = _context2["catch"](2);
+              _iterator.e(_context2.t0);
+            case 26:
+              _context2.prev = 26;
+              _iterator.f();
+              return _context2.finish(26);
+            case 29:
+              return _context2.abrupt("return", validationErrors);
+            case 30:
+            case "end":
+              return _context2.stop();
+          }
+        }, _callee2, null, [[2, 23, 26, 29]]);
+      }));
+      return function runAsync() {
+        return _ref3.apply(this, arguments);
+      };
+    }();
+    var runSync = function runSync() {
+      var validationErrors = [];
       // Sequentially execute all the validations for the field
-      for (const validation of validations) {
-        var _isBlocking__;
-        const {
-          validator,
-          exitOnFail = true,
-          type: validationType = _constants__WEBPACK_IMPORTED_MODULE_1__["VALIDATION_TYPES"].FIELD
-        } = validation;
-        if (typeof validationTypeToValidate !== 'undefined' && validationType !== validationTypeToValidate) {
-          continue;
-        }
-        const validationResult = validator({
-          value: valueToValidate,
-          errors: validationErrors,
-          form: {
-            getFormData,
-            getFields
-          },
-          formData,
-          path
-        });
-        if (!validationResult) {
-          continue;
-        }
-        if (!!validationResult.then) {
-          // The validator returned a Promise: abort and run the validations asynchronously
-          // We keep a reference to the onflith promise so we can cancel it.
+      var _iterator2 = _createForOfIteratorHelper(validations),
+        _step2;
+      try {
+        for (_iterator2.s(); !(_step2 = _iterator2.n()).done;) {
+          var _isBlocking__;
+          var validation = _step2.value;
+          var validator = validation.validator,
+            _validation$exitOnFai2 = validation.exitOnFail,
+            exitOnFail = _validation$exitOnFai2 === void 0 ? true : _validation$exitOnFai2,
+            _validation$type2 = validation.type,
+            validationType = _validation$type2 === void 0 ? _constants__WEBPACK_IMPORTED_MODULE_1__["VALIDATION_TYPES"].FIELD : _validation$type2;
+          if (typeof validationTypeToValidate !== 'undefined' && validationType !== validationTypeToValidate) {
+            continue;
+          }
+          var validationResult = validator({
+            value: valueToValidate,
+            errors: validationErrors,
+            form: {
+              getFormData: getFormData,
+              getFields: getFields
+            },
+            formData: formData,
+            path: path
+          });
+          if (!validationResult) {
+            continue;
+          }
+          if (!!validationResult.then) {
+            // The validator returned a Promise: abort and run the validations asynchronously
+            // We keep a reference to the onflith promise so we can cancel it.
 
-          inflightValidation.current = validationResult;
-          cancelInflightValidation();
-          return runAsync();
+            inflightValidation.current = validationResult;
+            cancelInflightValidation();
+            return runAsync();
+          }
+          validationErrors.push(_objectSpread(_objectSpread({}, validationResult), {}, {
+            // We add an "__isBlocking__" property to know if this error is a blocker or no.
+            // Most validation errors are blockers but in some cases a validation is more a warning than an error
+            // like with the ComboBox items when they are added.
+            __isBlocking__: (_isBlocking__ = validationResult.__isBlocking__) !== null && _isBlocking__ !== void 0 ? _isBlocking__ : validation.isBlocking,
+            validationType: validationType || _constants__WEBPACK_IMPORTED_MODULE_1__["VALIDATION_TYPES"].FIELD
+          }));
+          if (exitOnFail) {
+            break;
+          }
         }
-        validationErrors.push({
-          ...validationResult,
-          // We add an "__isBlocking__" property to know if this error is a blocker or no.
-          // Most validation errors are blockers but in some cases a validation is more a warning than an error
-          // like with the ComboBox items when they are added.
-          __isBlocking__: (_isBlocking__ = validationResult.__isBlocking__) !== null && _isBlocking__ !== void 0 ? _isBlocking__ : validation.isBlocking,
-          validationType: validationType || _constants__WEBPACK_IMPORTED_MODULE_1__["VALIDATION_TYPES"].FIELD
-        });
-        if (exitOnFail) {
-          break;
-        }
+      } catch (err) {
+        _iterator2.e(err);
+      } finally {
+        _iterator2.f();
       }
       return validationErrors;
     };
@@ -16666,14 +17532,15 @@ const useField = (form, path, config = {}, valueChangeListener) => {
    * If a validationType is provided then only that validation will be executed,
    * skipping the other type of validation that might exist.
    */
-  const validate = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])((validationData = {}) => {
-    const {
-      formData = getFormData({
+  var validate = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    var validationData = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
+    var _validationData$formD = validationData.formData,
+      formData = _validationData$formD === void 0 ? getFormData({
         unflatten: false
-      }),
-      value: valueToValidate = value,
-      validationType
-    } = validationData;
+      }) : _validationData$formD,
+      _validationData$value = validationData.value,
+      valueToValidate = _validationData$value === void 0 ? value : _validationData$value,
+      validationType = validationData.validationType;
     setIsValidated(true);
     setValidating(true);
 
@@ -16681,15 +17548,15 @@ const useField = (form, path, config = {}, valueChangeListener) => {
     // that we have called validate() again. If this is the case, we need
     // to ignore the results of this invocation and only use the results of
     // the most recent invocation to update the error state for a field
-    const validateIteration = ++validateCounter.current;
-    const onValidationResult = _validationErrors => {
+    var validateIteration = ++validateCounter.current;
+    var onValidationResult = function onValidationResult(_validationErrors) {
       if (validateIteration === validateCounter.current) {
         // This is the most recent invocation
         setValidating(false);
         // Update the errors array
-        setErrors(prev => {
-          const filteredErrors = filterErrors(prev, validationType);
-          return [...filteredErrors, ..._validationErrors];
+        setErrors(function (prev) {
+          var filteredErrors = filterErrors(prev, validationType);
+          return [].concat(_toConsumableArray(filteredErrors), _toConsumableArray(_validationErrors));
         });
       }
       return {
@@ -16697,8 +17564,8 @@ const useField = (form, path, config = {}, valueChangeListener) => {
         errors: _validationErrors
       };
     };
-    const validationErrors = runValidations({
-      formData,
+    var validationErrors = runValidations({
+      formData: formData,
       value: valueToValidate,
       validationTypeToValidate: validationType
     });
@@ -16713,9 +17580,9 @@ const useField = (form, path, config = {}, valueChangeListener) => {
    *
    * @param newValue The new value to assign to the field
    */
-  const setValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(newValue => {
-    setStateValue(prev => {
-      let formattedValue;
+  var setValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (newValue) {
+    setStateValue(function (prev) {
+      var formattedValue;
       if (typeof newValue === 'function') {
         formattedValue = formatInputValue(newValue(prev));
       } else {
@@ -16724,12 +17591,13 @@ const useField = (form, path, config = {}, valueChangeListener) => {
       return formattedValue;
     });
   }, [formatInputValue]);
-  const _setErrors = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(_errors => {
-    setErrors(_errors.map(error => ({
-      validationType: _constants__WEBPACK_IMPORTED_MODULE_1__["VALIDATION_TYPES"].FIELD,
-      __isBlocking__: true,
-      ...error
-    })));
+  var _setErrors = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (_errors) {
+    setErrors(_errors.map(function (error) {
+      return _objectSpread({
+        validationType: _constants__WEBPACK_IMPORTED_MODULE_1__["VALIDATION_TYPES"].FIELD,
+        __isBlocking__: true
+      }, error);
+    }));
   }, []);
 
   /**
@@ -16737,8 +17605,8 @@ const useField = (form, path, config = {}, valueChangeListener) => {
    *
    * @param event Form input change event
    */
-  const onChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(event => {
-    const newValue = {}.hasOwnProperty.call(event.target, 'checked') ? event.target.checked : event.target.value;
+  var onChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (event) {
+    var newValue = {}.hasOwnProperty.call(event.target, 'checked') ? event.target.checked : event.target.value;
     setValue(newValue);
   }, [setValue]);
 
@@ -16752,16 +17620,16 @@ const useField = (form, path, config = {}, valueChangeListener) => {
    *
    * @param validationType The validation type to return error messages from
    */
-  const getErrorsMessages = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])((args = {}) => {
-    const {
-      errorCode,
-      validationType = _constants__WEBPACK_IMPORTED_MODULE_1__["VALIDATION_TYPES"].FIELD
-    } = args;
-    const errorMessages = errors.reduce((messages, error) => {
-      const isSameErrorCode = errorCode && error.code === errorCode;
-      const isSamevalidationType = error.validationType === validationType || validationType === _constants__WEBPACK_IMPORTED_MODULE_1__["VALIDATION_TYPES"].FIELD && !{}.hasOwnProperty.call(error, 'validationType');
+  var getErrorsMessages = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    var args = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
+    var errorCode = args.errorCode,
+      _args$validationType = args.validationType,
+      validationType = _args$validationType === void 0 ? _constants__WEBPACK_IMPORTED_MODULE_1__["VALIDATION_TYPES"].FIELD : _args$validationType;
+    var errorMessages = errors.reduce(function (messages, error) {
+      var isSameErrorCode = errorCode && error.code === errorCode;
+      var isSamevalidationType = error.validationType === validationType || validationType === _constants__WEBPACK_IMPORTED_MODULE_1__["VALIDATION_TYPES"].FIELD && !{}.hasOwnProperty.call(error, 'validationType');
       if (isSameErrorCode || typeof errorCode === 'undefined' && isSamevalidationType) {
-        return messages ? `${messages}, ${error.message}` : error.message;
+        return messages ? "".concat(messages, ", ").concat(error.message) : error.message;
       }
       return messages;
     }, '');
@@ -16775,7 +17643,7 @@ const useField = (form, path, config = {}, valueChangeListener) => {
    *
    * A better approach would be to have the state in a reducer and being able to update all values in a single dispatch action.
    */
-  const updateStateIfMounted = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])((state, nextValue) => {
+  var updateStateIfMounted = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (state, nextValue) {
     if (isMounted.current === false) {
       return;
     }
@@ -16794,13 +17662,13 @@ const useField = (form, path, config = {}, valueChangeListener) => {
         return setValidating(nextValue);
     }
   }, [setValue]);
-  const reset = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])((resetOptions = {
-    resetValue: true
-  }) => {
-    const {
-      resetValue = true,
-      defaultValue: updatedDefaultValue
-    } = resetOptions;
+  var reset = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    var resetOptions = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {
+      resetValue: true
+    };
+    var _resetOptions$resetVa = resetOptions.resetValue,
+      resetValue = _resetOptions$resetVa === void 0 ? true : _resetOptions$resetVa,
+      updatedDefaultValue = resetOptions.defaultValue;
     updateStateIfMounted('isPristine', true);
     updateStateIfMounted('isValidating', false);
     updateStateIfMounted('isChangingValue', false);
@@ -16808,35 +17676,37 @@ const useField = (form, path, config = {}, valueChangeListener) => {
     updateStateIfMounted('errors', []);
     if (resetValue) {
       hasBeenReset.current = true;
-      const newValue = deserializeValue(updatedDefaultValue !== null && updatedDefaultValue !== void 0 ? updatedDefaultValue : defaultValue);
+      var newValue = deserializeValue(updatedDefaultValue !== null && updatedDefaultValue !== void 0 ? updatedDefaultValue : defaultValue);
       updateStateIfMounted('value', newValue);
       return newValue;
     }
   }, [updateStateIfMounted, deserializeValue, defaultValue]);
 
   // Don't take into account non blocker validation. Some are just warning (like trying to add a wrong ComboBox item)
-  const isValid = errors.filter(e => e.__isBlocking__ !== false).length === 0;
-  const field = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => {
+  var isValid = errors.filter(function (e) {
+    return e.__isBlocking__ !== false;
+  }).length === 0;
+  var field = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
     return {
-      path,
-      type,
-      label,
-      labelAppend,
-      helpText,
-      value,
-      errors,
-      isPristine,
-      isValid,
-      isValidating,
-      isValidated,
-      isChangingValue,
-      onChange,
-      getErrorsMessages,
-      setValue,
+      path: path,
+      type: type,
+      label: label,
+      labelAppend: labelAppend,
+      helpText: helpText,
+      value: value,
+      errors: errors,
+      isPristine: isPristine,
+      isValid: isValid,
+      isValidating: isValidating,
+      isValidated: isValidated,
+      isChangingValue: isChangingValue,
+      onChange: onChange,
+      getErrorsMessages: getErrorsMessages,
+      setValue: setValue,
       setErrors: _setErrors,
-      clearErrors,
-      validate,
-      reset,
+      clearErrors: clearErrors,
+      validate: validate,
+      reset: reset,
       __isIncludedInOutput: isIncludedInOutput,
       __serializeValue: serializeValue
     };
@@ -16845,15 +17715,15 @@ const useField = (form, path, config = {}, valueChangeListener) => {
   // ----------------------------------
   // -- EFFECTS
   // ----------------------------------
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     __addField(field);
   }, [field, __addField]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
-    return () => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
+    return function () {
       __removeField(path);
     };
   }, [path, __removeField]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     // If the field value has been reset, we don't want to call the "onValueChange()"
     // as it will set the "isPristine" state to true or validate the field, which initially we don't want.
     if (hasBeenReset.current) {
@@ -16864,16 +17734,16 @@ const useField = (form, path, config = {}, valueChangeListener) => {
       return;
     }
     onValueChange();
-    return () => {
+    return function () {
       if (debounceTimeout.current) {
         clearTimeout(debounceTimeout.current);
         debounceTimeout.current = null;
       }
     };
   }, [onValueChange]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     isMounted.current = true;
-    return () => {
+    return function () {
       isMounted.current = false;
     };
   }, []);
@@ -16899,6 +17769,25 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_safer_lodash_set__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @elastic/safer-lodash-set */ "../../../packages/opensearch-safer-lodash-set/index.js");
 /* harmony import */ var _elastic_safer_lodash_set__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_elastic_safer_lodash_set__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _lib__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../lib */ "./static/forms/hook_form_lib/lib/index.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -16933,74 +17822,92 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const DEFAULT_OPTIONS = {
+var DEFAULT_OPTIONS = {
   valueChangeDebounceTime: 500,
   stripEmptyFields: true
 };
 function useForm(formConfig) {
-  const {
-    onSubmit,
-    schema,
-    serializer,
-    deserializer,
-    options,
-    id = 'default',
-    defaultValue
-  } = formConfig !== null && formConfig !== void 0 ? formConfig : {};
-  const initDefaultValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(_defaultValue => {
+  var _ref = formConfig !== null && formConfig !== void 0 ? formConfig : {},
+    onSubmit = _ref.onSubmit,
+    schema = _ref.schema,
+    serializer = _ref.serializer,
+    deserializer = _ref.deserializer,
+    options = _ref.options,
+    _ref$id = _ref.id,
+    id = _ref$id === void 0 ? 'default' : _ref$id,
+    defaultValue = _ref.defaultValue;
+  var initDefaultValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (_defaultValue) {
     if (_defaultValue === undefined || Object.keys(_defaultValue).length === 0) {
       return {};
     }
-    const filtered = Object.entries(_defaultValue).filter(({
-      1: value
-    }) => value !== undefined).reduce((acc, [key, value]) => ({
-      ...acc,
-      [key]: value
-    }), {});
+    var filtered = Object.entries(_defaultValue).filter(function (_ref2) {
+      var value = _ref2[1];
+      return value !== undefined;
+    }).reduce(function (acc, _ref3) {
+      var _ref4 = _slicedToArray(_ref3, 2),
+        key = _ref4[0],
+        value = _ref4[1];
+      return _objectSpread(_objectSpread({}, acc), {}, _defineProperty({}, key, value));
+    }, {});
     return deserializer ? deserializer(filtered) : filtered;
   }, [deserializer]);
-  const defaultValueMemoized = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => {
+  var defaultValueMemoized = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
     return initDefaultValue(defaultValue);
   }, [defaultValue, initDefaultValue]);
-  const defaultValueDeserialized = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(defaultValueMemoized);
-  const {
-    valueChangeDebounceTime,
-    stripEmptyFields: doStripEmptyFields
-  } = options !== null && options !== void 0 ? options : {};
-  const formOptions = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => ({
-    stripEmptyFields: doStripEmptyFields !== null && doStripEmptyFields !== void 0 ? doStripEmptyFields : DEFAULT_OPTIONS.stripEmptyFields,
-    valueChangeDebounceTime: valueChangeDebounceTime !== null && valueChangeDebounceTime !== void 0 ? valueChangeDebounceTime : DEFAULT_OPTIONS.valueChangeDebounceTime
-  }), [valueChangeDebounceTime, doStripEmptyFields]);
-  const [isSubmitted, setIsSubmitted] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false);
-  const [isSubmitting, setSubmitting] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false);
-  const [isValid, setIsValid] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(undefined);
-  const fieldsRefs = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])({});
-  const formUpdateSubscribers = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])([]);
-  const isMounted = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(false);
+  var defaultValueDeserialized = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(defaultValueMemoized);
+  var _ref5 = options !== null && options !== void 0 ? options : {},
+    valueChangeDebounceTime = _ref5.valueChangeDebounceTime,
+    doStripEmptyFields = _ref5.stripEmptyFields;
+  var formOptions = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    return {
+      stripEmptyFields: doStripEmptyFields !== null && doStripEmptyFields !== void 0 ? doStripEmptyFields : DEFAULT_OPTIONS.stripEmptyFields,
+      valueChangeDebounceTime: valueChangeDebounceTime !== null && valueChangeDebounceTime !== void 0 ? valueChangeDebounceTime : DEFAULT_OPTIONS.valueChangeDebounceTime
+    };
+  }, [valueChangeDebounceTime, doStripEmptyFields]);
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false),
+    _useState2 = _slicedToArray(_useState, 2),
+    isSubmitted = _useState2[0],
+    setIsSubmitted = _useState2[1];
+  var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false),
+    _useState4 = _slicedToArray(_useState3, 2),
+    isSubmitting = _useState4[0],
+    setSubmitting = _useState4[1];
+  var _useState5 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(undefined),
+    _useState6 = _slicedToArray(_useState5, 2),
+    isValid = _useState6[0],
+    setIsValid = _useState6[1];
+  var fieldsRefs = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])({});
+  var formUpdateSubscribers = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])([]);
+  var isMounted = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(false);
 
   // formData$ is an observable we can subscribe to in order to receive live
   // update of the raw form data. As an observable it does not trigger any React
   // render().
   // The <FormDataProvider> component is the one in charge of reading this observable
   // and updating its state to trigger the necessary view render.
-  const formData$ = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(null);
+  var formData$ = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(null);
 
   // -- HELPERS
   // ----------------------------------
-  const getFormData$ = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => {
+  var getFormData$ = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
     if (formData$.current === null) {
       formData$.current = new _lib__WEBPACK_IMPORTED_MODULE_3__["Subject"]({});
     }
     return formData$.current;
   }, []);
-  const fieldsToArray = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => Object.values(fieldsRefs.current), []);
-  const getFieldsForOutput = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])((fields, opts) => {
-    return Object.entries(fields).reduce((acc, [key, field]) => {
+  var fieldsToArray = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    return Object.values(fieldsRefs.current);
+  }, []);
+  var getFieldsForOutput = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (fields, opts) {
+    return Object.entries(fields).reduce(function (acc, _ref6) {
+      var _ref7 = _slicedToArray(_ref6, 2),
+        key = _ref7[0],
+        field = _ref7[1];
       if (!field.__isIncludedInOutput) {
         return acc;
       }
       if (opts.stripEmptyFields) {
-        const isFieldEmpty = typeof field.value === 'string' && field.value.trim() === '';
+        var isFieldEmpty = typeof field.value === 'string' && field.value.trim() === '';
         if (isFieldEmpty) {
           return acc;
         }
@@ -17009,137 +17916,207 @@ function useForm(formConfig) {
       return acc;
     }, {});
   }, []);
-  const updateFormDataAt = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])((path, value) => {
-    const _formData$ = getFormData$();
-    const currentFormData = _formData$.value;
+  var updateFormDataAt = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (path, value) {
+    var _formData$ = getFormData$();
+    var currentFormData = _formData$.value;
     if (currentFormData[path] !== value) {
-      _formData$.next({
-        ...currentFormData,
-        [path]: value
-      });
+      _formData$.next(_objectSpread(_objectSpread({}, currentFormData), {}, _defineProperty({}, path, value)));
     }
     return _formData$.value;
   }, [getFormData$]);
-  const updateDefaultValueAt = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])((path, value) => {
+  var updateDefaultValueAt = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (path, value) {
     Object(_elastic_safer_lodash_set__WEBPACK_IMPORTED_MODULE_2__["set"])(defaultValueDeserialized.current, path, value);
   }, []);
 
   // -- API
   // ----------------------------------
-  const getFormData = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])((getDataOptions = {
-    unflatten: true
-  }) => {
+  var getFormData = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    var getDataOptions = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {
+      unflatten: true
+    };
     if (getDataOptions.unflatten) {
-      const fieldsToOutput = getFieldsForOutput(fieldsRefs.current, {
+      var fieldsToOutput = getFieldsForOutput(fieldsRefs.current, {
         stripEmptyFields: formOptions.stripEmptyFields
       });
-      const fieldsValue = Object(_lib__WEBPACK_IMPORTED_MODULE_3__["mapFormFields"])(fieldsToOutput, field => field.__serializeValue());
+      var fieldsValue = Object(_lib__WEBPACK_IMPORTED_MODULE_3__["mapFormFields"])(fieldsToOutput, function (field) {
+        return field.__serializeValue();
+      });
       return serializer ? serializer(Object(_lib__WEBPACK_IMPORTED_MODULE_3__["unflattenObject"])(fieldsValue)) : Object(_lib__WEBPACK_IMPORTED_MODULE_3__["unflattenObject"])(fieldsValue);
     }
-    return Object.entries(fieldsRefs.current).reduce((acc, [key, field]) => ({
-      ...acc,
-      [key]: field.value
-    }), {});
+    return Object.entries(fieldsRefs.current).reduce(function (acc, _ref8) {
+      var _ref9 = _slicedToArray(_ref8, 2),
+        key = _ref9[0],
+        field = _ref9[1];
+      return _objectSpread(_objectSpread({}, acc), {}, _defineProperty({}, key, field.value));
+    }, {});
   }, [getFieldsForOutput, formOptions.stripEmptyFields, serializer]);
-  const getErrors = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => {
+  var getErrors = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
     if (isValid === true) {
       return [];
     }
-    return fieldsToArray().reduce((acc, field) => {
-      const fieldError = field.getErrorsMessages();
+    return fieldsToArray().reduce(function (acc, field) {
+      var fieldError = field.getErrorsMessages();
       if (fieldError === null) {
         return acc;
       }
-      return [...acc, fieldError];
+      return [].concat(_toConsumableArray(acc), [fieldError]);
     }, []);
   }, [isValid, fieldsToArray]);
-  const isFieldValid = field => field.isValid && !field.isValidating;
-  const waitForFieldsToFinishValidating = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(async () => {
-    let areSomeFieldValidating = fieldsToArray().some(field => field.isValidating);
-    if (!areSomeFieldValidating) {
-      return;
-    }
-    return new Promise(resolve => {
-      setTimeout(() => {
-        areSomeFieldValidating = fieldsToArray().some(field => field.isValidating);
-        if (areSomeFieldValidating) {
-          // Recursively wait for all the fields to finish validating.
-          return waitForFieldsToFinishValidating().then(resolve);
+  var isFieldValid = function isFieldValid(field) {
+    return field.isValid && !field.isValidating;
+  };
+  var waitForFieldsToFinishValidating = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])( /*#__PURE__*/_asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee() {
+    var areSomeFieldValidating;
+    return _regeneratorRuntime().wrap(function _callee$(_context) {
+      while (1) switch (_context.prev = _context.next) {
+        case 0:
+          areSomeFieldValidating = fieldsToArray().some(function (field) {
+            return field.isValidating;
+          });
+          if (areSomeFieldValidating) {
+            _context.next = 3;
+            break;
+          }
+          return _context.abrupt("return");
+        case 3:
+          return _context.abrupt("return", new Promise(function (resolve) {
+            setTimeout(function () {
+              areSomeFieldValidating = fieldsToArray().some(function (field) {
+                return field.isValidating;
+              });
+              if (areSomeFieldValidating) {
+                // Recursively wait for all the fields to finish validating.
+                return waitForFieldsToFinishValidating().then(resolve);
+              }
+              resolve();
+            }, 100);
+          }));
+        case 4:
+        case "end":
+          return _context.stop();
+      }
+    }, _callee);
+  })), [fieldsToArray]);
+  var validateFields = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])( /*#__PURE__*/function () {
+    var _ref11 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2(fieldNames) {
+      var fieldsToValidate, formData, validationResult, areFieldsValid, validationResultByPath, formFieldsValidity, areAllFieldsValidated, areSomeFieldValidating, isFormValid;
+      return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+        while (1) switch (_context2.prev = _context2.next) {
+          case 0:
+            fieldsToValidate = fieldNames.map(function (name) {
+              return fieldsRefs.current[name];
+            }).filter(function (field) {
+              return field !== undefined;
+            });
+            formData = getFormData({
+              unflatten: false
+            });
+            _context2.next = 4;
+            return Promise.all(fieldsToValidate.map(function (field) {
+              return field.validate({
+                formData: formData
+              });
+            }));
+          case 4:
+            validationResult = _context2.sent;
+            if (!(isMounted.current === false)) {
+              _context2.next = 7;
+              break;
+            }
+            return _context2.abrupt("return", {
+              areFieldsValid: true,
+              isFormValid: true
+            });
+          case 7:
+            areFieldsValid = validationResult.every(Boolean);
+            validationResultByPath = fieldsToValidate.reduce(function (acc, field, i) {
+              acc[field.path] = validationResult[i].isValid;
+              return acc;
+            }, {}); // At this stage we have an updated field validation state inside the "validationResultByPath" object.
+            // The fields we have in our "fieldsRefs.current" have not been updated yet with the new validation state
+            // (isValid, isValidated...) as this will happen _after_, when the "useEffect" triggers and calls "addField()".
+            // This means that we have **stale state value** in our fieldsRefs.
+            // To know the current form validity, we will then merge the "validationResult" _with_ the fieldsRefs object state,
+            // the "validationResult" taking presedence over the fieldsRefs values.
+            formFieldsValidity = fieldsToArray().map(function (field) {
+              var _validationResultByPa;
+              var hasUpdatedValidity = validationResultByPath[field.path] !== undefined;
+              var _isValid = (_validationResultByPa = validationResultByPath[field.path]) !== null && _validationResultByPa !== void 0 ? _validationResultByPa : field.isValid;
+              var _isValidated = hasUpdatedValidity ? true : field.isValidated;
+              var _isValidating = hasUpdatedValidity ? false : field.isValidating;
+              return {
+                isValid: _isValid,
+                isValidated: _isValidated,
+                isValidating: _isValidating
+              };
+            });
+            areAllFieldsValidated = formFieldsValidity.every(function (field) {
+              return field.isValidated;
+            });
+            areSomeFieldValidating = formFieldsValidity.some(function (field) {
+              return field.isValidating;
+            }); // If *not* all the fiels have been validated, the validity of the form is unknown, thus still "undefined"
+            isFormValid = areAllFieldsValidated && areSomeFieldValidating === false ? formFieldsValidity.every(function (field) {
+              return field.isValid;
+            }) : undefined;
+            setIsValid(isFormValid);
+            return _context2.abrupt("return", {
+              areFieldsValid: areFieldsValid,
+              isFormValid: isFormValid
+            });
+          case 15:
+          case "end":
+            return _context2.stop();
         }
-        resolve();
-      }, 100);
-    });
-  }, [fieldsToArray]);
-  const validateFields = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(async fieldNames => {
-    const fieldsToValidate = fieldNames.map(name => fieldsRefs.current[name]).filter(field => field !== undefined);
-    const formData = getFormData({
-      unflatten: false
-    });
-    const validationResult = await Promise.all(fieldsToValidate.map(field => field.validate({
-      formData
-    })));
-    if (isMounted.current === false) {
-      return {
-        areFieldsValid: true,
-        isFormValid: true
-      };
-    }
-    const areFieldsValid = validationResult.every(Boolean);
-    const validationResultByPath = fieldsToValidate.reduce((acc, field, i) => {
-      acc[field.path] = validationResult[i].isValid;
-      return acc;
-    }, {});
-
-    // At this stage we have an updated field validation state inside the "validationResultByPath" object.
-    // The fields we have in our "fieldsRefs.current" have not been updated yet with the new validation state
-    // (isValid, isValidated...) as this will happen _after_, when the "useEffect" triggers and calls "addField()".
-    // This means that we have **stale state value** in our fieldsRefs.
-    // To know the current form validity, we will then merge the "validationResult" _with_ the fieldsRefs object state,
-    // the "validationResult" taking presedence over the fieldsRefs values.
-    const formFieldsValidity = fieldsToArray().map(field => {
-      var _validationResultByPa;
-      const hasUpdatedValidity = validationResultByPath[field.path] !== undefined;
-      const _isValid = (_validationResultByPa = validationResultByPath[field.path]) !== null && _validationResultByPa !== void 0 ? _validationResultByPa : field.isValid;
-      const _isValidated = hasUpdatedValidity ? true : field.isValidated;
-      const _isValidating = hasUpdatedValidity ? false : field.isValidating;
-      return {
-        isValid: _isValid,
-        isValidated: _isValidated,
-        isValidating: _isValidating
-      };
-    });
-    const areAllFieldsValidated = formFieldsValidity.every(field => field.isValidated);
-    const areSomeFieldValidating = formFieldsValidity.some(field => field.isValidating);
-
-    // If *not* all the fiels have been validated, the validity of the form is unknown, thus still "undefined"
-    const isFormValid = areAllFieldsValidated && areSomeFieldValidating === false ? formFieldsValidity.every(field => field.isValid) : undefined;
-    setIsValid(isFormValid);
-    return {
-      areFieldsValid,
-      isFormValid
+      }, _callee2);
+    }));
+    return function (_x) {
+      return _ref11.apply(this, arguments);
     };
-  }, [getFormData, fieldsToArray]);
-  const validateAllFields = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(async () => {
-    // Maybe some field are being validated because of their async validation(s).
-    // We make sure those validations have finished executing before proceeding.
-    await waitForFieldsToFinishValidating();
-    if (!isMounted.current) {
-      return false;
-    }
-    const fieldsArray = fieldsToArray();
-    const fieldsToValidate = fieldsArray.filter(field => !field.isValidated);
-    let isFormValid;
-    if (fieldsToValidate.length === 0) {
-      isFormValid = fieldsArray.every(isFieldValid);
-    } else {
-      ({
-        isFormValid
-      } = await validateFields(fieldsToValidate.map(field => field.path)));
-    }
-    setIsValid(isFormValid);
-    return isFormValid;
-  }, [fieldsToArray, validateFields, waitForFieldsToFinishValidating]);
-  const addField = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(field => {
+  }(), [getFormData, fieldsToArray]);
+  var validateAllFields = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])( /*#__PURE__*/_asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee3() {
+    var fieldsArray, fieldsToValidate, isFormValid, _yield$validateFields;
+    return _regeneratorRuntime().wrap(function _callee3$(_context3) {
+      while (1) switch (_context3.prev = _context3.next) {
+        case 0:
+          _context3.next = 2;
+          return waitForFieldsToFinishValidating();
+        case 2:
+          if (isMounted.current) {
+            _context3.next = 4;
+            break;
+          }
+          return _context3.abrupt("return", false);
+        case 4:
+          fieldsArray = fieldsToArray();
+          fieldsToValidate = fieldsArray.filter(function (field) {
+            return !field.isValidated;
+          });
+          if (!(fieldsToValidate.length === 0)) {
+            _context3.next = 10;
+            break;
+          }
+          isFormValid = fieldsArray.every(isFieldValid);
+          _context3.next = 14;
+          break;
+        case 10:
+          _context3.next = 12;
+          return validateFields(fieldsToValidate.map(function (field) {
+            return field.path;
+          }));
+        case 12:
+          _yield$validateFields = _context3.sent;
+          isFormValid = _yield$validateFields.isFormValid;
+        case 14:
+          setIsValid(isFormValid);
+          return _context3.abrupt("return", isFormValid);
+        case 16:
+        case "end":
+          return _context3.stop();
+      }
+    }, _callee3);
+  })), [fieldsToArray, validateFields, waitForFieldsToFinishValidating]);
+  var addField = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (field) {
     fieldsRefs.current[field.path] = field;
     updateFormDataAt(field.path, field.value);
     if (!field.isValidated) {
@@ -17152,12 +18129,10 @@ function useForm(formConfig) {
       setIsSubmitted(false);
     }
   }, [updateFormDataAt]);
-  const removeField = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(_fieldNames => {
-    const fieldNames = Array.isArray(_fieldNames) ? _fieldNames : [_fieldNames];
-    const currentFormData = {
-      ...getFormData$().value
-    };
-    fieldNames.forEach(name => {
+  var removeField = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (_fieldNames) {
+    var fieldNames = Array.isArray(_fieldNames) ? _fieldNames : [_fieldNames];
+    var currentFormData = _objectSpread({}, getFormData$().value);
+    fieldNames.forEach(function (name) {
       delete fieldsRefs.current[name];
       delete currentFormData[name];
     });
@@ -17167,58 +18142,83 @@ function useForm(formConfig) {
      * After removing a field, the form validity might have changed
      * (an invalid field might have been removed and now the form is valid)
      */
-    setIsValid(prev => {
+    setIsValid(function (prev) {
       if (prev === false) {
-        const isFormValid = fieldsToArray().every(isFieldValid);
+        var isFormValid = fieldsToArray().every(isFieldValid);
         return isFormValid;
       }
       // If the form validity is "true" or "undefined", it does not change after removing a field
       return prev;
     });
   }, [getFormData$, fieldsToArray]);
-  const setFieldValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])((fieldName, value) => {
+  var setFieldValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (fieldName, value) {
     if (fieldsRefs.current[fieldName] === undefined) {
       return;
     }
     fieldsRefs.current[fieldName].setValue(value);
   }, []);
-  const setFieldErrors = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])((fieldName, errors) => {
+  var setFieldErrors = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (fieldName, errors) {
     if (fieldsRefs.current[fieldName] === undefined) {
       return;
     }
     fieldsRefs.current[fieldName].setErrors(errors);
   }, []);
-  const getFields = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => fieldsRefs.current, []);
-  const getFieldDefaultValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(fieldName => Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(defaultValueDeserialized.current, fieldName), []);
-  const readFieldConfigFromSchema = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(fieldName => {
-    const config = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(schema !== null && schema !== void 0 ? schema : {}, fieldName) || {};
+  var getFields = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    return fieldsRefs.current;
+  }, []);
+  var getFieldDefaultValue = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (fieldName) {
+    return Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(defaultValueDeserialized.current, fieldName);
+  }, []);
+  var readFieldConfigFromSchema = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (fieldName) {
+    var config = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["get"])(schema !== null && schema !== void 0 ? schema : {}, fieldName) || {};
     return config;
   }, [schema]);
-  const submitForm = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(async e => {
-    if (e) {
-      e.preventDefault();
-    }
-    setIsSubmitted(true); // User has attempted to submit the form at least once
-    setSubmitting(true);
-    const isFormValid = await validateAllFields();
-    const formData = isFormValid ? getFormData() : {};
-    if (onSubmit) {
-      await onSubmit(formData, isFormValid);
-    }
-    if (isMounted.current) {
-      setSubmitting(false);
-    }
-    return {
-      data: formData,
-      isValid: isFormValid
+  var submitForm = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])( /*#__PURE__*/function () {
+    var _ref13 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee4(e) {
+      var isFormValid, formData;
+      return _regeneratorRuntime().wrap(function _callee4$(_context4) {
+        while (1) switch (_context4.prev = _context4.next) {
+          case 0:
+            if (e) {
+              e.preventDefault();
+            }
+            setIsSubmitted(true); // User has attempted to submit the form at least once
+            setSubmitting(true);
+            _context4.next = 5;
+            return validateAllFields();
+          case 5:
+            isFormValid = _context4.sent;
+            formData = isFormValid ? getFormData() : {};
+            if (!onSubmit) {
+              _context4.next = 10;
+              break;
+            }
+            _context4.next = 10;
+            return onSubmit(formData, isFormValid);
+          case 10:
+            if (isMounted.current) {
+              setSubmitting(false);
+            }
+            return _context4.abrupt("return", {
+              data: formData,
+              isValid: isFormValid
+            });
+          case 12:
+          case "end":
+            return _context4.stop();
+        }
+      }, _callee4);
+    }));
+    return function (_x2) {
+      return _ref13.apply(this, arguments);
     };
-  }, [validateAllFields, getFormData, onSubmit]);
-  const subscribe = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(handler => {
-    const subscription = getFormData$().subscribe(raw => {
+  }(), [validateAllFields, getFormData, onSubmit]);
+  var subscribe = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (handler) {
+    var subscription = getFormData$().subscribe(function (raw) {
       handler({
-        isValid,
+        isValid: isValid,
         data: {
-          raw,
+          raw: raw,
           format: getFormData
         },
         validate: validateAllFields
@@ -17226,8 +18226,10 @@ function useForm(formConfig) {
     });
     formUpdateSubscribers.current.push(subscription);
     return {
-      unsubscribe() {
-        formUpdateSubscribers.current = formUpdateSubscribers.current.filter(sub => sub !== subscription);
+      unsubscribe: function unsubscribe() {
+        formUpdateSubscribers.current = formUpdateSubscribers.current.filter(function (sub) {
+          return sub !== subscription;
+        });
         return subscription.unsubscribe();
       }
     };
@@ -17237,25 +18239,26 @@ function useForm(formConfig) {
    * Reset all the fields of the form to their default values
    * and reset all the states to their original value.
    */
-  const reset = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])((resetOptions = {
-    resetValues: true
-  }) => {
-    const {
-      resetValues = true,
-      defaultValue: updatedDefaultValue
-    } = resetOptions;
-    const currentFormData = {
-      ...getFormData$().value
+  var reset = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    var resetOptions = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {
+      resetValues: true
     };
+    var _resetOptions$resetVa = resetOptions.resetValues,
+      resetValues = _resetOptions$resetVa === void 0 ? true : _resetOptions$resetVa,
+      updatedDefaultValue = resetOptions.defaultValue;
+    var currentFormData = _objectSpread({}, getFormData$().value);
     if (updatedDefaultValue) {
       defaultValueDeserialized.current = initDefaultValue(updatedDefaultValue);
     }
-    Object.entries(fieldsRefs.current).forEach(([path, field]) => {
+    Object.entries(fieldsRefs.current).forEach(function (_ref14) {
+      var _ref15 = _slicedToArray(_ref14, 2),
+        path = _ref15[0],
+        field = _ref15[1];
       // By resetting the form, some field might be unmounted. In order
       // to avoid a race condition, we check that the field still exists.
-      const isFieldMounted = fieldsRefs.current[path] !== undefined;
+      var isFieldMounted = fieldsRefs.current[path] !== undefined;
       if (isFieldMounted) {
-        const fieldDefaultValue = getFieldDefaultValue(path);
+        var fieldDefaultValue = getFieldDefaultValue(path);
         field.reset({
           resetValue: resetValues,
           defaultValue: fieldDefaultValue
@@ -17270,21 +18273,21 @@ function useForm(formConfig) {
     setSubmitting(false);
     setIsValid(undefined);
   }, [getFormData$, initDefaultValue, getFieldDefaultValue]);
-  const form = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => {
+  var form = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
     return {
-      isSubmitted,
-      isSubmitting,
-      isValid,
-      id,
+      isSubmitted: isSubmitted,
+      isSubmitting: isSubmitting,
+      isValid: isValid,
+      id: id,
       submit: submitForm,
       validate: validateAllFields,
-      subscribe,
-      setFieldValue,
-      setFieldErrors,
-      getFields,
-      getFormData,
-      getErrors,
-      reset,
+      subscribe: subscribe,
+      setFieldValue: setFieldValue,
+      setFieldErrors: setFieldErrors,
+      getFields: getFields,
+      getFormData: getFormData,
+      getErrors: getErrors,
+      reset: reset,
       __options: formOptions,
       __getFormData$: getFormData$,
       __updateFormDataAt: updateFormDataAt,
@@ -17296,7 +18299,7 @@ function useForm(formConfig) {
       __validateFields: validateFields
     };
   }, [isSubmitted, isSubmitting, isValid, id, submitForm, subscribe, setFieldValue, setFieldErrors, getFields, getFormData, getErrors, getFieldDefaultValue, reset, formOptions, getFormData$, updateFormDataAt, updateDefaultValueAt, readFieldConfigFromSchema, addField, removeField, validateFields, validateAllFields]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     if (!isMounted.current) {
       return;
     }
@@ -17304,16 +18307,18 @@ function useForm(formConfig) {
     // Whenever the "defaultValue" prop changes, reinitialize our ref
     defaultValueDeserialized.current = defaultValueMemoized;
   }, [defaultValueMemoized]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     isMounted.current = true;
-    return () => {
+    return function () {
       isMounted.current = false;
-      formUpdateSubscribers.current.forEach(subscription => subscription.unsubscribe());
+      formUpdateSubscribers.current.forEach(function (subscription) {
+        return subscription.unsubscribe();
+      });
       formUpdateSubscribers.current = [];
     };
   }, []);
   return {
-    form
+    form: form
   };
 }
 
@@ -17332,6 +18337,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "react");
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _form_data_context__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../form_data_context */ "./static/forms/hook_form_lib/form_data_context.tsx");
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -17364,39 +18375,41 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const useFormData = (options = {}) => {
-  const {
-    watch,
-    form
-  } = options;
-  const ctx = Object(_form_data_context__WEBPACK_IMPORTED_MODULE_1__["useFormDataContext"])();
-  let getFormData;
-  let getFormData$;
+var useFormData = function useFormData() {
+  var options = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
+  var watch = options.watch,
+    form = options.form;
+  var ctx = Object(_form_data_context__WEBPACK_IMPORTED_MODULE_1__["useFormDataContext"])();
+  var getFormData;
+  var getFormData$;
   if (form !== undefined) {
     getFormData = form.getFormData;
     getFormData$ = form.__getFormData$;
   } else if (ctx !== undefined) {
-    ({
-      getFormData,
-      getFormData$
-    } = ctx);
+    getFormData = ctx.getFormData;
+    getFormData$ = ctx.getFormData$;
   } else {
     throw new Error('useFormData() must be used within a <FormDataContextProvider /> or you need to pass FormHook object in the options.');
   }
-  const initialValue = getFormData$().value;
-  const previousRawData = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(initialValue);
-  const isMounted = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(false);
-  const [formData, setFormData] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(previousRawData.current);
-  const formatFormData = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => {
+  var initialValue = getFormData$().value;
+  var previousRawData = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(initialValue);
+  var isMounted = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(false);
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(previousRawData.current),
+    _useState2 = _slicedToArray(_useState, 2),
+    formData = _useState2[0],
+    setFormData = _useState2[1];
+  var formatFormData = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
     return getFormData({
       unflatten: true
     });
   }, [getFormData]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
-    const subscription = getFormData$().subscribe(raw => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
+    var subscription = getFormData$().subscribe(function (raw) {
       if (watch) {
-        const valuesToWatchArray = Array.isArray(watch) ? watch : [watch];
-        if (valuesToWatchArray.some(value => previousRawData.current[value] !== raw[value])) {
+        var valuesToWatchArray = Array.isArray(watch) ? watch : [watch];
+        if (valuesToWatchArray.some(function (value) {
+          return previousRawData.current[value] !== raw[value];
+        })) {
           previousRawData.current = raw;
           // Only update the state if one of the field we watch has changed.
           setFormData(raw);
@@ -17407,9 +18420,9 @@ const useFormData = (options = {}) => {
     });
     return subscription.unsubscribe;
   }, [getFormData$, watch]);
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     isMounted.current = true;
-    return () => {
+    return function () {
       isMounted.current = false;
     };
   }, []);
@@ -17570,9 +18583,13 @@ __webpack_require__.r(__webpack_exports__);
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "Subject", function() { return Subject; });
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -17603,32 +18620,44 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
  * under the License.
  */
 
-class Subject {
-  constructor(value) {
+var Subject = /*#__PURE__*/function () {
+  function Subject(value) {
+    _classCallCheck(this, Subject);
     _defineProperty(this, "callbacks", new Set());
     _defineProperty(this, "value", void 0);
     this.value = value;
   }
-  subscribe(fn) {
-    this.callbacks.add(fn);
+  _createClass(Subject, [{
+    key: "subscribe",
+    value: function subscribe(fn) {
+      var _this = this;
+      this.callbacks.add(fn);
 
-    /**
-     * We immediately call the function inside the subscribe so the consumer
-     * receives the value immediately, withouth the need to wait for a change.
-     */
-    fn(this.value);
-    const unsubscribe = () => this.callbacks.delete(fn);
-    return {
-      unsubscribe
-    };
-  }
-  next(value) {
-    if (value !== this.value) {
-      this.value = value;
-      this.callbacks.forEach(fn => fn(value));
+      /**
+       * We immediately call the function inside the subscribe so the consumer
+       * receives the value immediately, withouth the need to wait for a change.
+       */
+      fn(this.value);
+      var unsubscribe = function unsubscribe() {
+        return _this.callbacks["delete"](fn);
+      };
+      return {
+        unsubscribe: unsubscribe
+      };
     }
-  }
-}
+  }, {
+    key: "next",
+    value: function next(value) {
+      if (value !== this.value) {
+        this.value = value;
+        this.callbacks.forEach(function (fn) {
+          return fn(value);
+        });
+      }
+    }
+  }]);
+  return Subject;
+}();
 
 /***/ }),
 
@@ -17646,6 +18675,17 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "mapFormFields", function() { return mapFormFields; });
 /* harmony import */ var _elastic_safer_lodash_set__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @elastic/safer-lodash-set */ "../../../packages/opensearch-safer-lodash-set/index.js");
 /* harmony import */ var _elastic_safer_lodash_set__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_elastic_safer_lodash_set__WEBPACK_IMPORTED_MODULE_0__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -17677,18 +18717,30 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const unflattenObject = object => Object.entries(object).reduce((acc, [key, value]) => {
-  Object(_elastic_safer_lodash_set__WEBPACK_IMPORTED_MODULE_0__["set"])(acc, key, value);
-  return acc;
-}, {});
-const flattenObject = (object, to = {}, paths = []) => Object.entries(object).reduce((acc, [key, value]) => {
-  const updatedPaths = [...paths, key];
-  if (value !== null && !Array.isArray(value) && typeof value === 'object') {
-    return flattenObject(value, to, updatedPaths);
-  }
-  acc[updatedPaths.join('.')] = value;
-  return acc;
-}, to);
+var unflattenObject = function unflattenObject(object) {
+  return Object.entries(object).reduce(function (acc, _ref) {
+    var _ref2 = _slicedToArray(_ref, 2),
+      key = _ref2[0],
+      value = _ref2[1];
+    Object(_elastic_safer_lodash_set__WEBPACK_IMPORTED_MODULE_0__["set"])(acc, key, value);
+    return acc;
+  }, {});
+};
+var flattenObject = function flattenObject(object) {
+  var to = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
+  var paths = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : [];
+  return Object.entries(object).reduce(function (acc, _ref3) {
+    var _ref4 = _slicedToArray(_ref3, 2),
+      key = _ref4[0],
+      value = _ref4[1];
+    var updatedPaths = [].concat(_toConsumableArray(paths), [key]);
+    if (value !== null && !Array.isArray(value) && _typeof(value) === 'object') {
+      return flattenObject(value, to, updatedPaths);
+    }
+    acc[updatedPaths.join('.')] = value;
+    return acc;
+  }, to);
+};
 
 /**
  * Helper to map the object of fields to any of its value
@@ -17696,10 +18748,15 @@ const flattenObject = (object, to = {}, paths = []) => Object.entries(object).re
  * @param formFields key value pair of path and form Fields
  * @param fn Iterator function to execute on the field
  */
-const mapFormFields = (formFields, fn) => Object.entries(formFields).reduce((acc, [key, field]) => {
-  acc[key] = fn(field);
-  return acc;
-}, {});
+var mapFormFields = function mapFormFields(formFields, fn) {
+  return Object.entries(formFields).reduce(function (acc, _ref5) {
+    var _ref6 = _slicedToArray(_ref5, 2),
+      key = _ref6[0],
+      field = _ref6[1];
+    acc[key] = fn(field);
+    return acc;
+  }, {});
+};
 
 /***/ }),
 
@@ -17756,7 +18813,12 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const hasMaxLengthArray = (length = 5) => value => value.length <= length;
+var hasMaxLengthArray = function hasMaxLengthArray() {
+  var length = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 5;
+  return function (value) {
+    return value.length <= length;
+  };
+};
 
 /***/ }),
 
@@ -17800,7 +18862,12 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const hasMinLengthArray = (length = 1) => value => value.length >= length;
+var hasMinLengthArray = function hasMinLengthArray() {
+  var length = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 1;
+  return function (value) {
+    return value.length >= length;
+  };
+};
 
 /***/ }),
 
@@ -17898,7 +18965,9 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const isEmptyArray = value => value.length === 0;
+var isEmptyArray = function isEmptyArray(value) {
+  return value.length === 0;
+};
 
 /***/ }),
 
@@ -17942,7 +19011,12 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const isNumberGreaterThan = (than, allowEquality = false) => value => allowEquality ? value >= than : value > than;
+var isNumberGreaterThan = function isNumberGreaterThan(than) {
+  var allowEquality = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
+  return function (value) {
+    return allowEquality ? value >= than : value > than;
+  };
+};
 
 /***/ }),
 
@@ -18036,7 +19110,12 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const isNumberSmallerThan = (than, allowEquality = false) => value => allowEquality ? value <= than : value < than;
+var isNumberSmallerThan = function isNumberSmallerThan(than) {
+  var allowEquality = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
+  return function (value) {
+    return allowEquality ? value <= than : value < than;
+  };
+};
 
 /***/ }),
 
@@ -18050,6 +19129,12 @@ const isNumberSmallerThan = (than, allowEquality = false) => value => allowEqual
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "containsChars", function() { return containsChars; });
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -18080,12 +19165,16 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const containsChars = chars => value => {
-  const charToArray = Array.isArray(chars) ? chars : [chars];
-  const charsFound = charToArray.reduce((acc, char) => value.includes(char) ? [...acc, char] : acc, []);
-  return {
-    charsFound,
-    doesContain: charsFound.length > 0
+var containsChars = function containsChars(chars) {
+  return function (value) {
+    var charToArray = Array.isArray(chars) ? chars : [chars];
+    var charsFound = charToArray.reduce(function (acc, _char) {
+      return value.includes(_char) ? [].concat(_toConsumableArray(acc), [_char]) : acc;
+    }, []);
+    return {
+      charsFound: charsFound,
+      doesContain: charsFound.length > 0
+    };
   };
 };
 
@@ -18131,7 +19220,11 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const endsWith = char => value => value.endsWith(char);
+var endsWith = function endsWith(_char) {
+  return function (value) {
+    return value.endsWith(_char);
+  };
+};
 
 /***/ }),
 
@@ -18175,7 +19268,11 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const hasMaxLengthString = length => str => str.length <= length;
+var hasMaxLengthString = function hasMaxLengthString(length) {
+  return function (str) {
+    return str.length <= length;
+  };
+};
 
 /***/ }),
 
@@ -18219,7 +19316,11 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const hasMinLengthString = length => str => str.length >= length;
+var hasMinLengthString = function hasMinLengthString(length) {
+  return function (str) {
+    return str.length >= length;
+  };
+};
 
 /***/ }),
 
@@ -18341,7 +19442,9 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const isEmptyString = value => value.trim() === '';
+var isEmptyString = function isEmptyString(value) {
+  return value.trim() === '';
+};
 
 /***/ }),
 
@@ -18355,6 +19458,7 @@ const isEmptyString = value => value.trim() === '';
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "isJSON", function() { return isJSON; });
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -18385,10 +19489,10 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const isJSON = value => {
+var isJSON = function isJSON(value) {
   try {
-    const parsedJSON = JSON.parse(value);
-    if (parsedJSON && typeof parsedJSON !== 'object') {
+    var parsedJSON = JSON.parse(value);
+    if (parsedJSON && _typeof(parsedJSON) !== 'object') {
       return false;
     }
     return true;
@@ -18439,7 +19543,9 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const isLowerCaseString = value => value.toLowerCase() === value;
+var isLowerCaseString = function isLowerCaseString(value) {
+  return value.toLowerCase() === value;
+};
 
 /***/ }),
 
@@ -18483,18 +19589,18 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const protocolAndDomainRE = /^(?:\w+:)?\/\/(\S+)$/;
-const localhostDomainRE = /^localhost[\:?\d]*(?:[^\:?\d]\S*)?$/;
-const nonLocalhostDomainRE = /^[^\s\.]+\.\S{2,}$/;
-const isUrl = string => {
+var protocolAndDomainRE = /^(?:\w+:)?\/\/(\S+)$/;
+var localhostDomainRE = /^localhost[\:?\d]*(?:[^\:?\d]\S*)?$/;
+var nonLocalhostDomainRE = /^[^\s\.]+\.\S{2,}$/;
+var isUrl = function isUrl(string) {
   if (typeof string !== 'string') {
     return false;
   }
-  const match = string.match(protocolAndDomainRE);
+  var match = string.match(protocolAndDomainRE);
   if (!match) {
     return false;
   }
-  const everythingAfterProtocol = match[1];
+  var everythingAfterProtocol = match[1];
   if (!everythingAfterProtocol) {
     return false;
   }
@@ -18546,7 +19652,11 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const startsWith = char => value => value.startsWith(char);
+var startsWith = function startsWith(_char) {
+  return function (value) {
+    return value.startsWith(_char);
+  };
+};
 
 /***/ }),
 

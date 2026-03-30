@@ -52,10 +52,9 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function SettingsOptions({
-  stateParams,
-  setValue
-}) {
+function SettingsOptions(_ref) {
+  var stateParams = _ref.stateParams,
+    setValue = _ref.setValue;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiPanel"], {
     paddingSize: "s"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_charts_public__WEBPACK_IMPORTED_MODULE_3__["RangeOption"], {

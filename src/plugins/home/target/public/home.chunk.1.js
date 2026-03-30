@@ -1,9 +1,9 @@
 (window["home_bundle_jsonpfunction"] = window["home_bundle_jsonpfunction"] || []).push([[1],{
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/application/index.scss?v7dark":
-/*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-0-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-0-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-0-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-0-4!./public/application/index.scss?v7dark ***!
-  \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-0-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-0-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-0-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-0-4!./public/application/index.scss?v7dark ***!
+  \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -29,7 +29,7 @@ var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBP
 var ___CSS_LOADER_URL_REPLACEMENT_0___ = _node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(_core_public_core_app_images_bg_top_branded_dark_svg__WEBPACK_IMPORTED_MODULE_3___default.a);
 var ___CSS_LOADER_URL_REPLACEMENT_1___ = _node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(_core_public_core_app_images_bg_bottom_branded_dark_svg__WEBPACK_IMPORTED_MODULE_4___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.homWrapper{background-color:#1d1e24;display:flex;flex-direction:column;min-height:calc(100vh - 49px)}.headerIsExpanded .homWrapper{min-height:calc(100vh - 98px)}.homContent{margin:0 auto;max-width:1200px;padding:32px 16px;width:100%}.homData--expanded{flex-direction:column}.homData--expanded,.homData--expanded>*{margin-bottom:0 !important;margin-top:0 !important}.homDataAdd__actionButton{margin-right:0}.homSampleDataSetCards{min-height:1px}.homSolutions{margin-top:-68px}.homSolutions__content{min-height:256px}@media only screen and (max-width: 574px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 992px)and (max-width: 1199px){.homSolutions__group{max-width:calc(75% - 24px)}}@media only screen and (min-width: 1200px){.homSolutions__group{max-width:calc(50% - 24px)}}.homSolutionPanel{border-radius:4px;color:inherit;flex:1;transition:all 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.homSolutionPanel:hover,.homSolutionPanel:focus{box-shadow:0 4px 8px 0 rgba(0,0,0,.15),0 2px 2px -1px rgba(0,0,0,.3);transform:translateY(-2px)}.homSolutionPanel:hover .homSolutionPanel__title,.homSolutionPanel:focus .homSolutionPanel__title{text-decoration:underline}.homSolutionPanel,.homSolutionPanel__inner{display:flex;flex-direction:column}.homSolutionPanel__inner{overflow:hidden}.homSolutionPanel__header{color:#1d1e24;padding:16px}.homSolutionPanel__icon{background-color:#1d1e24 !important;box-shadow:none !important;margin:0 auto 8px;padding:8px}.homSolutionPanel__subtitle{margin-top:4px}.homSolutionPanel__content{flex-direction:column;justify-content:center;padding:16px}@media only screen and (max-width: 574px){.homSolutionPanel__content{text-align:center}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutionPanel__content{text-align:center}}.homSolutionPanel__header{background-color:#c90;color:#000;background-repeat:no-repeat;background-position:top 0 left 0,bottom 0 right 0;background-size:128px,192px}.homSolutionPanel--enterpriseSearch .homSolutionPanel__header{background-color:#7de2d1;background-position:top 8px left 0,bottom 8px right 8px;background-size:20px,32px}.homSolutionPanel--observability .homSolutionPanel__header{background-color:#f990c0;background-position:top 8px right 8px;background-size:36px}.homSolutionPanel--securitySolution .homSolutionPanel__header{background-color:#d4dae5;background-position:top 8px left 8px;background-size:48px}.homSolutionPanel__customIconContainer{height:50px;padding:5px}.homSolutionPanel__customIcon{height:100%;max-width:100%}.homSynopsis__card.homSynopsis__card--noPanel{border:none;box-shadow:none}.homSynopsis__card .homSynopsis__cardTitle{display:flex}.homSynopsis__card .euiCard__content{padding-top:0 !important}.homWelcome{position:fixed;top:0;left:0;right:0;bottom:0;z-index:7000;background:inherit;background-color:#141519;opacity:0;overflow:auto;animation:opensearchDashboardsFullScreenGraphics_FadeIn 500ms cubic-bezier(0.694, 0.0482, 0.335, 1) 0s forwards}.homWelcome::before{position:absolute;top:0;left:0;z-index:1;width:310px;height:477px;content:url(" + ___CSS_LOADER_URL_REPLACEMENT_0___ + ")}.homWelcome::after{position:fixed;bottom:0;right:0;z-index:1;width:313px;height:461px;content:url(" + ___CSS_LOADER_URL_REPLACEMENT_1___ + ")}@keyframes opensearchDashboardsFullScreenGraphics_FadeIn{from{opacity:0}to{opacity:1}}.homWelcome__header{position:relative;padding:32px;z-index:10}.homWelcome__logo{margin-bottom:32px;display:inline-block;width:80px;height:80px;line-height:80px;text-align:center;background-color:#1d1e24;border-radius:100%;padding:8px;box-shadow:0 6px 12px -1px rgba(0,0,0,.2),0 4px 4px -1px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.2)}.homWelcome__logo .euiIcon{vertical-align:baseline}.homWelcome__customLogoContainer{height:80px;padding:10px}.homWelcome__customLogo{height:100%;max-width:100%}.homWelcome__footerAction{margin-right:8px}.homWelcome__content{position:relative;margin:auto;max-width:512px;padding-left:32px;padding-right:32px;z-index:10}.homTutorial__notFoundPanel{background:#1d1e24;padding:24px}.homTutorial__instruction{flex-shrink:0}.home-homepage-pageBody{padding:0 24px}.home-homepage-body--fill{min-height:800px}\n", "",{"version":3,"sources":["webpack://./public/application/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,YAAY,wBAAwB,CAAC,YAAY,CAAC,qBAAqB,CAAC,6BAA6B,CAAC,8BAA8B,6BAA6B,CAAC,YAAY,aAAa,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,UAAU,CAAC,mBAAmB,qBAAqB,CAAC,wCAAwC,0BAA0B,CAAC,uBAAuB,CAAC,0BAA0B,cAAc,CAAC,uBAAuB,cAAc,CAAC,cAAc,gBAAgB,CAAC,uBAAuB,gBAAgB,CAAC,0CAA0C,uBAAuB,qBAAqB,CAAC,CAAC,gEAAgE,uBAAuB,qBAAqB,CAAC,CAAC,iEAAiE,qBAAqB,0BAA0B,CAAC,CAAC,2CAA2C,qBAAqB,0BAA0B,CAAC,CAAC,kBAAkB,iBAAiB,CAAC,aAAa,CAAC,MAAM,CAAC,0DAA0D,CAAC,gDAAgD,oEAAoE,CAAC,0BAA0B,CAAC,kGAAkG,yBAAyB,CAAC,2CAA2C,YAAY,CAAC,qBAAqB,CAAC,yBAAyB,eAAe,CAAC,0BAA0B,aAAa,CAAC,YAAY,CAAC,wBAAwB,mCAAmC,CAAC,0BAA0B,CAAC,iBAAiB,CAAC,WAAW,CAAC,4BAA4B,cAAc,CAAC,2BAA2B,qBAAqB,CAAC,sBAAsB,CAAC,YAAY,CAAC,0CAA0C,2BAA2B,iBAAiB,CAAC,CAAC,gEAAgE,2BAA2B,iBAAiB,CAAC,CAAC,0BAA0B,qBAAqB,CAAC,UAAU,CAAC,2BAA2B,CAAC,iDAAiD,CAAC,2BAA2B,CAAC,8DAA8D,wBAAwB,CAAC,uDAAuD,CAAC,yBAAyB,CAAC,2DAA2D,wBAAwB,CAAC,qCAAqC,CAAC,oBAAoB,CAAC,8DAA8D,wBAAwB,CAAC,oCAAoC,CAAC,oBAAoB,CAAC,uCAAuC,WAAW,CAAC,WAAW,CAAC,8BAA8B,WAAW,CAAC,cAAc,CAAC,8CAA8C,WAAW,CAAC,eAAe,CAAC,2CAA2C,YAAY,CAAC,qCAAqC,wBAAwB,CAAC,YAAY,cAAc,CAAC,KAAK,CAAC,MAAM,CAAC,OAAO,CAAC,QAAQ,CAAC,YAAY,CAAC,kBAAkB,CAAC,wBAAwB,CAAC,SAAS,CAAC,aAAa,CAAC,+GAA+G,CAAC,oBAAoB,iBAAiB,CAAC,KAAK,CAAC,MAAM,CAAC,SAAS,CAAC,WAAW,CAAC,YAAY,CAAC,+CAA6D,CAAC,mBAAmB,cAAc,CAAC,QAAQ,CAAC,OAAO,CAAC,SAAS,CAAC,WAAW,CAAC,YAAY,CAAC,+CAAgE,CAAC,yDAAyD,KAAK,SAAS,CAAC,GAAG,SAAS,CAAC,CAAC,oBAAoB,iBAAiB,CAAC,YAAY,CAAC,UAAU,CAAC,kBAAkB,kBAAkB,CAAC,oBAAoB,CAAC,UAAU,CAAC,WAAW,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,wBAAwB,CAAC,kBAAkB,CAAC,WAAW,CAAC,kGAAkG,CAAC,2BAA2B,uBAAuB,CAAC,iCAAiC,WAAW,CAAC,YAAY,CAAC,wBAAwB,WAAW,CAAC,cAAc,CAAC,0BAA0B,gBAAgB,CAAC,qBAAqB,iBAAiB,CAAC,WAAW,CAAC,eAAe,CAAC,iBAAiB,CAAC,kBAAkB,CAAC,UAAU,CAAC,4BAA4B,kBAAkB,CAAC,YAAY,CAAC,0BAA0B,aAAa,CAAC,wBAAwB,cAAc,CAAC,0BAA0B,gBAAgB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.homWrapper{background-color:#1d1e24;display:flex;flex-direction:column;min-height:calc(100vh - 49px)}.headerIsExpanded .homWrapper{min-height:calc(100vh - 98px)}.homContent{margin:0 auto;max-width:1200px;padding:32px 16px;width:100%}.homData--expanded{flex-direction:column}.homData--expanded,.homData--expanded>*{margin-bottom:0 !important;margin-top:0 !important}.homDataAdd__actionButton{margin-right:0}.homSampleDataSetCards{min-height:1px}.homSolutions{margin-top:-68px}.homSolutions__content{min-height:256px}@media only screen and (max-width: 574px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 992px)and (max-width: 1199px){.homSolutions__group{max-width:calc(75% - 24px)}}@media only screen and (min-width: 1200px){.homSolutions__group{max-width:calc(50% - 24px)}}.homSolutionPanel{border-radius:4px;color:inherit;flex:1;transition:all 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.homSolutionPanel:hover,.homSolutionPanel:focus{box-shadow:0 4px 8px 0 rgba(0,0,0,.15),0 2px 2px -1px rgba(0,0,0,.3);transform:translateY(-2px)}.homSolutionPanel:hover .homSolutionPanel__title,.homSolutionPanel:focus .homSolutionPanel__title{text-decoration:underline}.homSolutionPanel,.homSolutionPanel__inner{display:flex;flex-direction:column}.homSolutionPanel__inner{overflow:hidden}.homSolutionPanel__header{color:#1d1e24;padding:16px}.homSolutionPanel__icon{background-color:#1d1e24 !important;box-shadow:none !important;margin:0 auto 8px;padding:8px}.homSolutionPanel__subtitle{margin-top:4px}.homSolutionPanel__content{flex-direction:column;justify-content:center;padding:16px}@media only screen and (max-width: 574px){.homSolutionPanel__content{text-align:center}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutionPanel__content{text-align:center}}.homSolutionPanel__header{background-color:#c90;color:#000;background-repeat:no-repeat;background-position:top 0 left 0,bottom 0 right 0;background-size:128px,192px}.homSolutionPanel--enterpriseSearch .homSolutionPanel__header{background-color:#7de2d1;background-position:top 8px left 0,bottom 8px right 8px;background-size:20px,32px}.homSolutionPanel--observability .homSolutionPanel__header{background-color:#f990c0;background-position:top 8px right 8px;background-size:36px}.homSolutionPanel--securitySolution .homSolutionPanel__header{background-color:#d4dae5;background-position:top 8px left 8px;background-size:48px}.homSolutionPanel__customIconContainer{height:50px;padding:5px}.homSolutionPanel__customIcon{height:100%;max-width:100%}.homSynopsis__card.homSynopsis__card--noPanel{border:none;box-shadow:none}.homSynopsis__card .homSynopsis__cardTitle{display:flex}.homSynopsis__card .euiCard__content{padding-top:0 !important}.homWelcome{position:fixed;top:0;left:0;right:0;bottom:0;z-index:7000;background:inherit;background-color:#141519;opacity:0;overflow:auto;animation:opensearchDashboardsFullScreenGraphics_FadeIn 500ms cubic-bezier(0.694, 0.0482, 0.335, 1) 0s forwards}.homWelcome::before{position:absolute;top:0;left:0;z-index:1;width:310px;height:477px;content:url(\"~core_app_image_assets/bg_top_branded_dark.svg\")}.homWelcome::after{position:fixed;bottom:0;right:0;z-index:1;width:313px;height:461px;content:url(\"~core_app_image_assets/bg_bottom_branded_dark.svg\")}@keyframes opensearchDashboardsFullScreenGraphics_FadeIn{from{opacity:0}to{opacity:1}}.homWelcome__header{position:relative;padding:32px;z-index:10}.homWelcome__logo{margin-bottom:32px;display:inline-block;width:80px;height:80px;line-height:80px;text-align:center;background-color:#1d1e24;border-radius:100%;padding:8px;box-shadow:0 6px 12px -1px rgba(0,0,0,.2),0 4px 4px -1px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.2)}.homWelcome__logo .euiIcon{vertical-align:baseline}.homWelcome__customLogoContainer{height:80px;padding:10px}.homWelcome__customLogo{height:100%;max-width:100%}.homWelcome__footerAction{margin-right:8px}.homWelcome__content{position:relative;margin:auto;max-width:512px;padding-left:32px;padding-right:32px;z-index:10}.homTutorial__notFoundPanel{background:#1d1e24;padding:24px}.homTutorial__instruction{flex-shrink:0}.home-homepage-pageBody{padding:0 24px}.home-homepage-body--fill{min-height:800px}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.homWrapper{background-color:#1d1e24;display:flex;flex-direction:column;min-height:calc(100vh - 49px)}.headerIsExpanded .homWrapper{min-height:calc(100vh - 98px)}.homContent{margin:0 auto;max-width:1200px;padding:32px 16px;width:100%}.homData--expanded{flex-direction:column}.homData--expanded,.homData--expanded>*{margin-bottom:0 !important;margin-top:0 !important}.homWrapper #osdOverviewPageHeader__title.euiTitle--medium{color:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty,.homWrapper .osdOverviewPageHeader .euiButtonEmpty__text{color:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty svg{fill:#fff;stroke:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty:hover,.homWrapper .osdOverviewPageHeader .euiButtonEmpty:focus{color:#fff;text-decoration:underline;text-decoration-color:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty:hover svg,.homWrapper .osdOverviewPageHeader .euiButtonEmpty:focus svg{fill:#fff;stroke:#fff}.homDataAdd__actionButton{margin-right:0}.homSampleDataSetCards{min-height:1px}.homSolutions{margin-top:-68px}.homSolutions__content{min-height:256px}@media only screen and (max-width: 574px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 992px)and (max-width: 1199px){.homSolutions__group{max-width:calc(75% - 24px)}}@media only screen and (min-width: 1200px){.homSolutions__group{max-width:calc(50% - 24px)}}.homSolutionPanel{border-radius:4px;color:inherit;flex:1;transition:all 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.homSolutionPanel:hover,.homSolutionPanel:focus{box-shadow:0 4px 8px 0 rgba(0,0,0,.15),0 2px 2px -1px rgba(0,0,0,.3);transform:translateY(-2px)}.homSolutionPanel:hover .homSolutionPanel__title,.homSolutionPanel:focus .homSolutionPanel__title{text-decoration:underline}.homSolutionPanel,.homSolutionPanel__inner{display:flex;flex-direction:column}.homSolutionPanel__inner{overflow:hidden}.homSolutionPanel__header{color:#1d1e24;padding:16px}.homSolutionPanel__icon{background-color:#1d1e24 !important;box-shadow:none !important;margin:0 auto 8px;padding:8px}.homSolutionPanel__subtitle{margin-top:4px}.homSolutionPanel__content{flex-direction:column;justify-content:center;padding:16px}@media only screen and (max-width: 574px){.homSolutionPanel__content{text-align:center}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutionPanel__content{text-align:center}}.homSolutionPanel__header{background-color:#c90;color:#000;background-repeat:no-repeat;background-position:top 0 left 0,bottom 0 right 0;background-size:128px,192px}.homSolutionPanel--enterpriseSearch .homSolutionPanel__header{background-color:#7de2d1;background-position:top 8px left 0,bottom 8px right 8px;background-size:20px,32px}.homSolutionPanel--observability .homSolutionPanel__header{background-color:#f990c0;background-position:top 8px right 8px;background-size:36px}.homSolutionPanel--securitySolution .homSolutionPanel__header{background-color:#d4dae5;background-position:top 8px left 8px;background-size:48px}.homSolutionPanel__customIconContainer{height:50px;padding:5px}.homSolutionPanel__customIcon{height:100%;max-width:100%}.homSynopsis__card.homSynopsis__card--noPanel{border:none;box-shadow:none}.homSynopsis__card .homSynopsis__cardTitle{display:flex}.homSynopsis__card .euiCard__content{padding-top:0 !important}.homWelcome{position:fixed;top:0;left:0;right:0;bottom:0;z-index:7000;background:inherit;background-color:#141519;opacity:0;overflow:auto;animation:opensearchDashboardsFullScreenGraphics_FadeIn 500ms cubic-bezier(0.694, 0.0482, 0.335, 1) 0s forwards}.homWelcome::before{position:absolute;top:0;left:0;z-index:1;width:310px;height:477px;content:url(" + ___CSS_LOADER_URL_REPLACEMENT_0___ + ")}.homWelcome::after{position:fixed;bottom:0;right:0;z-index:1;width:313px;height:461px;content:url(" + ___CSS_LOADER_URL_REPLACEMENT_1___ + ")}@keyframes opensearchDashboardsFullScreenGraphics_FadeIn{from{opacity:0}to{opacity:1}}.homWelcome__header{position:relative;padding:32px;z-index:10}.homWelcome__logo{margin-bottom:32px;display:inline-block;width:80px;height:80px;line-height:80px;text-align:center;background-color:#1d1e24;border-radius:100%;padding:8px;box-shadow:0 6px 12px -1px rgba(0,0,0,.2),0 4px 4px -1px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.2)}.homWelcome__logo .euiIcon{vertical-align:baseline}.homWelcome__customLogoContainer{height:80px;padding:10px}.homWelcome__customLogo{height:100%;max-width:100%}.homWelcome__footerAction{margin-right:8px}.homWelcome__content{position:relative;margin:auto;max-width:512px;padding-left:32px;padding-right:32px;z-index:10}.homTutorial__notFoundPanel{background:#1d1e24;padding:24px}.homTutorial__instruction{flex-shrink:0}.home-homepage-pageBody{padding:0 24px}.home-homepage-body--fill{min-height:800px}\n", "",{"version":3,"sources":["webpack://./public/application/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,YAAY,wBAAwB,CAAC,YAAY,CAAC,qBAAqB,CAAC,6BAA6B,CAAC,8BAA8B,6BAA6B,CAAC,YAAY,aAAa,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,UAAU,CAAC,mBAAmB,qBAAqB,CAAC,wCAAwC,0BAA0B,CAAC,uBAAuB,CAAC,2DAA2D,UAAU,CAAC,4GAA4G,UAAU,CAAC,uDAAuD,SAAS,CAAC,WAAW,CAAC,kHAAkH,UAAU,CAAC,yBAAyB,CAAC,0BAA0B,CAAC,0HAA0H,SAAS,CAAC,WAAW,CAAC,0BAA0B,cAAc,CAAC,uBAAuB,cAAc,CAAC,cAAc,gBAAgB,CAAC,uBAAuB,gBAAgB,CAAC,0CAA0C,uBAAuB,qBAAqB,CAAC,CAAC,gEAAgE,uBAAuB,qBAAqB,CAAC,CAAC,iEAAiE,qBAAqB,0BAA0B,CAAC,CAAC,2CAA2C,qBAAqB,0BAA0B,CAAC,CAAC,kBAAkB,iBAAiB,CAAC,aAAa,CAAC,MAAM,CAAC,0DAA0D,CAAC,gDAAgD,oEAAoE,CAAC,0BAA0B,CAAC,kGAAkG,yBAAyB,CAAC,2CAA2C,YAAY,CAAC,qBAAqB,CAAC,yBAAyB,eAAe,CAAC,0BAA0B,aAAa,CAAC,YAAY,CAAC,wBAAwB,mCAAmC,CAAC,0BAA0B,CAAC,iBAAiB,CAAC,WAAW,CAAC,4BAA4B,cAAc,CAAC,2BAA2B,qBAAqB,CAAC,sBAAsB,CAAC,YAAY,CAAC,0CAA0C,2BAA2B,iBAAiB,CAAC,CAAC,gEAAgE,2BAA2B,iBAAiB,CAAC,CAAC,0BAA0B,qBAAqB,CAAC,UAAU,CAAC,2BAA2B,CAAC,iDAAiD,CAAC,2BAA2B,CAAC,8DAA8D,wBAAwB,CAAC,uDAAuD,CAAC,yBAAyB,CAAC,2DAA2D,wBAAwB,CAAC,qCAAqC,CAAC,oBAAoB,CAAC,8DAA8D,wBAAwB,CAAC,oCAAoC,CAAC,oBAAoB,CAAC,uCAAuC,WAAW,CAAC,WAAW,CAAC,8BAA8B,WAAW,CAAC,cAAc,CAAC,8CAA8C,WAAW,CAAC,eAAe,CAAC,2CAA2C,YAAY,CAAC,qCAAqC,wBAAwB,CAAC,YAAY,cAAc,CAAC,KAAK,CAAC,MAAM,CAAC,OAAO,CAAC,QAAQ,CAAC,YAAY,CAAC,kBAAkB,CAAC,wBAAwB,CAAC,SAAS,CAAC,aAAa,CAAC,+GAA+G,CAAC,oBAAoB,iBAAiB,CAAC,KAAK,CAAC,MAAM,CAAC,SAAS,CAAC,WAAW,CAAC,YAAY,CAAC,+CAA6D,CAAC,mBAAmB,cAAc,CAAC,QAAQ,CAAC,OAAO,CAAC,SAAS,CAAC,WAAW,CAAC,YAAY,CAAC,+CAAgE,CAAC,yDAAyD,KAAK,SAAS,CAAC,GAAG,SAAS,CAAC,CAAC,oBAAoB,iBAAiB,CAAC,YAAY,CAAC,UAAU,CAAC,kBAAkB,kBAAkB,CAAC,oBAAoB,CAAC,UAAU,CAAC,WAAW,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,wBAAwB,CAAC,kBAAkB,CAAC,WAAW,CAAC,kGAAkG,CAAC,2BAA2B,uBAAuB,CAAC,iCAAiC,WAAW,CAAC,YAAY,CAAC,wBAAwB,WAAW,CAAC,cAAc,CAAC,0BAA0B,gBAAgB,CAAC,qBAAqB,iBAAiB,CAAC,WAAW,CAAC,eAAe,CAAC,iBAAiB,CAAC,kBAAkB,CAAC,UAAU,CAAC,4BAA4B,kBAAkB,CAAC,YAAY,CAAC,0BAA0B,aAAa,CAAC,wBAAwB,cAAc,CAAC,0BAA0B,gBAAgB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.homWrapper{background-color:#1d1e24;display:flex;flex-direction:column;min-height:calc(100vh - 49px)}.headerIsExpanded .homWrapper{min-height:calc(100vh - 98px)}.homContent{margin:0 auto;max-width:1200px;padding:32px 16px;width:100%}.homData--expanded{flex-direction:column}.homData--expanded,.homData--expanded>*{margin-bottom:0 !important;margin-top:0 !important}.homWrapper #osdOverviewPageHeader__title.euiTitle--medium{color:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty,.homWrapper .osdOverviewPageHeader .euiButtonEmpty__text{color:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty svg{fill:#fff;stroke:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty:hover,.homWrapper .osdOverviewPageHeader .euiButtonEmpty:focus{color:#fff;text-decoration:underline;text-decoration-color:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty:hover svg,.homWrapper .osdOverviewPageHeader .euiButtonEmpty:focus svg{fill:#fff;stroke:#fff}.homDataAdd__actionButton{margin-right:0}.homSampleDataSetCards{min-height:1px}.homSolutions{margin-top:-68px}.homSolutions__content{min-height:256px}@media only screen and (max-width: 574px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 992px)and (max-width: 1199px){.homSolutions__group{max-width:calc(75% - 24px)}}@media only screen and (min-width: 1200px){.homSolutions__group{max-width:calc(50% - 24px)}}.homSolutionPanel{border-radius:4px;color:inherit;flex:1;transition:all 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.homSolutionPanel:hover,.homSolutionPanel:focus{box-shadow:0 4px 8px 0 rgba(0,0,0,.15),0 2px 2px -1px rgba(0,0,0,.3);transform:translateY(-2px)}.homSolutionPanel:hover .homSolutionPanel__title,.homSolutionPanel:focus .homSolutionPanel__title{text-decoration:underline}.homSolutionPanel,.homSolutionPanel__inner{display:flex;flex-direction:column}.homSolutionPanel__inner{overflow:hidden}.homSolutionPanel__header{color:#1d1e24;padding:16px}.homSolutionPanel__icon{background-color:#1d1e24 !important;box-shadow:none !important;margin:0 auto 8px;padding:8px}.homSolutionPanel__subtitle{margin-top:4px}.homSolutionPanel__content{flex-direction:column;justify-content:center;padding:16px}@media only screen and (max-width: 574px){.homSolutionPanel__content{text-align:center}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutionPanel__content{text-align:center}}.homSolutionPanel__header{background-color:#c90;color:#000;background-repeat:no-repeat;background-position:top 0 left 0,bottom 0 right 0;background-size:128px,192px}.homSolutionPanel--enterpriseSearch .homSolutionPanel__header{background-color:#7de2d1;background-position:top 8px left 0,bottom 8px right 8px;background-size:20px,32px}.homSolutionPanel--observability .homSolutionPanel__header{background-color:#f990c0;background-position:top 8px right 8px;background-size:36px}.homSolutionPanel--securitySolution .homSolutionPanel__header{background-color:#d4dae5;background-position:top 8px left 8px;background-size:48px}.homSolutionPanel__customIconContainer{height:50px;padding:5px}.homSolutionPanel__customIcon{height:100%;max-width:100%}.homSynopsis__card.homSynopsis__card--noPanel{border:none;box-shadow:none}.homSynopsis__card .homSynopsis__cardTitle{display:flex}.homSynopsis__card .euiCard__content{padding-top:0 !important}.homWelcome{position:fixed;top:0;left:0;right:0;bottom:0;z-index:7000;background:inherit;background-color:#141519;opacity:0;overflow:auto;animation:opensearchDashboardsFullScreenGraphics_FadeIn 500ms cubic-bezier(0.694, 0.0482, 0.335, 1) 0s forwards}.homWelcome::before{position:absolute;top:0;left:0;z-index:1;width:310px;height:477px;content:url(\"~core_app_image_assets/bg_top_branded_dark.svg\")}.homWelcome::after{position:fixed;bottom:0;right:0;z-index:1;width:313px;height:461px;content:url(\"~core_app_image_assets/bg_bottom_branded_dark.svg\")}@keyframes opensearchDashboardsFullScreenGraphics_FadeIn{from{opacity:0}to{opacity:1}}.homWelcome__header{position:relative;padding:32px;z-index:10}.homWelcome__logo{margin-bottom:32px;display:inline-block;width:80px;height:80px;line-height:80px;text-align:center;background-color:#1d1e24;border-radius:100%;padding:8px;box-shadow:0 6px 12px -1px rgba(0,0,0,.2),0 4px 4px -1px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.2)}.homWelcome__logo .euiIcon{vertical-align:baseline}.homWelcome__customLogoContainer{height:80px;padding:10px}.homWelcome__customLogo{height:100%;max-width:100%}.homWelcome__footerAction{margin-right:8px}.homWelcome__content{position:relative;margin:auto;max-width:512px;padding-left:32px;padding-right:32px;z-index:10}.homTutorial__notFoundPanel{background:#1d1e24;padding:24px}.homTutorial__instruction{flex-shrink:0}.home-homepage-pageBody{padding:0 24px}.home-homepage-body--fill{min-height:800px}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -37,9 +37,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/application/index.scss?v7light":
-/*!******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-1-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-1-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-1-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-1-4!./public/application/index.scss?v7light ***!
-  \******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-1-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-1-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-1-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-1-4!./public/application/index.scss?v7light ***!
+  \******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -65,7 +65,7 @@ var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBP
 var ___CSS_LOADER_URL_REPLACEMENT_0___ = _node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(_core_public_core_app_images_bg_top_branded_svg__WEBPACK_IMPORTED_MODULE_3___default.a);
 var ___CSS_LOADER_URL_REPLACEMENT_1___ = _node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(_core_public_core_app_images_bg_bottom_branded_svg__WEBPACK_IMPORTED_MODULE_4___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.homWrapper{background-color:#fff;display:flex;flex-direction:column;min-height:calc(100vh - 49px)}.headerIsExpanded .homWrapper{min-height:calc(100vh - 98px)}.homContent{margin:0 auto;max-width:1200px;padding:32px 16px;width:100%}.homData--expanded{flex-direction:column}.homData--expanded,.homData--expanded>*{margin-bottom:0 !important;margin-top:0 !important}.homDataAdd__actionButton{margin-right:0}.homSampleDataSetCards{min-height:1px}.homSolutions{margin-top:-68px}.homSolutions__content{min-height:256px}@media only screen and (max-width: 574px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 992px)and (max-width: 1199px){.homSolutions__group{max-width:calc(75% - 24px)}}@media only screen and (min-width: 1200px){.homSolutions__group{max-width:calc(50% - 24px)}}.homSolutionPanel{border-radius:4px;color:inherit;flex:1;transition:all 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.homSolutionPanel:hover,.homSolutionPanel:focus{box-shadow:0 4px 8px 0 rgba(152,162,179,.15),0 2px 2px -1px rgba(152,162,179,.3);transform:translateY(-2px)}.homSolutionPanel:hover .homSolutionPanel__title,.homSolutionPanel:focus .homSolutionPanel__title{text-decoration:underline}.homSolutionPanel,.homSolutionPanel__inner{display:flex;flex-direction:column}.homSolutionPanel__inner{overflow:hidden}.homSolutionPanel__header{color:#fff;padding:16px}.homSolutionPanel__icon{background-color:#fff !important;box-shadow:none !important;margin:0 auto 8px;padding:8px}.homSolutionPanel__subtitle{margin-top:4px}.homSolutionPanel__content{flex-direction:column;justify-content:center;padding:16px}@media only screen and (max-width: 574px){.homSolutionPanel__content{text-align:center}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutionPanel__content{text-align:center}}.homSolutionPanel__header{background-color:#c90;color:#000;background-repeat:no-repeat;background-position:top 0 left 0,bottom 0 right 0;background-size:128px,192px}.homSolutionPanel--enterpriseSearch .homSolutionPanel__header{background-color:#017d73;background-position:top 8px left 0,bottom 8px right 8px;background-size:20px,32px}.homSolutionPanel--observability .homSolutionPanel__header{background-color:#dd0a73;background-position:top 8px right 8px;background-size:36px}.homSolutionPanel--securitySolution .homSolutionPanel__header{background-color:#343741;background-position:top 8px left 8px;background-size:48px}.homSolutionPanel__customIconContainer{height:50px;padding:5px}.homSolutionPanel__customIcon{height:100%;max-width:100%}.homSynopsis__card.homSynopsis__card--noPanel{border:none;box-shadow:none}.homSynopsis__card .homSynopsis__cardTitle{display:flex}.homSynopsis__card .euiCard__content{padding-top:0 !important}.homWelcome{position:fixed;top:0;left:0;right:0;bottom:0;z-index:7000;background:inherit;background-color:#fafbfd;opacity:0;overflow:auto;animation:opensearchDashboardsFullScreenGraphics_FadeIn 500ms cubic-bezier(0.694, 0.0482, 0.335, 1) 0s forwards}.homWelcome::before{position:absolute;top:0;left:0;z-index:1;width:310px;height:477px;content:url(" + ___CSS_LOADER_URL_REPLACEMENT_0___ + ")}.homWelcome::after{position:fixed;bottom:0;right:0;z-index:1;width:313px;height:461px;content:url(" + ___CSS_LOADER_URL_REPLACEMENT_1___ + ")}@keyframes opensearchDashboardsFullScreenGraphics_FadeIn{from{opacity:0}to{opacity:1}}.homWelcome__header{position:relative;padding:32px;z-index:10}.homWelcome__logo{margin-bottom:32px;display:inline-block;width:80px;height:80px;line-height:80px;text-align:center;background-color:#fff;border-radius:100%;padding:8px;box-shadow:0 6px 12px -1px rgba(152,162,179,.2),0 4px 4px -1px rgba(152,162,179,.2),0 2px 2px 0 rgba(152,162,179,.2)}.homWelcome__logo .euiIcon{vertical-align:baseline}.homWelcome__customLogoContainer{height:80px;padding:10px}.homWelcome__customLogo{height:100%;max-width:100%}.homWelcome__footerAction{margin-right:8px}.homWelcome__content{position:relative;margin:auto;max-width:512px;padding-left:32px;padding-right:32px;z-index:10}.homTutorial__notFoundPanel{background:#fff;padding:24px}.homTutorial__instruction{flex-shrink:0}.home-homepage-pageBody{padding:0 24px}.home-homepage-body--fill{min-height:800px}\n", "",{"version":3,"sources":["webpack://./public/application/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,YAAY,qBAAqB,CAAC,YAAY,CAAC,qBAAqB,CAAC,6BAA6B,CAAC,8BAA8B,6BAA6B,CAAC,YAAY,aAAa,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,UAAU,CAAC,mBAAmB,qBAAqB,CAAC,wCAAwC,0BAA0B,CAAC,uBAAuB,CAAC,0BAA0B,cAAc,CAAC,uBAAuB,cAAc,CAAC,cAAc,gBAAgB,CAAC,uBAAuB,gBAAgB,CAAC,0CAA0C,uBAAuB,qBAAqB,CAAC,CAAC,gEAAgE,uBAAuB,qBAAqB,CAAC,CAAC,iEAAiE,qBAAqB,0BAA0B,CAAC,CAAC,2CAA2C,qBAAqB,0BAA0B,CAAC,CAAC,kBAAkB,iBAAiB,CAAC,aAAa,CAAC,MAAM,CAAC,0DAA0D,CAAC,gDAAgD,gFAAgF,CAAC,0BAA0B,CAAC,kGAAkG,yBAAyB,CAAC,2CAA2C,YAAY,CAAC,qBAAqB,CAAC,yBAAyB,eAAe,CAAC,0BAA0B,UAAU,CAAC,YAAY,CAAC,wBAAwB,gCAAgC,CAAC,0BAA0B,CAAC,iBAAiB,CAAC,WAAW,CAAC,4BAA4B,cAAc,CAAC,2BAA2B,qBAAqB,CAAC,sBAAsB,CAAC,YAAY,CAAC,0CAA0C,2BAA2B,iBAAiB,CAAC,CAAC,gEAAgE,2BAA2B,iBAAiB,CAAC,CAAC,0BAA0B,qBAAqB,CAAC,UAAU,CAAC,2BAA2B,CAAC,iDAAiD,CAAC,2BAA2B,CAAC,8DAA8D,wBAAwB,CAAC,uDAAuD,CAAC,yBAAyB,CAAC,2DAA2D,wBAAwB,CAAC,qCAAqC,CAAC,oBAAoB,CAAC,8DAA8D,wBAAwB,CAAC,oCAAoC,CAAC,oBAAoB,CAAC,uCAAuC,WAAW,CAAC,WAAW,CAAC,8BAA8B,WAAW,CAAC,cAAc,CAAC,8CAA8C,WAAW,CAAC,eAAe,CAAC,2CAA2C,YAAY,CAAC,qCAAqC,wBAAwB,CAAC,YAAY,cAAc,CAAC,KAAK,CAAC,MAAM,CAAC,OAAO,CAAC,QAAQ,CAAC,YAAY,CAAC,kBAAkB,CAAC,wBAAwB,CAAC,SAAS,CAAC,aAAa,CAAC,+GAA+G,CAAC,oBAAoB,iBAAiB,CAAC,KAAK,CAAC,MAAM,CAAC,SAAS,CAAC,WAAW,CAAC,YAAY,CAAC,+CAAwD,CAAC,mBAAmB,cAAc,CAAC,QAAQ,CAAC,OAAO,CAAC,SAAS,CAAC,WAAW,CAAC,YAAY,CAAC,+CAA2D,CAAC,yDAAyD,KAAK,SAAS,CAAC,GAAG,SAAS,CAAC,CAAC,oBAAoB,iBAAiB,CAAC,YAAY,CAAC,UAAU,CAAC,kBAAkB,kBAAkB,CAAC,oBAAoB,CAAC,UAAU,CAAC,WAAW,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,qBAAqB,CAAC,kBAAkB,CAAC,WAAW,CAAC,oHAAoH,CAAC,2BAA2B,uBAAuB,CAAC,iCAAiC,WAAW,CAAC,YAAY,CAAC,wBAAwB,WAAW,CAAC,cAAc,CAAC,0BAA0B,gBAAgB,CAAC,qBAAqB,iBAAiB,CAAC,WAAW,CAAC,eAAe,CAAC,iBAAiB,CAAC,kBAAkB,CAAC,UAAU,CAAC,4BAA4B,eAAe,CAAC,YAAY,CAAC,0BAA0B,aAAa,CAAC,wBAAwB,cAAc,CAAC,0BAA0B,gBAAgB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.homWrapper{background-color:#fff;display:flex;flex-direction:column;min-height:calc(100vh - 49px)}.headerIsExpanded .homWrapper{min-height:calc(100vh - 98px)}.homContent{margin:0 auto;max-width:1200px;padding:32px 16px;width:100%}.homData--expanded{flex-direction:column}.homData--expanded,.homData--expanded>*{margin-bottom:0 !important;margin-top:0 !important}.homDataAdd__actionButton{margin-right:0}.homSampleDataSetCards{min-height:1px}.homSolutions{margin-top:-68px}.homSolutions__content{min-height:256px}@media only screen and (max-width: 574px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 992px)and (max-width: 1199px){.homSolutions__group{max-width:calc(75% - 24px)}}@media only screen and (min-width: 1200px){.homSolutions__group{max-width:calc(50% - 24px)}}.homSolutionPanel{border-radius:4px;color:inherit;flex:1;transition:all 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.homSolutionPanel:hover,.homSolutionPanel:focus{box-shadow:0 4px 8px 0 rgba(152,162,179,.15),0 2px 2px -1px rgba(152,162,179,.3);transform:translateY(-2px)}.homSolutionPanel:hover .homSolutionPanel__title,.homSolutionPanel:focus .homSolutionPanel__title{text-decoration:underline}.homSolutionPanel,.homSolutionPanel__inner{display:flex;flex-direction:column}.homSolutionPanel__inner{overflow:hidden}.homSolutionPanel__header{color:#fff;padding:16px}.homSolutionPanel__icon{background-color:#fff !important;box-shadow:none !important;margin:0 auto 8px;padding:8px}.homSolutionPanel__subtitle{margin-top:4px}.homSolutionPanel__content{flex-direction:column;justify-content:center;padding:16px}@media only screen and (max-width: 574px){.homSolutionPanel__content{text-align:center}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutionPanel__content{text-align:center}}.homSolutionPanel__header{background-color:#c90;color:#000;background-repeat:no-repeat;background-position:top 0 left 0,bottom 0 right 0;background-size:128px,192px}.homSolutionPanel--enterpriseSearch .homSolutionPanel__header{background-color:#017d73;background-position:top 8px left 0,bottom 8px right 8px;background-size:20px,32px}.homSolutionPanel--observability .homSolutionPanel__header{background-color:#dd0a73;background-position:top 8px right 8px;background-size:36px}.homSolutionPanel--securitySolution .homSolutionPanel__header{background-color:#343741;background-position:top 8px left 8px;background-size:48px}.homSolutionPanel__customIconContainer{height:50px;padding:5px}.homSolutionPanel__customIcon{height:100%;max-width:100%}.homSynopsis__card.homSynopsis__card--noPanel{border:none;box-shadow:none}.homSynopsis__card .homSynopsis__cardTitle{display:flex}.homSynopsis__card .euiCard__content{padding-top:0 !important}.homWelcome{position:fixed;top:0;left:0;right:0;bottom:0;z-index:7000;background:inherit;background-color:#fafbfd;opacity:0;overflow:auto;animation:opensearchDashboardsFullScreenGraphics_FadeIn 500ms cubic-bezier(0.694, 0.0482, 0.335, 1) 0s forwards}.homWelcome::before{position:absolute;top:0;left:0;z-index:1;width:310px;height:477px;content:url(\"~core_app_image_assets/bg_top_branded.svg\")}.homWelcome::after{position:fixed;bottom:0;right:0;z-index:1;width:313px;height:461px;content:url(\"~core_app_image_assets/bg_bottom_branded.svg\")}@keyframes opensearchDashboardsFullScreenGraphics_FadeIn{from{opacity:0}to{opacity:1}}.homWelcome__header{position:relative;padding:32px;z-index:10}.homWelcome__logo{margin-bottom:32px;display:inline-block;width:80px;height:80px;line-height:80px;text-align:center;background-color:#fff;border-radius:100%;padding:8px;box-shadow:0 6px 12px -1px rgba(152,162,179,.2),0 4px 4px -1px rgba(152,162,179,.2),0 2px 2px 0 rgba(152,162,179,.2)}.homWelcome__logo .euiIcon{vertical-align:baseline}.homWelcome__customLogoContainer{height:80px;padding:10px}.homWelcome__customLogo{height:100%;max-width:100%}.homWelcome__footerAction{margin-right:8px}.homWelcome__content{position:relative;margin:auto;max-width:512px;padding-left:32px;padding-right:32px;z-index:10}.homTutorial__notFoundPanel{background:#fff;padding:24px}.homTutorial__instruction{flex-shrink:0}.home-homepage-pageBody{padding:0 24px}.home-homepage-body--fill{min-height:800px}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.homWrapper{background-color:#fff;display:flex;flex-direction:column;min-height:calc(100vh - 49px)}.headerIsExpanded .homWrapper{min-height:calc(100vh - 98px)}.homContent{margin:0 auto;max-width:1200px;padding:32px 16px;width:100%}.homData--expanded{flex-direction:column}.homData--expanded,.homData--expanded>*{margin-bottom:0 !important;margin-top:0 !important}.homWrapper #osdOverviewPageHeader__title.euiTitle--medium{color:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty,.homWrapper .osdOverviewPageHeader .euiButtonEmpty__text{color:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty svg{fill:#fff;stroke:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty:hover,.homWrapper .osdOverviewPageHeader .euiButtonEmpty:focus{color:#fff;text-decoration:underline;text-decoration-color:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty:hover svg,.homWrapper .osdOverviewPageHeader .euiButtonEmpty:focus svg{fill:#fff;stroke:#fff}.homDataAdd__actionButton{margin-right:0}.homSampleDataSetCards{min-height:1px}.homSolutions{margin-top:-68px}.homSolutions__content{min-height:256px}@media only screen and (max-width: 574px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 992px)and (max-width: 1199px){.homSolutions__group{max-width:calc(75% - 24px)}}@media only screen and (min-width: 1200px){.homSolutions__group{max-width:calc(50% - 24px)}}.homSolutionPanel{border-radius:4px;color:inherit;flex:1;transition:all 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.homSolutionPanel:hover,.homSolutionPanel:focus{box-shadow:0 4px 8px 0 rgba(152,162,179,.15),0 2px 2px -1px rgba(152,162,179,.3);transform:translateY(-2px)}.homSolutionPanel:hover .homSolutionPanel__title,.homSolutionPanel:focus .homSolutionPanel__title{text-decoration:underline}.homSolutionPanel,.homSolutionPanel__inner{display:flex;flex-direction:column}.homSolutionPanel__inner{overflow:hidden}.homSolutionPanel__header{color:#fff;padding:16px}.homSolutionPanel__icon{background-color:#fff !important;box-shadow:none !important;margin:0 auto 8px;padding:8px}.homSolutionPanel__subtitle{margin-top:4px}.homSolutionPanel__content{flex-direction:column;justify-content:center;padding:16px}@media only screen and (max-width: 574px){.homSolutionPanel__content{text-align:center}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutionPanel__content{text-align:center}}.homSolutionPanel__header{background-color:#c90;color:#000;background-repeat:no-repeat;background-position:top 0 left 0,bottom 0 right 0;background-size:128px,192px}.homSolutionPanel--enterpriseSearch .homSolutionPanel__header{background-color:#017d73;background-position:top 8px left 0,bottom 8px right 8px;background-size:20px,32px}.homSolutionPanel--observability .homSolutionPanel__header{background-color:#dd0a73;background-position:top 8px right 8px;background-size:36px}.homSolutionPanel--securitySolution .homSolutionPanel__header{background-color:#343741;background-position:top 8px left 8px;background-size:48px}.homSolutionPanel__customIconContainer{height:50px;padding:5px}.homSolutionPanel__customIcon{height:100%;max-width:100%}.homSynopsis__card.homSynopsis__card--noPanel{border:none;box-shadow:none}.homSynopsis__card .homSynopsis__cardTitle{display:flex}.homSynopsis__card .euiCard__content{padding-top:0 !important}.homWelcome{position:fixed;top:0;left:0;right:0;bottom:0;z-index:7000;background:inherit;background-color:#fafbfd;opacity:0;overflow:auto;animation:opensearchDashboardsFullScreenGraphics_FadeIn 500ms cubic-bezier(0.694, 0.0482, 0.335, 1) 0s forwards}.homWelcome::before{position:absolute;top:0;left:0;z-index:1;width:310px;height:477px;content:url(" + ___CSS_LOADER_URL_REPLACEMENT_0___ + ")}.homWelcome::after{position:fixed;bottom:0;right:0;z-index:1;width:313px;height:461px;content:url(" + ___CSS_LOADER_URL_REPLACEMENT_1___ + ")}@keyframes opensearchDashboardsFullScreenGraphics_FadeIn{from{opacity:0}to{opacity:1}}.homWelcome__header{position:relative;padding:32px;z-index:10}.homWelcome__logo{margin-bottom:32px;display:inline-block;width:80px;height:80px;line-height:80px;text-align:center;background-color:#fff;border-radius:100%;padding:8px;box-shadow:0 6px 12px -1px rgba(152,162,179,.2),0 4px 4px -1px rgba(152,162,179,.2),0 2px 2px 0 rgba(152,162,179,.2)}.homWelcome__logo .euiIcon{vertical-align:baseline}.homWelcome__customLogoContainer{height:80px;padding:10px}.homWelcome__customLogo{height:100%;max-width:100%}.homWelcome__footerAction{margin-right:8px}.homWelcome__content{position:relative;margin:auto;max-width:512px;padding-left:32px;padding-right:32px;z-index:10}.homTutorial__notFoundPanel{background:#fff;padding:24px}.homTutorial__instruction{flex-shrink:0}.home-homepage-pageBody{padding:0 24px}.home-homepage-body--fill{min-height:800px}\n", "",{"version":3,"sources":["webpack://./public/application/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,YAAY,qBAAqB,CAAC,YAAY,CAAC,qBAAqB,CAAC,6BAA6B,CAAC,8BAA8B,6BAA6B,CAAC,YAAY,aAAa,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,UAAU,CAAC,mBAAmB,qBAAqB,CAAC,wCAAwC,0BAA0B,CAAC,uBAAuB,CAAC,2DAA2D,UAAU,CAAC,4GAA4G,UAAU,CAAC,uDAAuD,SAAS,CAAC,WAAW,CAAC,kHAAkH,UAAU,CAAC,yBAAyB,CAAC,0BAA0B,CAAC,0HAA0H,SAAS,CAAC,WAAW,CAAC,0BAA0B,cAAc,CAAC,uBAAuB,cAAc,CAAC,cAAc,gBAAgB,CAAC,uBAAuB,gBAAgB,CAAC,0CAA0C,uBAAuB,qBAAqB,CAAC,CAAC,gEAAgE,uBAAuB,qBAAqB,CAAC,CAAC,iEAAiE,qBAAqB,0BAA0B,CAAC,CAAC,2CAA2C,qBAAqB,0BAA0B,CAAC,CAAC,kBAAkB,iBAAiB,CAAC,aAAa,CAAC,MAAM,CAAC,0DAA0D,CAAC,gDAAgD,gFAAgF,CAAC,0BAA0B,CAAC,kGAAkG,yBAAyB,CAAC,2CAA2C,YAAY,CAAC,qBAAqB,CAAC,yBAAyB,eAAe,CAAC,0BAA0B,UAAU,CAAC,YAAY,CAAC,wBAAwB,gCAAgC,CAAC,0BAA0B,CAAC,iBAAiB,CAAC,WAAW,CAAC,4BAA4B,cAAc,CAAC,2BAA2B,qBAAqB,CAAC,sBAAsB,CAAC,YAAY,CAAC,0CAA0C,2BAA2B,iBAAiB,CAAC,CAAC,gEAAgE,2BAA2B,iBAAiB,CAAC,CAAC,0BAA0B,qBAAqB,CAAC,UAAU,CAAC,2BAA2B,CAAC,iDAAiD,CAAC,2BAA2B,CAAC,8DAA8D,wBAAwB,CAAC,uDAAuD,CAAC,yBAAyB,CAAC,2DAA2D,wBAAwB,CAAC,qCAAqC,CAAC,oBAAoB,CAAC,8DAA8D,wBAAwB,CAAC,oCAAoC,CAAC,oBAAoB,CAAC,uCAAuC,WAAW,CAAC,WAAW,CAAC,8BAA8B,WAAW,CAAC,cAAc,CAAC,8CAA8C,WAAW,CAAC,eAAe,CAAC,2CAA2C,YAAY,CAAC,qCAAqC,wBAAwB,CAAC,YAAY,cAAc,CAAC,KAAK,CAAC,MAAM,CAAC,OAAO,CAAC,QAAQ,CAAC,YAAY,CAAC,kBAAkB,CAAC,wBAAwB,CAAC,SAAS,CAAC,aAAa,CAAC,+GAA+G,CAAC,oBAAoB,iBAAiB,CAAC,KAAK,CAAC,MAAM,CAAC,SAAS,CAAC,WAAW,CAAC,YAAY,CAAC,+CAAwD,CAAC,mBAAmB,cAAc,CAAC,QAAQ,CAAC,OAAO,CAAC,SAAS,CAAC,WAAW,CAAC,YAAY,CAAC,+CAA2D,CAAC,yDAAyD,KAAK,SAAS,CAAC,GAAG,SAAS,CAAC,CAAC,oBAAoB,iBAAiB,CAAC,YAAY,CAAC,UAAU,CAAC,kBAAkB,kBAAkB,CAAC,oBAAoB,CAAC,UAAU,CAAC,WAAW,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,qBAAqB,CAAC,kBAAkB,CAAC,WAAW,CAAC,oHAAoH,CAAC,2BAA2B,uBAAuB,CAAC,iCAAiC,WAAW,CAAC,YAAY,CAAC,wBAAwB,WAAW,CAAC,cAAc,CAAC,0BAA0B,gBAAgB,CAAC,qBAAqB,iBAAiB,CAAC,WAAW,CAAC,eAAe,CAAC,iBAAiB,CAAC,kBAAkB,CAAC,UAAU,CAAC,4BAA4B,eAAe,CAAC,YAAY,CAAC,0BAA0B,aAAa,CAAC,wBAAwB,cAAc,CAAC,0BAA0B,gBAAgB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.homWrapper{background-color:#fff;display:flex;flex-direction:column;min-height:calc(100vh - 49px)}.headerIsExpanded .homWrapper{min-height:calc(100vh - 98px)}.homContent{margin:0 auto;max-width:1200px;padding:32px 16px;width:100%}.homData--expanded{flex-direction:column}.homData--expanded,.homData--expanded>*{margin-bottom:0 !important;margin-top:0 !important}.homWrapper #osdOverviewPageHeader__title.euiTitle--medium{color:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty,.homWrapper .osdOverviewPageHeader .euiButtonEmpty__text{color:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty svg{fill:#fff;stroke:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty:hover,.homWrapper .osdOverviewPageHeader .euiButtonEmpty:focus{color:#fff;text-decoration:underline;text-decoration-color:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty:hover svg,.homWrapper .osdOverviewPageHeader .euiButtonEmpty:focus svg{fill:#fff;stroke:#fff}.homDataAdd__actionButton{margin-right:0}.homSampleDataSetCards{min-height:1px}.homSolutions{margin-top:-68px}.homSolutions__content{min-height:256px}@media only screen and (max-width: 574px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 992px)and (max-width: 1199px){.homSolutions__group{max-width:calc(75% - 24px)}}@media only screen and (min-width: 1200px){.homSolutions__group{max-width:calc(50% - 24px)}}.homSolutionPanel{border-radius:4px;color:inherit;flex:1;transition:all 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.homSolutionPanel:hover,.homSolutionPanel:focus{box-shadow:0 4px 8px 0 rgba(152,162,179,.15),0 2px 2px -1px rgba(152,162,179,.3);transform:translateY(-2px)}.homSolutionPanel:hover .homSolutionPanel__title,.homSolutionPanel:focus .homSolutionPanel__title{text-decoration:underline}.homSolutionPanel,.homSolutionPanel__inner{display:flex;flex-direction:column}.homSolutionPanel__inner{overflow:hidden}.homSolutionPanel__header{color:#fff;padding:16px}.homSolutionPanel__icon{background-color:#fff !important;box-shadow:none !important;margin:0 auto 8px;padding:8px}.homSolutionPanel__subtitle{margin-top:4px}.homSolutionPanel__content{flex-direction:column;justify-content:center;padding:16px}@media only screen and (max-width: 574px){.homSolutionPanel__content{text-align:center}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutionPanel__content{text-align:center}}.homSolutionPanel__header{background-color:#c90;color:#000;background-repeat:no-repeat;background-position:top 0 left 0,bottom 0 right 0;background-size:128px,192px}.homSolutionPanel--enterpriseSearch .homSolutionPanel__header{background-color:#017d73;background-position:top 8px left 0,bottom 8px right 8px;background-size:20px,32px}.homSolutionPanel--observability .homSolutionPanel__header{background-color:#dd0a73;background-position:top 8px right 8px;background-size:36px}.homSolutionPanel--securitySolution .homSolutionPanel__header{background-color:#343741;background-position:top 8px left 8px;background-size:48px}.homSolutionPanel__customIconContainer{height:50px;padding:5px}.homSolutionPanel__customIcon{height:100%;max-width:100%}.homSynopsis__card.homSynopsis__card--noPanel{border:none;box-shadow:none}.homSynopsis__card .homSynopsis__cardTitle{display:flex}.homSynopsis__card .euiCard__content{padding-top:0 !important}.homWelcome{position:fixed;top:0;left:0;right:0;bottom:0;z-index:7000;background:inherit;background-color:#fafbfd;opacity:0;overflow:auto;animation:opensearchDashboardsFullScreenGraphics_FadeIn 500ms cubic-bezier(0.694, 0.0482, 0.335, 1) 0s forwards}.homWelcome::before{position:absolute;top:0;left:0;z-index:1;width:310px;height:477px;content:url(\"~core_app_image_assets/bg_top_branded.svg\")}.homWelcome::after{position:fixed;bottom:0;right:0;z-index:1;width:313px;height:461px;content:url(\"~core_app_image_assets/bg_bottom_branded.svg\")}@keyframes opensearchDashboardsFullScreenGraphics_FadeIn{from{opacity:0}to{opacity:1}}.homWelcome__header{position:relative;padding:32px;z-index:10}.homWelcome__logo{margin-bottom:32px;display:inline-block;width:80px;height:80px;line-height:80px;text-align:center;background-color:#fff;border-radius:100%;padding:8px;box-shadow:0 6px 12px -1px rgba(152,162,179,.2),0 4px 4px -1px rgba(152,162,179,.2),0 2px 2px 0 rgba(152,162,179,.2)}.homWelcome__logo .euiIcon{vertical-align:baseline}.homWelcome__customLogoContainer{height:80px;padding:10px}.homWelcome__customLogo{height:100%;max-width:100%}.homWelcome__footerAction{margin-right:8px}.homWelcome__content{position:relative;margin:auto;max-width:512px;padding-left:32px;padding-right:32px;z-index:10}.homTutorial__notFoundPanel{background:#fff;padding:24px}.homTutorial__instruction{flex-shrink:0}.home-homepage-pageBody{padding:0 24px}.home-homepage-body--fill{min-height:800px}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -73,9 +73,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/application/index.scss?v8dark":
-/*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-2-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-2-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-2-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-2-4!./public/application/index.scss?v8dark ***!
-  \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-2-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-2-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-2-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-2-4!./public/application/index.scss?v8dark ***!
+  \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -101,7 +101,7 @@ var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBP
 var ___CSS_LOADER_URL_REPLACEMENT_0___ = _node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(_core_public_core_app_images_bg_top_branded_dark_svg__WEBPACK_IMPORTED_MODULE_3___default.a);
 var ___CSS_LOADER_URL_REPLACEMENT_1___ = _node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(_core_public_core_app_images_bg_bottom_branded_dark_svg__WEBPACK_IMPORTED_MODULE_4___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.homWrapper{background-color:#0a121a;display:flex;flex-direction:column;min-height:calc(100vh - 49px)}.headerIsExpanded .homWrapper{min-height:calc(100vh - 98px)}.homContent{margin:0 auto;max-width:1200px;padding:32px 16px;width:100%}.homData--expanded{flex-direction:column}.homData--expanded,.homData--expanded>*{margin-bottom:0 !important;margin-top:0 !important}.homDataAdd__actionButton{margin-right:0}.homSampleDataSetCards{min-height:1px}.homSolutions{margin-top:-68px}.homSolutions__content{min-height:256px}@media only screen and (max-width: 574px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 992px)and (max-width: 1199px){.homSolutions__group{max-width:calc(75% - 24px)}}@media only screen and (min-width: 1200px){.homSolutions__group{max-width:calc(50% - 24px)}}.homSolutionPanel{border-radius:4px;color:inherit;flex:1;transition:all 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.homSolutionPanel:hover,.homSolutionPanel:focus{box-shadow:0 4px 8px 0 rgba(0,0,0,.15),0 2px 2px -1px rgba(0,0,0,.3);transform:translateY(-2px)}.homSolutionPanel:hover .homSolutionPanel__title,.homSolutionPanel:focus .homSolutionPanel__title{text-decoration:underline}.homSolutionPanel,.homSolutionPanel__inner{display:flex;flex-direction:column}.homSolutionPanel__inner{overflow:hidden}.homSolutionPanel__header{color:#0a121a;padding:16px}.homSolutionPanel__icon{background-color:#0a121a !important;box-shadow:none !important;margin:0 auto 8px;padding:8px}.homSolutionPanel__subtitle{margin-top:4px}.homSolutionPanel__content{flex-direction:column;justify-content:center;padding:16px}@media only screen and (max-width: 574px){.homSolutionPanel__content{text-align:center}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutionPanel__content{text-align:center}}.homSolutionPanel__header{background-color:#c90;color:#000;background-repeat:no-repeat;background-position:top 0 left 0,bottom 0 right 0;background-size:128px,192px}.homSolutionPanel--enterpriseSearch .homSolutionPanel__header{background-color:#7de2d1;background-position:top 8px left 0,bottom 8px right 8px;background-size:20px,32px}.homSolutionPanel--observability .homSolutionPanel__header{background-color:#f990c0;background-position:top 8px right 8px;background-size:36px}.homSolutionPanel--securitySolution .homSolutionPanel__header{background-color:#dfe3e8;background-position:top 8px left 8px;background-size:48px}.homSolutionPanel__customIconContainer{height:50px;padding:5px}.homSolutionPanel__customIcon{height:100%;max-width:100%}.homSynopsis__card.homSynopsis__card--noPanel{border:none;box-shadow:none}.homSynopsis__card .homSynopsis__cardTitle{display:flex}.homSynopsis__card .euiCard__content{padding-top:0 !important}.homWelcome{position:fixed;top:0;left:0;right:0;bottom:0;z-index:7000;background:inherit;background-color:#172430;opacity:0;overflow:auto;animation:opensearchDashboardsFullScreenGraphics_FadeIn 500ms cubic-bezier(0.694, 0.0482, 0.335, 1) 0s forwards}.homWelcome::before{position:absolute;top:0;left:0;z-index:1;width:310px;height:477px;content:url(" + ___CSS_LOADER_URL_REPLACEMENT_0___ + ")}.homWelcome::after{position:fixed;bottom:0;right:0;z-index:1;width:313px;height:461px;content:url(" + ___CSS_LOADER_URL_REPLACEMENT_1___ + ")}@keyframes opensearchDashboardsFullScreenGraphics_FadeIn{from{opacity:0}to{opacity:1}}.homWelcome__header{position:relative;padding:32px;z-index:10}.homWelcome__logo{margin-bottom:32px;display:inline-block;width:80px;height:80px;line-height:80px;text-align:center;background-color:#0a121a;border-radius:100%;padding:8px;box-shadow:0 6px 12px -1px rgba(0,0,0,.2),0 4px 4px -1px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.2)}.homWelcome__logo .euiIcon{vertical-align:baseline}.homWelcome__customLogoContainer{height:80px;padding:10px}.homWelcome__customLogo{height:100%;max-width:100%}.homWelcome__footerAction{margin-right:8px}.homWelcome__content{position:relative;margin:auto;max-width:512px;padding-left:32px;padding-right:32px;z-index:10}.homTutorial__notFoundPanel{background:#0a121a;padding:24px}.homTutorial__instruction{flex-shrink:0}.home-homepage-pageBody{padding:0 24px}.home-homepage-body--fill{min-height:800px}\n", "",{"version":3,"sources":["webpack://./public/application/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,YAAY,wBAAwB,CAAC,YAAY,CAAC,qBAAqB,CAAC,6BAA6B,CAAC,8BAA8B,6BAA6B,CAAC,YAAY,aAAa,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,UAAU,CAAC,mBAAmB,qBAAqB,CAAC,wCAAwC,0BAA0B,CAAC,uBAAuB,CAAC,0BAA0B,cAAc,CAAC,uBAAuB,cAAc,CAAC,cAAc,gBAAgB,CAAC,uBAAuB,gBAAgB,CAAC,0CAA0C,uBAAuB,qBAAqB,CAAC,CAAC,gEAAgE,uBAAuB,qBAAqB,CAAC,CAAC,iEAAiE,qBAAqB,0BAA0B,CAAC,CAAC,2CAA2C,qBAAqB,0BAA0B,CAAC,CAAC,kBAAkB,iBAAiB,CAAC,aAAa,CAAC,MAAM,CAAC,0DAA0D,CAAC,gDAAgD,oEAAoE,CAAC,0BAA0B,CAAC,kGAAkG,yBAAyB,CAAC,2CAA2C,YAAY,CAAC,qBAAqB,CAAC,yBAAyB,eAAe,CAAC,0BAA0B,aAAa,CAAC,YAAY,CAAC,wBAAwB,mCAAmC,CAAC,0BAA0B,CAAC,iBAAiB,CAAC,WAAW,CAAC,4BAA4B,cAAc,CAAC,2BAA2B,qBAAqB,CAAC,sBAAsB,CAAC,YAAY,CAAC,0CAA0C,2BAA2B,iBAAiB,CAAC,CAAC,gEAAgE,2BAA2B,iBAAiB,CAAC,CAAC,0BAA0B,qBAAqB,CAAC,UAAU,CAAC,2BAA2B,CAAC,iDAAiD,CAAC,2BAA2B,CAAC,8DAA8D,wBAAwB,CAAC,uDAAuD,CAAC,yBAAyB,CAAC,2DAA2D,wBAAwB,CAAC,qCAAqC,CAAC,oBAAoB,CAAC,8DAA8D,wBAAwB,CAAC,oCAAoC,CAAC,oBAAoB,CAAC,uCAAuC,WAAW,CAAC,WAAW,CAAC,8BAA8B,WAAW,CAAC,cAAc,CAAC,8CAA8C,WAAW,CAAC,eAAe,CAAC,2CAA2C,YAAY,CAAC,qCAAqC,wBAAwB,CAAC,YAAY,cAAc,CAAC,KAAK,CAAC,MAAM,CAAC,OAAO,CAAC,QAAQ,CAAC,YAAY,CAAC,kBAAkB,CAAC,wBAAwB,CAAC,SAAS,CAAC,aAAa,CAAC,+GAA+G,CAAC,oBAAoB,iBAAiB,CAAC,KAAK,CAAC,MAAM,CAAC,SAAS,CAAC,WAAW,CAAC,YAAY,CAAC,+CAA6D,CAAC,mBAAmB,cAAc,CAAC,QAAQ,CAAC,OAAO,CAAC,SAAS,CAAC,WAAW,CAAC,YAAY,CAAC,+CAAgE,CAAC,yDAAyD,KAAK,SAAS,CAAC,GAAG,SAAS,CAAC,CAAC,oBAAoB,iBAAiB,CAAC,YAAY,CAAC,UAAU,CAAC,kBAAkB,kBAAkB,CAAC,oBAAoB,CAAC,UAAU,CAAC,WAAW,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,wBAAwB,CAAC,kBAAkB,CAAC,WAAW,CAAC,kGAAkG,CAAC,2BAA2B,uBAAuB,CAAC,iCAAiC,WAAW,CAAC,YAAY,CAAC,wBAAwB,WAAW,CAAC,cAAc,CAAC,0BAA0B,gBAAgB,CAAC,qBAAqB,iBAAiB,CAAC,WAAW,CAAC,eAAe,CAAC,iBAAiB,CAAC,kBAAkB,CAAC,UAAU,CAAC,4BAA4B,kBAAkB,CAAC,YAAY,CAAC,0BAA0B,aAAa,CAAC,wBAAwB,cAAc,CAAC,0BAA0B,gBAAgB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.homWrapper{background-color:#0a121a;display:flex;flex-direction:column;min-height:calc(100vh - 49px)}.headerIsExpanded .homWrapper{min-height:calc(100vh - 98px)}.homContent{margin:0 auto;max-width:1200px;padding:32px 16px;width:100%}.homData--expanded{flex-direction:column}.homData--expanded,.homData--expanded>*{margin-bottom:0 !important;margin-top:0 !important}.homDataAdd__actionButton{margin-right:0}.homSampleDataSetCards{min-height:1px}.homSolutions{margin-top:-68px}.homSolutions__content{min-height:256px}@media only screen and (max-width: 574px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 992px)and (max-width: 1199px){.homSolutions__group{max-width:calc(75% - 24px)}}@media only screen and (min-width: 1200px){.homSolutions__group{max-width:calc(50% - 24px)}}.homSolutionPanel{border-radius:4px;color:inherit;flex:1;transition:all 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.homSolutionPanel:hover,.homSolutionPanel:focus{box-shadow:0 4px 8px 0 rgba(0,0,0,.15),0 2px 2px -1px rgba(0,0,0,.3);transform:translateY(-2px)}.homSolutionPanel:hover .homSolutionPanel__title,.homSolutionPanel:focus .homSolutionPanel__title{text-decoration:underline}.homSolutionPanel,.homSolutionPanel__inner{display:flex;flex-direction:column}.homSolutionPanel__inner{overflow:hidden}.homSolutionPanel__header{color:#0a121a;padding:16px}.homSolutionPanel__icon{background-color:#0a121a !important;box-shadow:none !important;margin:0 auto 8px;padding:8px}.homSolutionPanel__subtitle{margin-top:4px}.homSolutionPanel__content{flex-direction:column;justify-content:center;padding:16px}@media only screen and (max-width: 574px){.homSolutionPanel__content{text-align:center}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutionPanel__content{text-align:center}}.homSolutionPanel__header{background-color:#c90;color:#000;background-repeat:no-repeat;background-position:top 0 left 0,bottom 0 right 0;background-size:128px,192px}.homSolutionPanel--enterpriseSearch .homSolutionPanel__header{background-color:#7de2d1;background-position:top 8px left 0,bottom 8px right 8px;background-size:20px,32px}.homSolutionPanel--observability .homSolutionPanel__header{background-color:#f990c0;background-position:top 8px right 8px;background-size:36px}.homSolutionPanel--securitySolution .homSolutionPanel__header{background-color:#dfe3e8;background-position:top 8px left 8px;background-size:48px}.homSolutionPanel__customIconContainer{height:50px;padding:5px}.homSolutionPanel__customIcon{height:100%;max-width:100%}.homSynopsis__card.homSynopsis__card--noPanel{border:none;box-shadow:none}.homSynopsis__card .homSynopsis__cardTitle{display:flex}.homSynopsis__card .euiCard__content{padding-top:0 !important}.homWelcome{position:fixed;top:0;left:0;right:0;bottom:0;z-index:7000;background:inherit;background-color:#172430;opacity:0;overflow:auto;animation:opensearchDashboardsFullScreenGraphics_FadeIn 500ms cubic-bezier(0.694, 0.0482, 0.335, 1) 0s forwards}.homWelcome::before{position:absolute;top:0;left:0;z-index:1;width:310px;height:477px;content:url(\"~core_app_image_assets/bg_top_branded_dark.svg\")}.homWelcome::after{position:fixed;bottom:0;right:0;z-index:1;width:313px;height:461px;content:url(\"~core_app_image_assets/bg_bottom_branded_dark.svg\")}@keyframes opensearchDashboardsFullScreenGraphics_FadeIn{from{opacity:0}to{opacity:1}}.homWelcome__header{position:relative;padding:32px;z-index:10}.homWelcome__logo{margin-bottom:32px;display:inline-block;width:80px;height:80px;line-height:80px;text-align:center;background-color:#0a121a;border-radius:100%;padding:8px;box-shadow:0 6px 12px -1px rgba(0,0,0,.2),0 4px 4px -1px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.2)}.homWelcome__logo .euiIcon{vertical-align:baseline}.homWelcome__customLogoContainer{height:80px;padding:10px}.homWelcome__customLogo{height:100%;max-width:100%}.homWelcome__footerAction{margin-right:8px}.homWelcome__content{position:relative;margin:auto;max-width:512px;padding-left:32px;padding-right:32px;z-index:10}.homTutorial__notFoundPanel{background:#0a121a;padding:24px}.homTutorial__instruction{flex-shrink:0}.home-homepage-pageBody{padding:0 24px}.home-homepage-body--fill{min-height:800px}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.homWrapper{background-color:#0a121a;display:flex;flex-direction:column;min-height:calc(100vh - 49px)}.headerIsExpanded .homWrapper{min-height:calc(100vh - 98px)}.homContent{margin:0 auto;max-width:1200px;padding:32px 16px;width:100%}.homData--expanded{flex-direction:column}.homData--expanded,.homData--expanded>*{margin-bottom:0 !important;margin-top:0 !important}.homWrapper #osdOverviewPageHeader__title.euiTitle--medium{color:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty,.homWrapper .osdOverviewPageHeader .euiButtonEmpty__text{color:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty svg{fill:#fff;stroke:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty:hover,.homWrapper .osdOverviewPageHeader .euiButtonEmpty:focus{color:#fff;text-decoration:underline;text-decoration-color:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty:hover svg,.homWrapper .osdOverviewPageHeader .euiButtonEmpty:focus svg{fill:#fff;stroke:#fff}.homDataAdd__actionButton{margin-right:0}.homSampleDataSetCards{min-height:1px}.homSolutions{margin-top:-68px}.homSolutions__content{min-height:256px}@media only screen and (max-width: 574px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 992px)and (max-width: 1199px){.homSolutions__group{max-width:calc(75% - 24px)}}@media only screen and (min-width: 1200px){.homSolutions__group{max-width:calc(50% - 24px)}}.homSolutionPanel{border-radius:4px;color:inherit;flex:1;transition:all 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.homSolutionPanel:hover,.homSolutionPanel:focus{box-shadow:0 4px 8px 0 rgba(0,0,0,.15),0 2px 2px -1px rgba(0,0,0,.3);transform:translateY(-2px)}.homSolutionPanel:hover .homSolutionPanel__title,.homSolutionPanel:focus .homSolutionPanel__title{text-decoration:underline}.homSolutionPanel,.homSolutionPanel__inner{display:flex;flex-direction:column}.homSolutionPanel__inner{overflow:hidden}.homSolutionPanel__header{color:#0a121a;padding:16px}.homSolutionPanel__icon{background-color:#0a121a !important;box-shadow:none !important;margin:0 auto 8px;padding:8px}.homSolutionPanel__subtitle{margin-top:4px}.homSolutionPanel__content{flex-direction:column;justify-content:center;padding:16px}@media only screen and (max-width: 574px){.homSolutionPanel__content{text-align:center}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutionPanel__content{text-align:center}}.homSolutionPanel__header{background-color:#c90;color:#000;background-repeat:no-repeat;background-position:top 0 left 0,bottom 0 right 0;background-size:128px,192px}.homSolutionPanel--enterpriseSearch .homSolutionPanel__header{background-color:#7de2d1;background-position:top 8px left 0,bottom 8px right 8px;background-size:20px,32px}.homSolutionPanel--observability .homSolutionPanel__header{background-color:#f990c0;background-position:top 8px right 8px;background-size:36px}.homSolutionPanel--securitySolution .homSolutionPanel__header{background-color:#dfe3e8;background-position:top 8px left 8px;background-size:48px}.homSolutionPanel__customIconContainer{height:50px;padding:5px}.homSolutionPanel__customIcon{height:100%;max-width:100%}.homSynopsis__card.homSynopsis__card--noPanel{border:none;box-shadow:none}.homSynopsis__card .homSynopsis__cardTitle{display:flex}.homSynopsis__card .euiCard__content{padding-top:0 !important}.homWelcome{position:fixed;top:0;left:0;right:0;bottom:0;z-index:7000;background:inherit;background-color:#172430;opacity:0;overflow:auto;animation:opensearchDashboardsFullScreenGraphics_FadeIn 500ms cubic-bezier(0.694, 0.0482, 0.335, 1) 0s forwards}.homWelcome::before{position:absolute;top:0;left:0;z-index:1;width:310px;height:477px;content:url(" + ___CSS_LOADER_URL_REPLACEMENT_0___ + ")}.homWelcome::after{position:fixed;bottom:0;right:0;z-index:1;width:313px;height:461px;content:url(" + ___CSS_LOADER_URL_REPLACEMENT_1___ + ")}@keyframes opensearchDashboardsFullScreenGraphics_FadeIn{from{opacity:0}to{opacity:1}}.homWelcome__header{position:relative;padding:32px;z-index:10}.homWelcome__logo{margin-bottom:32px;display:inline-block;width:80px;height:80px;line-height:80px;text-align:center;background-color:#0a121a;border-radius:100%;padding:8px;box-shadow:0 6px 12px -1px rgba(0,0,0,.2),0 4px 4px -1px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.2)}.homWelcome__logo .euiIcon{vertical-align:baseline}.homWelcome__customLogoContainer{height:80px;padding:10px}.homWelcome__customLogo{height:100%;max-width:100%}.homWelcome__footerAction{margin-right:8px}.homWelcome__content{position:relative;margin:auto;max-width:512px;padding-left:32px;padding-right:32px;z-index:10}.homTutorial__notFoundPanel{background:#0a121a;padding:24px}.homTutorial__instruction{flex-shrink:0}.home-homepage-pageBody{padding:0 24px}.home-homepage-body--fill{min-height:800px}\n", "",{"version":3,"sources":["webpack://./public/application/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,YAAY,wBAAwB,CAAC,YAAY,CAAC,qBAAqB,CAAC,6BAA6B,CAAC,8BAA8B,6BAA6B,CAAC,YAAY,aAAa,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,UAAU,CAAC,mBAAmB,qBAAqB,CAAC,wCAAwC,0BAA0B,CAAC,uBAAuB,CAAC,2DAA2D,UAAU,CAAC,4GAA4G,UAAU,CAAC,uDAAuD,SAAS,CAAC,WAAW,CAAC,kHAAkH,UAAU,CAAC,yBAAyB,CAAC,0BAA0B,CAAC,0HAA0H,SAAS,CAAC,WAAW,CAAC,0BAA0B,cAAc,CAAC,uBAAuB,cAAc,CAAC,cAAc,gBAAgB,CAAC,uBAAuB,gBAAgB,CAAC,0CAA0C,uBAAuB,qBAAqB,CAAC,CAAC,gEAAgE,uBAAuB,qBAAqB,CAAC,CAAC,iEAAiE,qBAAqB,0BAA0B,CAAC,CAAC,2CAA2C,qBAAqB,0BAA0B,CAAC,CAAC,kBAAkB,iBAAiB,CAAC,aAAa,CAAC,MAAM,CAAC,0DAA0D,CAAC,gDAAgD,oEAAoE,CAAC,0BAA0B,CAAC,kGAAkG,yBAAyB,CAAC,2CAA2C,YAAY,CAAC,qBAAqB,CAAC,yBAAyB,eAAe,CAAC,0BAA0B,aAAa,CAAC,YAAY,CAAC,wBAAwB,mCAAmC,CAAC,0BAA0B,CAAC,iBAAiB,CAAC,WAAW,CAAC,4BAA4B,cAAc,CAAC,2BAA2B,qBAAqB,CAAC,sBAAsB,CAAC,YAAY,CAAC,0CAA0C,2BAA2B,iBAAiB,CAAC,CAAC,gEAAgE,2BAA2B,iBAAiB,CAAC,CAAC,0BAA0B,qBAAqB,CAAC,UAAU,CAAC,2BAA2B,CAAC,iDAAiD,CAAC,2BAA2B,CAAC,8DAA8D,wBAAwB,CAAC,uDAAuD,CAAC,yBAAyB,CAAC,2DAA2D,wBAAwB,CAAC,qCAAqC,CAAC,oBAAoB,CAAC,8DAA8D,wBAAwB,CAAC,oCAAoC,CAAC,oBAAoB,CAAC,uCAAuC,WAAW,CAAC,WAAW,CAAC,8BAA8B,WAAW,CAAC,cAAc,CAAC,8CAA8C,WAAW,CAAC,eAAe,CAAC,2CAA2C,YAAY,CAAC,qCAAqC,wBAAwB,CAAC,YAAY,cAAc,CAAC,KAAK,CAAC,MAAM,CAAC,OAAO,CAAC,QAAQ,CAAC,YAAY,CAAC,kBAAkB,CAAC,wBAAwB,CAAC,SAAS,CAAC,aAAa,CAAC,+GAA+G,CAAC,oBAAoB,iBAAiB,CAAC,KAAK,CAAC,MAAM,CAAC,SAAS,CAAC,WAAW,CAAC,YAAY,CAAC,+CAA6D,CAAC,mBAAmB,cAAc,CAAC,QAAQ,CAAC,OAAO,CAAC,SAAS,CAAC,WAAW,CAAC,YAAY,CAAC,+CAAgE,CAAC,yDAAyD,KAAK,SAAS,CAAC,GAAG,SAAS,CAAC,CAAC,oBAAoB,iBAAiB,CAAC,YAAY,CAAC,UAAU,CAAC,kBAAkB,kBAAkB,CAAC,oBAAoB,CAAC,UAAU,CAAC,WAAW,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,wBAAwB,CAAC,kBAAkB,CAAC,WAAW,CAAC,kGAAkG,CAAC,2BAA2B,uBAAuB,CAAC,iCAAiC,WAAW,CAAC,YAAY,CAAC,wBAAwB,WAAW,CAAC,cAAc,CAAC,0BAA0B,gBAAgB,CAAC,qBAAqB,iBAAiB,CAAC,WAAW,CAAC,eAAe,CAAC,iBAAiB,CAAC,kBAAkB,CAAC,UAAU,CAAC,4BAA4B,kBAAkB,CAAC,YAAY,CAAC,0BAA0B,aAAa,CAAC,wBAAwB,cAAc,CAAC,0BAA0B,gBAAgB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.homWrapper{background-color:#0a121a;display:flex;flex-direction:column;min-height:calc(100vh - 49px)}.headerIsExpanded .homWrapper{min-height:calc(100vh - 98px)}.homContent{margin:0 auto;max-width:1200px;padding:32px 16px;width:100%}.homData--expanded{flex-direction:column}.homData--expanded,.homData--expanded>*{margin-bottom:0 !important;margin-top:0 !important}.homWrapper #osdOverviewPageHeader__title.euiTitle--medium{color:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty,.homWrapper .osdOverviewPageHeader .euiButtonEmpty__text{color:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty svg{fill:#fff;stroke:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty:hover,.homWrapper .osdOverviewPageHeader .euiButtonEmpty:focus{color:#fff;text-decoration:underline;text-decoration-color:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty:hover svg,.homWrapper .osdOverviewPageHeader .euiButtonEmpty:focus svg{fill:#fff;stroke:#fff}.homDataAdd__actionButton{margin-right:0}.homSampleDataSetCards{min-height:1px}.homSolutions{margin-top:-68px}.homSolutions__content{min-height:256px}@media only screen and (max-width: 574px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 992px)and (max-width: 1199px){.homSolutions__group{max-width:calc(75% - 24px)}}@media only screen and (min-width: 1200px){.homSolutions__group{max-width:calc(50% - 24px)}}.homSolutionPanel{border-radius:4px;color:inherit;flex:1;transition:all 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.homSolutionPanel:hover,.homSolutionPanel:focus{box-shadow:0 4px 8px 0 rgba(0,0,0,.15),0 2px 2px -1px rgba(0,0,0,.3);transform:translateY(-2px)}.homSolutionPanel:hover .homSolutionPanel__title,.homSolutionPanel:focus .homSolutionPanel__title{text-decoration:underline}.homSolutionPanel,.homSolutionPanel__inner{display:flex;flex-direction:column}.homSolutionPanel__inner{overflow:hidden}.homSolutionPanel__header{color:#0a121a;padding:16px}.homSolutionPanel__icon{background-color:#0a121a !important;box-shadow:none !important;margin:0 auto 8px;padding:8px}.homSolutionPanel__subtitle{margin-top:4px}.homSolutionPanel__content{flex-direction:column;justify-content:center;padding:16px}@media only screen and (max-width: 574px){.homSolutionPanel__content{text-align:center}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutionPanel__content{text-align:center}}.homSolutionPanel__header{background-color:#c90;color:#000;background-repeat:no-repeat;background-position:top 0 left 0,bottom 0 right 0;background-size:128px,192px}.homSolutionPanel--enterpriseSearch .homSolutionPanel__header{background-color:#7de2d1;background-position:top 8px left 0,bottom 8px right 8px;background-size:20px,32px}.homSolutionPanel--observability .homSolutionPanel__header{background-color:#f990c0;background-position:top 8px right 8px;background-size:36px}.homSolutionPanel--securitySolution .homSolutionPanel__header{background-color:#dfe3e8;background-position:top 8px left 8px;background-size:48px}.homSolutionPanel__customIconContainer{height:50px;padding:5px}.homSolutionPanel__customIcon{height:100%;max-width:100%}.homSynopsis__card.homSynopsis__card--noPanel{border:none;box-shadow:none}.homSynopsis__card .homSynopsis__cardTitle{display:flex}.homSynopsis__card .euiCard__content{padding-top:0 !important}.homWelcome{position:fixed;top:0;left:0;right:0;bottom:0;z-index:7000;background:inherit;background-color:#172430;opacity:0;overflow:auto;animation:opensearchDashboardsFullScreenGraphics_FadeIn 500ms cubic-bezier(0.694, 0.0482, 0.335, 1) 0s forwards}.homWelcome::before{position:absolute;top:0;left:0;z-index:1;width:310px;height:477px;content:url(\"~core_app_image_assets/bg_top_branded_dark.svg\")}.homWelcome::after{position:fixed;bottom:0;right:0;z-index:1;width:313px;height:461px;content:url(\"~core_app_image_assets/bg_bottom_branded_dark.svg\")}@keyframes opensearchDashboardsFullScreenGraphics_FadeIn{from{opacity:0}to{opacity:1}}.homWelcome__header{position:relative;padding:32px;z-index:10}.homWelcome__logo{margin-bottom:32px;display:inline-block;width:80px;height:80px;line-height:80px;text-align:center;background-color:#0a121a;border-radius:100%;padding:8px;box-shadow:0 6px 12px -1px rgba(0,0,0,.2),0 4px 4px -1px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.2)}.homWelcome__logo .euiIcon{vertical-align:baseline}.homWelcome__customLogoContainer{height:80px;padding:10px}.homWelcome__customLogo{height:100%;max-width:100%}.homWelcome__footerAction{margin-right:8px}.homWelcome__content{position:relative;margin:auto;max-width:512px;padding-left:32px;padding-right:32px;z-index:10}.homTutorial__notFoundPanel{background:#0a121a;padding:24px}.homTutorial__instruction{flex-shrink:0}.home-homepage-pageBody{padding:0 24px}.home-homepage-body--fill{min-height:800px}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -109,9 +109,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../node_modules/css-loader/dist/cjs.js?!../../../node_modules/postcss-loader/dist/cjs.js?!../../../node_modules/comment-stripper/index.js?!../../../node_modules/sass-loader/dist/cjs.js?!./public/application/index.scss?v8light":
-/*!******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-3-1!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-3-2!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/comment-stripper??ref--6-oneOf-3-3!/home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-3-4!./public/application/index.scss?v8light ***!
-  \******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*!******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-3-1!/home/openserach-123/Documents/wazuh-dashboard/node_modules/postcss-loader/dist/cjs.js??ref--6-oneOf-3-2!/home/openserach-123/Documents/wazuh-dashboard/node_modules/comment-stripper??ref--6-oneOf-3-3!/home/openserach-123/Documents/wazuh-dashboard/node_modules/sass-loader/dist/cjs.js??ref--6-oneOf-3-4!./public/application/index.scss?v8light ***!
+  \******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -137,7 +137,7 @@ var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBP
 var ___CSS_LOADER_URL_REPLACEMENT_0___ = _node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(_core_public_core_app_images_bg_top_branded_svg__WEBPACK_IMPORTED_MODULE_3___default.a);
 var ___CSS_LOADER_URL_REPLACEMENT_1___ = _node_modules_css_loader_dist_runtime_getUrl_js__WEBPACK_IMPORTED_MODULE_2___default()(_core_public_core_app_images_bg_bottom_branded_svg__WEBPACK_IMPORTED_MODULE_4___default.a);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.homWrapper{background-color:#fcfeff;display:flex;flex-direction:column;min-height:calc(100vh - 49px)}.headerIsExpanded .homWrapper{min-height:calc(100vh - 98px)}.homContent{margin:0 auto;max-width:1200px;padding:32px 16px;width:100%}.homData--expanded{flex-direction:column}.homData--expanded,.homData--expanded>*{margin-bottom:0 !important;margin-top:0 !important}.homDataAdd__actionButton{margin-right:0}.homSampleDataSetCards{min-height:1px}.homSolutions{margin-top:-68px}.homSolutions__content{min-height:256px}@media only screen and (max-width: 574px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 992px)and (max-width: 1199px){.homSolutions__group{max-width:calc(75% - 24px)}}@media only screen and (min-width: 1200px){.homSolutions__group{max-width:calc(50% - 24px)}}.homSolutionPanel{border-radius:4px;color:inherit;flex:1;transition:all 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.homSolutionPanel:hover,.homSolutionPanel:focus{box-shadow:0 4px 8px 0 rgba(173,180,186,.15),0 2px 2px -1px rgba(173,180,186,.3);transform:translateY(-2px)}.homSolutionPanel:hover .homSolutionPanel__title,.homSolutionPanel:focus .homSolutionPanel__title{text-decoration:underline}.homSolutionPanel,.homSolutionPanel__inner{display:flex;flex-direction:column}.homSolutionPanel__inner{overflow:hidden}.homSolutionPanel__header{color:#fcfeff;padding:16px}.homSolutionPanel__icon{background-color:#fcfeff !important;box-shadow:none !important;margin:0 auto 8px;padding:8px}.homSolutionPanel__subtitle{margin-top:4px}.homSolutionPanel__content{flex-direction:column;justify-content:center;padding:16px}@media only screen and (max-width: 574px){.homSolutionPanel__content{text-align:center}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutionPanel__content{text-align:center}}.homSolutionPanel__header{background-color:#c90;color:#000;background-repeat:no-repeat;background-position:top 0 left 0,bottom 0 right 0;background-size:128px,192px}.homSolutionPanel--enterpriseSearch .homSolutionPanel__header{background-color:#017d73;background-position:top 8px left 0,bottom 8px right 8px;background-size:20px,32px}.homSolutionPanel--observability .homSolutionPanel__header{background-color:#dd0a73;background-position:top 8px right 8px;background-size:36px}.homSolutionPanel--securitySolution .homSolutionPanel__header{background-color:#2a3947;background-position:top 8px left 8px;background-size:48px}.homSolutionPanel__customIconContainer{height:50px;padding:5px}.homSolutionPanel__customIcon{height:100%;max-width:100%}.homSynopsis__card.homSynopsis__card--noPanel{border:none;box-shadow:none}.homSynopsis__card .homSynopsis__cardTitle{display:flex}.homSynopsis__card .euiCard__content{padding-top:0 !important}.homWelcome{position:fixed;top:0;left:0;right:0;bottom:0;z-index:7000;background:inherit;background-color:#f0f2f4;opacity:0;overflow:auto;animation:opensearchDashboardsFullScreenGraphics_FadeIn 500ms cubic-bezier(0.694, 0.0482, 0.335, 1) 0s forwards}.homWelcome::before{position:absolute;top:0;left:0;z-index:1;width:310px;height:477px;content:url(" + ___CSS_LOADER_URL_REPLACEMENT_0___ + ")}.homWelcome::after{position:fixed;bottom:0;right:0;z-index:1;width:313px;height:461px;content:url(" + ___CSS_LOADER_URL_REPLACEMENT_1___ + ")}@keyframes opensearchDashboardsFullScreenGraphics_FadeIn{from{opacity:0}to{opacity:1}}.homWelcome__header{position:relative;padding:32px;z-index:10}.homWelcome__logo{margin-bottom:32px;display:inline-block;width:80px;height:80px;line-height:80px;text-align:center;background-color:#fcfeff;border-radius:100%;padding:8px;box-shadow:0 6px 12px -1px rgba(173,180,186,.2),0 4px 4px -1px rgba(173,180,186,.2),0 2px 2px 0 rgba(173,180,186,.2)}.homWelcome__logo .euiIcon{vertical-align:baseline}.homWelcome__customLogoContainer{height:80px;padding:10px}.homWelcome__customLogo{height:100%;max-width:100%}.homWelcome__footerAction{margin-right:8px}.homWelcome__content{position:relative;margin:auto;max-width:512px;padding-left:32px;padding-right:32px;z-index:10}.homTutorial__notFoundPanel{background:#fcfeff;padding:24px}.homTutorial__instruction{flex-shrink:0}.home-homepage-pageBody{padding:0 24px}.home-homepage-body--fill{min-height:800px}\n", "",{"version":3,"sources":["webpack://./public/application/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,6DAA6D,wBAAwB,CAAC,kJAAkJ,wBAAwB,CAAC,+EAA+E,uBAAuB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,YAAY,wBAAwB,CAAC,YAAY,CAAC,qBAAqB,CAAC,6BAA6B,CAAC,8BAA8B,6BAA6B,CAAC,YAAY,aAAa,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,UAAU,CAAC,mBAAmB,qBAAqB,CAAC,wCAAwC,0BAA0B,CAAC,uBAAuB,CAAC,0BAA0B,cAAc,CAAC,uBAAuB,cAAc,CAAC,cAAc,gBAAgB,CAAC,uBAAuB,gBAAgB,CAAC,0CAA0C,uBAAuB,qBAAqB,CAAC,CAAC,gEAAgE,uBAAuB,qBAAqB,CAAC,CAAC,iEAAiE,qBAAqB,0BAA0B,CAAC,CAAC,2CAA2C,qBAAqB,0BAA0B,CAAC,CAAC,kBAAkB,iBAAiB,CAAC,aAAa,CAAC,MAAM,CAAC,0DAA0D,CAAC,gDAAgD,gFAAgF,CAAC,0BAA0B,CAAC,kGAAkG,yBAAyB,CAAC,2CAA2C,YAAY,CAAC,qBAAqB,CAAC,yBAAyB,eAAe,CAAC,0BAA0B,aAAa,CAAC,YAAY,CAAC,wBAAwB,mCAAmC,CAAC,0BAA0B,CAAC,iBAAiB,CAAC,WAAW,CAAC,4BAA4B,cAAc,CAAC,2BAA2B,qBAAqB,CAAC,sBAAsB,CAAC,YAAY,CAAC,0CAA0C,2BAA2B,iBAAiB,CAAC,CAAC,gEAAgE,2BAA2B,iBAAiB,CAAC,CAAC,0BAA0B,qBAAqB,CAAC,UAAU,CAAC,2BAA2B,CAAC,iDAAiD,CAAC,2BAA2B,CAAC,8DAA8D,wBAAwB,CAAC,uDAAuD,CAAC,yBAAyB,CAAC,2DAA2D,wBAAwB,CAAC,qCAAqC,CAAC,oBAAoB,CAAC,8DAA8D,wBAAwB,CAAC,oCAAoC,CAAC,oBAAoB,CAAC,uCAAuC,WAAW,CAAC,WAAW,CAAC,8BAA8B,WAAW,CAAC,cAAc,CAAC,8CAA8C,WAAW,CAAC,eAAe,CAAC,2CAA2C,YAAY,CAAC,qCAAqC,wBAAwB,CAAC,YAAY,cAAc,CAAC,KAAK,CAAC,MAAM,CAAC,OAAO,CAAC,QAAQ,CAAC,YAAY,CAAC,kBAAkB,CAAC,wBAAwB,CAAC,SAAS,CAAC,aAAa,CAAC,+GAA+G,CAAC,oBAAoB,iBAAiB,CAAC,KAAK,CAAC,MAAM,CAAC,SAAS,CAAC,WAAW,CAAC,YAAY,CAAC,+CAAwD,CAAC,mBAAmB,cAAc,CAAC,QAAQ,CAAC,OAAO,CAAC,SAAS,CAAC,WAAW,CAAC,YAAY,CAAC,+CAA2D,CAAC,yDAAyD,KAAK,SAAS,CAAC,GAAG,SAAS,CAAC,CAAC,oBAAoB,iBAAiB,CAAC,YAAY,CAAC,UAAU,CAAC,kBAAkB,kBAAkB,CAAC,oBAAoB,CAAC,UAAU,CAAC,WAAW,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,wBAAwB,CAAC,kBAAkB,CAAC,WAAW,CAAC,oHAAoH,CAAC,2BAA2B,uBAAuB,CAAC,iCAAiC,WAAW,CAAC,YAAY,CAAC,wBAAwB,WAAW,CAAC,cAAc,CAAC,0BAA0B,gBAAgB,CAAC,qBAAqB,iBAAiB,CAAC,WAAW,CAAC,eAAe,CAAC,iBAAiB,CAAC,kBAAkB,CAAC,UAAU,CAAC,4BAA4B,kBAAkB,CAAC,YAAY,CAAC,0BAA0B,aAAa,CAAC,wBAAwB,cAAc,CAAC,0BAA0B,gBAAgB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButtonEmpty--primary,.homHeader__actions .euiButtonEmpty{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus,.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#ff9e00 !important}.euiButtonEmpty--primary .euiIcon,.homHeader__actions .euiButtonEmpty .euiIcon{fill:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.homWrapper{background-color:#fcfeff;display:flex;flex-direction:column;min-height:calc(100vh - 49px)}.headerIsExpanded .homWrapper{min-height:calc(100vh - 98px)}.homContent{margin:0 auto;max-width:1200px;padding:32px 16px;width:100%}.homData--expanded{flex-direction:column}.homData--expanded,.homData--expanded>*{margin-bottom:0 !important;margin-top:0 !important}.homDataAdd__actionButton{margin-right:0}.homSampleDataSetCards{min-height:1px}.homSolutions{margin-top:-68px}.homSolutions__content{min-height:256px}@media only screen and (max-width: 574px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 992px)and (max-width: 1199px){.homSolutions__group{max-width:calc(75% - 24px)}}@media only screen and (min-width: 1200px){.homSolutions__group{max-width:calc(50% - 24px)}}.homSolutionPanel{border-radius:4px;color:inherit;flex:1;transition:all 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.homSolutionPanel:hover,.homSolutionPanel:focus{box-shadow:0 4px 8px 0 rgba(173,180,186,.15),0 2px 2px -1px rgba(173,180,186,.3);transform:translateY(-2px)}.homSolutionPanel:hover .homSolutionPanel__title,.homSolutionPanel:focus .homSolutionPanel__title{text-decoration:underline}.homSolutionPanel,.homSolutionPanel__inner{display:flex;flex-direction:column}.homSolutionPanel__inner{overflow:hidden}.homSolutionPanel__header{color:#fcfeff;padding:16px}.homSolutionPanel__icon{background-color:#fcfeff !important;box-shadow:none !important;margin:0 auto 8px;padding:8px}.homSolutionPanel__subtitle{margin-top:4px}.homSolutionPanel__content{flex-direction:column;justify-content:center;padding:16px}@media only screen and (max-width: 574px){.homSolutionPanel__content{text-align:center}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutionPanel__content{text-align:center}}.homSolutionPanel__header{background-color:#c90;color:#000;background-repeat:no-repeat;background-position:top 0 left 0,bottom 0 right 0;background-size:128px,192px}.homSolutionPanel--enterpriseSearch .homSolutionPanel__header{background-color:#017d73;background-position:top 8px left 0,bottom 8px right 8px;background-size:20px,32px}.homSolutionPanel--observability .homSolutionPanel__header{background-color:#dd0a73;background-position:top 8px right 8px;background-size:36px}.homSolutionPanel--securitySolution .homSolutionPanel__header{background-color:#2a3947;background-position:top 8px left 8px;background-size:48px}.homSolutionPanel__customIconContainer{height:50px;padding:5px}.homSolutionPanel__customIcon{height:100%;max-width:100%}.homSynopsis__card.homSynopsis__card--noPanel{border:none;box-shadow:none}.homSynopsis__card .homSynopsis__cardTitle{display:flex}.homSynopsis__card .euiCard__content{padding-top:0 !important}.homWelcome{position:fixed;top:0;left:0;right:0;bottom:0;z-index:7000;background:inherit;background-color:#f0f2f4;opacity:0;overflow:auto;animation:opensearchDashboardsFullScreenGraphics_FadeIn 500ms cubic-bezier(0.694, 0.0482, 0.335, 1) 0s forwards}.homWelcome::before{position:absolute;top:0;left:0;z-index:1;width:310px;height:477px;content:url(\"~core_app_image_assets/bg_top_branded.svg\")}.homWelcome::after{position:fixed;bottom:0;right:0;z-index:1;width:313px;height:461px;content:url(\"~core_app_image_assets/bg_bottom_branded.svg\")}@keyframes opensearchDashboardsFullScreenGraphics_FadeIn{from{opacity:0}to{opacity:1}}.homWelcome__header{position:relative;padding:32px;z-index:10}.homWelcome__logo{margin-bottom:32px;display:inline-block;width:80px;height:80px;line-height:80px;text-align:center;background-color:#fcfeff;border-radius:100%;padding:8px;box-shadow:0 6px 12px -1px rgba(173,180,186,.2),0 4px 4px -1px rgba(173,180,186,.2),0 2px 2px 0 rgba(173,180,186,.2)}.homWelcome__logo .euiIcon{vertical-align:baseline}.homWelcome__customLogoContainer{height:80px;padding:10px}.homWelcome__customLogo{height:100%;max-width:100%}.homWelcome__footerAction{margin-right:8px}.homWelcome__content{position:relative;margin:auto;max-width:512px;padding-left:32px;padding-right:32px;z-index:10}.homTutorial__notFoundPanel{background:#fcfeff;padding:24px}.homTutorial__instruction{flex-shrink:0}.home-homepage-pageBody{padding:0 24px}.home-homepage-body--fill{min-height:800px}\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.homWrapper{background-color:#fcfeff;display:flex;flex-direction:column;min-height:calc(100vh - 49px)}.headerIsExpanded .homWrapper{min-height:calc(100vh - 98px)}.homContent{margin:0 auto;max-width:1200px;padding:32px 16px;width:100%}.homData--expanded{flex-direction:column}.homData--expanded,.homData--expanded>*{margin-bottom:0 !important;margin-top:0 !important}.homWrapper #osdOverviewPageHeader__title.euiTitle--medium{color:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty,.homWrapper .osdOverviewPageHeader .euiButtonEmpty__text{color:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty svg{fill:#fff;stroke:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty:hover,.homWrapper .osdOverviewPageHeader .euiButtonEmpty:focus{color:#fff;text-decoration:underline;text-decoration-color:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty:hover svg,.homWrapper .osdOverviewPageHeader .euiButtonEmpty:focus svg{fill:#fff;stroke:#fff}.homDataAdd__actionButton{margin-right:0}.homSampleDataSetCards{min-height:1px}.homSolutions{margin-top:-68px}.homSolutions__content{min-height:256px}@media only screen and (max-width: 574px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 992px)and (max-width: 1199px){.homSolutions__group{max-width:calc(75% - 24px)}}@media only screen and (min-width: 1200px){.homSolutions__group{max-width:calc(50% - 24px)}}.homSolutionPanel{border-radius:4px;color:inherit;flex:1;transition:all 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.homSolutionPanel:hover,.homSolutionPanel:focus{box-shadow:0 4px 8px 0 rgba(173,180,186,.15),0 2px 2px -1px rgba(173,180,186,.3);transform:translateY(-2px)}.homSolutionPanel:hover .homSolutionPanel__title,.homSolutionPanel:focus .homSolutionPanel__title{text-decoration:underline}.homSolutionPanel,.homSolutionPanel__inner{display:flex;flex-direction:column}.homSolutionPanel__inner{overflow:hidden}.homSolutionPanel__header{color:#fcfeff;padding:16px}.homSolutionPanel__icon{background-color:#fcfeff !important;box-shadow:none !important;margin:0 auto 8px;padding:8px}.homSolutionPanel__subtitle{margin-top:4px}.homSolutionPanel__content{flex-direction:column;justify-content:center;padding:16px}@media only screen and (max-width: 574px){.homSolutionPanel__content{text-align:center}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutionPanel__content{text-align:center}}.homSolutionPanel__header{background-color:#c90;color:#000;background-repeat:no-repeat;background-position:top 0 left 0,bottom 0 right 0;background-size:128px,192px}.homSolutionPanel--enterpriseSearch .homSolutionPanel__header{background-color:#017d73;background-position:top 8px left 0,bottom 8px right 8px;background-size:20px,32px}.homSolutionPanel--observability .homSolutionPanel__header{background-color:#dd0a73;background-position:top 8px right 8px;background-size:36px}.homSolutionPanel--securitySolution .homSolutionPanel__header{background-color:#2a3947;background-position:top 8px left 8px;background-size:48px}.homSolutionPanel__customIconContainer{height:50px;padding:5px}.homSolutionPanel__customIcon{height:100%;max-width:100%}.homSynopsis__card.homSynopsis__card--noPanel{border:none;box-shadow:none}.homSynopsis__card .homSynopsis__cardTitle{display:flex}.homSynopsis__card .euiCard__content{padding-top:0 !important}.homWelcome{position:fixed;top:0;left:0;right:0;bottom:0;z-index:7000;background:inherit;background-color:#f0f2f4;opacity:0;overflow:auto;animation:opensearchDashboardsFullScreenGraphics_FadeIn 500ms cubic-bezier(0.694, 0.0482, 0.335, 1) 0s forwards}.homWelcome::before{position:absolute;top:0;left:0;z-index:1;width:310px;height:477px;content:url(" + ___CSS_LOADER_URL_REPLACEMENT_0___ + ")}.homWelcome::after{position:fixed;bottom:0;right:0;z-index:1;width:313px;height:461px;content:url(" + ___CSS_LOADER_URL_REPLACEMENT_1___ + ")}@keyframes opensearchDashboardsFullScreenGraphics_FadeIn{from{opacity:0}to{opacity:1}}.homWelcome__header{position:relative;padding:32px;z-index:10}.homWelcome__logo{margin-bottom:32px;display:inline-block;width:80px;height:80px;line-height:80px;text-align:center;background-color:#fcfeff;border-radius:100%;padding:8px;box-shadow:0 6px 12px -1px rgba(173,180,186,.2),0 4px 4px -1px rgba(173,180,186,.2),0 2px 2px 0 rgba(173,180,186,.2)}.homWelcome__logo .euiIcon{vertical-align:baseline}.homWelcome__customLogoContainer{height:80px;padding:10px}.homWelcome__customLogo{height:100%;max-width:100%}.homWelcome__footerAction{margin-right:8px}.homWelcome__content{position:relative;margin:auto;max-width:512px;padding-left:32px;padding-right:32px;z-index:10}.homTutorial__notFoundPanel{background:#fcfeff;padding:24px}.homTutorial__instruction{flex-shrink:0}.home-homepage-pageBody{padding:0 24px}.home-homepage-body--fill{min-height:800px}\n", "",{"version":3,"sources":["webpack://./public/application/index.scss"],"names":[],"mappings":"AAAA;;;;;;;;;EASE;;AAEF,oBAAoB,mCAAmC,CAAC,+BAA+B,CAAC,oDAAoD,mCAAmC,CAAC,+BAA+B,CAAC,oCAAoC,qBAAqB,CAAC,oFAAoF,qBAAqB,CAAC,6CAA6C,oBAAoB,CAAC,yBAAyB,wBAAwB,CAAC,8DAA8D,wBAAwB,CAAC,wBAAwB,wBAAwB,CAAC,4DAA4D,wBAAwB,CAAC,mBAAmB,qBAAqB,CAAC,8DAA8D,qBAAqB,CAAC,mBAAmB,mCAAmC,CAAC,+BAA+B,CAAC,qBAAqB,CAAC,sCAAsC,mCAAmC,CAAC,gBAAgB,qBAAqB,CAAC,0BAA0B,mCAAmC,CAAC,+BAA+B,mCAAmC,CAAC,UAAU,qBAAqB,CAAC,YAAY,wBAAwB,CAAC,YAAY,CAAC,qBAAqB,CAAC,6BAA6B,CAAC,8BAA8B,6BAA6B,CAAC,YAAY,aAAa,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,UAAU,CAAC,mBAAmB,qBAAqB,CAAC,wCAAwC,0BAA0B,CAAC,uBAAuB,CAAC,2DAA2D,UAAU,CAAC,4GAA4G,UAAU,CAAC,uDAAuD,SAAS,CAAC,WAAW,CAAC,kHAAkH,UAAU,CAAC,yBAAyB,CAAC,0BAA0B,CAAC,0HAA0H,SAAS,CAAC,WAAW,CAAC,0BAA0B,cAAc,CAAC,uBAAuB,cAAc,CAAC,cAAc,gBAAgB,CAAC,uBAAuB,gBAAgB,CAAC,0CAA0C,uBAAuB,qBAAqB,CAAC,CAAC,gEAAgE,uBAAuB,qBAAqB,CAAC,CAAC,iEAAiE,qBAAqB,0BAA0B,CAAC,CAAC,2CAA2C,qBAAqB,0BAA0B,CAAC,CAAC,kBAAkB,iBAAiB,CAAC,aAAa,CAAC,MAAM,CAAC,0DAA0D,CAAC,gDAAgD,gFAAgF,CAAC,0BAA0B,CAAC,kGAAkG,yBAAyB,CAAC,2CAA2C,YAAY,CAAC,qBAAqB,CAAC,yBAAyB,eAAe,CAAC,0BAA0B,aAAa,CAAC,YAAY,CAAC,wBAAwB,mCAAmC,CAAC,0BAA0B,CAAC,iBAAiB,CAAC,WAAW,CAAC,4BAA4B,cAAc,CAAC,2BAA2B,qBAAqB,CAAC,sBAAsB,CAAC,YAAY,CAAC,0CAA0C,2BAA2B,iBAAiB,CAAC,CAAC,gEAAgE,2BAA2B,iBAAiB,CAAC,CAAC,0BAA0B,qBAAqB,CAAC,UAAU,CAAC,2BAA2B,CAAC,iDAAiD,CAAC,2BAA2B,CAAC,8DAA8D,wBAAwB,CAAC,uDAAuD,CAAC,yBAAyB,CAAC,2DAA2D,wBAAwB,CAAC,qCAAqC,CAAC,oBAAoB,CAAC,8DAA8D,wBAAwB,CAAC,oCAAoC,CAAC,oBAAoB,CAAC,uCAAuC,WAAW,CAAC,WAAW,CAAC,8BAA8B,WAAW,CAAC,cAAc,CAAC,8CAA8C,WAAW,CAAC,eAAe,CAAC,2CAA2C,YAAY,CAAC,qCAAqC,wBAAwB,CAAC,YAAY,cAAc,CAAC,KAAK,CAAC,MAAM,CAAC,OAAO,CAAC,QAAQ,CAAC,YAAY,CAAC,kBAAkB,CAAC,wBAAwB,CAAC,SAAS,CAAC,aAAa,CAAC,+GAA+G,CAAC,oBAAoB,iBAAiB,CAAC,KAAK,CAAC,MAAM,CAAC,SAAS,CAAC,WAAW,CAAC,YAAY,CAAC,+CAAwD,CAAC,mBAAmB,cAAc,CAAC,QAAQ,CAAC,OAAO,CAAC,SAAS,CAAC,WAAW,CAAC,YAAY,CAAC,+CAA2D,CAAC,yDAAyD,KAAK,SAAS,CAAC,GAAG,SAAS,CAAC,CAAC,oBAAoB,iBAAiB,CAAC,YAAY,CAAC,UAAU,CAAC,kBAAkB,kBAAkB,CAAC,oBAAoB,CAAC,UAAU,CAAC,WAAW,CAAC,gBAAgB,CAAC,iBAAiB,CAAC,wBAAwB,CAAC,kBAAkB,CAAC,WAAW,CAAC,oHAAoH,CAAC,2BAA2B,uBAAuB,CAAC,iCAAiC,WAAW,CAAC,YAAY,CAAC,wBAAwB,WAAW,CAAC,cAAc,CAAC,0BAA0B,gBAAgB,CAAC,qBAAqB,iBAAiB,CAAC,WAAW,CAAC,eAAe,CAAC,iBAAiB,CAAC,kBAAkB,CAAC,UAAU,CAAC,4BAA4B,kBAAkB,CAAC,YAAY,CAAC,0BAA0B,aAAa,CAAC,wBAAwB,cAAc,CAAC,0BAA0B,gBAAgB","sourcesContent":["/*!\n * SPDX-License-Identifier: Apache-2.0\n *\n * The OpenSearch Contributors require contributions made to\n * this file be licensed under the Apache-2.0 license or a\n * compatible open source license.\n *\n * Modifications Copyright OpenSearch Contributors. See\n * GitHub history for details.\n */\n\n.euiButton--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.euiButton--primary:hover,.euiButton--primary:focus{background-color:#ff9e00 !important;border-color:#ff9e00 !important}.homHeader__actions .euiButtonEmpty{color:#fff !important}.homHeader__actions .euiButtonEmpty:hover,.homHeader__actions .euiButtonEmpty:focus{color:#fff !important}.homHeader__actions .euiButtonEmpty .euiIcon{fill:#fff !important}.euiButtonEmpty--primary{color:#ff9e00 !important}.euiButtonEmpty--primary:hover,.euiButtonEmpty--primary:focus{color:#ff9e00 !important}.euiButtonIcon--primary{color:#ff9e00 !important}.euiButtonIcon--primary:hover,.euiButtonIcon--primary:focus{color:#ff9e00 !important}.euiLink,a.euiLink{color:#000 !important}.euiLink:hover,.euiLink:focus,a.euiLink:hover,a.euiLink:focus{color:#000 !important}.euiBadge--primary{background-color:#ff9e00 !important;border-color:#ff9e00 !important;color:#000 !important}.euiSwitch__button[aria-checked=true]{background-color:#ff9e00 !important}*:focus-visible{outline-color:#ff9e00}.homSolutionPanel__header{background-color:#ff9e00 !important}.homWelcome,.homWelcome__panel{background-color:#ff9e00 !important}html,body{color:#000 !important}.homWrapper{background-color:#fcfeff;display:flex;flex-direction:column;min-height:calc(100vh - 49px)}.headerIsExpanded .homWrapper{min-height:calc(100vh - 98px)}.homContent{margin:0 auto;max-width:1200px;padding:32px 16px;width:100%}.homData--expanded{flex-direction:column}.homData--expanded,.homData--expanded>*{margin-bottom:0 !important;margin-top:0 !important}.homWrapper #osdOverviewPageHeader__title.euiTitle--medium{color:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty,.homWrapper .osdOverviewPageHeader .euiButtonEmpty__text{color:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty svg{fill:#fff;stroke:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty:hover,.homWrapper .osdOverviewPageHeader .euiButtonEmpty:focus{color:#fff;text-decoration:underline;text-decoration-color:#fff}.homWrapper .osdOverviewPageHeader .euiButtonEmpty:hover svg,.homWrapper .osdOverviewPageHeader .euiButtonEmpty:focus svg{fill:#fff;stroke:#fff}.homDataAdd__actionButton{margin-right:0}.homSampleDataSetCards{min-height:1px}.homSolutions{margin-top:-68px}.homSolutions__content{min-height:256px}@media only screen and (max-width: 574px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutions__content{flex-direction:column}}@media only screen and (min-width: 992px)and (max-width: 1199px){.homSolutions__group{max-width:calc(75% - 24px)}}@media only screen and (min-width: 1200px){.homSolutions__group{max-width:calc(50% - 24px)}}.homSolutionPanel{border-radius:4px;color:inherit;flex:1;transition:all 150ms cubic-bezier(0.694, 0.0482, 0.335, 1)}.homSolutionPanel:hover,.homSolutionPanel:focus{box-shadow:0 4px 8px 0 rgba(173,180,186,.15),0 2px 2px -1px rgba(173,180,186,.3);transform:translateY(-2px)}.homSolutionPanel:hover .homSolutionPanel__title,.homSolutionPanel:focus .homSolutionPanel__title{text-decoration:underline}.homSolutionPanel,.homSolutionPanel__inner{display:flex;flex-direction:column}.homSolutionPanel__inner{overflow:hidden}.homSolutionPanel__header{color:#fcfeff;padding:16px}.homSolutionPanel__icon{background-color:#fcfeff !important;box-shadow:none !important;margin:0 auto 8px;padding:8px}.homSolutionPanel__subtitle{margin-top:4px}.homSolutionPanel__content{flex-direction:column;justify-content:center;padding:16px}@media only screen and (max-width: 574px){.homSolutionPanel__content{text-align:center}}@media only screen and (min-width: 575px)and (max-width: 767px){.homSolutionPanel__content{text-align:center}}.homSolutionPanel__header{background-color:#c90;color:#000;background-repeat:no-repeat;background-position:top 0 left 0,bottom 0 right 0;background-size:128px,192px}.homSolutionPanel--enterpriseSearch .homSolutionPanel__header{background-color:#017d73;background-position:top 8px left 0,bottom 8px right 8px;background-size:20px,32px}.homSolutionPanel--observability .homSolutionPanel__header{background-color:#dd0a73;background-position:top 8px right 8px;background-size:36px}.homSolutionPanel--securitySolution .homSolutionPanel__header{background-color:#2a3947;background-position:top 8px left 8px;background-size:48px}.homSolutionPanel__customIconContainer{height:50px;padding:5px}.homSolutionPanel__customIcon{height:100%;max-width:100%}.homSynopsis__card.homSynopsis__card--noPanel{border:none;box-shadow:none}.homSynopsis__card .homSynopsis__cardTitle{display:flex}.homSynopsis__card .euiCard__content{padding-top:0 !important}.homWelcome{position:fixed;top:0;left:0;right:0;bottom:0;z-index:7000;background:inherit;background-color:#f0f2f4;opacity:0;overflow:auto;animation:opensearchDashboardsFullScreenGraphics_FadeIn 500ms cubic-bezier(0.694, 0.0482, 0.335, 1) 0s forwards}.homWelcome::before{position:absolute;top:0;left:0;z-index:1;width:310px;height:477px;content:url(\"~core_app_image_assets/bg_top_branded.svg\")}.homWelcome::after{position:fixed;bottom:0;right:0;z-index:1;width:313px;height:461px;content:url(\"~core_app_image_assets/bg_bottom_branded.svg\")}@keyframes opensearchDashboardsFullScreenGraphics_FadeIn{from{opacity:0}to{opacity:1}}.homWelcome__header{position:relative;padding:32px;z-index:10}.homWelcome__logo{margin-bottom:32px;display:inline-block;width:80px;height:80px;line-height:80px;text-align:center;background-color:#fcfeff;border-radius:100%;padding:8px;box-shadow:0 6px 12px -1px rgba(173,180,186,.2),0 4px 4px -1px rgba(173,180,186,.2),0 2px 2px 0 rgba(173,180,186,.2)}.homWelcome__logo .euiIcon{vertical-align:baseline}.homWelcome__customLogoContainer{height:80px;padding:10px}.homWelcome__customLogo{height:100%;max-width:100%}.homWelcome__footerAction{margin-right:8px}.homWelcome__content{position:relative;margin:auto;max-width:512px;padding-left:32px;padding-right:32px;z-index:10}.homTutorial__notFoundPanel{background:#fcfeff;padding:24px}.homTutorial__instruction{flex-shrink:0}.home-homepage-pageBody{padding:0 24px}.home-homepage-body--fill{min-height:800px}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
 
@@ -145,9 +145,9 @@ ___CSS_LOADER_EXPORT___.push([module.i, "/*!\n * SPDX-License-Identifier: Apache
 /***/ }),
 
 /***/ "../../../packages/osd-analytics/target/web/index.js":
-/*!*******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/index.js ***!
-  \*******************************************************************************************************/
+/*!*************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-analytics/target/web/index.js ***!
+  \*************************************************************************************************/
 /*! exports provided: ReportHTTP, Reporter, ReporterConfig, UiStatsMetricType, METRIC_TYPE, Report, ReportManager, Storage */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -211,9 +211,9 @@ __webpack_require__.r(__webpack_exports__);
 /***/ }),
 
 /***/ "../../../packages/osd-analytics/target/web/metrics/application_usage.js":
-/*!***************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/metrics/application_usage.js ***!
-  \***************************************************************************************************************************/
+/*!*********************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-analytics/target/web/metrics/application_usage.js ***!
+  \*********************************************************************************************************************/
 /*! exports provided: ApplicationUsage */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -223,6 +223,37 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var moment_timezone__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! moment-timezone */ "moment-timezone");
 /* harmony import */ var moment_timezone__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(moment_timezone__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var ___WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./ */ "../../../packages/osd-analytics/target/web/metrics/index.js");
+function _typeof(o) {
+  "@babel/helpers - typeof";
+
+  return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) {
+    return typeof o;
+  } : function (o) {
+    return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o;
+  }, _typeof(o);
+}
+function _classCallCheck(instance, Constructor) {
+  if (!(instance instanceof Constructor)) {
+    throw new TypeError("Cannot call a class as a function");
+  }
+}
+function _defineProperties(target, props) {
+  for (var i = 0; i < props.length; i++) {
+    var descriptor = props[i];
+    descriptor.enumerable = descriptor.enumerable || false;
+    descriptor.configurable = true;
+    if ("value" in descriptor) descriptor.writable = true;
+    Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor);
+  }
+}
+function _createClass(Constructor, protoProps, staticProps) {
+  if (protoProps) _defineProperties(Constructor.prototype, protoProps);
+  if (staticProps) _defineProperties(Constructor, staticProps);
+  Object.defineProperty(Constructor, "prototype", {
+    writable: false
+  });
+  return Constructor;
+}
 function _defineProperty(obj, key, value) {
   key = _toPropertyKey(key);
   if (key in obj) {
@@ -239,14 +270,14 @@ function _defineProperty(obj, key, value) {
 }
 function _toPropertyKey(arg) {
   var key = _toPrimitive(arg, "string");
-  return typeof key === "symbol" ? key : String(key);
+  return _typeof(key) === "symbol" ? key : String(key);
 }
 function _toPrimitive(input, hint) {
-  if (typeof input !== "object" || input === null) return input;
+  if (_typeof(input) !== "object" || input === null) return input;
   var prim = input[Symbol.toPrimitive];
   if (prim !== undefined) {
     var res = prim.call(input, hint || "default");
-    if (typeof res !== "object") return res;
+    if (_typeof(res) !== "object") return res;
     throw new TypeError("@@toPrimitive must return a primitive value.");
   }
   return (hint === "string" ? String : Number)(input);
@@ -283,36 +314,46 @@ function _toPrimitive(input, hint) {
 
 
 
-class ApplicationUsage {
-  constructor() {
+var ApplicationUsage = /*#__PURE__*/function () {
+  function ApplicationUsage() {
+    _classCallCheck(this, ApplicationUsage);
     _defineProperty(this, "currentUsage", void 0);
   }
-  start() {
-    // Count any clicks and assign it to the current app
-    if (window) window.addEventListener('click', () => this.currentUsage && this.currentUsage.numberOfClicks++);
-  }
-  appChanged(appId) {
-    const currentUsage = this.currentUsage;
-    if (appId) {
-      this.currentUsage = {
-        type: ___WEBPACK_IMPORTED_MODULE_1__["METRIC_TYPE"].APPLICATION_USAGE,
-        appId,
-        startTime: moment_timezone__WEBPACK_IMPORTED_MODULE_0___default()(),
-        numberOfClicks: 0
-      };
-    } else {
-      this.currentUsage = void 0;
+  _createClass(ApplicationUsage, [{
+    key: "start",
+    value: function start() {
+      var _this = this;
+      // Count any clicks and assign it to the current app
+      if (window) window.addEventListener('click', function () {
+        return _this.currentUsage && _this.currentUsage.numberOfClicks++;
+      });
     }
-    return currentUsage;
-  }
-}
+  }, {
+    key: "appChanged",
+    value: function appChanged(appId) {
+      var currentUsage = this.currentUsage;
+      if (appId) {
+        this.currentUsage = {
+          type: ___WEBPACK_IMPORTED_MODULE_1__["METRIC_TYPE"].APPLICATION_USAGE,
+          appId: appId,
+          startTime: moment_timezone__WEBPACK_IMPORTED_MODULE_0___default()(),
+          numberOfClicks: 0
+        };
+      } else {
+        this.currentUsage = void 0;
+      }
+      return currentUsage;
+    }
+  }]);
+  return ApplicationUsage;
+}();
 
 /***/ }),
 
 /***/ "../../../packages/osd-analytics/target/web/metrics/index.js":
-/*!***************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/metrics/index.js ***!
-  \***************************************************************************************************************/
+/*!*********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-analytics/target/web/metrics/index.js ***!
+  \*********************************************************************************************************/
 /*! exports provided: UiStatsMetric, createUiStatsMetric, UiStatsMetricType, Stats, trackUsageAgent, ApplicationUsage, ApplicationUsageCurrent, METRIC_TYPE */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -371,7 +412,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-let METRIC_TYPE = /*#__PURE__*/function (METRIC_TYPE) {
+var METRIC_TYPE = /*#__PURE__*/function (METRIC_TYPE) {
   METRIC_TYPE["COUNT"] = "count";
   METRIC_TYPE["LOADED"] = "loaded";
   METRIC_TYPE["CLICK"] = "click";
@@ -383,9 +424,9 @@ let METRIC_TYPE = /*#__PURE__*/function (METRIC_TYPE) {
 /***/ }),
 
 /***/ "../../../packages/osd-analytics/target/web/metrics/stats.js":
-/*!***************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/metrics/stats.js ***!
-  \***************************************************************************************************************/
+/*!*********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-analytics/target/web/metrics/stats.js ***!
+  \*********************************************************************************************************/
 /*! no exports provided */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -396,9 +437,9 @@ __webpack_require__.r(__webpack_exports__);
 /***/ }),
 
 /***/ "../../../packages/osd-analytics/target/web/metrics/ui_stats.js":
-/*!******************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/metrics/ui_stats.js ***!
-  \******************************************************************************************************************/
+/*!************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-analytics/target/web/metrics/ui_stats.js ***!
+  \************************************************************************************************************/
 /*! exports provided: createUiStatsMetric */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -436,26 +477,25 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 function createUiStatsMetric(_ref) {
-  let {
-    type,
-    appName,
-    eventName,
-    count = 1
-  } = _ref;
+  var type = _ref.type,
+    appName = _ref.appName,
+    eventName = _ref.eventName,
+    _ref$count = _ref.count,
+    count = _ref$count === void 0 ? 1 : _ref$count;
   return {
-    type,
-    appName,
-    eventName,
-    count
+    type: type,
+    appName: appName,
+    eventName: eventName,
+    count: count
   };
 }
 
 /***/ }),
 
 /***/ "../../../packages/osd-analytics/target/web/metrics/user_agent.js":
-/*!********************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/metrics/user_agent.js ***!
-  \********************************************************************************************************************/
+/*!**************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-analytics/target/web/metrics/user_agent.js ***!
+  \**************************************************************************************************************/
 /*! exports provided: trackUsageAgent */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -495,20 +535,20 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function trackUsageAgent(appName) {
-  const userAgent = window && window.navigator && window.navigator.userAgent || '';
+  var userAgent = window && window.navigator && window.navigator.userAgent || '';
   return {
     type: ___WEBPACK_IMPORTED_MODULE_0__["METRIC_TYPE"].USER_AGENT,
-    appName,
-    userAgent
+    appName: appName,
+    userAgent: userAgent
   };
 }
 
 /***/ }),
 
 /***/ "../../../packages/osd-analytics/target/web/report.js":
-/*!********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/report.js ***!
-  \********************************************************************************************************/
+/*!**************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-analytics/target/web/report.js ***!
+  \**************************************************************************************************/
 /*! exports provided: ReportManager */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -519,6 +559,37 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var moment_timezone__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(moment_timezone__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _util__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./util */ "../../../packages/osd-analytics/target/web/util.js");
 /* harmony import */ var _metrics__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./metrics */ "../../../packages/osd-analytics/target/web/metrics/index.js");
+function _typeof(o) {
+  "@babel/helpers - typeof";
+
+  return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) {
+    return typeof o;
+  } : function (o) {
+    return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o;
+  }, _typeof(o);
+}
+function _classCallCheck(instance, Constructor) {
+  if (!(instance instanceof Constructor)) {
+    throw new TypeError("Cannot call a class as a function");
+  }
+}
+function _defineProperties(target, props) {
+  for (var i = 0; i < props.length; i++) {
+    var descriptor = props[i];
+    descriptor.enumerable = descriptor.enumerable || false;
+    descriptor.configurable = true;
+    if ("value" in descriptor) descriptor.writable = true;
+    Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor);
+  }
+}
+function _createClass(Constructor, protoProps, staticProps) {
+  if (protoProps) _defineProperties(Constructor.prototype, protoProps);
+  if (staticProps) _defineProperties(Constructor, staticProps);
+  Object.defineProperty(Constructor, "prototype", {
+    writable: false
+  });
+  return Constructor;
+}
 function _defineProperty(obj, key, value) {
   key = _toPropertyKey(key);
   if (key in obj) {
@@ -535,14 +606,14 @@ function _defineProperty(obj, key, value) {
 }
 function _toPropertyKey(arg) {
   var key = _toPrimitive(arg, "string");
-  return typeof key === "symbol" ? key : String(key);
+  return _typeof(key) === "symbol" ? key : String(key);
 }
 function _toPrimitive(input, hint) {
-  if (typeof input !== "object" || input === null) return input;
+  if (_typeof(input) !== "object" || input === null) return input;
   var prim = input[Symbol.toPrimitive];
   if (prim !== undefined) {
     var res = prim.call(input, hint || "default");
-    if (typeof res !== "object") return res;
+    if (_typeof(res) !== "object") return res;
     throw new TypeError("@@toPrimitive must return a primitive value.");
   }
   return (hint === "string" ? String : Number)(input);
@@ -580,153 +651,162 @@ function _toPrimitive(input, hint) {
 
 
 
-const REPORT_VERSION = 1;
-class ReportManager {
-  constructor(report) {
+var REPORT_VERSION = 1;
+var ReportManager = /*#__PURE__*/function () {
+  function ReportManager(report) {
+    _classCallCheck(this, ReportManager);
     _defineProperty(this, "report", void 0);
     this.report = report || ReportManager.createReport();
   }
-  static createReport() {
-    return {
-      reportVersion: REPORT_VERSION
-    };
-  }
-  clearReport() {
-    this.report = ReportManager.createReport();
-  }
-  isReportEmpty() {
-    const {
-      uiStatsMetrics,
-      userAgent,
-      application_usage: appUsage
-    } = this.report;
-    const noUiStats = !uiStatsMetrics || Object.keys(uiStatsMetrics).length === 0;
-    const noUserAgent = !userAgent || Object.keys(userAgent).length === 0;
-    const noAppUsage = !appUsage || Object.keys(appUsage).length === 0;
-    return noUiStats && noUserAgent && noAppUsage;
-  }
-  incrementStats(count, stats) {
-    const {
-      min = 0,
-      max = 0,
-      sum = 0
-    } = stats || {};
-    const newMin = Math.min(min, count);
-    const newMax = Math.max(max, count);
-    const newAvg = newMin + newMax / 2;
-    const newSum = sum + count;
-    return {
-      min: newMin,
-      max: newMax,
-      avg: newAvg,
-      sum: newSum
-    };
-  }
-  assignReports(newMetrics) {
-    Object(_util__WEBPACK_IMPORTED_MODULE_1__["wrapArray"])(newMetrics).forEach(newMetric => this.assignReport(this.report, newMetric));
-    return {
-      report: this.report
-    };
-  }
-  static createMetricKey(metric) {
-    switch (metric.type) {
-      case _metrics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].USER_AGENT:
-        {
-          const {
-            appName,
-            type
-          } = metric;
-          return "".concat(appName, "-").concat(type);
-        }
-      case _metrics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].CLICK:
-      case _metrics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].LOADED:
-      case _metrics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].COUNT:
-        {
-          const {
-            appName,
-            eventName,
-            type
-          } = metric;
-          return "".concat(appName, "-").concat(type, "-").concat(eventName);
-        }
-      case _metrics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].APPLICATION_USAGE:
-        return metric.appId;
-      default:
-        throw new _util__WEBPACK_IMPORTED_MODULE_1__["UnreachableCaseError"](metric);
+  _createClass(ReportManager, [{
+    key: "clearReport",
+    value: function clearReport() {
+      this.report = ReportManager.createReport();
     }
-  }
-  assignReport(report, metric) {
-    const key = ReportManager.createMetricKey(metric);
-    switch (metric.type) {
-      case _metrics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].USER_AGENT:
-        {
-          const {
-            appName,
-            type,
-            userAgent
-          } = metric;
-          if (userAgent) {
-            report.userAgent = {
-              [key]: {
-                key,
-                appName,
-                type,
+  }, {
+    key: "isReportEmpty",
+    value: function isReportEmpty() {
+      var _this$report = this.report,
+        uiStatsMetrics = _this$report.uiStatsMetrics,
+        userAgent = _this$report.userAgent,
+        appUsage = _this$report.application_usage;
+      var noUiStats = !uiStatsMetrics || Object.keys(uiStatsMetrics).length === 0;
+      var noUserAgent = !userAgent || Object.keys(userAgent).length === 0;
+      var noAppUsage = !appUsage || Object.keys(appUsage).length === 0;
+      return noUiStats && noUserAgent && noAppUsage;
+    }
+  }, {
+    key: "incrementStats",
+    value: function incrementStats(count, stats) {
+      var _ref = stats || {},
+        _ref$min = _ref.min,
+        min = _ref$min === void 0 ? 0 : _ref$min,
+        _ref$max = _ref.max,
+        max = _ref$max === void 0 ? 0 : _ref$max,
+        _ref$sum = _ref.sum,
+        sum = _ref$sum === void 0 ? 0 : _ref$sum;
+      var newMin = Math.min(min, count);
+      var newMax = Math.max(max, count);
+      var newAvg = newMin + newMax / 2;
+      var newSum = sum + count;
+      return {
+        min: newMin,
+        max: newMax,
+        avg: newAvg,
+        sum: newSum
+      };
+    }
+  }, {
+    key: "assignReports",
+    value: function assignReports(newMetrics) {
+      var _this = this;
+      Object(_util__WEBPACK_IMPORTED_MODULE_1__["wrapArray"])(newMetrics).forEach(function (newMetric) {
+        return _this.assignReport(_this.report, newMetric);
+      });
+      return {
+        report: this.report
+      };
+    }
+  }, {
+    key: "assignReport",
+    value: function assignReport(report, metric) {
+      var key = ReportManager.createMetricKey(metric);
+      switch (metric.type) {
+        case _metrics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].USER_AGENT:
+          {
+            var appName = metric.appName,
+              type = metric.type,
+              userAgent = metric.userAgent;
+            if (userAgent) {
+              report.userAgent = _defineProperty({}, key, {
+                key: key,
+                appName: appName,
+                type: type,
                 userAgent: metric.userAgent
-              }
-            };
+              });
+            }
+            return;
           }
-          return;
-        }
-      case _metrics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].CLICK:
-      case _metrics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].LOADED:
-      case _metrics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].COUNT:
-        {
-          const {
-            appName,
-            type,
-            eventName,
-            count
-          } = metric;
-          report.uiStatsMetrics = report.uiStatsMetrics || {};
-          const existingStats = (report.uiStatsMetrics[key] || {}).stats;
-          report.uiStatsMetrics[key] = {
-            key,
-            appName,
-            eventName,
-            type,
-            stats: this.incrementStats(count, existingStats)
+        case _metrics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].CLICK:
+        case _metrics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].LOADED:
+        case _metrics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].COUNT:
+          {
+            var _appName = metric.appName,
+              _type = metric.type,
+              eventName = metric.eventName,
+              count = metric.count;
+            report.uiStatsMetrics = report.uiStatsMetrics || {};
+            var existingStats = (report.uiStatsMetrics[key] || {}).stats;
+            report.uiStatsMetrics[key] = {
+              key: key,
+              appName: _appName,
+              eventName: eventName,
+              type: _type,
+              stats: this.incrementStats(count, existingStats)
+            };
+            return;
+          }
+        case _metrics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].APPLICATION_USAGE:
+          var numberOfClicks = metric.numberOfClicks,
+            startTime = metric.startTime;
+          var minutesOnScreen = moment_timezone__WEBPACK_IMPORTED_MODULE_0___default()().diff(startTime, 'minutes', true);
+          report.application_usage = report.application_usage || {};
+          var appExistingData = report.application_usage[key] || {
+            minutesOnScreen: 0,
+            numberOfClicks: 0
           };
-          return;
-        }
-      case _metrics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].APPLICATION_USAGE:
-        const {
-          numberOfClicks,
-          startTime
-        } = metric;
-        const minutesOnScreen = moment_timezone__WEBPACK_IMPORTED_MODULE_0___default()().diff(startTime, 'minutes', true);
-        report.application_usage = report.application_usage || {};
-        const appExistingData = report.application_usage[key] || {
-          minutesOnScreen: 0,
-          numberOfClicks: 0
-        };
-        report.application_usage[key] = {
-          minutesOnScreen: appExistingData.minutesOnScreen + minutesOnScreen,
-          numberOfClicks: appExistingData.numberOfClicks + numberOfClicks
-        };
-        break;
-      default:
-        throw new _util__WEBPACK_IMPORTED_MODULE_1__["UnreachableCaseError"](metric);
+          report.application_usage[key] = {
+            minutesOnScreen: appExistingData.minutesOnScreen + minutesOnScreen,
+            numberOfClicks: appExistingData.numberOfClicks + numberOfClicks
+          };
+          break;
+        default:
+          throw new _util__WEBPACK_IMPORTED_MODULE_1__["UnreachableCaseError"](metric);
+      }
     }
-  }
-}
+  }], [{
+    key: "createReport",
+    value: function createReport() {
+      return {
+        reportVersion: REPORT_VERSION
+      };
+    }
+  }, {
+    key: "createMetricKey",
+    value: function createMetricKey(metric) {
+      switch (metric.type) {
+        case _metrics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].USER_AGENT:
+          {
+            var appName = metric.appName,
+              type = metric.type;
+            return "".concat(appName, "-").concat(type);
+          }
+        case _metrics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].CLICK:
+        case _metrics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].LOADED:
+        case _metrics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].COUNT:
+          {
+            var _appName2 = metric.appName,
+              eventName = metric.eventName,
+              _type2 = metric.type;
+            return "".concat(_appName2, "-").concat(_type2, "-").concat(eventName);
+          }
+        case _metrics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].APPLICATION_USAGE:
+          return metric.appId;
+        default:
+          throw new _util__WEBPACK_IMPORTED_MODULE_1__["UnreachableCaseError"](metric);
+      }
+    }
+  }]);
+  return ReportManager;
+}();
 _defineProperty(ReportManager, "REPORT_VERSION", REPORT_VERSION);
 
 /***/ }),
 
 /***/ "../../../packages/osd-analytics/target/web/reporter.js":
-/*!**********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/reporter.js ***!
-  \**********************************************************************************************************/
+/*!****************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-analytics/target/web/reporter.js ***!
+  \****************************************************************************************************/
 /*! exports provided: Reporter */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -737,6 +817,371 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _metrics__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./metrics */ "../../../packages/osd-analytics/target/web/metrics/index.js");
 /* harmony import */ var _storage__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./storage */ "../../../packages/osd-analytics/target/web/storage.js");
 /* harmony import */ var _report__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./report */ "../../../packages/osd-analytics/target/web/report.js");
+function _typeof(o) {
+  "@babel/helpers - typeof";
+
+  return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) {
+    return typeof o;
+  } : function (o) {
+    return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o;
+  }, _typeof(o);
+}
+function _regeneratorRuntime() {
+  "use strict";
+
+  /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */
+  _regeneratorRuntime = function _regeneratorRuntime() {
+    return e;
+  };
+  var t,
+    e = {},
+    r = Object.prototype,
+    n = r.hasOwnProperty,
+    o = Object.defineProperty || function (t, e, r) {
+      t[e] = r.value;
+    },
+    i = "function" == typeof Symbol ? Symbol : {},
+    a = i.iterator || "@@iterator",
+    c = i.asyncIterator || "@@asyncIterator",
+    u = i.toStringTag || "@@toStringTag";
+  function define(t, e, r) {
+    return Object.defineProperty(t, e, {
+      value: r,
+      enumerable: !0,
+      configurable: !0,
+      writable: !0
+    }), t[e];
+  }
+  try {
+    define({}, "");
+  } catch (t) {
+    define = function define(t, e, r) {
+      return t[e] = r;
+    };
+  }
+  function wrap(t, e, r, n) {
+    var i = e && e.prototype instanceof Generator ? e : Generator,
+      a = Object.create(i.prototype),
+      c = new Context(n || []);
+    return o(a, "_invoke", {
+      value: makeInvokeMethod(t, r, c)
+    }), a;
+  }
+  function tryCatch(t, e, r) {
+    try {
+      return {
+        type: "normal",
+        arg: t.call(e, r)
+      };
+    } catch (t) {
+      return {
+        type: "throw",
+        arg: t
+      };
+    }
+  }
+  e.wrap = wrap;
+  var h = "suspendedStart",
+    l = "suspendedYield",
+    f = "executing",
+    s = "completed",
+    y = {};
+  function Generator() {}
+  function GeneratorFunction() {}
+  function GeneratorFunctionPrototype() {}
+  var p = {};
+  define(p, a, function () {
+    return this;
+  });
+  var d = Object.getPrototypeOf,
+    v = d && d(d(values([])));
+  v && v !== r && n.call(v, a) && (p = v);
+  var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p);
+  function defineIteratorMethods(t) {
+    ["next", "throw", "return"].forEach(function (e) {
+      define(t, e, function (t) {
+        return this._invoke(e, t);
+      });
+    });
+  }
+  function AsyncIterator(t, e) {
+    function invoke(r, o, i, a) {
+      var c = tryCatch(t[r], t, o);
+      if ("throw" !== c.type) {
+        var u = c.arg,
+          h = u.value;
+        return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) {
+          invoke("next", t, i, a);
+        }, function (t) {
+          invoke("throw", t, i, a);
+        }) : e.resolve(h).then(function (t) {
+          u.value = t, i(u);
+        }, function (t) {
+          return invoke("throw", t, i, a);
+        });
+      }
+      a(c.arg);
+    }
+    var r;
+    o(this, "_invoke", {
+      value: function value(t, n) {
+        function callInvokeWithMethodAndArg() {
+          return new e(function (e, r) {
+            invoke(t, n, e, r);
+          });
+        }
+        return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg();
+      }
+    });
+  }
+  function makeInvokeMethod(e, r, n) {
+    var o = h;
+    return function (i, a) {
+      if (o === f) throw new Error("Generator is already running");
+      if (o === s) {
+        if ("throw" === i) throw a;
+        return {
+          value: t,
+          done: !0
+        };
+      }
+      for (n.method = i, n.arg = a;;) {
+        var c = n.delegate;
+        if (c) {
+          var u = maybeInvokeDelegate(c, n);
+          if (u) {
+            if (u === y) continue;
+            return u;
+          }
+        }
+        if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) {
+          if (o === h) throw o = s, n.arg;
+          n.dispatchException(n.arg);
+        } else "return" === n.method && n.abrupt("return", n.arg);
+        o = f;
+        var p = tryCatch(e, r, n);
+        if ("normal" === p.type) {
+          if (o = n.done ? s : l, p.arg === y) continue;
+          return {
+            value: p.arg,
+            done: n.done
+          };
+        }
+        "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg);
+      }
+    };
+  }
+  function maybeInvokeDelegate(e, r) {
+    var n = r.method,
+      o = e.iterator[n];
+    if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y;
+    var i = tryCatch(o, e.iterator, r.arg);
+    if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y;
+    var a = i.arg;
+    return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y);
+  }
+  function pushTryEntry(t) {
+    var e = {
+      tryLoc: t[0]
+    };
+    1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e);
+  }
+  function resetTryEntry(t) {
+    var e = t.completion || {};
+    e.type = "normal", delete e.arg, t.completion = e;
+  }
+  function Context(t) {
+    this.tryEntries = [{
+      tryLoc: "root"
+    }], t.forEach(pushTryEntry, this), this.reset(!0);
+  }
+  function values(e) {
+    if (e || "" === e) {
+      var r = e[a];
+      if (r) return r.call(e);
+      if ("function" == typeof e.next) return e;
+      if (!isNaN(e.length)) {
+        var o = -1,
+          i = function next() {
+            for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next;
+            return next.value = t, next.done = !0, next;
+          };
+        return i.next = i;
+      }
+    }
+    throw new TypeError(_typeof(e) + " is not iterable");
+  }
+  return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", {
+    value: GeneratorFunctionPrototype,
+    configurable: !0
+  }), o(GeneratorFunctionPrototype, "constructor", {
+    value: GeneratorFunction,
+    configurable: !0
+  }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) {
+    var e = "function" == typeof t && t.constructor;
+    return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name));
+  }, e.mark = function (t) {
+    return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t;
+  }, e.awrap = function (t) {
+    return {
+      __await: t
+    };
+  }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () {
+    return this;
+  }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) {
+    void 0 === i && (i = Promise);
+    var a = new AsyncIterator(wrap(t, r, n, o), i);
+    return e.isGeneratorFunction(r) ? a : a.next().then(function (t) {
+      return t.done ? t.value : a.next();
+    });
+  }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () {
+    return this;
+  }), define(g, "toString", function () {
+    return "[object Generator]";
+  }), e.keys = function (t) {
+    var e = Object(t),
+      r = [];
+    for (var n in e) r.push(n);
+    return r.reverse(), function next() {
+      for (; r.length;) {
+        var t = r.pop();
+        if (t in e) return next.value = t, next.done = !1, next;
+      }
+      return next.done = !0, next;
+    };
+  }, e.values = values, Context.prototype = {
+    constructor: Context,
+    reset: function reset(e) {
+      if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t);
+    },
+    stop: function stop() {
+      this.done = !0;
+      var t = this.tryEntries[0].completion;
+      if ("throw" === t.type) throw t.arg;
+      return this.rval;
+    },
+    dispatchException: function dispatchException(e) {
+      if (this.done) throw e;
+      var r = this;
+      function handle(n, o) {
+        return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o;
+      }
+      for (var o = this.tryEntries.length - 1; o >= 0; --o) {
+        var i = this.tryEntries[o],
+          a = i.completion;
+        if ("root" === i.tryLoc) return handle("end");
+        if (i.tryLoc <= this.prev) {
+          var c = n.call(i, "catchLoc"),
+            u = n.call(i, "finallyLoc");
+          if (c && u) {
+            if (this.prev < i.catchLoc) return handle(i.catchLoc, !0);
+            if (this.prev < i.finallyLoc) return handle(i.finallyLoc);
+          } else if (c) {
+            if (this.prev < i.catchLoc) return handle(i.catchLoc, !0);
+          } else {
+            if (!u) throw new Error("try statement without catch or finally");
+            if (this.prev < i.finallyLoc) return handle(i.finallyLoc);
+          }
+        }
+      }
+    },
+    abrupt: function abrupt(t, e) {
+      for (var r = this.tryEntries.length - 1; r >= 0; --r) {
+        var o = this.tryEntries[r];
+        if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) {
+          var i = o;
+          break;
+        }
+      }
+      i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null);
+      var a = i ? i.completion : {};
+      return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a);
+    },
+    complete: function complete(t, e) {
+      if ("throw" === t.type) throw t.arg;
+      return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y;
+    },
+    finish: function finish(t) {
+      for (var e = this.tryEntries.length - 1; e >= 0; --e) {
+        var r = this.tryEntries[e];
+        if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y;
+      }
+    },
+    "catch": function _catch(t) {
+      for (var e = this.tryEntries.length - 1; e >= 0; --e) {
+        var r = this.tryEntries[e];
+        if (r.tryLoc === t) {
+          var n = r.completion;
+          if ("throw" === n.type) {
+            var o = n.arg;
+            resetTryEntry(r);
+          }
+          return o;
+        }
+      }
+      throw new Error("illegal catch attempt");
+    },
+    delegateYield: function delegateYield(e, r, n) {
+      return this.delegate = {
+        iterator: values(e),
+        resultName: r,
+        nextLoc: n
+      }, "next" === this.method && (this.arg = t), y;
+    }
+  }, e;
+}
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) {
+  try {
+    var info = gen[key](arg);
+    var value = info.value;
+  } catch (error) {
+    reject(error);
+    return;
+  }
+  if (info.done) {
+    resolve(value);
+  } else {
+    Promise.resolve(value).then(_next, _throw);
+  }
+}
+function _asyncToGenerator(fn) {
+  return function () {
+    var self = this,
+      args = arguments;
+    return new Promise(function (resolve, reject) {
+      var gen = fn.apply(self, args);
+      function _next(value) {
+        asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value);
+      }
+      function _throw(err) {
+        asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err);
+      }
+      _next(undefined);
+    });
+  };
+}
+function _classCallCheck(instance, Constructor) {
+  if (!(instance instanceof Constructor)) {
+    throw new TypeError("Cannot call a class as a function");
+  }
+}
+function _defineProperties(target, props) {
+  for (var i = 0; i < props.length; i++) {
+    var descriptor = props[i];
+    descriptor.enumerable = descriptor.enumerable || false;
+    descriptor.configurable = true;
+    if ("value" in descriptor) descriptor.writable = true;
+    Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor);
+  }
+}
+function _createClass(Constructor, protoProps, staticProps) {
+  if (protoProps) _defineProperties(Constructor.prototype, protoProps);
+  if (staticProps) _defineProperties(Constructor, staticProps);
+  Object.defineProperty(Constructor, "prototype", {
+    writable: false
+  });
+  return Constructor;
+}
 function _defineProperty(obj, key, value) {
   key = _toPropertyKey(key);
   if (key in obj) {
@@ -753,14 +1198,14 @@ function _defineProperty(obj, key, value) {
 }
 function _toPropertyKey(arg) {
   var key = _toPrimitive(arg, "string");
-  return typeof key === "symbol" ? key : String(key);
+  return _typeof(key) === "symbol" ? key : String(key);
 }
 function _toPrimitive(input, hint) {
-  if (typeof input !== "object" || input === null) return input;
+  if (_typeof(input) !== "object" || input === null) return input;
   var prim = input[Symbol.toPrimitive];
   if (prim !== undefined) {
     var res = prim.call(input, hint || "default");
-    if (typeof res !== "object") return res;
+    if (_typeof(res) !== "object") return res;
     throw new TypeError("@@toPrimitive must return a primitive value.");
   }
   return (hint === "string" ? String : Number)(input);
@@ -800,8 +1245,10 @@ function _toPrimitive(input, hint) {
 
 
 
-class Reporter {
-  constructor(config) {
+var Reporter = /*#__PURE__*/function () {
+  function Reporter(config) {
+    var _this = this;
+    _classCallCheck(this, Reporter);
     _defineProperty(this, "checkInterval", void 0);
     _defineProperty(this, "interval", void 0);
     _defineProperty(this, "lastAppId", void 0);
@@ -813,120 +1260,173 @@ class Reporter {
     _defineProperty(this, "retryCount", 0);
     _defineProperty(this, "maxRetries", 3);
     _defineProperty(this, "started", false);
-    _defineProperty(this, "start", () => {
-      if (!this.interval) {
-        this.interval = setTimeout(() => {
-          this.interval = undefined;
-          this.sendReports();
-        }, this.checkInterval);
+    _defineProperty(this, "start", function () {
+      if (!_this.interval) {
+        _this.interval = setTimeout(function () {
+          _this.interval = undefined;
+          _this.sendReports();
+        }, _this.checkInterval);
       }
-      if (this.started) {
+      if (_this.started) {
         return;
       }
       if (window && document) {
         // Before leaving the page, make sure we store the current usage
-        window.addEventListener('beforeunload', () => this.reportApplicationUsage());
+        window.addEventListener('beforeunload', function () {
+          return _this.reportApplicationUsage();
+        });
 
         // Monitoring dashboards might be open in background and we are fine with that
         // but we don't want to report hours if the user goes to another tab and OpenSearch Dashboards is not shown
-        document.addEventListener('visibilitychange', () => {
-          if (document.visibilityState === 'visible' && this.lastAppId) {
-            this.reportApplicationUsage(this.lastAppId);
+        document.addEventListener('visibilitychange', function () {
+          if (document.visibilityState === 'visible' && _this.lastAppId) {
+            _this.reportApplicationUsage(_this.lastAppId);
           } else if (document.visibilityState === 'hidden') {
-            this.reportApplicationUsage();
+            _this.reportApplicationUsage();
 
             // We also want to send the report now because intervals and timeouts be stalled when too long in the "hidden" state
-            this.sendReports();
+            _this.sendReports();
           }
         });
       }
-      this.started = true;
-      this.applicationUsage.start();
+      _this.started = true;
+      _this.applicationUsage.start();
     });
-    _defineProperty(this, "reportUiStats", (appName, type, eventNames, count) => {
-      const metrics = Object(_util__WEBPACK_IMPORTED_MODULE_0__["wrapArray"])(eventNames).map(eventName => {
-        this.log("".concat(type, " Metric -> (").concat(appName, ":").concat(eventName, "):"));
-        const report = Object(_metrics__WEBPACK_IMPORTED_MODULE_1__["createUiStatsMetric"])({
-          type,
-          appName,
-          eventName,
-          count
+    _defineProperty(this, "reportUiStats", function (appName, type, eventNames, count) {
+      var metrics = Object(_util__WEBPACK_IMPORTED_MODULE_0__["wrapArray"])(eventNames).map(function (eventName) {
+        _this.log("".concat(type, " Metric -> (").concat(appName, ":").concat(eventName, "):"));
+        var report = Object(_metrics__WEBPACK_IMPORTED_MODULE_1__["createUiStatsMetric"])({
+          type: type,
+          appName: appName,
+          eventName: eventName,
+          count: count
         });
-        this.log(report);
+        _this.log(report);
         return report;
       });
-      this.saveToReport(metrics);
+      _this.saveToReport(metrics);
     });
-    _defineProperty(this, "reportUserAgent", appName => {
-      this.log("Reporting user-agent.");
-      const report = Object(_metrics__WEBPACK_IMPORTED_MODULE_1__["trackUsageAgent"])(appName);
-      this.saveToReport([report]);
+    _defineProperty(this, "reportUserAgent", function (appName) {
+      _this.log("Reporting user-agent.");
+      var report = Object(_metrics__WEBPACK_IMPORTED_MODULE_1__["trackUsageAgent"])(appName);
+      _this.saveToReport([report]);
     });
-    _defineProperty(this, "sendReports", async () => {
-      if (!this.reportManager.isReportEmpty()) {
-        try {
-          // await this.http(this.reportManager.report);
-          this.flushReport();
-        } catch (err) {
-          this.log("Error Sending Metrics Report ".concat(err));
-          this.retryCount = this.retryCount + 1;
-          const versionMismatch = this.reportManager.report.reportVersion !== _report__WEBPACK_IMPORTED_MODULE_3__["ReportManager"].REPORT_VERSION;
-          if (versionMismatch || this.retryCount > this.maxRetries) {
-            this.flushReport();
-          }
+    _defineProperty(this, "sendReports", /*#__PURE__*/_asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee() {
+      var versionMismatch;
+      return _regeneratorRuntime().wrap(function _callee$(_context) {
+        while (1) switch (_context.prev = _context.next) {
+          case 0:
+            if (!_this.reportManager.isReportEmpty()) {
+              try {
+                // await this.http(this.reportManager.report);
+                _this.flushReport();
+              } catch (err) {
+                _this.log("Error Sending Metrics Report ".concat(err));
+                _this.retryCount = _this.retryCount + 1;
+                versionMismatch = _this.reportManager.report.reportVersion !== _report__WEBPACK_IMPORTED_MODULE_3__["ReportManager"].REPORT_VERSION;
+                if (versionMismatch || _this.retryCount > _this.maxRetries) {
+                  _this.flushReport();
+                }
+              }
+            }
+            _this.start();
+          case 2:
+          case "end":
+            return _context.stop();
         }
-      }
-      this.start();
-    });
-    const {
-      storage,
-      debug,
-      checkInterval = 90000,
-      storageKey = 'analytics'
-    } = config;
+      }, _callee);
+    })));
+    var storage = config.storage,
+      debug = config.debug,
+      _config$checkInterval = config.checkInterval,
+      checkInterval = _config$checkInterval === void 0 ? 90000 : _config$checkInterval,
+      _config$storageKey = config.storageKey,
+      storageKey = _config$storageKey === void 0 ? 'analytics' : _config$storageKey;
     // this.http = http;
     this.checkInterval = checkInterval;
     this.applicationUsage = new _metrics__WEBPACK_IMPORTED_MODULE_1__["ApplicationUsage"]();
     this.storageManager = new _storage__WEBPACK_IMPORTED_MODULE_2__["ReportStorageManager"](storageKey, storage);
-    const storedReport = this.storageManager.get();
+    var storedReport = this.storageManager.get();
     this.reportManager = new _report__WEBPACK_IMPORTED_MODULE_3__["ReportManager"](storedReport);
     this.debug = !!debug;
   }
-  saveToReport(newMetrics) {
-    this.reportManager.assignReports(newMetrics);
-    this.storageManager.store(this.reportManager.report);
-  }
-  flushReport() {
-    this.retryCount = 0;
-    this.reportManager.clearReport();
-    this.storageManager.store(this.reportManager.report);
-  }
-  log(message) {
-    if (this.debug) {
-      // eslint-disable-next-line
-      console.debug(message);
+  _createClass(Reporter, [{
+    key: "saveToReport",
+    value: function saveToReport(newMetrics) {
+      this.reportManager.assignReports(newMetrics);
+      this.storageManager.store(this.reportManager.report);
     }
-  }
-  reportApplicationUsage(appId) {
-    this.log("Reporting application changed to ".concat(appId));
-    this.lastAppId = appId || this.lastAppId;
-    // const appChangedReport = this.applicationUsage.appChanged(appId);
-    // if (appChangedReport) this.saveToReport([appChangedReport]);
-  }
-}
+  }, {
+    key: "flushReport",
+    value: function flushReport() {
+      this.retryCount = 0;
+      this.reportManager.clearReport();
+      this.storageManager.store(this.reportManager.report);
+    }
+  }, {
+    key: "log",
+    value: function log(message) {
+      if (this.debug) {
+        // eslint-disable-next-line
+        console.debug(message);
+      }
+    }
+  }, {
+    key: "reportApplicationUsage",
+    value: function reportApplicationUsage(appId) {
+      this.log("Reporting application changed to ".concat(appId));
+      this.lastAppId = appId || this.lastAppId;
+      // const appChangedReport = this.applicationUsage.appChanged(appId);
+      // if (appChangedReport) this.saveToReport([appChangedReport]);
+    }
+  }]);
+
+  return Reporter;
+}();
 
 /***/ }),
 
 /***/ "../../../packages/osd-analytics/target/web/storage.js":
-/*!*********************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/storage.js ***!
-  \*********************************************************************************************************/
+/*!***************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-analytics/target/web/storage.js ***!
+  \***************************************************************************************************/
 /*! exports provided: ReportStorageManager */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ReportStorageManager", function() { return ReportStorageManager; });
+function _typeof(o) {
+  "@babel/helpers - typeof";
+
+  return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) {
+    return typeof o;
+  } : function (o) {
+    return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o;
+  }, _typeof(o);
+}
+function _classCallCheck(instance, Constructor) {
+  if (!(instance instanceof Constructor)) {
+    throw new TypeError("Cannot call a class as a function");
+  }
+}
+function _defineProperties(target, props) {
+  for (var i = 0; i < props.length; i++) {
+    var descriptor = props[i];
+    descriptor.enumerable = descriptor.enumerable || false;
+    descriptor.configurable = true;
+    if ("value" in descriptor) descriptor.writable = true;
+    Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor);
+  }
+}
+function _createClass(Constructor, protoProps, staticProps) {
+  if (protoProps) _defineProperties(Constructor.prototype, protoProps);
+  if (staticProps) _defineProperties(Constructor, staticProps);
+  Object.defineProperty(Constructor, "prototype", {
+    writable: false
+  });
+  return Constructor;
+}
 function _defineProperty(obj, key, value) {
   key = _toPropertyKey(key);
   if (key in obj) {
@@ -943,14 +1443,14 @@ function _defineProperty(obj, key, value) {
 }
 function _toPropertyKey(arg) {
   var key = _toPrimitive(arg, "string");
-  return typeof key === "symbol" ? key : String(key);
+  return _typeof(key) === "symbol" ? key : String(key);
 }
 function _toPrimitive(input, hint) {
-  if (typeof input !== "object" || input === null) return input;
+  if (_typeof(input) !== "object" || input === null) return input;
   var prim = input[Symbol.toPrimitive];
   if (prim !== undefined) {
     var res = prim.call(input, hint || "default");
-    if (typeof res !== "object") return res;
+    if (_typeof(res) !== "object") return res;
     throw new TypeError("@@toPrimitive must return a primitive value.");
   }
   return (hint === "string" ? String : Number)(input);
@@ -985,29 +1485,36 @@ function _toPrimitive(input, hint) {
  * under the License.
  */
 
-class ReportStorageManager {
-  constructor(storageKey, storage) {
+var ReportStorageManager = /*#__PURE__*/function () {
+  function ReportStorageManager(storageKey, storage) {
+    _classCallCheck(this, ReportStorageManager);
     _defineProperty(this, "storageKey", void 0);
     _defineProperty(this, "storage", void 0);
     this.storageKey = storageKey;
     this.storage = storage;
   }
-  get() {
-    if (!this.storage) return;
-    return this.storage.get(this.storageKey);
-  }
-  store(report) {
-    if (!this.storage) return;
-    this.storage.set(this.storageKey, report);
-  }
-}
+  _createClass(ReportStorageManager, [{
+    key: "get",
+    value: function get() {
+      if (!this.storage) return;
+      return this.storage.get(this.storageKey);
+    }
+  }, {
+    key: "store",
+    value: function store(report) {
+      if (!this.storage) return;
+      this.storage.set(this.storageKey, report);
+    }
+  }]);
+  return ReportStorageManager;
+}();
 
 /***/ }),
 
 /***/ "../../../packages/osd-analytics/target/web/util.js":
-/*!******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-analytics/target/web/util.js ***!
-  \******************************************************************************************************/
+/*!************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-analytics/target/web/util.js ***!
+  \************************************************************************************************/
 /*! exports provided: wrapArray, UnreachableCaseError */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -1015,6 +1522,167 @@ class ReportStorageManager {
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "wrapArray", function() { return wrapArray; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "UnreachableCaseError", function() { return UnreachableCaseError; });
+function _typeof(o) {
+  "@babel/helpers - typeof";
+
+  return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) {
+    return typeof o;
+  } : function (o) {
+    return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o;
+  }, _typeof(o);
+}
+function _defineProperties(target, props) {
+  for (var i = 0; i < props.length; i++) {
+    var descriptor = props[i];
+    descriptor.enumerable = descriptor.enumerable || false;
+    descriptor.configurable = true;
+    if ("value" in descriptor) descriptor.writable = true;
+    Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor);
+  }
+}
+function _createClass(Constructor, protoProps, staticProps) {
+  if (protoProps) _defineProperties(Constructor.prototype, protoProps);
+  if (staticProps) _defineProperties(Constructor, staticProps);
+  Object.defineProperty(Constructor, "prototype", {
+    writable: false
+  });
+  return Constructor;
+}
+function _toPropertyKey(arg) {
+  var key = _toPrimitive(arg, "string");
+  return _typeof(key) === "symbol" ? key : String(key);
+}
+function _toPrimitive(input, hint) {
+  if (_typeof(input) !== "object" || input === null) return input;
+  var prim = input[Symbol.toPrimitive];
+  if (prim !== undefined) {
+    var res = prim.call(input, hint || "default");
+    if (_typeof(res) !== "object") return res;
+    throw new TypeError("@@toPrimitive must return a primitive value.");
+  }
+  return (hint === "string" ? String : Number)(input);
+}
+function _classCallCheck(instance, Constructor) {
+  if (!(instance instanceof Constructor)) {
+    throw new TypeError("Cannot call a class as a function");
+  }
+}
+function _inherits(subClass, superClass) {
+  if (typeof superClass !== "function" && superClass !== null) {
+    throw new TypeError("Super expression must either be null or a function");
+  }
+  subClass.prototype = Object.create(superClass && superClass.prototype, {
+    constructor: {
+      value: subClass,
+      writable: true,
+      configurable: true
+    }
+  });
+  Object.defineProperty(subClass, "prototype", {
+    writable: false
+  });
+  if (superClass) _setPrototypeOf(subClass, superClass);
+}
+function _createSuper(Derived) {
+  var hasNativeReflectConstruct = _isNativeReflectConstruct();
+  return function _createSuperInternal() {
+    var Super = _getPrototypeOf(Derived),
+      result;
+    if (hasNativeReflectConstruct) {
+      var NewTarget = _getPrototypeOf(this).constructor;
+      result = Reflect.construct(Super, arguments, NewTarget);
+    } else {
+      result = Super.apply(this, arguments);
+    }
+    return _possibleConstructorReturn(this, result);
+  };
+}
+function _possibleConstructorReturn(self, call) {
+  if (call && (_typeof(call) === "object" || typeof call === "function")) {
+    return call;
+  } else if (call !== void 0) {
+    throw new TypeError("Derived constructors may only return object or undefined");
+  }
+  return _assertThisInitialized(self);
+}
+function _assertThisInitialized(self) {
+  if (self === void 0) {
+    throw new ReferenceError("this hasn't been initialised - super() hasn't been called");
+  }
+  return self;
+}
+function _wrapNativeSuper(Class) {
+  var _cache = typeof Map === "function" ? new Map() : undefined;
+  _wrapNativeSuper = function _wrapNativeSuper(Class) {
+    if (Class === null || !_isNativeFunction(Class)) return Class;
+    if (typeof Class !== "function") {
+      throw new TypeError("Super expression must either be null or a function");
+    }
+    if (typeof _cache !== "undefined") {
+      if (_cache.has(Class)) return _cache.get(Class);
+      _cache.set(Class, Wrapper);
+    }
+    function Wrapper() {
+      return _construct(Class, arguments, _getPrototypeOf(this).constructor);
+    }
+    Wrapper.prototype = Object.create(Class.prototype, {
+      constructor: {
+        value: Wrapper,
+        enumerable: false,
+        writable: true,
+        configurable: true
+      }
+    });
+    return _setPrototypeOf(Wrapper, Class);
+  };
+  return _wrapNativeSuper(Class);
+}
+function _construct(Parent, args, Class) {
+  if (_isNativeReflectConstruct()) {
+    _construct = Reflect.construct.bind();
+  } else {
+    _construct = function _construct(Parent, args, Class) {
+      var a = [null];
+      a.push.apply(a, args);
+      var Constructor = Function.bind.apply(Parent, a);
+      var instance = new Constructor();
+      if (Class) _setPrototypeOf(instance, Class.prototype);
+      return instance;
+    };
+  }
+  return _construct.apply(null, arguments);
+}
+function _isNativeReflectConstruct() {
+  if (typeof Reflect === "undefined" || !Reflect.construct) return false;
+  if (Reflect.construct.sham) return false;
+  if (typeof Proxy === "function") return true;
+  try {
+    Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {}));
+    return true;
+  } catch (e) {
+    return false;
+  }
+}
+function _isNativeFunction(fn) {
+  try {
+    return Function.toString.call(fn).indexOf("[native code]") !== -1;
+  } catch (e) {
+    return typeof fn === "function";
+  }
+}
+function _setPrototypeOf(o, p) {
+  _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) {
+    o.__proto__ = p;
+    return o;
+  };
+  return _setPrototypeOf(o, p);
+}
+function _getPrototypeOf(o) {
+  _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) {
+    return o.__proto__ || Object.getPrototypeOf(o);
+  };
+  return _getPrototypeOf(o);
+}
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -1048,18 +1716,22 @@ __webpack_require__.r(__webpack_exports__);
 function wrapArray(subj) {
   return Array.isArray(subj) ? subj : [subj];
 }
-class UnreachableCaseError extends Error {
-  constructor(val) {
-    super("Unreachable case: ".concat(val));
+var UnreachableCaseError = /*#__PURE__*/function (_Error) {
+  _inherits(UnreachableCaseError, _Error);
+  var _super = _createSuper(UnreachableCaseError);
+  function UnreachableCaseError(val) {
+    _classCallCheck(this, UnreachableCaseError);
+    return _super.call(this, "Unreachable case: ".concat(val));
   }
-}
+  return _createClass(UnreachableCaseError);
+}( /*#__PURE__*/_wrapNativeSuper(Error));
 
 /***/ }),
 
 /***/ "../../core/public/core_app/images/bg_bottom_branded.svg":
-/*!******************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/src/core/public/core_app/images/bg_bottom_branded.svg ***!
-  \******************************************************************************************************************/
+/*!************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/src/core/public/core_app/images/bg_bottom_branded.svg ***!
+  \************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -1068,9 +1740,9 @@ module.exports = "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5v
 /***/ }),
 
 /***/ "../../core/public/core_app/images/bg_bottom_branded_dark.svg":
-/*!***********************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/src/core/public/core_app/images/bg_bottom_branded_dark.svg ***!
-  \***********************************************************************************************************************/
+/*!*****************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/src/core/public/core_app/images/bg_bottom_branded_dark.svg ***!
+  \*****************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -1079,9 +1751,9 @@ module.exports = "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5v
 /***/ }),
 
 /***/ "../../core/public/core_app/images/bg_top_branded.svg":
-/*!***************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/src/core/public/core_app/images/bg_top_branded.svg ***!
-  \***************************************************************************************************************/
+/*!*********************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/src/core/public/core_app/images/bg_top_branded.svg ***!
+  \*********************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -1090,9 +1762,9 @@ module.exports = "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5v
 /***/ }),
 
 /***/ "../../core/public/core_app/images/bg_top_branded_dark.svg":
-/*!********************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/src/core/public/core_app/images/bg_top_branded_dark.svg ***!
-  \********************************************************************************************************************/
+/*!**************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/src/core/public/core_app/images/bg_top_branded_dark.svg ***!
+  \**************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -1122,6 +1794,15 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./opensearch_dashboards_services */ "./public/application/opensearch_dashboards_services.ts");
 /* harmony import */ var _index_scss__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./index.scss */ "./public/application/index.scss");
 /* harmony import */ var _index_scss__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(_index_scss__WEBPACK_IMPORTED_MODULE_6__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -1160,49 +1841,56 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const renderApp = async (element, coreStart, history) => {
-  const homeTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('home.breadcrumbs.homeTitle', {
-    defaultMessage: 'Home'
-  });
-  const {
-    featureCatalogue,
-    chrome
-  } = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_5__["getServices"])();
-  const navLinks = chrome.navLinks.getAll();
+var renderApp = /*#__PURE__*/function () {
+  var _ref = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(element, coreStart, history) {
+    var homeTitle, _getServices, featureCatalogue, chrome, navLinks, directories, solutions, unlisten;
+    return _regeneratorRuntime().wrap(function _callee$(_context) {
+      while (1) switch (_context.prev = _context.next) {
+        case 0:
+          homeTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('home.breadcrumbs.homeTitle', {
+            defaultMessage: 'Home'
+          });
+          _getServices = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_5__["getServices"])(), featureCatalogue = _getServices.featureCatalogue, chrome = _getServices.chrome;
+          navLinks = chrome.navLinks.getAll(); // all the directories could be get in "start" phase of plugin after all of the legacy plugins will be moved to a NP
+          directories = featureCatalogue.get(); // Filters solutions by available nav links
+          solutions = featureCatalogue.getSolutions().filter(function (_ref2) {
+            var id = _ref2.id;
+            return navLinks.find(function (_ref3) {
+              var category = _ref3.category,
+                hidden = _ref3.hidden;
+              return !hidden && (category === null || category === void 0 ? void 0 : category.id) === id;
+            });
+          });
+          chrome.setBreadcrumbs([{
+            text: homeTitle
+          }]);
 
-  // all the directories could be get in "start" phase of plugin after all of the legacy plugins will be moved to a NP
-  const directories = featureCatalogue.get();
-
-  // Filters solutions by available nav links
-  const solutions = featureCatalogue.getSolutions().filter(({
-    id
-  }) => navLinks.find(({
-    category,
-    hidden
-  }) => !hidden && (category === null || category === void 0 ? void 0 : category.id) === id));
-  chrome.setBreadcrumbs([{
-    text: homeTitle
-  }]);
-
-  // dispatch synthetic hash change event to update hash history objects
-  // this is necessary because hash updates triggered by using popState won't trigger this event naturally.
-  // This must be called before the app is mounted to avoid call this after the redirect to default app logic kicks in
-  const unlisten = history.listen(location => {
-    window.dispatchEvent(new HashChangeEvent('hashchange'));
-  });
-  Object(react_dom__WEBPACK_IMPORTED_MODULE_1__["render"])( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_3__["OpenSearchDashboardsContextProvider"], {
-    services: {
-      ...coreStart
-    }
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_components_home_app__WEBPACK_IMPORTED_MODULE_4__["HomeApp"], {
-    directories: directories,
-    solutions: solutions
-  })), element);
-  return () => {
-    Object(react_dom__WEBPACK_IMPORTED_MODULE_1__["unmountComponentAtNode"])(element);
-    unlisten();
+          // dispatch synthetic hash change event to update hash history objects
+          // this is necessary because hash updates triggered by using popState won't trigger this event naturally.
+          // This must be called before the app is mounted to avoid call this after the redirect to default app logic kicks in
+          unlisten = history.listen(function (location) {
+            window.dispatchEvent(new HashChangeEvent('hashchange'));
+          });
+          Object(react_dom__WEBPACK_IMPORTED_MODULE_1__["render"])( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_3__["OpenSearchDashboardsContextProvider"], {
+            services: _objectSpread({}, coreStart)
+          }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_components_home_app__WEBPACK_IMPORTED_MODULE_4__["HomeApp"], {
+            directories: directories,
+            solutions: solutions
+          })), element);
+          return _context.abrupt("return", function () {
+            Object(react_dom__WEBPACK_IMPORTED_MODULE_1__["unmountComponentAtNode"])(element);
+            unlisten();
+          });
+        case 9:
+        case "end":
+          return _context.stop();
+      }
+    }, _callee);
+  }));
+  return function renderApp(_x, _x2, _x3) {
+    return _ref.apply(this, arguments);
   };
-};
+}();
 
 /***/ }),
 
@@ -1248,16 +1936,17 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const createAppNavigationHandler = targetUrl => event => {
-  if (event.altKey || event.metaKey || event.ctrlKey) {
-    return;
-  }
-  const {
-    application,
-    addBasePath
-  } = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_0__["getServices"])();
-  event.preventDefault();
-  application.navigateToUrl(addBasePath(targetUrl));
+var createAppNavigationHandler = function createAppNavigationHandler(targetUrl) {
+  return function (event) {
+    if (event.altKey || event.metaKey || event.ctrlKey) {
+      return;
+    }
+    var _getServices = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_0__["getServices"])(),
+      application = _getServices.application,
+      addBasePath = _getServices.addBasePath;
+    event.preventDefault();
+    application.navigateToUrl(addBasePath(targetUrl));
+  };
 };
 
 /***/ }),
@@ -1285,9 +1974,20 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! @osd/i18n/react */ "@osd/i18n/react");
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_6__);
 /* harmony import */ var _app_navigation_handler__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./app_navigation_handler */ "./public/application/components/app_navigation_handler.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -1326,37 +2026,45 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-const ALL_TAB_ID = 'all';
-const OTHERS_TAB_ID = 'others';
-const isOtherCategory = directory => {
+var ALL_TAB_ID = 'all';
+var OTHERS_TAB_ID = 'others';
+var isOtherCategory = function isOtherCategory(directory) {
   return directory.category !== _services__WEBPACK_IMPORTED_MODULE_4__["FeatureCatalogueCategory"].DATA && directory.category !== _services__WEBPACK_IMPORTED_MODULE_4__["FeatureCatalogueCategory"].ADMIN;
 };
-class FeatureDirectory extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Component {
-  constructor(props) {
-    super(props);
-    _defineProperty(this, "onSelectedTabChanged", id => {
-      this.setState({
+var FeatureDirectory = /*#__PURE__*/function (_React$Component) {
+  _inherits(FeatureDirectory, _React$Component);
+  var _super = _createSuper(FeatureDirectory);
+  function FeatureDirectory(props) {
+    var _this;
+    _classCallCheck(this, FeatureDirectory);
+    _this = _super.call(this, props);
+    _defineProperty(_assertThisInitialized(_this), "onSelectedTabChanged", function (id) {
+      _this.setState({
         selectedTabId: id
       });
     });
-    _defineProperty(this, "renderTabs", () => {
-      return this.tabs.map((tab, index) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiTab"], {
-        "data-test-subj": `tab-${tab.id}`,
-        onClick: () => this.onSelectedTabChanged(tab.id),
-        isSelected: tab.id === this.state.selectedTabId,
-        key: index
-      }, tab.name));
+    _defineProperty(_assertThisInitialized(_this), "renderTabs", function () {
+      return _this.tabs.map(function (tab, index) {
+        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiTab"], {
+          "data-test-subj": "tab-".concat(tab.id),
+          onClick: function onClick() {
+            return _this.onSelectedTabChanged(tab.id);
+          },
+          isSelected: tab.id === _this.state.selectedTabId,
+          key: index
+        }, tab.name);
+      });
     });
-    _defineProperty(this, "renderDirectories", () => {
-      return this.props.directories.filter(directory => {
-        if (this.state.selectedTabId === ALL_TAB_ID) {
+    _defineProperty(_assertThisInitialized(_this), "renderDirectories", function () {
+      return _this.props.directories.filter(function (directory) {
+        if (_this.state.selectedTabId === ALL_TAB_ID) {
           return true;
         }
-        if (this.state.selectedTabId === OTHERS_TAB_ID) {
+        if (_this.state.selectedTabId === OTHERS_TAB_ID) {
           return isOtherCategory(directory);
         }
-        return this.state.selectedTabId === directory.category;
-      }).map(directory => {
+        return _this.state.selectedTabId === directory.category;
+      }).map(function (directory) {
         return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
           key: directory.id
         }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_synopsis__WEBPACK_IMPORTED_MODULE_2__["Synopsis"], {
@@ -1365,12 +2073,12 @@ class FeatureDirectory extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Comp
           description: directory.description,
           iconType: directory.icon,
           title: directory.title,
-          url: this.props.addBasePath(directory.path),
+          url: _this.props.addBasePath(directory.path),
           wrapInPanel: true
         }));
       });
     });
-    this.tabs = [{
+    _this.tabs = [{
       id: ALL_TAB_ID,
       name: _osd_i18n__WEBPACK_IMPORTED_MODULE_5__["i18n"].translate('home.directory.tabs.allTitle', {
         defaultMessage: 'All'
@@ -1387,36 +2095,41 @@ class FeatureDirectory extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Comp
       })
     }];
     if (props.directories.some(isOtherCategory)) {
-      this.tabs.push({
+      _this.tabs.push({
         id: OTHERS_TAB_ID,
         name: _osd_i18n__WEBPACK_IMPORTED_MODULE_5__["i18n"].translate('home.directory.tabs.otherTitle', {
           defaultMessage: 'Other'
         })
       });
     }
-    this.state = {
+    _this.state = {
       selectedTabId: ALL_TAB_ID
     };
+    return _this;
   }
-  render() {
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiPage"], {
-      restrictWidth: 1200
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiPageBody"], {
-      component: "main"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiTitle"], {
-      size: "l"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h1", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_6__["FormattedMessage"], {
-      id: "home.directory.directoryTitle",
-      defaultMessage: "Directory"
-    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiSpacer"], {
-      size: "m"
-    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiTabs"], {
-      className: "homeDirectoryTabs"
-    }, this.renderTabs()), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiSpacer"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexGrid"], {
-      columns: 4
-    }, this.renderDirectories())));
-  }
-}
+  _createClass(FeatureDirectory, [{
+    key: "render",
+    value: function render() {
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiPage"], {
+        restrictWidth: 1200
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiPageBody"], {
+        component: "main"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiTitle"], {
+        size: "l"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h1", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_6__["FormattedMessage"], {
+        id: "home.directory.directoryTitle",
+        defaultMessage: "Directory"
+      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiSpacer"], {
+        size: "m"
+      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiTabs"], {
+        className: "homeDirectoryTabs"
+      }, this.renderTabs()), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiSpacer"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexGrid"], {
+        columns: 4
+      }, this.renderDirectories())));
+    }
+  }]);
+  return FeatureDirectory;
+}(react__WEBPACK_IMPORTED_MODULE_0___default.a.Component);
 FeatureDirectory.propTypes = {
   addBasePath: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.func.isRequired,
   directories: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.arrayOf(prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.shape({
@@ -1506,37 +2219,34 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const RedirectToDefaultApp = () => {
-  Object(react_use__WEBPACK_IMPORTED_MODULE_12__["useMount"])(() => {
-    const {
-      urlForwarding
-    } = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_11__["getServices"])();
+var RedirectToDefaultApp = function RedirectToDefaultApp() {
+  Object(react_use__WEBPACK_IMPORTED_MODULE_12__["useMount"])(function () {
+    var _getServices = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_11__["getServices"])(),
+      urlForwarding = _getServices.urlForwarding;
     urlForwarding.navigateToDefaultApp();
   });
   return null;
 };
-function HomeApp({
-  directories,
-  solutions
-}) {
-  const {
-    savedObjectsClient,
-    getBasePath,
-    addBasePath,
-    environmentService,
-    telemetry,
-    uiSettings
-  } = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_11__["getServices"])();
-  const environment = environmentService.getEnvironment();
-  const isCloudEnabled = environment.cloud;
-  const renderTutorialDirectory = props => {
+function HomeApp(_ref) {
+  var directories = _ref.directories,
+    solutions = _ref.solutions;
+  var _getServices2 = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_11__["getServices"])(),
+    savedObjectsClient = _getServices2.savedObjectsClient,
+    getBasePath = _getServices2.getBasePath,
+    addBasePath = _getServices2.addBasePath,
+    environmentService = _getServices2.environmentService,
+    telemetry = _getServices2.telemetry,
+    uiSettings = _getServices2.uiSettings;
+  var environment = environmentService.getEnvironment();
+  var isCloudEnabled = environment.cloud;
+  var renderTutorialDirectory = function renderTutorialDirectory(props) {
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_tutorial_directory__WEBPACK_IMPORTED_MODULE_6__["TutorialDirectory"], {
       addBasePath: addBasePath,
       openTab: props.match.params.tab,
       isCloudEnabled: isCloudEnabled
     });
   };
-  const renderTutorial = props => {
+  var renderTutorial = function renderTutorial(props) {
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_tutorial_tutorial__WEBPACK_IMPORTED_MODULE_7__["Tutorial"], {
       addBasePath: addBasePath,
       isCloudEnabled: isCloudEnabled,
@@ -1546,7 +2256,7 @@ function HomeApp({
       bulkCreate: savedObjectsClient.bulkCreate
     });
   };
-  const legacyHome = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_legacy_home__WEBPACK_IMPORTED_MODULE_3__["Home"], {
+  var legacyHome = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_legacy_home__WEBPACK_IMPORTED_MODULE_3__["Home"], {
     addBasePath: addBasePath,
     directories: directories,
     solutions: solutions,
@@ -1555,7 +2265,7 @@ function HomeApp({
     urlBasePath: getBasePath(),
     telemetry: telemetry
   });
-  const homepage = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_homepage__WEBPACK_IMPORTED_MODULE_4__["Homepage"], null);
+  var homepage = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_homepage__WEBPACK_IMPORTED_MODULE_4__["Homepage"], null);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_1__["I18nProvider"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react_router_dom__WEBPACK_IMPORTED_MODULE_8__["HashRouter"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react_router_dom__WEBPACK_IMPORTED_MODULE_8__["Switch"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react_router_dom__WEBPACK_IMPORTED_MODULE_8__["Route"], {
     path: "/tutorial/:id",
     render: renderTutorial
@@ -1634,6 +2344,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _common_constants__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../../../common/constants */ "./common/constants.ts");
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../../../../../opensearch_dashboards_react/public */ "plugin/opensearchDashboardsReact/public");
 /* harmony import */ var _opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_5__);
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -1645,24 +2361,22 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const Footer = () => {
+var Footer = function Footer() {
   var _application$capabili;
-  const [defaultRoute, setDefaultRoute] = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_5__["useUiSetting$"])('defaultRoute');
-  const {
-    services: {
-      application,
-      notifications: {
-        toasts
-      }
-    }
-  } = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_5__["useOpenSearchDashboards"])();
-  const getUrlForApp = application.getUrlForApp;
-  const {
-    show,
-    save
-  } = (_application$capabili = application.capabilities.advancedSettings) !== null && _application$capabili !== void 0 ? _application$capabili : {};
-  const isAdvancedSettingsEnabled = show && save;
-  const defaultRouteButton = defaultRoute === _common_constants__WEBPACK_IMPORTED_MODULE_4__["HOME_APP_BASE_PATH"] ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_5__["RedirectAppLinks"], {
+  var _useUiSetting$ = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_5__["useUiSetting$"])('defaultRoute'),
+    _useUiSetting$2 = _slicedToArray(_useUiSetting$, 2),
+    defaultRoute = _useUiSetting$2[0],
+    setDefaultRoute = _useUiSetting$2[1];
+  var _useOpenSearchDashboa = Object(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_5__["useOpenSearchDashboards"])(),
+    _useOpenSearchDashboa2 = _useOpenSearchDashboa.services,
+    application = _useOpenSearchDashboa2.application,
+    toasts = _useOpenSearchDashboa2.notifications.toasts;
+  var getUrlForApp = application.getUrlForApp;
+  var _ref = (_application$capabili = application.capabilities.advancedSettings) !== null && _application$capabili !== void 0 ? _application$capabili : {},
+    show = _ref.show,
+    save = _ref.save;
+  var isAdvancedSettingsEnabled = show && save;
+  var defaultRouteButton = defaultRoute === _common_constants__WEBPACK_IMPORTED_MODULE_4__["HOME_APP_BASE_PATH"] ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_5__["RedirectAppLinks"], {
     application: application
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiButtonEmpty"], {
     flush: "both",
@@ -1677,7 +2391,7 @@ const Footer = () => {
   }))) : /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiButtonEmpty"], {
     flush: "both",
     iconType: "home",
-    onClick: () => {
+    onClick: function onClick() {
       setDefaultRoute(_common_constants__WEBPACK_IMPORTED_MODULE_4__["HOME_APP_BASE_PATH"]);
       toasts.addSuccess({
         title: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('home.footer.changeDefaultRouteSuccessToast', {
@@ -1749,9 +2463,8 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const HeroSection = ({
-  render
-}) => {
+var HeroSection = function HeroSection(_ref) {
+  var render = _ref.render;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiPanel"], {
     "data-test-subj": "homepageHeroSection"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_lazy_render__WEBPACK_IMPORTED_MODULE_2__["LazyRender"], {
@@ -1788,6 +2501,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _section__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./section */ "./public/application/components/homepage/section.tsx");
 /* harmony import */ var _footer__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./footer */ "./public/application/components/homepage/footer.tsx");
 /* harmony import */ var _welcome__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../welcome */ "./public/application/components/welcome.tsx");
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -1804,98 +2523,107 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const KEY_ENABLE_WELCOME = 'home:welcome:show';
-const useHomepage = () => {
-  const {
-    sectionTypes
-  } = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_6__["getServices"])();
-  const [heroes, setHeroes] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])();
-  const [sections, setSections] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])();
-  const [error, setError] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])();
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
-    const homepage = sectionTypes.getHomepage();
-    const subscriptions = new rxjs__WEBPACK_IMPORTED_MODULE_2__["Subscription"]();
+var KEY_ENABLE_WELCOME = 'home:welcome:show';
+var useHomepage = function useHomepage() {
+  var _getServices = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_6__["getServices"])(),
+    sectionTypes = _getServices.sectionTypes;
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(),
+    _useState2 = _slicedToArray(_useState, 2),
+    heroes = _useState2[0],
+    setHeroes = _useState2[1];
+  var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(),
+    _useState4 = _slicedToArray(_useState3, 2),
+    sections = _useState4[0],
+    setSections = _useState4[1];
+  var _useState5 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(),
+    _useState6 = _slicedToArray(_useState5, 2),
+    error = _useState6[0],
+    setError = _useState6[1];
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
+    var homepage = sectionTypes.getHomepage();
+    var subscriptions = new rxjs__WEBPACK_IMPORTED_MODULE_2__["Subscription"]();
     subscriptions.add(homepage.heroes$.subscribe(setHeroes));
     subscriptions.add(homepage.sections$.subscribe(setSections));
     subscriptions.add(homepage.error$.subscribe(setError));
-    return () => {
+    return function () {
       subscriptions.unsubscribe();
       homepage.cleanup();
     };
   }, [sectionTypes]);
-  const isLoading = !heroes && !sections;
+  var isLoading = !heroes && !sections;
   return {
-    heroes,
-    sections,
-    error,
-    isLoading
+    heroes: heroes,
+    sections: sections,
+    error: error,
+    isLoading: isLoading
   };
 };
-const useShowWelcome = () => {
-  const [isLoading, setIsLoading] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(true);
-  const [isNewInstance, setIsNewInstance] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false);
-  const {
-    homeConfig,
-    savedObjectsClient
-  } = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_6__["getServices"])();
-  const [isWelcomeEnabled, setIsWelcomeEnabled] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(!(homeConfig.disableWelcomeScreen || localStorage.getItem(KEY_ENABLE_WELCOME) === 'false'));
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+var useShowWelcome = function useShowWelcome() {
+  var _useState7 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(true),
+    _useState8 = _slicedToArray(_useState7, 2),
+    isLoading = _useState8[0],
+    setIsLoading = _useState8[1];
+  var _useState9 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false),
+    _useState10 = _slicedToArray(_useState9, 2),
+    isNewInstance = _useState10[0],
+    setIsNewInstance = _useState10[1];
+  var _getServices2 = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_6__["getServices"])(),
+    homeConfig = _getServices2.homeConfig,
+    savedObjectsClient = _getServices2.savedObjectsClient;
+  var _useState11 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(!(homeConfig.disableWelcomeScreen || localStorage.getItem(KEY_ENABLE_WELCOME) === 'false')),
+    _useState12 = _slicedToArray(_useState11, 2),
+    isWelcomeEnabled = _useState12[0],
+    setIsWelcomeEnabled = _useState12[1];
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     if (!isWelcomeEnabled) {
       setIsLoading(false);
       return;
     }
-    const timeout = setTimeout(() => {
+    var timeout = setTimeout(function () {
       setIsLoading(false);
       setIsWelcomeEnabled(false);
     }, 500);
     savedObjectsClient.find({
       type: 'index-pattern',
       fields: ['title'],
-      search: `*`,
+      search: "*",
       searchFields: ['title'],
       perPage: 1
-    }).then(resp => {
+    }).then(function (resp) {
       setIsLoading(false);
       setIsNewInstance(resp.total === 0);
       clearTimeout(timeout);
     });
-    return () => {
+    return function () {
       clearTimeout(timeout);
     };
   }, [isWelcomeEnabled, savedObjectsClient]);
   return {
-    isLoading,
+    isLoading: isLoading,
     showWelcome: isWelcomeEnabled && isNewInstance,
-    onSkip: () => {
+    onSkip: function onSkip() {
       localStorage.setItem(KEY_ENABLE_WELCOME, 'false');
       setIsWelcomeEnabled(false);
     }
   };
 };
-const Content = () => {
-  const {
-    heroes,
-    sections,
-    error,
-    isLoading: isHomepageLoading
-  } = useHomepage();
-  const {
-    chrome: {
-      logos
-    },
-    getBasePath,
-    injectedMetadata: {
-      getBranding
-    },
-    telemetry,
-    toastNotifications
-  } = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_6__["getServices"])();
-  const {
-    isLoading: isWelcomeLoading,
-    showWelcome,
-    onSkip
-  } = useShowWelcome();
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+var Content = function Content() {
+  var _useHomepage = useHomepage(),
+    heroes = _useHomepage.heroes,
+    sections = _useHomepage.sections,
+    error = _useHomepage.error,
+    isHomepageLoading = _useHomepage.isLoading;
+  var _getServices3 = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_6__["getServices"])(),
+    logos = _getServices3.chrome.logos,
+    getBasePath = _getServices3.getBasePath,
+    getBranding = _getServices3.injectedMetadata.getBranding,
+    telemetry = _getServices3.telemetry,
+    toastNotifications = _getServices3.toastNotifications;
+  var _useShowWelcome = useShowWelcome(),
+    isWelcomeLoading = _useShowWelcome.isLoading,
+    showWelcome = _useShowWelcome.showWelcome,
+    onSkip = _useShowWelcome.onSkip;
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     if (!error) {
       return;
     }
@@ -1960,36 +2688,32 @@ const Content = () => {
       logos: logos
     });
   }
-  const hero = heroes === null || heroes === void 0 ? void 0 : heroes[0];
+  var hero = heroes === null || heroes === void 0 ? void 0 : heroes[0];
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, hero && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_hero_section__WEBPACK_IMPORTED_MODULE_7__["HeroSection"], {
     render: hero.render
-  }), sections === null || sections === void 0 ? void 0 : sections.map(({
-    render,
-    title,
-    description,
-    links
-  }, i) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_section__WEBPACK_IMPORTED_MODULE_8__["Section"], {
-    key: i,
-    title: title,
-    description: description,
-    links: links,
-    render: render
-  })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_5__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_footer__WEBPACK_IMPORTED_MODULE_9__["Footer"], null));
+  }), sections === null || sections === void 0 ? void 0 : sections.map(function (_ref, i) {
+    var render = _ref.render,
+      title = _ref.title,
+      description = _ref.description,
+      links = _ref.links;
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_section__WEBPACK_IMPORTED_MODULE_8__["Section"], {
+      key: i,
+      title: title,
+      description: description,
+      links: links,
+      render: render
+    });
+  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_5__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_footer__WEBPACK_IMPORTED_MODULE_9__["Footer"], null));
 };
-const Homepage = () => {
+var Homepage = function Homepage() {
   var _branding$mark, _branding$mark2;
-  const {
-    application: {
-      getUrlForApp
-    },
-    chrome,
-    injectedMetadata: {
-      getBranding
-    }
-  } = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_6__["getServices"])();
-  const branding = getBranding();
+  var _getServices4 = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_6__["getServices"])(),
+    getUrlForApp = _getServices4.application.getUrlForApp,
+    chrome = _getServices4.chrome,
+    getBranding = _getServices4.injectedMetadata.getBranding;
+  var branding = getBranding();
   // TODO: is there a better way to check if the title is custom?
-  const title = branding.applicationTitle !== 'OpenSearch Dashboards' ? _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('home.customBrandingTitle', {
+  var title = branding.applicationTitle !== 'OpenSearch Dashboards' ? _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('home.customBrandingTitle', {
     defaultMessage: '{title} - Home',
     values: {
       title: branding.applicationTitle
@@ -1997,15 +2721,15 @@ const Homepage = () => {
   }) : _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('home.title', {
     defaultMessage: 'Home'
   });
-  const mark = branding.darkMode && ((_branding$mark = branding.mark) === null || _branding$mark === void 0 ? void 0 : _branding$mark.darkModeUrl) || ((_branding$mark2 = branding.mark) === null || _branding$mark2 === void 0 ? void 0 : _branding$mark2.defaultUrl);
-  Object(react_use__WEBPACK_IMPORTED_MODULE_1__["useMount"])(() => {
+  var mark = branding.darkMode && ((_branding$mark = branding.mark) === null || _branding$mark === void 0 ? void 0 : _branding$mark.darkModeUrl) || ((_branding$mark2 = branding.mark) === null || _branding$mark2 === void 0 ? void 0 : _branding$mark2.defaultUrl);
+  Object(react_use__WEBPACK_IMPORTED_MODULE_1__["useMount"])(function () {
     chrome.setBreadcrumbs([{
       text: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('home.breadcrumbs.homeTitle', {
         defaultMessage: 'Home'
       })
     }]);
   });
-  const sideItems = [/*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_5__["EuiButtonEmpty"], {
+  var sideItems = [/*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_5__["EuiButtonEmpty"], {
     iconType: "wrench",
     href: getUrlForApp('dev_tools', {
       path: '#/console'
@@ -2095,13 +2819,12 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const LazyRender = ({
-  render
-}) => {
-  const ref = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(null);
+var LazyRender = function LazyRender(_ref) {
+  var render = _ref.render;
+  var ref = Object(react__WEBPACK_IMPORTED_MODULE_0__["useRef"])(null);
 
   // by using a useEffect here, we should be getting both defered rendering and also get the unmount behavior
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     if (!ref.current) {
       return;
     }
@@ -2139,6 +2862,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _lazy_render__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./lazy_render */ "./public/application/components/homepage/lazy_render.tsx");
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * Copyright OpenSearch Contributors
  * SPDX-License-Identifier: Apache-2.0
@@ -2148,36 +2877,45 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 
-const Section = ({
-  render,
-  title,
-  description,
-  links
-}) => {
-  const [isExpanded, setExpanded] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(true);
-  const hasDescription = !!description;
-  const hasLinks = Array.isArray(links) && links.length > 0;
-  const hasDescriptionSection = hasDescription || hasLinks;
-  const hasDescriptionSpacer = hasDescription && hasLinks;
-  const toggleExpanded = () => setExpanded(expanded => !expanded);
-  const memoizedContent = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexGroup"], {
-    direction: "row",
-    "data-test-subj": "homepageSectionContent"
-  }, hasDescriptionSection && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], {
-    grow: 1
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiText"], null, description), hasDescriptionSpacer && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiSpacer"], null), hasLinks && links.map(({
-    label,
-    url,
-    props
-  }, i) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiLink"], _extends({
-    key: i
-  }, props, {
-    href: url
-  }), label))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], {
-    grow: 3
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_lazy_render__WEBPACK_IMPORTED_MODULE_3__["LazyRender"], {
-    render: render
-  }))), [description, hasDescriptionSection, hasDescriptionSpacer, hasLinks, links, render]);
+var Section = function Section(_ref) {
+  var render = _ref.render,
+    title = _ref.title,
+    description = _ref.description,
+    links = _ref.links;
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(true),
+    _useState2 = _slicedToArray(_useState, 2),
+    isExpanded = _useState2[0],
+    setExpanded = _useState2[1];
+  var hasDescription = !!description;
+  var hasLinks = Array.isArray(links) && links.length > 0;
+  var hasDescriptionSection = hasDescription || hasLinks;
+  var hasDescriptionSpacer = hasDescription && hasLinks;
+  var toggleExpanded = function toggleExpanded() {
+    return setExpanded(function (expanded) {
+      return !expanded;
+    });
+  };
+  var memoizedContent = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexGroup"], {
+      direction: "row",
+      "data-test-subj": "homepageSectionContent"
+    }, hasDescriptionSection && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], {
+      grow: 1
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiText"], null, description), hasDescriptionSpacer && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiSpacer"], null), hasLinks && links.map(function (_ref2, i) {
+      var label = _ref2.label,
+        url = _ref2.url,
+        props = _ref2.props;
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiLink"], _extends({
+        key: i
+      }, props, {
+        href: url
+      }), label);
+    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], {
+      grow: 3
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_lazy_render__WEBPACK_IMPORTED_MODULE_3__["LazyRender"], {
+      render: render
+    })));
+  }, [description, hasDescriptionSection, hasDescriptionSpacer, hasLinks, links, render]);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiPanel"], {
     hasBorder: false,
     hasShadow: false,
@@ -2270,38 +3008,41 @@ __webpack_require__.r(__webpack_exports__);
 
 // @ts-expect-error untyped component
 
-const AddData = ({
-  addBasePath,
-  features
-}) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("section", {
-  className: "homDataAdd",
-  "aria-labelledby": "homDataAdd__title"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexGroup"], {
-  alignItems: "center"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], {
-  grow: 1
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiTitle"], {
-  size: "s"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h2", {
-  id: "homDataAdd__title"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
-  id: "home.addData.sectionTitle",
-  defaultMessage: "Ingest your data"
-}))))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiSpacer"], {
-  size: "m"
-}), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexGroup"], {
-  className: "homDataAdd__content"
-}, features.map(feature => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], {
-  key: feature.id
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_synopsis__WEBPACK_IMPORTED_MODULE_5__["Synopsis"], {
-  id: feature.id,
-  onClick: Object(_app_navigation_handler__WEBPACK_IMPORTED_MODULE_4__["createAppNavigationHandler"])(feature.path),
-  description: feature.description,
-  iconType: feature.icon,
-  title: feature.title,
-  url: addBasePath(feature.path),
-  wrapInPanel: true
-})))));
+var AddData = function AddData(_ref) {
+  var addBasePath = _ref.addBasePath,
+    features = _ref.features;
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("section", {
+    className: "homDataAdd",
+    "aria-labelledby": "homDataAdd__title"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexGroup"], {
+    alignItems: "center"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], {
+    grow: 1
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiTitle"], {
+    size: "s"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h2", {
+    id: "homDataAdd__title"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
+    id: "home.addData.sectionTitle",
+    defaultMessage: "Ingest your data"
+  }))))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiSpacer"], {
+    size: "m"
+  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexGroup"], {
+    className: "homDataAdd__content"
+  }, features.map(function (feature) {
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], {
+      key: feature.id
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_synopsis__WEBPACK_IMPORTED_MODULE_5__["Synopsis"], {
+      id: feature.id,
+      onClick: Object(_app_navigation_handler__WEBPACK_IMPORTED_MODULE_4__["createAppNavigationHandler"])(feature.path),
+      description: feature.description,
+      iconType: feature.icon,
+      title: feature.title,
+      url: addBasePath(feature.path),
+      wrapInPanel: true
+    }));
+  })));
+};
 AddData.propTypes = {
   addBasePath: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.func.isRequired,
   features: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.arrayOf(prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.shape({
@@ -2394,9 +3135,25 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _new_theme_modal__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ../new_theme_modal */ "./public/application/components/new_theme_modal.tsx");
 /* harmony import */ var _solutions_section__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./solutions_section */ "./public/application/components/legacy/solutions_section/index.ts");
 /* harmony import */ var _welcome__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ../welcome */ "./public/application/components/welcome.tsx");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -2441,181 +3198,221 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-const KEY_ENABLE_WELCOME = 'home:welcome:show';
-const KEY_ENABLE_NEW_THEME_MODAL = 'home:newThemeModal:show';
-class Home extends react__WEBPACK_IMPORTED_MODULE_0__["Component"] {
-  constructor(props) {
-    super(props);
-    _defineProperty(this, "fetchIsNewOpenSearchDashboardsInstance", async () => {
-      try {
-        // Set a max-time on this query so we don't hang the page too long...
-        // Worst case, we don't show the welcome screen when we should.
-        setTimeout(() => {
-          if (this.state.isLoading) {
-            this.setState({
-              isWelcomeEnabled: false
+var KEY_ENABLE_WELCOME = 'home:welcome:show';
+var KEY_ENABLE_NEW_THEME_MODAL = 'home:newThemeModal:show';
+var Home = /*#__PURE__*/function (_Component) {
+  _inherits(Home, _Component);
+  var _super = _createSuper(Home);
+  function Home(props) {
+    var _this;
+    _classCallCheck(this, Home);
+    _this = _super.call(this, props);
+    _defineProperty(_assertThisInitialized(_this), "fetchIsNewOpenSearchDashboardsInstance", /*#__PURE__*/_asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee() {
+      var resp;
+      return _regeneratorRuntime().wrap(function _callee$(_context) {
+        while (1) switch (_context.prev = _context.next) {
+          case 0:
+            _context.prev = 0;
+            // Set a max-time on this query so we don't hang the page too long...
+            // Worst case, we don't show the welcome screen when we should.
+            setTimeout(function () {
+              if (_this.state.isLoading) {
+                _this.setState({
+                  isWelcomeEnabled: false
+                });
+              }
+            }, 500);
+            _context.next = 4;
+            return _this.props.find({
+              type: 'index-pattern',
+              fields: ['title'],
+              search: "*",
+              search_fields: ['title'],
+              perPage: 1
             });
-          }
-        }, 500);
-        const resp = await this.props.find({
-          type: 'index-pattern',
-          fields: ['title'],
-          search: `*`,
-          search_fields: ['title'],
-          perPage: 1
-        });
-        this.endLoading({
-          isNewOpenSearchDashboardsInstance: resp.total === 0
-        });
-      } catch (err) {
-        // An error here is relatively unimportant, as it only means we don't provide
-        // some UI niceties.
-        this.endLoading();
-      }
-    });
-    _defineProperty(this, "endLoading", (state = {}) => {
-      if (this._isMounted) {
-        this.setState({
-          ...state,
+          case 4:
+            resp = _context.sent;
+            _this.endLoading({
+              isNewOpenSearchDashboardsInstance: resp.total === 0
+            });
+            _context.next = 11;
+            break;
+          case 8:
+            _context.prev = 8;
+            _context.t0 = _context["catch"](0);
+            // An error here is relatively unimportant, as it only means we don't provide
+            // some UI niceties.
+            _this.endLoading();
+          case 11:
+          case "end":
+            return _context.stop();
+        }
+      }, _callee, null, [[0, 8]]);
+    })));
+    _defineProperty(_assertThisInitialized(_this), "endLoading", function () {
+      var state = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
+      if (_this._isMounted) {
+        _this.setState(_objectSpread(_objectSpread({}, state), {}, {
           isLoading: false
-        });
+        }));
       }
     });
-    _defineProperty(this, "skipWelcome", () => {
-      this.props.localStorage.setItem(KEY_ENABLE_WELCOME, 'false');
-      this._isMounted && this.setState({
+    _defineProperty(_assertThisInitialized(_this), "skipWelcome", function () {
+      _this.props.localStorage.setItem(KEY_ENABLE_WELCOME, 'false');
+      _this._isMounted && _this.setState({
         isWelcomeEnabled: false
       });
     });
-    _defineProperty(this, "dismissNewThemeModal", () => {
-      this.props.localStorage.setItem(KEY_ENABLE_NEW_THEME_MODAL, 'false');
-      this._isMounted && this.setState({
+    _defineProperty(_assertThisInitialized(_this), "dismissNewThemeModal", function () {
+      _this.props.localStorage.setItem(KEY_ENABLE_NEW_THEME_MODAL, 'false');
+      _this._isMounted && _this.setState({
         isNewThemeModalEnabled: false
       });
     });
-    _defineProperty(this, "onCloseNewThemeModal", () => {
-      this.dismissNewThemeModal();
+    _defineProperty(_assertThisInitialized(_this), "onCloseNewThemeModal", function () {
+      _this.dismissNewThemeModal();
     });
-    _defineProperty(this, "findDirectoryById", id => this.props.directories.find(directory => directory.id === id));
-    _defineProperty(this, "getFeaturesByCategory", category => this.props.directories.filter(directory => directory.showOnHomePage && directory.category === category).sort((directoryA, directoryB) => directoryA.order - directoryB.order));
-    const isWelcomeEnabled = !(Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_8__["getServices"])().homeConfig.disableWelcomeScreen || props.localStorage.getItem(KEY_ENABLE_WELCOME) === 'false');
-    const isNewThemeModalEnabled = !(Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_8__["getServices"])().uiSettings.get('theme:version') === 'v7' || Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_8__["getServices"])().homeConfig.disableNewThemeModal || props.localStorage.getItem(KEY_ENABLE_NEW_THEME_MODAL) === 'false');
-    const body = document.querySelector('body');
+    _defineProperty(_assertThisInitialized(_this), "findDirectoryById", function (id) {
+      return _this.props.directories.find(function (directory) {
+        return directory.id === id;
+      });
+    });
+    _defineProperty(_assertThisInitialized(_this), "getFeaturesByCategory", function (category) {
+      return _this.props.directories.filter(function (directory) {
+        return directory.showOnHomePage && directory.category === category;
+      }).sort(function (directoryA, directoryB) {
+        return directoryA.order - directoryB.order;
+      });
+    });
+    var isWelcomeEnabled = !(Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_8__["getServices"])().homeConfig.disableWelcomeScreen || props.localStorage.getItem(KEY_ENABLE_WELCOME) === 'false');
+    var isNewThemeModalEnabled = !(Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_8__["getServices"])().uiSettings.get('theme:version') === 'v7' || Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_8__["getServices"])().homeConfig.disableNewThemeModal || props.localStorage.getItem(KEY_ENABLE_NEW_THEME_MODAL) === 'false');
+    var body = document.querySelector('body');
     body.classList.add('isHomPage');
-    this.state = {
+    _this.state = {
       // If welcome is enabled, we wait for loading to complete
       // before rendering. This prevents an annoying flickering
       // effect where home renders, and then a few ms after, the
       // welcome screen fades in.
       isLoading: isWelcomeEnabled,
       isNewOpenSearchDashboardsInstance: false,
-      isWelcomeEnabled,
-      isNewThemeModalEnabled
+      isWelcomeEnabled: isWelcomeEnabled,
+      isNewThemeModalEnabled: isNewThemeModalEnabled
     };
+    return _this;
   }
-  componentWillUnmount() {
-    this._isMounted = false;
-  }
-  componentDidMount() {
-    this._isMounted = true;
-    this.fetchIsNewOpenSearchDashboardsInstance();
-    const homeTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_4__["i18n"].translate('home.breadcrumbs.homeTitle', {
-      defaultMessage: 'Home'
-    });
-    Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_8__["getServices"])().chrome.setBreadcrumbs([{
-      text: homeTitle
-    }]);
-  }
-  renderNormal() {
-    const {
-      addBasePath,
-      solutions,
-      directories
-    } = this.props;
-    const {
-      isNewThemeModalEnabled
-    } = this.state;
-    const devTools = this.findDirectoryById('console');
-    const addDataFeatures = this.getFeaturesByCategory(_services__WEBPACK_IMPORTED_MODULE_7__["FeatureCatalogueCategory"].DATA);
-    const manageDataFeatures = this.getFeaturesByCategory(_services__WEBPACK_IMPORTED_MODULE_7__["FeatureCatalogueCategory"].ADMIN);
-
-    // Show card for console if none of the manage data plugins are available, most likely in OSS
-    if (manageDataFeatures.length < 1 && devTools) {
-      manageDataFeatures.push(devTools);
+  _createClass(Home, [{
+    key: "componentWillUnmount",
+    value: function componentWillUnmount() {
+      this._isMounted = false;
     }
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("main", {
-      "aria-labelledby": "osdOverviewPageHeader__title",
-      className: "homWrapper",
-      "data-test-subj": "homeApp"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_src_plugins_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_5__["OverviewPageHeader"], {
-      addBasePath: addBasePath,
-      overlap: solutions.length,
-      showDevToolsLink: true,
-      showManagementLink: true,
-      title: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
-        id: "home.header.title",
-        defaultMessage: "Home"
-      }),
-      branding: Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_8__["getServices"])().injectedMetadata.getBranding()
-    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
-      className: "homContent"
-    }, solutions.length ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_solutions_section__WEBPACK_IMPORTED_MODULE_12__["SolutionsSection"], {
-      addBasePath: addBasePath,
-      solutions: solutions,
-      directories: directories,
-      branding: Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_8__["getServices"])().injectedMetadata.getBranding(),
-      logos: Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_8__["getServices"])().chrome.logos
-    }) : null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexGroup"], {
-      className: `homData ${addDataFeatures.length === 1 && manageDataFeatures.length === 1 ? 'homData--compressed' : 'homData--expanded'}`
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_add_data__WEBPACK_IMPORTED_MODULE_9__["AddData"], {
-      addBasePath: addBasePath,
-      features: addDataFeatures
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_manage_data__WEBPACK_IMPORTED_MODULE_10__["ManageData"], {
-      addBasePath: addBasePath,
-      features: manageDataFeatures
-    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiHorizontalRule"], {
-      margin: "xl",
-      "aria-hidden": "true"
-    }), isNewThemeModalEnabled && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_new_theme_modal__WEBPACK_IMPORTED_MODULE_11__["NewThemeModal"], {
-      addBasePath: addBasePath,
-      onClose: this.onCloseNewThemeModal
-    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_src_plugins_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_5__["OverviewPageFooter"], {
-      addBasePath: addBasePath,
-      path: _common_constants__WEBPACK_IMPORTED_MODULE_6__["HOME_APP_BASE_PATH"]
-    })));
-  }
-
-  // For now, loading is just an empty page, as we'll show something
-  // in 250ms, no matter what, and a blank page prevents an odd flicker effect.
-  renderLoading() {
-    return '';
-  }
-  renderWelcome() {
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_welcome__WEBPACK_IMPORTED_MODULE_13__["Welcome"], {
-      onSkip: this.skipWelcome,
-      urlBasePath: this.props.urlBasePath,
-      telemetry: this.props.telemetry,
-      branding: Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_8__["getServices"])().injectedMetadata.getBranding(),
-      logos: Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_8__["getServices"])().chrome.logos
-    });
-  }
-  render() {
-    const {
-      isLoading,
-      isWelcomeEnabled,
-      isNewOpenSearchDashboardsInstance
-    } = this.state;
-    if (isWelcomeEnabled) {
-      if (isLoading) {
-        return this.renderLoading();
-      }
-      if (isNewOpenSearchDashboardsInstance) {
-        return this.renderWelcome();
-      }
+  }, {
+    key: "componentDidMount",
+    value: function componentDidMount() {
+      this._isMounted = true;
+      this.fetchIsNewOpenSearchDashboardsInstance();
+      var homeTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_4__["i18n"].translate('home.breadcrumbs.homeTitle', {
+        defaultMessage: 'Home'
+      });
+      Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_8__["getServices"])().chrome.setBreadcrumbs([{
+        text: homeTitle
+      }]);
     }
-    return this.renderNormal();
-  }
-}
+  }, {
+    key: "renderNormal",
+    value: function renderNormal() {
+      var _this$props = this.props,
+        addBasePath = _this$props.addBasePath,
+        solutions = _this$props.solutions,
+        directories = _this$props.directories;
+      var isNewThemeModalEnabled = this.state.isNewThemeModalEnabled;
+      var devTools = this.findDirectoryById('console');
+      var addDataFeatures = this.getFeaturesByCategory(_services__WEBPACK_IMPORTED_MODULE_7__["FeatureCatalogueCategory"].DATA);
+      var manageDataFeatures = this.getFeaturesByCategory(_services__WEBPACK_IMPORTED_MODULE_7__["FeatureCatalogueCategory"].ADMIN);
+
+      // Show card for console if none of the manage data plugins are available, most likely in OSS
+      if (manageDataFeatures.length < 1 && devTools) {
+        manageDataFeatures.push(devTools);
+      }
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("main", {
+        "aria-labelledby": "osdOverviewPageHeader__title",
+        className: "homWrapper",
+        "data-test-subj": "homeApp"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_src_plugins_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_5__["OverviewPageHeader"], {
+        addBasePath: addBasePath,
+        overlap: solutions.length,
+        showDevToolsLink: true,
+        showManagementLink: true,
+        title: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
+          id: "home.header.title",
+          defaultMessage: "Home"
+        }),
+        branding: Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_8__["getServices"])().injectedMetadata.getBranding()
+      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+        className: "homContent"
+      }, solutions.length ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_solutions_section__WEBPACK_IMPORTED_MODULE_12__["SolutionsSection"], {
+        addBasePath: addBasePath,
+        solutions: solutions,
+        directories: directories,
+        branding: Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_8__["getServices"])().injectedMetadata.getBranding(),
+        logos: Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_8__["getServices"])().chrome.logos
+      }) : null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexGroup"], {
+        className: "homData ".concat(addDataFeatures.length === 1 && manageDataFeatures.length === 1 ? 'homData--compressed' : 'homData--expanded')
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_add_data__WEBPACK_IMPORTED_MODULE_9__["AddData"], {
+        addBasePath: addBasePath,
+        features: addDataFeatures
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_manage_data__WEBPACK_IMPORTED_MODULE_10__["ManageData"], {
+        addBasePath: addBasePath,
+        features: manageDataFeatures
+      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiHorizontalRule"], {
+        margin: "xl",
+        "aria-hidden": "true"
+      }), isNewThemeModalEnabled && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_new_theme_modal__WEBPACK_IMPORTED_MODULE_11__["NewThemeModal"], {
+        addBasePath: addBasePath,
+        onClose: this.onCloseNewThemeModal
+      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_src_plugins_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_5__["OverviewPageFooter"], {
+        addBasePath: addBasePath,
+        path: _common_constants__WEBPACK_IMPORTED_MODULE_6__["HOME_APP_BASE_PATH"]
+      })));
+    }
+
+    // For now, loading is just an empty page, as we'll show something
+    // in 250ms, no matter what, and a blank page prevents an odd flicker effect.
+  }, {
+    key: "renderLoading",
+    value: function renderLoading() {
+      return '';
+    }
+  }, {
+    key: "renderWelcome",
+    value: function renderWelcome() {
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_welcome__WEBPACK_IMPORTED_MODULE_13__["Welcome"], {
+        onSkip: this.skipWelcome,
+        urlBasePath: this.props.urlBasePath,
+        telemetry: this.props.telemetry,
+        branding: Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_8__["getServices"])().injectedMetadata.getBranding(),
+        logos: Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_8__["getServices"])().chrome.logos
+      });
+    }
+  }, {
+    key: "render",
+    value: function render() {
+      var _this$state = this.state,
+        isLoading = _this$state.isLoading,
+        isWelcomeEnabled = _this$state.isWelcomeEnabled,
+        isNewOpenSearchDashboardsInstance = _this$state.isNewOpenSearchDashboardsInstance;
+      if (isWelcomeEnabled) {
+        if (isLoading) {
+          return this.renderLoading();
+        }
+        if (isNewOpenSearchDashboardsInstance) {
+          return this.renderWelcome();
+        }
+      }
+      return this.renderNormal();
+    }
+  }]);
+  return Home;
+}(react__WEBPACK_IMPORTED_MODULE_0__["Component"]);
 Home.propTypes = {
   addBasePath: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.func.isRequired,
   directories: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.arrayOf(prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.shape({
@@ -2756,38 +3553,41 @@ __webpack_require__.r(__webpack_exports__);
 
 // @ts-expect-error untyped component
 
-const ManageData = ({
-  addBasePath,
-  features
-}) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, features.length > 1 && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiHorizontalRule"], {
-  margin: "xl",
-  "aria-hidden": "true"
-}), features.length > 0 && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("section", {
-  className: "homDataManage",
-  "aria-labelledby": "homDataManage__title",
-  "data-test-subj": "homDataManage"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiTitle"], {
-  size: "s"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h2", {
-  id: "homDataManage__title"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
-  id: "home.manageData.sectionTitle",
-  defaultMessage: "Manage your data"
-}))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiSpacer"], {
-  size: "m"
-}), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexGroup"], {
-  className: "homDataManage__content"
-}, features.map(feature => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], {
-  key: feature.id
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_synopsis__WEBPACK_IMPORTED_MODULE_5__["Synopsis"], {
-  id: feature.id,
-  onClick: Object(_app_navigation_handler__WEBPACK_IMPORTED_MODULE_4__["createAppNavigationHandler"])(feature.path),
-  description: feature.description,
-  iconType: feature.icon,
-  title: feature.title,
-  url: addBasePath(feature.path),
-  wrapInPanel: true
-}))))));
+var ManageData = function ManageData(_ref) {
+  var addBasePath = _ref.addBasePath,
+    features = _ref.features;
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, features.length > 1 && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiHorizontalRule"], {
+    margin: "xl",
+    "aria-hidden": "true"
+  }), features.length > 0 && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("section", {
+    className: "homDataManage",
+    "aria-labelledby": "homDataManage__title",
+    "data-test-subj": "homDataManage"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiTitle"], {
+    size: "s"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h2", {
+    id: "homDataManage__title"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
+    id: "home.manageData.sectionTitle",
+    defaultMessage: "Manage your data"
+  }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiSpacer"], {
+    size: "m"
+  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexGroup"], {
+    className: "homDataManage__content"
+  }, features.map(function (feature) {
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], {
+      key: feature.id
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_synopsis__WEBPACK_IMPORTED_MODULE_5__["Synopsis"], {
+      id: feature.id,
+      onClick: Object(_app_navigation_handler__WEBPACK_IMPORTED_MODULE_4__["createAppNavigationHandler"])(feature.path),
+      description: feature.description,
+      iconType: feature.icon,
+      title: feature.title,
+      url: addBasePath(feature.path),
+      wrapInPanel: true
+    }));
+  }))));
+};
 ManageData.propTypes = {
   addBasePath: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.func.isRequired,
   features: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.arrayOf(prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.shape({
@@ -2900,56 +3700,64 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const getDescriptionText = description => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiText"], {
-  size: "s",
-  key: `${description}`
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, description));
-const addSpacersBetweenElementsReducer = (acc, element, index, elements) => {
+var getDescriptionText = function getDescriptionText(description) {
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiText"], {
+    size: "s",
+    key: "".concat(description)
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, description));
+};
+var addSpacersBetweenElementsReducer = function addSpacersBetweenElementsReducer(acc, element, index, elements) {
   acc.push(element);
   if (index < elements.length - 1) {
     acc.push( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
-      key: `homeSolutionsPanel__UseCaseSpacer${index}`,
+      key: "homeSolutionsPanel__UseCaseSpacer".concat(index),
       size: "m"
     }));
   }
   return acc;
 };
-const getDescriptions = appDescriptions => appDescriptions.map(getDescriptionText).reduce(addSpacersBetweenElementsReducer, []);
-const SolutionPanel = ({
-  addBasePath,
-  solution,
-  apps = [],
-  branding,
-  logos
-}) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], {
-  key: solution.id,
-  "data-test-subj": `homSolutionPanel homSolutionPanel_${solution.id}`,
-  className: `${solution.id === 'opensearchDashboards' ? 'homSolutions__group homSolutions__group--single' : ''} homSolutions__item`,
-  grow: 1
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("a", {
-  className: `homSolutionPanel homSolutionPanel--${solution.id}`,
-  href: addBasePath(solution.path),
-  onClick: Object(_app_navigation_handler__WEBPACK_IMPORTED_MODULE_2__["createAppNavigationHandler"])(solution.path)
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiPanel"], {
-  className: "homSolutionPanel__inner",
-  paddingSize: "none"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexGroup"], {
-  gutterSize: "none"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], {
-  grow: 1,
-  className: `homSolutionPanel__header`
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_solution_title__WEBPACK_IMPORTED_MODULE_3__["SolutionTitle"], {
-  iconType: solution.icon,
-  title: solution.title,
-  subtitle: solution.subtitle,
-  branding: branding,
-  logos: logos
-})), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], {
-  grow: 1,
-  className: "homSolutionPanel__content"
-}, getDescriptions(apps.length ? apps.map(({
-  subtitle = ''
-}) => subtitle) : solution.appDescriptions))))));
+var getDescriptions = function getDescriptions(appDescriptions) {
+  return appDescriptions.map(getDescriptionText).reduce(addSpacersBetweenElementsReducer, []);
+};
+var SolutionPanel = function SolutionPanel(_ref) {
+  var addBasePath = _ref.addBasePath,
+    solution = _ref.solution,
+    _ref$apps = _ref.apps,
+    apps = _ref$apps === void 0 ? [] : _ref$apps,
+    branding = _ref.branding,
+    logos = _ref.logos;
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], {
+    key: solution.id,
+    "data-test-subj": "homSolutionPanel homSolutionPanel_".concat(solution.id),
+    className: "".concat(solution.id === 'opensearchDashboards' ? 'homSolutions__group homSolutions__group--single' : '', " homSolutions__item"),
+    grow: 1
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("a", {
+    className: "homSolutionPanel homSolutionPanel--".concat(solution.id),
+    href: addBasePath(solution.path),
+    onClick: Object(_app_navigation_handler__WEBPACK_IMPORTED_MODULE_2__["createAppNavigationHandler"])(solution.path)
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiPanel"], {
+    className: "homSolutionPanel__inner",
+    paddingSize: "none"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexGroup"], {
+    gutterSize: "none"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], {
+    grow: 1,
+    className: "homSolutionPanel__header"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_solution_title__WEBPACK_IMPORTED_MODULE_3__["SolutionTitle"], {
+    iconType: solution.icon,
+    title: solution.title,
+    subtitle: solution.subtitle,
+    branding: branding,
+    logos: logos
+  })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], {
+    grow: 1,
+    className: "homSolutionPanel__content"
+  }, getDescriptions(apps.length ? apps.map(function (_ref2) {
+    var _ref2$subtitle = _ref2.subtitle,
+      subtitle = _ref2$subtitle === void 0 ? '' : _ref2$subtitle;
+    return subtitle;
+  }) : solution.appDescriptions))))));
+};
 
 /***/ }),
 
@@ -3004,41 +3812,42 @@ __webpack_require__.r(__webpack_exports__);
  * `title` and `iconType` are deprecated because SolutionTitle component will only be rendered once
  * as the home dashboard card.
  */
-const SolutionTitle = ({
-  subtitle,
-  branding,
-  logos
-}) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexGroup"], {
-  gutterSize: "none",
-  alignItems: "center"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], {
-  className: "eui-textCenter"
-}, logos.Mark.type === 'custom' ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
-  className: "homSolutionPanel__customIcon"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("img", {
-  className: "homSolutionPanel__customIconContainer",
-  "data-test-subj": "dashboardCustomLogo",
-  "data-test-image-url": logos.Mark.url,
-  alt: branding.applicationTitle + ' logo',
-  src: logos.Mark.url
-})) : /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiToken"], {
-  iconType: logos.Mark.url,
-  shape: "circle",
-  fill: "light",
-  size: "l",
-  className: "homSolutionPanel__icon"
-}), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiTitle"], {
-  className: "homSolutionPanel__title eui-textInheritColor",
-  size: "s",
-  "data-test-subj": "dashboardCustomTitle",
-  "data-test-title": branding.applicationTitle
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h3", null, branding.applicationTitle)), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiText"], {
-  size: "s"
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", {
-  className: "homSolutionPanel__subtitle"
-}, subtitle, " ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiIcon"], {
-  type: "sortRight"
-})))));
+var SolutionTitle = function SolutionTitle(_ref) {
+  var subtitle = _ref.subtitle,
+    branding = _ref.branding,
+    logos = _ref.logos;
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexGroup"], {
+    gutterSize: "none",
+    alignItems: "center"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], {
+    className: "eui-textCenter"
+  }, logos.Mark.type === 'custom' ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+    className: "homSolutionPanel__customIcon"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("img", {
+    className: "homSolutionPanel__customIconContainer",
+    "data-test-subj": "dashboardCustomLogo",
+    "data-test-image-url": logos.Mark.url,
+    alt: branding.applicationTitle + ' logo',
+    src: logos.Mark.url
+  })) : /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiToken"], {
+    iconType: logos.Mark.url,
+    shape: "circle",
+    fill: "light",
+    size: "l",
+    className: "homSolutionPanel__icon"
+  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiTitle"], {
+    className: "homSolutionPanel__title eui-textInheritColor",
+    size: "s",
+    "data-test-subj": "dashboardCustomTitle",
+    "data-test-title": branding.applicationTitle
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h3", null, branding.applicationTitle)), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiText"], {
+    size: "s"
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", {
+    className: "homSolutionPanel__subtitle"
+  }, subtitle, " ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiIcon"], {
+    type: "sortRight"
+  })))));
+};
 
 /***/ }),
 
@@ -3096,28 +3905,32 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const sortByOrder = ({
-  order: orderA = 0
-}, {
-  order: orderB = 0
-}) => orderA - orderB;
-const SolutionsSection = ({
-  addBasePath,
-  solutions,
-  directories,
-  branding,
-  logos
-}) => {
+var sortByOrder = function sortByOrder(_ref, _ref2) {
+  var _ref$order = _ref.order,
+    orderA = _ref$order === void 0 ? 0 : _ref$order;
+  var _ref2$order = _ref2.order,
+    orderB = _ref2$order === void 0 ? 0 : _ref2$order;
+  return orderA - orderB;
+};
+var SolutionsSection = function SolutionsSection(_ref3) {
+  var addBasePath = _ref3.addBasePath,
+    solutions = _ref3.solutions,
+    directories = _ref3.directories,
+    branding = _ref3.branding,
+    logos = _ref3.logos;
   // Separate OpenSearch Dashboards from other solutions
-  const opensearchDashboards = solutions.find(({
-    id
-  }) => id === 'opensearchDashboards');
-  const opensearchDashboardsApps = directories.filter(({
-    solutionId
-  }) => solutionId === 'opensearchDashboards').sort(sortByOrder);
-  solutions = solutions.sort(sortByOrder).filter(({
-    id
-  }) => id !== 'opensearchDashboards');
+  var opensearchDashboards = solutions.find(function (_ref4) {
+    var id = _ref4.id;
+    return id === 'opensearchDashboards';
+  });
+  var opensearchDashboardsApps = directories.filter(function (_ref5) {
+    var solutionId = _ref5.solutionId;
+    return solutionId === 'opensearchDashboards';
+  }).sort(sortByOrder);
+  solutions = solutions.sort(sortByOrder).filter(function (_ref6) {
+    var id = _ref6.id;
+    return id !== 'opensearchDashboards';
+  });
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("section", {
     "aria-labelledby": "homSolutions__title",
     className: "homSolutions"
@@ -3134,13 +3947,15 @@ const SolutionsSection = ({
     className: "homSolutions__group homSolutions__group--multiple"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexGroup"], {
     direction: "column"
-  }, solutions.map(solution => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_solution_panel__WEBPACK_IMPORTED_MODULE_4__["SolutionPanel"], {
-    key: solution.id,
-    solution: solution,
-    addBasePath: addBasePath,
-    branding: branding,
-    logos: logos
-  })))) : null, opensearchDashboards ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_solution_panel__WEBPACK_IMPORTED_MODULE_4__["SolutionPanel"], {
+  }, solutions.map(function (solution) {
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_solution_panel__WEBPACK_IMPORTED_MODULE_4__["SolutionPanel"], {
+      key: solution.id,
+      solution: solution,
+      addBasePath: addBasePath,
+      branding: branding,
+      logos: logos
+    });
+  }))) : null, opensearchDashboards ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_solution_panel__WEBPACK_IMPORTED_MODULE_4__["SolutionPanel"], {
     solution: opensearchDashboards,
     addBasePath: addBasePath,
     apps: opensearchDashboardsApps.length ? opensearchDashboardsApps : undefined,
@@ -3209,15 +4024,11 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const NewThemeModal = ({
-  addBasePath,
-  onClose
-}) => {
-  const {
-    services: {
-      application
-    }
-  } = Object(_src_plugins_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__["useOpenSearchDashboards"])();
+var NewThemeModal = function NewThemeModal(_ref) {
+  var addBasePath = _ref.addBasePath,
+    onClose = _ref.onClose;
+  var _useOpenSearchDashboa = Object(_src_plugins_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_4__["useOpenSearchDashboards"])(),
+    application = _useOpenSearchDashboa.services.application;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiModal"], {
     onClose: onClose
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiModalHeader"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiModalHeaderTitle"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
@@ -3316,14 +4127,13 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function SampleDataCard({
-  urlBasePath,
-  onDecline,
-  onConfirm
-}) {
-  const IS_DARK_THEME = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_3__["getServices"])().uiSettings.get('theme:darkMode');
-  const cardGraphicFile = !IS_DARK_THEME ? 'illustration_integrations_lightmode.png' : 'illustration_integrations_darkmode.png';
-  const cardGraphicURL = `${urlBasePath}/plugins/home/assets/common/${cardGraphicFile}`;
+function SampleDataCard(_ref) {
+  var urlBasePath = _ref.urlBasePath,
+    onDecline = _ref.onDecline,
+    onConfirm = _ref.onConfirm;
+  var IS_DARK_THEME = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_3__["getServices"])().uiSettings.get('theme:darkMode');
+  var cardGraphicFile = !IS_DARK_THEME ? 'illustration_integrations_lightmode.png' : 'illustration_integrations_darkmode.png';
+  var cardGraphicURL = "".concat(urlBasePath, "/plugins/home/assets/common/").concat(cardGraphicFile);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiCard"], {
     image: cardGraphicURL,
     textAlign: "left",
@@ -3378,9 +4188,20 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @osd/i18n/react */ "@osd/i18n/react");
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__);
 /* harmony import */ var _sample_data_view_data_button__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./sample_data_view_data_button */ "./public/application/components/sample_data_view_data_button.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -3414,35 +4235,42 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-const INSTALLED_STATUS = 'installed';
-const UNINSTALLED_STATUS = 'not_installed';
+var INSTALLED_STATUS = 'installed';
+var UNINSTALLED_STATUS = 'not_installed';
 
 
 
-class SampleDataSetCard extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Component {
-  constructor(...args) {
-    super(...args);
-    _defineProperty(this, "isInstalled", () => {
-      if (this.props.status === INSTALLED_STATUS) {
+var SampleDataSetCard = /*#__PURE__*/function (_React$Component) {
+  _inherits(SampleDataSetCard, _React$Component);
+  var _super = _createSuper(SampleDataSetCard);
+  function SampleDataSetCard() {
+    var _this;
+    _classCallCheck(this, SampleDataSetCard);
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    _this = _super.call.apply(_super, [this].concat(args));
+    _defineProperty(_assertThisInitialized(_this), "isInstalled", function () {
+      if (_this.props.status === INSTALLED_STATUS) {
         return true;
       }
       return false;
     });
-    _defineProperty(this, "install", () => {
-      this.props.onInstall(this.props.id, this.props.dataSourceId);
+    _defineProperty(_assertThisInitialized(_this), "install", function () {
+      _this.props.onInstall(_this.props.id, _this.props.dataSourceId);
     });
-    _defineProperty(this, "uninstall", () => {
-      this.props.onUninstall(this.props.id, this.props.dataSourceId);
+    _defineProperty(_assertThisInitialized(_this), "uninstall", function () {
+      _this.props.onUninstall(_this.props.id, _this.props.dataSourceId);
     });
-    _defineProperty(this, "renderBtn", () => {
-      const dataSourceEnabled = this.props.isDataSourceEnabled;
-      const hideLocalCluster = this.props.isLocalClusterHidden;
-      const dataSourceId = this.props.dataSourceId;
-      let buttonDisabled = false;
+    _defineProperty(_assertThisInitialized(_this), "renderBtn", function () {
+      var dataSourceEnabled = _this.props.isDataSourceEnabled;
+      var hideLocalCluster = _this.props.isLocalClusterHidden;
+      var dataSourceId = _this.props.dataSourceId;
+      var buttonDisabled = false;
       if (dataSourceEnabled && hideLocalCluster) {
         buttonDisabled = dataSourceId === undefined;
       }
-      switch (this.props.status) {
+      switch (_this.props.status) {
         case INSTALLED_STATUS:
           return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexGroup"], {
             gutterSize: "none",
@@ -3450,23 +4278,23 @@ class SampleDataSetCard extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Com
           }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], {
             grow: false
           }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiButtonEmpty"], {
-            isLoading: this.props.isProcessing,
-            onClick: this.uninstall,
+            isLoading: _this.props.isProcessing,
+            onClick: _this.uninstall,
             color: "danger",
-            "data-test-subj": `removeSampleDataSet${this.props.id}`,
+            "data-test-subj": "removeSampleDataSet".concat(_this.props.id),
             flush: "left",
-            "aria-label": this.props.isProcessing ? _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('home.sampleDataSetCard.removingButtonAriaLabel', {
+            "aria-label": _this.props.isProcessing ? _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('home.sampleDataSetCard.removingButtonAriaLabel', {
               defaultMessage: 'Removing {datasetName}',
               values: {
-                datasetName: this.props.name
+                datasetName: _this.props.name
               }
             }) : _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('home.sampleDataSetCard.removeButtonAriaLabel', {
               defaultMessage: 'Remove {datasetName}',
               values: {
-                datasetName: this.props.name
+                datasetName: _this.props.name
               }
             })
-          }, this.props.isProcessing ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
+          }, _this.props.isProcessing ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
             id: "home.sampleDataSetCard.removingButtonLabel",
             defaultMessage: "Removing"
           }) : /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
@@ -3475,10 +4303,10 @@ class SampleDataSetCard extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Com
           }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexItem"], {
             grow: false
           }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_sample_data_view_data_button__WEBPACK_IMPORTED_MODULE_5__["SampleDataViewDataButton"], {
-            id: this.props.id,
-            name: this.props.name,
-            overviewDashboard: this.props.overviewDashboard,
-            appLinks: this.props.appLinks
+            id: _this.props.id,
+            name: _this.props.name,
+            overviewDashboard: _this.props.overviewDashboard,
+            appLinks: _this.props.appLinks
           })));
         case UNINSTALLED_STATUS:
           return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexGroup"], {
@@ -3487,21 +4315,21 @@ class SampleDataSetCard extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Com
             grow: false
           }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiButton"], {
             isDisabled: buttonDisabled,
-            isLoading: this.props.isProcessing,
-            onClick: this.install,
-            "data-test-subj": `addSampleDataSet${this.props.id}`,
-            "aria-label": this.props.isProcessing ? _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('home.sampleDataSetCard.addingButtonAriaLabel', {
+            isLoading: _this.props.isProcessing,
+            onClick: _this.install,
+            "data-test-subj": "addSampleDataSet".concat(_this.props.id),
+            "aria-label": _this.props.isProcessing ? _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('home.sampleDataSetCard.addingButtonAriaLabel', {
               defaultMessage: 'Adding {datasetName}',
               values: {
-                datasetName: this.props.name
+                datasetName: _this.props.name
               }
             }) : _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('home.sampleDataSetCard.addButtonAriaLabel', {
               defaultMessage: 'Add {datasetName}',
               values: {
-                datasetName: this.props.name
+                datasetName: _this.props.name
               }
             })
-          }, this.props.isProcessing ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
+          }, _this.props.isProcessing ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
             id: "home.sampleDataSetCard.addingButtonLabel",
             defaultMessage: "Adding"
           }) : /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
@@ -3520,16 +4348,16 @@ class SampleDataSetCard extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Com
                 id: "home.sampleDataSetCard.default.unableToVerifyErrorMessage",
                 defaultMessage: "Unable to verify dataset status, error: {statusMsg}",
                 values: {
-                  statusMsg: this.props.statusMsg
+                  statusMsg: _this.props.statusMsg
                 }
               }))
             }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiButton"], {
               isDisabled: buttonDisabled,
-              "data-test-subj": `addSampleDataSet${this.props.id}`,
+              "data-test-subj": "addSampleDataSet".concat(_this.props.id),
               "aria-label": _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('home.sampleDataSetCard.default.addButtonAriaLabel', {
                 defaultMessage: 'Add {datasetName}',
                 values: {
-                  datasetName: this.props.name
+                  datasetName: _this.props.name
                 }
               })
             }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
@@ -3539,20 +4367,25 @@ class SampleDataSetCard extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Com
           }
       }
     });
+    return _this;
   }
-  render() {
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiCard"], {
-      textAlign: "left",
-      className: "homSampleDataSetCard",
-      image: this.props.previewUrl,
-      title: this.props.name,
-      description: this.props.description,
-      betaBadgeLabel: this.isInstalled() ? 'INSTALLED' : null,
-      footer: this.renderBtn(),
-      "data-test-subj": `sampleDataSetCard${this.props.id}`
-    });
-  }
-}
+  _createClass(SampleDataSetCard, [{
+    key: "render",
+    value: function render() {
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiCard"], {
+        textAlign: "left",
+        className: "homSampleDataSetCard",
+        image: this.props.previewUrl,
+        title: this.props.name,
+        description: this.props.description,
+        betaBadgeLabel: this.isInstalled() ? 'INSTALLED' : null,
+        footer: this.renderBtn(),
+        "data-test-subj": "sampleDataSetCard".concat(this.props.id)
+      });
+    }
+  }]);
+  return SampleDataSetCard;
+}(react__WEBPACK_IMPORTED_MODULE_0___default.a.Component);
 SampleDataSetCard.propTypes = {
   id: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string.isRequired,
   description: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string.isRequired,
@@ -3596,9 +4429,25 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _sample_data_client__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../sample_data_client */ "./public/application/sample_data_client.js");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_7__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -3637,146 +4486,205 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-class SampleDataSetCards extends react__WEBPACK_IMPORTED_MODULE_1___default.a.Component {
-  constructor(props) {
-    super(props);
-    _defineProperty(this, "loadSampleDataSets", async dataSourceId => {
-      let sampleDataSets;
-      try {
-        sampleDataSets = await Object(_sample_data_client__WEBPACK_IMPORTED_MODULE_6__["listSampleDataSets"])(dataSourceId);
-      } catch (fetchError) {
-        this.toastNotifications.addDanger({
-          title: _osd_i18n__WEBPACK_IMPORTED_MODULE_7__["i18n"].translate('home.sampleDataSet.unableToLoadListErrorMessage', {
-            defaultMessage: 'Unable to load sample data sets list'
-          }),
-          text: `${fetchError.message}`
-        });
-        sampleDataSets = [];
-      }
-      if (!this._isMounted) {
-        return;
-      }
-      this.setState({
-        sampleDataSets: sampleDataSets.sort((a, b) => {
-          return a.name.toLowerCase().localeCompare(b.name.toLowerCase());
-        }),
-        processingStatus: {}
-      });
-    });
-    _defineProperty(this, "install", async (id, dataSourceId) => {
-      const targetSampleDataSet = this.state.sampleDataSets.find(sampleDataSet => {
-        return sampleDataSet.id === id;
-      });
-      this.setState(prevState => ({
-        processingStatus: {
-          ...prevState.processingStatus,
-          [id]: true
-        }
-      }));
-      try {
-        await Object(_sample_data_client__WEBPACK_IMPORTED_MODULE_6__["installSampleDataSet"])(id, targetSampleDataSet.defaultIndex, dataSourceId);
-      } catch (fetchError) {
-        if (this._isMounted) {
-          this.setState(prevState => ({
-            processingStatus: {
-              ...prevState.processingStatus,
-              [id]: false
-            }
-          }));
-        }
-        this.toastNotifications.addDanger({
-          title: _osd_i18n__WEBPACK_IMPORTED_MODULE_7__["i18n"].translate('home.sampleDataSet.unableToInstallErrorMessage', {
-            defaultMessage: 'Unable to install sample data set: {name}',
-            values: {
-              name: targetSampleDataSet.name
-            }
-          }),
-          text: `${fetchError.message}`
-        });
-        return;
-      }
-      if (this._isMounted) {
-        this.setState(prevState => ({
-          processingStatus: {
-            ...prevState.processingStatus,
-            [id]: false
-          },
-          sampleDataSets: prevState.sampleDataSets.map(sampleDataSet => {
-            if (sampleDataSet.id === id) {
-              sampleDataSet.status = _sample_data_set_card__WEBPACK_IMPORTED_MODULE_4__["INSTALLED_STATUS"];
-            }
-            return sampleDataSet;
-          })
-        }));
-      }
-      this.toastNotifications.addSuccess({
-        title: _osd_i18n__WEBPACK_IMPORTED_MODULE_7__["i18n"].translate('home.sampleDataSet.installedLabel', {
-          defaultMessage: '{name} installed',
-          values: {
-            name: targetSampleDataSet.name
+var SampleDataSetCards = /*#__PURE__*/function (_React$Component) {
+  _inherits(SampleDataSetCards, _React$Component);
+  var _super = _createSuper(SampleDataSetCards);
+  function SampleDataSetCards(props) {
+    var _this;
+    _classCallCheck(this, SampleDataSetCards);
+    _this = _super.call(this, props);
+    _defineProperty(_assertThisInitialized(_this), "loadSampleDataSets", /*#__PURE__*/function () {
+      var _ref = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(dataSourceId) {
+        var sampleDataSets;
+        return _regeneratorRuntime().wrap(function _callee$(_context) {
+          while (1) switch (_context.prev = _context.next) {
+            case 0:
+              _context.prev = 0;
+              _context.next = 3;
+              return Object(_sample_data_client__WEBPACK_IMPORTED_MODULE_6__["listSampleDataSets"])(dataSourceId);
+            case 3:
+              sampleDataSets = _context.sent;
+              _context.next = 10;
+              break;
+            case 6:
+              _context.prev = 6;
+              _context.t0 = _context["catch"](0);
+              _this.toastNotifications.addDanger({
+                title: _osd_i18n__WEBPACK_IMPORTED_MODULE_7__["i18n"].translate('home.sampleDataSet.unableToLoadListErrorMessage', {
+                  defaultMessage: 'Unable to load sample data sets list'
+                }),
+                text: "".concat(_context.t0.message)
+              });
+              sampleDataSets = [];
+            case 10:
+              if (_this._isMounted) {
+                _context.next = 12;
+                break;
+              }
+              return _context.abrupt("return");
+            case 12:
+              _this.setState({
+                sampleDataSets: sampleDataSets.sort(function (a, b) {
+                  return a.name.toLowerCase().localeCompare(b.name.toLowerCase());
+                }),
+                processingStatus: {}
+              });
+            case 13:
+            case "end":
+              return _context.stop();
           }
-        }),
-        ['data-test-subj']: 'sampleDataSetInstallToast'
-      });
-    });
-    _defineProperty(this, "uninstall", async (id, dataSourceId) => {
-      const targetSampleDataSet = this.state.sampleDataSets.find(sampleDataSet => {
-        return sampleDataSet.id === id;
-      });
-      this.setState(prevState => ({
-        processingStatus: {
-          ...prevState.processingStatus,
-          [id]: true
-        }
+        }, _callee, null, [[0, 6]]);
       }));
-      try {
-        await Object(_sample_data_client__WEBPACK_IMPORTED_MODULE_6__["uninstallSampleDataSet"])(id, targetSampleDataSet.defaultIndex, dataSourceId);
-      } catch (fetchError) {
-        if (this._isMounted) {
-          this.setState(prevState => ({
-            processingStatus: {
-              ...prevState.processingStatus,
-              [id]: false
-            }
-          }));
-        }
-        this.toastNotifications.addDanger({
-          title: _osd_i18n__WEBPACK_IMPORTED_MODULE_7__["i18n"].translate('home.sampleDataSet.unableToUninstallErrorMessage', {
-            defaultMessage: 'Unable to uninstall sample data set: {name}',
-            values: {
-              name: targetSampleDataSet.name
-            }
-          }),
-          text: `${fetchError.message}`
-        });
-        return;
-      }
-      if (this._isMounted) {
-        this.setState(prevState => ({
-          processingStatus: {
-            ...prevState.processingStatus,
-            [id]: false
-          },
-          sampleDataSets: prevState.sampleDataSets.map(sampleDataSet => {
-            if (sampleDataSet.id === id) {
-              sampleDataSet.status = _sample_data_set_card__WEBPACK_IMPORTED_MODULE_4__["UNINSTALLED_STATUS"];
-            }
-            return sampleDataSet;
-          })
-        }));
-      }
-      this.toastNotifications.addSuccess({
-        title: _osd_i18n__WEBPACK_IMPORTED_MODULE_7__["i18n"].translate('home.sampleDataSet.uninstalledLabel', {
-          defaultMessage: '{name} uninstalled',
-          values: {
-            name: targetSampleDataSet.name
+      return function (_x) {
+        return _ref.apply(this, arguments);
+      };
+    }());
+    _defineProperty(_assertThisInitialized(_this), "install", /*#__PURE__*/function () {
+      var _ref2 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2(id, dataSourceId) {
+        var targetSampleDataSet;
+        return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+          while (1) switch (_context2.prev = _context2.next) {
+            case 0:
+              targetSampleDataSet = _this.state.sampleDataSets.find(function (sampleDataSet) {
+                return sampleDataSet.id === id;
+              });
+              _this.setState(function (prevState) {
+                return {
+                  processingStatus: _objectSpread(_objectSpread({}, prevState.processingStatus), {}, _defineProperty({}, id, true))
+                };
+              });
+              _context2.prev = 2;
+              _context2.next = 5;
+              return Object(_sample_data_client__WEBPACK_IMPORTED_MODULE_6__["installSampleDataSet"])(id, targetSampleDataSet.defaultIndex, dataSourceId);
+            case 5:
+              _context2.next = 12;
+              break;
+            case 7:
+              _context2.prev = 7;
+              _context2.t0 = _context2["catch"](2);
+              if (_this._isMounted) {
+                _this.setState(function (prevState) {
+                  return {
+                    processingStatus: _objectSpread(_objectSpread({}, prevState.processingStatus), {}, _defineProperty({}, id, false))
+                  };
+                });
+              }
+              _this.toastNotifications.addDanger({
+                title: _osd_i18n__WEBPACK_IMPORTED_MODULE_7__["i18n"].translate('home.sampleDataSet.unableToInstallErrorMessage', {
+                  defaultMessage: 'Unable to install sample data set: {name}',
+                  values: {
+                    name: targetSampleDataSet.name
+                  }
+                }),
+                text: "".concat(_context2.t0.message)
+              });
+              return _context2.abrupt("return");
+            case 12:
+              if (_this._isMounted) {
+                _this.setState(function (prevState) {
+                  return {
+                    processingStatus: _objectSpread(_objectSpread({}, prevState.processingStatus), {}, _defineProperty({}, id, false)),
+                    sampleDataSets: prevState.sampleDataSets.map(function (sampleDataSet) {
+                      if (sampleDataSet.id === id) {
+                        sampleDataSet.status = _sample_data_set_card__WEBPACK_IMPORTED_MODULE_4__["INSTALLED_STATUS"];
+                      }
+                      return sampleDataSet;
+                    })
+                  };
+                });
+              }
+              _this.toastNotifications.addSuccess(_defineProperty({
+                title: _osd_i18n__WEBPACK_IMPORTED_MODULE_7__["i18n"].translate('home.sampleDataSet.installedLabel', {
+                  defaultMessage: '{name} installed',
+                  values: {
+                    name: targetSampleDataSet.name
+                  }
+                })
+              }, 'data-test-subj', 'sampleDataSetInstallToast'));
+            case 14:
+            case "end":
+              return _context2.stop();
           }
-        }),
-        ['data-test-subj']: 'sampleDataSetUninstallToast'
-      });
-    });
-    _defineProperty(this, "lightOrDarkImage", sampleDataSet => {
-      let imagePath = sampleDataSet.previewImagePath;
+        }, _callee2, null, [[2, 7]]);
+      }));
+      return function (_x2, _x3) {
+        return _ref2.apply(this, arguments);
+      };
+    }());
+    _defineProperty(_assertThisInitialized(_this), "uninstall", /*#__PURE__*/function () {
+      var _ref3 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee3(id, dataSourceId) {
+        var targetSampleDataSet;
+        return _regeneratorRuntime().wrap(function _callee3$(_context3) {
+          while (1) switch (_context3.prev = _context3.next) {
+            case 0:
+              targetSampleDataSet = _this.state.sampleDataSets.find(function (sampleDataSet) {
+                return sampleDataSet.id === id;
+              });
+              _this.setState(function (prevState) {
+                return {
+                  processingStatus: _objectSpread(_objectSpread({}, prevState.processingStatus), {}, _defineProperty({}, id, true))
+                };
+              });
+              _context3.prev = 2;
+              _context3.next = 5;
+              return Object(_sample_data_client__WEBPACK_IMPORTED_MODULE_6__["uninstallSampleDataSet"])(id, targetSampleDataSet.defaultIndex, dataSourceId);
+            case 5:
+              _context3.next = 12;
+              break;
+            case 7:
+              _context3.prev = 7;
+              _context3.t0 = _context3["catch"](2);
+              if (_this._isMounted) {
+                _this.setState(function (prevState) {
+                  return {
+                    processingStatus: _objectSpread(_objectSpread({}, prevState.processingStatus), {}, _defineProperty({}, id, false))
+                  };
+                });
+              }
+              _this.toastNotifications.addDanger({
+                title: _osd_i18n__WEBPACK_IMPORTED_MODULE_7__["i18n"].translate('home.sampleDataSet.unableToUninstallErrorMessage', {
+                  defaultMessage: 'Unable to uninstall sample data set: {name}',
+                  values: {
+                    name: targetSampleDataSet.name
+                  }
+                }),
+                text: "".concat(_context3.t0.message)
+              });
+              return _context3.abrupt("return");
+            case 12:
+              if (_this._isMounted) {
+                _this.setState(function (prevState) {
+                  return {
+                    processingStatus: _objectSpread(_objectSpread({}, prevState.processingStatus), {}, _defineProperty({}, id, false)),
+                    sampleDataSets: prevState.sampleDataSets.map(function (sampleDataSet) {
+                      if (sampleDataSet.id === id) {
+                        sampleDataSet.status = _sample_data_set_card__WEBPACK_IMPORTED_MODULE_4__["UNINSTALLED_STATUS"];
+                      }
+                      return sampleDataSet;
+                    })
+                  };
+                });
+              }
+              _this.toastNotifications.addSuccess(_defineProperty({
+                title: _osd_i18n__WEBPACK_IMPORTED_MODULE_7__["i18n"].translate('home.sampleDataSet.uninstalledLabel', {
+                  defaultMessage: '{name} uninstalled',
+                  values: {
+                    name: targetSampleDataSet.name
+                  }
+                })
+              }, 'data-test-subj', 'sampleDataSetUninstallToast'));
+            case 14:
+            case "end":
+              return _context3.stop();
+          }
+        }, _callee3, null, [[2, 7]]);
+      }));
+      return function (_x4, _x5) {
+        return _ref3.apply(this, arguments);
+      };
+    }());
+    _defineProperty(_assertThisInitialized(_this), "lightOrDarkImage", function (sampleDataSet) {
+      var imagePath = sampleDataSet.previewImagePath;
       if (sampleDataSet.darkPreviewImagePath && Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_5__["getServices"])().uiSettings.get('theme:darkMode')) {
         imagePath = sampleDataSet.darkPreviewImagePath;
       }
@@ -3787,55 +4695,84 @@ class SampleDataSetCards extends react__WEBPACK_IMPORTED_MODULE_1___default.a.Co
       }
       return imagePath;
     });
-    this.toastNotifications = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_5__["getServices"])().toastNotifications;
-    this.state = {
+    _this.toastNotifications = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_5__["getServices"])().toastNotifications;
+    _this.state = {
       sampleDataSets: [],
       processingStatus: {}
     };
+    return _this;
   }
-  componentWillUnmount() {
-    this._isMounted = false;
-  }
-  async componentDidMount() {
-    this._isMounted = true;
-    this.loadSampleDataSets();
-  }
-  componentDidUpdate(prevProps) {
-    if (this.props.isDataSourceEnabled) {
-      this._isMounted = true;
-      if (prevProps && prevProps.dataSourceId !== this.props.dataSourceId) {
-        this.setState({
-          dataSourceId: this.props.dataSourceId
-        }, () => this.loadSampleDataSets(this.state.dataSourceId));
+  _createClass(SampleDataSetCards, [{
+    key: "componentWillUnmount",
+    value: function componentWillUnmount() {
+      this._isMounted = false;
+    }
+  }, {
+    key: "componentDidMount",
+    value: function () {
+      var _componentDidMount = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee4() {
+        return _regeneratorRuntime().wrap(function _callee4$(_context4) {
+          while (1) switch (_context4.prev = _context4.next) {
+            case 0:
+              this._isMounted = true;
+              this.loadSampleDataSets();
+            case 2:
+            case "end":
+              return _context4.stop();
+          }
+        }, _callee4, this);
+      }));
+      function componentDidMount() {
+        return _componentDidMount.apply(this, arguments);
+      }
+      return componentDidMount;
+    }()
+  }, {
+    key: "componentDidUpdate",
+    value: function componentDidUpdate(prevProps) {
+      var _this2 = this;
+      if (this.props.isDataSourceEnabled) {
+        this._isMounted = true;
+        if (prevProps && prevProps.dataSourceId !== this.props.dataSourceId) {
+          this.setState({
+            dataSourceId: this.props.dataSourceId
+          }, function () {
+            return _this2.loadSampleDataSets(_this2.state.dataSourceId);
+          });
+        }
       }
     }
-  }
-  render() {
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexGrid"], {
-      columns: 3,
-      className: "homSampleDataSetCards"
-    }, this.state.sampleDataSets.map(sampleDataSet => {
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
-        key: sampleDataSet.id
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_sample_data_set_card__WEBPACK_IMPORTED_MODULE_4__["SampleDataSetCard"], {
-        id: sampleDataSet.id,
-        description: sampleDataSet.description,
-        name: sampleDataSet.name,
-        overviewDashboard: sampleDataSet.overviewDashboard,
-        appLinks: sampleDataSet.appLinks,
-        status: sampleDataSet.status,
-        isProcessing: lodash__WEBPACK_IMPORTED_MODULE_0___default.a.get(this.state.processingStatus, sampleDataSet.id, false),
-        statusMsg: sampleDataSet.statusMsg,
-        previewUrl: this.props.addBasePath(this.lightOrDarkImage(sampleDataSet)),
-        onInstall: this.install,
-        onUninstall: this.uninstall,
-        dataSourceId: this.state.dataSourceId,
-        isDataSourceEnabled: this.props.isDataSourceEnabled,
-        isLocalClusterHidden: this.props.isLocalClusterHidden
+  }, {
+    key: "render",
+    value: function render() {
+      var _this3 = this;
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexGrid"], {
+        columns: 3,
+        className: "homSampleDataSetCards"
+      }, this.state.sampleDataSets.map(function (sampleDataSet) {
+        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
+          key: sampleDataSet.id
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_sample_data_set_card__WEBPACK_IMPORTED_MODULE_4__["SampleDataSetCard"], {
+          id: sampleDataSet.id,
+          description: sampleDataSet.description,
+          name: sampleDataSet.name,
+          overviewDashboard: sampleDataSet.overviewDashboard,
+          appLinks: sampleDataSet.appLinks,
+          status: sampleDataSet.status,
+          isProcessing: lodash__WEBPACK_IMPORTED_MODULE_0___default.a.get(_this3.state.processingStatus, sampleDataSet.id, false),
+          statusMsg: sampleDataSet.statusMsg,
+          previewUrl: _this3.props.addBasePath(_this3.lightOrDarkImage(sampleDataSet)),
+          onInstall: _this3.install,
+          onUninstall: _this3.uninstall,
+          dataSourceId: _this3.state.dataSourceId,
+          isDataSourceEnabled: _this3.props.isDataSourceEnabled,
+          isLocalClusterHidden: _this3.props.isLocalClusterHidden
+        }));
       }));
-    }));
-  }
-}
+    }
+  }]);
+  return SampleDataSetCards;
+}(react__WEBPACK_IMPORTED_MODULE_1___default.a.Component);
 SampleDataSetCards.propTypes = {
   addBasePath: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.func.isRequired
 };
@@ -3862,9 +4799,26 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_3__);
 /* harmony import */ var _opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../opensearch_dashboards_services */ "./public/application/opensearch_dashboards_services.ts");
 /* harmony import */ var _app_navigation_handler__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./app_navigation_handler */ "./public/application/components/app_navigation_handler.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -3901,92 +4855,106 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-class SampleDataViewDataButton extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Component {
-  constructor(...args) {
-    super(...args);
-    _defineProperty(this, "addBasePath", Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_4__["getServices"])().addBasePath);
-    _defineProperty(this, "state", {
+var SampleDataViewDataButton = /*#__PURE__*/function (_React$Component) {
+  _inherits(SampleDataViewDataButton, _React$Component);
+  var _super = _createSuper(SampleDataViewDataButton);
+  function SampleDataViewDataButton() {
+    var _this;
+    _classCallCheck(this, SampleDataViewDataButton);
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    _this = _super.call.apply(_super, [this].concat(args));
+    _defineProperty(_assertThisInitialized(_this), "addBasePath", Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_4__["getServices"])().addBasePath);
+    _defineProperty(_assertThisInitialized(_this), "state", {
       isPopoverOpen: false
     });
-    _defineProperty(this, "togglePopoverVisibility", () => {
-      this.setState(prevState => ({
-        isPopoverOpen: !prevState.isPopoverOpen
-      }));
+    _defineProperty(_assertThisInitialized(_this), "togglePopoverVisibility", function () {
+      _this.setState(function (prevState) {
+        return {
+          isPopoverOpen: !prevState.isPopoverOpen
+        };
+      });
     });
-    _defineProperty(this, "closePopover", () => {
-      this.setState({
+    _defineProperty(_assertThisInitialized(_this), "closePopover", function () {
+      _this.setState({
         isPopoverOpen: false
       });
     });
+    return _this;
   }
-  render() {
-    const viewDataButtonLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('home.sampleDataSetCard.viewDataButtonLabel', {
-      defaultMessage: 'View data'
-    });
-    const viewDataButtonAriaLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('home.sampleDataSetCard.viewDataButtonAriaLabel', {
-      defaultMessage: 'View {datasetName}',
-      values: {
-        datasetName: this.props.name
+  _createClass(SampleDataViewDataButton, [{
+    key: "render",
+    value: function render() {
+      var _this2 = this;
+      var viewDataButtonLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('home.sampleDataSetCard.viewDataButtonLabel', {
+        defaultMessage: 'View data'
+      });
+      var viewDataButtonAriaLabel = _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('home.sampleDataSetCard.viewDataButtonAriaLabel', {
+        defaultMessage: 'View {datasetName}',
+        values: {
+          datasetName: this.props.name
+        }
+      });
+      var dashboardPath = "/app/dashboards#/view/".concat(this.props.overviewDashboard);
+      var prefixedDashboardPath = this.addBasePath(dashboardPath);
+      if (this.props.appLinks.length === 0) {
+        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiButton"], {
+          onClick: Object(_app_navigation_handler__WEBPACK_IMPORTED_MODULE_5__["createAppNavigationHandler"])(dashboardPath),
+          "data-test-subj": "launchSampleDataSet".concat(this.props.id),
+          "aria-label": viewDataButtonAriaLabel
+        }, viewDataButtonLabel);
       }
-    });
-    const dashboardPath = `/app/dashboards#/view/${this.props.overviewDashboard}`;
-    const prefixedDashboardPath = this.addBasePath(dashboardPath);
-    if (this.props.appLinks.length === 0) {
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiButton"], {
-        onClick: Object(_app_navigation_handler__WEBPACK_IMPORTED_MODULE_5__["createAppNavigationHandler"])(dashboardPath),
-        "data-test-subj": `launchSampleDataSet${this.props.id}`,
-        "aria-label": viewDataButtonAriaLabel
+      var additionalItems = this.props.appLinks.map(function (_ref) {
+        var path = _ref.path,
+          label = _ref.label,
+          icon = _ref.icon;
+        return {
+          name: label,
+          icon: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiIcon"], {
+            type: icon,
+            size: "m"
+          }),
+          href: _this2.addBasePath(path),
+          onClick: Object(_app_navigation_handler__WEBPACK_IMPORTED_MODULE_5__["createAppNavigationHandler"])(path)
+        };
+      });
+      var panels = [{
+        id: 0,
+        items: [{
+          name: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('home.sampleDataSetCard.dashboardLinkLabel', {
+            defaultMessage: 'Dashboard'
+          }),
+          icon: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiIcon"], {
+            type: "dashboardApp",
+            size: "m"
+          }),
+          href: prefixedDashboardPath,
+          onClick: Object(_app_navigation_handler__WEBPACK_IMPORTED_MODULE_5__["createAppNavigationHandler"])(dashboardPath)
+        }].concat(_toConsumableArray(additionalItems))
+      }];
+      var popoverButton = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiButton"], {
+        "aria-label": viewDataButtonAriaLabel,
+        onClick: this.togglePopoverVisibility,
+        iconType: "arrowDown",
+        iconSide: "right"
       }, viewDataButtonLabel);
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiPopover"], {
+        id: "sampleDataLinks".concat(this.props.id),
+        button: popoverButton,
+        isOpen: this.state.isPopoverOpen,
+        closePopover: this.closePopover,
+        panelPaddingSize: "none",
+        anchorPosition: "downCenter",
+        "data-test-subj": "launchSampleDataSet".concat(this.props.id)
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiContextMenu"], {
+        initialPanelId: 0,
+        panels: panels
+      }));
     }
-    const additionalItems = this.props.appLinks.map(({
-      path,
-      label,
-      icon
-    }) => {
-      return {
-        name: label,
-        icon: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiIcon"], {
-          type: icon,
-          size: "m"
-        }),
-        href: this.addBasePath(path),
-        onClick: Object(_app_navigation_handler__WEBPACK_IMPORTED_MODULE_5__["createAppNavigationHandler"])(path)
-      };
-    });
-    const panels = [{
-      id: 0,
-      items: [{
-        name: _osd_i18n__WEBPACK_IMPORTED_MODULE_3__["i18n"].translate('home.sampleDataSetCard.dashboardLinkLabel', {
-          defaultMessage: 'Dashboard'
-        }),
-        icon: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiIcon"], {
-          type: "dashboardApp",
-          size: "m"
-        }),
-        href: prefixedDashboardPath,
-        onClick: Object(_app_navigation_handler__WEBPACK_IMPORTED_MODULE_5__["createAppNavigationHandler"])(dashboardPath)
-      }, ...additionalItems]
-    }];
-    const popoverButton = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiButton"], {
-      "aria-label": viewDataButtonAriaLabel,
-      onClick: this.togglePopoverVisibility,
-      iconType: "arrowDown",
-      iconSide: "right"
-    }, viewDataButtonLabel);
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiPopover"], {
-      id: `sampleDataLinks${this.props.id}`,
-      button: popoverButton,
-      isOpen: this.state.isPopoverOpen,
-      closePopover: this.closePopover,
-      panelPaddingSize: "none",
-      anchorPosition: "downCenter",
-      "data-test-subj": `launchSampleDataSet${this.props.id}`
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiContextMenu"], {
-      initialPanelId: 0,
-      panels: panels
-    }));
-  }
-}
+  }]);
+  return SampleDataViewDataButton;
+}(react__WEBPACK_IMPORTED_MODULE_0___default.a.Component);
 SampleDataViewDataButton.propTypes = {
   id: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string.isRequired,
   name: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string.isRequired,
@@ -4052,18 +5020,17 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function Synopsis({
-  id,
-  description,
-  iconUrl,
-  iconType,
-  title,
-  url,
-  wrapInPanel,
-  onClick,
-  isBeta
-}) {
-  let optionalImg;
+function Synopsis(_ref) {
+  var id = _ref.id,
+    description = _ref.description,
+    iconUrl = _ref.iconUrl,
+    iconType = _ref.iconType,
+    title = _ref.title,
+    url = _ref.url,
+    wrapInPanel = _ref.wrapInPanel,
+    onClick = _ref.onClick,
+    isBeta = _ref.isBeta;
+  var optionalImg;
   if (iconUrl) {
     optionalImg = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("img", {
       alt: "",
@@ -4078,7 +5045,7 @@ function Synopsis({
       type: iconType
     });
   }
-  const classes = classnames__WEBPACK_IMPORTED_MODULE_2___default()('homSynopsis__card', {
+  var classes = classnames__WEBPACK_IMPORTED_MODULE_2___default()('homSynopsis__card', {
     'homSynopsis__card--noPanel': !wrapInPanel
   });
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiCard"], {
@@ -4090,7 +5057,7 @@ function Synopsis({
     description: description,
     onClick: onClick,
     href: url,
-    "data-test-subj": `homeSynopsisLink${id.toLowerCase()}`,
+    "data-test-subj": "homeSynopsisLink".concat(id.toLowerCase()),
     betaBadgeLabel: isBeta ? 'Beta' : null,
     titleElement: "h3"
   });
@@ -4161,11 +5128,10 @@ __webpack_require__.r(__webpack_exports__);
 
 
 /** @deprecated use allowListedRules: */
-const whiteListedRules = ['backticks', 'emphasis', 'link', 'list'];
-const allowListedRules = ['backticks', 'emphasis', 'link', 'list'];
-function Content({
-  text
-}) {
+var whiteListedRules = ['backticks', 'emphasis', 'link', 'list'];
+var allowListedRules = ['backticks', 'emphasis', 'link', 'list'];
+function Content(_ref) {
+  var text = _ref.text;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_opensearch_dashboards_react_public__WEBPACK_IMPORTED_MODULE_2__["Markdown"], {
     className: "euiText",
     markdown: text,
@@ -4232,10 +5198,9 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function Footer({
-  url,
-  label
-}) {
+function Footer(_ref) {
+  var url = _ref.url,
+    label = _ref.label;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiHorizontalRule"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiFlexGroup"], {
     justifyContent: "spaceBetween",
     alignItems: "center"
@@ -4312,20 +5277,19 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function Instruction({
-  commands,
-  paramValues,
-  textPost,
-  textPre,
-  replaceTemplateStrings
-}) {
-  let pre;
+function Instruction(_ref) {
+  var commands = _ref.commands,
+    paramValues = _ref.paramValues,
+    textPost = _ref.textPost,
+    textPre = _ref.textPre,
+    replaceTemplateStrings = _ref.replaceTemplateStrings;
+  var pre;
   if (textPre) {
     pre = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_content__WEBPACK_IMPORTED_MODULE_2__["Content"], {
       text: replaceTemplateStrings(textPre)
     });
   }
-  let post;
+  var post;
   if (textPost) {
     post = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiSpacer"], {
       size: "m"
@@ -4333,21 +5297,23 @@ function Instruction({
       text: replaceTemplateStrings(textPost)
     }));
   }
-  let copyButton;
-  let commandBlock;
+  var copyButton;
+  var commandBlock;
   if (commands) {
-    const cmdText = commands.map(cmd => {
+    var cmdText = commands.map(function (cmd) {
       return replaceTemplateStrings(cmd, paramValues);
     }).join('\n');
     copyButton = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiCopy"], {
       textToCopy: cmdText
-    }, copy => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiButton"], {
-      size: "s",
-      onClick: copy
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
-      id: "home.tutorial.instruction.copyButtonLabel",
-      defaultMessage: "Copy snippet"
-    })));
+    }, function (copy) {
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiButton"], {
+        size: "s",
+        onClick: copy
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
+        id: "home.tutorial.instruction.copyButtonLabel",
+        defaultMessage: "Copy snippet"
+      }));
+    });
     commandBlock = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiSpacer"], {
       size: "m"
     }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiCodeBlock"], {
@@ -4397,9 +5363,20 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _status_check_states__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./status_check_states */ "./public/application/components/tutorial/status_check_states.js");
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! @osd/i18n/react */ "@osd/i18n/react");
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -4439,40 +5416,50 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-class InstructionSetUi extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Component {
-  constructor(props) {
-    super(props);
-    _defineProperty(this, "handleToggleVisibility", () => {
-      this.setState(prevState => ({
-        isParamFormVisible: !prevState.isParamFormVisible
-      }));
+var InstructionSetUi = /*#__PURE__*/function (_React$Component) {
+  _inherits(InstructionSetUi, _React$Component);
+  var _super = _createSuper(InstructionSetUi);
+  function InstructionSetUi(props) {
+    var _this;
+    _classCallCheck(this, InstructionSetUi);
+    _this = _super.call(this, props);
+    _defineProperty(_assertThisInitialized(_this), "handleToggleVisibility", function () {
+      _this.setState(function (prevState) {
+        return {
+          isParamFormVisible: !prevState.isParamFormVisible
+        };
+      });
     });
-    _defineProperty(this, "onSelectedTabChanged", id => {
-      this.setState({
+    _defineProperty(_assertThisInitialized(_this), "onSelectedTabChanged", function (id) {
+      _this.setState({
         selectedTabId: id
       });
     });
-    _defineProperty(this, "renderTabs", () => {
-      return this.tabs.map((tab, index) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiTab"], {
-        onClick: () => this.onSelectedTabChanged(tab.id),
-        isSelected: tab.id === this.state.selectedTabId,
-        key: index
-      }, tab.name));
+    _defineProperty(_assertThisInitialized(_this), "renderTabs", function () {
+      return _this.tabs.map(function (tab, index) {
+        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiTab"], {
+          onClick: function onClick() {
+            return _this.onSelectedTabChanged(tab.id);
+          },
+          isSelected: tab.id === _this.state.selectedTabId,
+          key: index
+        }, tab.name);
+      });
     });
-    _defineProperty(this, "renderInstructions", () => {
-      const instructionVariant = this.props.instructionVariants.find(variant => {
-        return variant.id === this.state.selectedTabId;
+    _defineProperty(_assertThisInitialized(_this), "renderInstructions", function () {
+      var instructionVariant = _this.props.instructionVariants.find(function (variant) {
+        return variant.id === _this.state.selectedTabId;
       });
       if (!instructionVariant) {
         return;
       }
-      const steps = instructionVariant.instructions.map((instruction, index) => {
-        const step = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_instruction__WEBPACK_IMPORTED_MODULE_2__["Instruction"], {
+      var steps = instructionVariant.instructions.map(function (instruction, index) {
+        var step = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_instruction__WEBPACK_IMPORTED_MODULE_2__["Instruction"], {
           commands: instruction.commands,
-          paramValues: this.props.paramValues,
+          paramValues: _this.props.paramValues,
           textPre: instruction.textPre,
           textPost: instruction.textPost,
-          replaceTemplateStrings: this.props.replaceTemplateStrings
+          replaceTemplateStrings: _this.props.replaceTemplateStrings
         });
         return {
           title: instruction.title,
@@ -4480,25 +5467,25 @@ class InstructionSetUi extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Comp
           key: index
         };
       });
-      if (this.props.statusCheckConfig) {
-        steps.push(this.renderStatusCheck());
+      if (_this.props.statusCheckConfig) {
+        steps.push(_this.renderStatusCheck());
       }
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiSteps"], {
         steps: steps,
-        firstStepNumber: this.props.offset
+        firstStepNumber: _this.props.offset
       });
     });
-    _defineProperty(this, "renderHeader", () => {
-      let paramsVisibilityToggle;
-      if (this.props.params) {
-        const ariaLabel = this.props.intl.formatMessage({
+    _defineProperty(_assertThisInitialized(_this), "renderHeader", function () {
+      var paramsVisibilityToggle;
+      if (_this.props.params) {
+        var ariaLabel = _this.props.intl.formatMessage({
           id: 'home.tutorial.instructionSet.toggleAriaLabel',
           defaultMessage: 'toggle command parameters visibility'
         });
         paramsVisibilityToggle = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiButtonEmpty"], {
-          iconType: this.state.isParamFormVisible ? 'arrowDown' : 'arrowRight',
+          iconType: _this.state.isParamFormVisible ? 'arrowDown' : 'arrowRight',
           "aria-label": ariaLabel,
-          onClick: this.handleToggleVisibility
+          onClick: _this.handleToggleVisibility
         }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
           id: "home.tutorial.instructionSet.customizeLabel",
           defaultMessage: "Customize your code snippets"
@@ -4512,130 +5499,140 @@ class InstructionSetUi extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Comp
         grow: false
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiTitle"], {
         size: "m"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h2", null, this.props.title))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], {
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h2", null, _this.props.title))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], {
         grow: false
       }, paramsVisibilityToggle));
     });
-    this.tabs = props.instructionVariants.map(variant => {
+    _this.tabs = props.instructionVariants.map(function (variant) {
       return {
         id: variant.id,
         name: Object(_common_instruction_variant__WEBPACK_IMPORTED_MODULE_5__["getDisplayText"])(variant.id)
       };
     });
-    this.state = {
+    _this.state = {
       isParamFormVisible: false
     };
-    if (this.tabs.length > 0) {
-      this.state.selectedTabId = this.tabs[0].id;
+    if (_this.tabs.length > 0) {
+      _this.state.selectedTabId = _this.tabs[0].id;
     }
+    return _this;
   }
-  renderStatusCheckMessage() {
-    let message;
-    let color;
-    switch (this.props.statusCheckState) {
-      case _status_check_states__WEBPACK_IMPORTED_MODULE_7__["NOT_CHECKED"]:
-      case _status_check_states__WEBPACK_IMPORTED_MODULE_7__["FETCHING"]:
-        return null;
-      // Don't show any message while fetching or if you haven't yet checked.
-      case _status_check_states__WEBPACK_IMPORTED_MODULE_7__["HAS_DATA"]:
-        message = this.props.statusCheckConfig.success ? this.props.statusCheckConfig.success : this.props.intl.formatMessage({
-          id: 'home.tutorial.instructionSet.successLabel',
-          defaultMessage: 'Success'
-        });
-        color = 'success';
-        break;
-      case _status_check_states__WEBPACK_IMPORTED_MODULE_7__["ERROR"]:
-      case _status_check_states__WEBPACK_IMPORTED_MODULE_7__["NO_DATA"]:
-        message = this.props.statusCheckConfig.error ? this.props.statusCheckConfig.error : this.props.intl.formatMessage({
-          id: 'home.tutorial.instructionSet.noDataLabel',
-          defaultMessage: 'No data found'
-        });
-        color = 'warning';
-        break;
-    }
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiCallOut"], {
-      title: message,
-      color: color
-    });
-  }
-  getStepStatus(statusCheckState) {
-    switch (statusCheckState) {
-      case undefined:
-      case _status_check_states__WEBPACK_IMPORTED_MODULE_7__["NOT_CHECKED"]:
-      case _status_check_states__WEBPACK_IMPORTED_MODULE_7__["FETCHING"]:
-        return 'incomplete';
-      case _status_check_states__WEBPACK_IMPORTED_MODULE_7__["HAS_DATA"]:
-        return 'complete';
-      case _status_check_states__WEBPACK_IMPORTED_MODULE_7__["NO_DATA"]:
-        return 'warning';
-      case _status_check_states__WEBPACK_IMPORTED_MODULE_7__["ERROR"]:
-        return 'danger';
-      default:
-        throw new Error(this.props.intl.formatMessage({
-          id: 'home.tutorial.unexpectedStatusCheckStateErrorDescription',
-          defaultMessage: 'Unexpected status check state {statusCheckState}'
-        }, {
-          statusCheckState
-        }));
-    }
-  }
-  renderStatusCheck() {
-    const {
-      statusCheckState,
-      statusCheckConfig,
-      onStatusCheck
-    } = this.props;
-    const checkStatusStep = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexGroup"], {
-      justifyContent: "spaceBetween",
-      alignItems: "center"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_content__WEBPACK_IMPORTED_MODULE_4__["Content"], {
-      text: statusCheckConfig.text
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], {
-      grow: false
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiButton"], {
-      onClick: onStatusCheck,
-      isLoading: statusCheckState === _status_check_states__WEBPACK_IMPORTED_MODULE_7__["FETCHING"]
-    }, statusCheckConfig.btnLabel || /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
-      id: "home.tutorial.instructionSet.checkStatusButtonLabel",
-      defaultMessage: "Check status"
-    })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiSpacer"], {
-      size: "s"
-    }), this.renderStatusCheckMessage());
-    return {
-      title: statusCheckConfig.title || this.props.intl.formatMessage({
-        id: 'home.tutorial.instructionSet.statusCheckTitle',
-        defaultMessage: 'Status Check'
-      }),
-      status: this.getStepStatus(statusCheckState),
-      children: checkStatusStep,
-      key: 'checkStatusStep'
-    };
-  }
-  render() {
-    let paramsForm;
-    if (this.props.params && this.state.isParamFormVisible) {
-      paramsForm = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_parameter_form__WEBPACK_IMPORTED_MODULE_3__["ParameterForm"], {
-        params: this.props.params,
-        paramValues: this.props.paramValues,
-        setParameter: this.props.setParameter
+  _createClass(InstructionSetUi, [{
+    key: "renderStatusCheckMessage",
+    value: function renderStatusCheckMessage() {
+      var message;
+      var color;
+      switch (this.props.statusCheckState) {
+        case _status_check_states__WEBPACK_IMPORTED_MODULE_7__["NOT_CHECKED"]:
+        case _status_check_states__WEBPACK_IMPORTED_MODULE_7__["FETCHING"]:
+          return null;
+        // Don't show any message while fetching or if you haven't yet checked.
+        case _status_check_states__WEBPACK_IMPORTED_MODULE_7__["HAS_DATA"]:
+          message = this.props.statusCheckConfig.success ? this.props.statusCheckConfig.success : this.props.intl.formatMessage({
+            id: 'home.tutorial.instructionSet.successLabel',
+            defaultMessage: 'Success'
+          });
+          color = 'success';
+          break;
+        case _status_check_states__WEBPACK_IMPORTED_MODULE_7__["ERROR"]:
+        case _status_check_states__WEBPACK_IMPORTED_MODULE_7__["NO_DATA"]:
+          message = this.props.statusCheckConfig.error ? this.props.statusCheckConfig.error : this.props.intl.formatMessage({
+            id: 'home.tutorial.instructionSet.noDataLabel',
+            defaultMessage: 'No data found'
+          });
+          color = 'warning';
+          break;
+      }
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiCallOut"], {
+        title: message,
+        color: color
       });
     }
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", null, this.renderHeader(), paramsForm, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiTabs"], null, this.renderTabs()), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiSpacer"], {
-      size: "m"
-    }), this.renderInstructions());
-  }
-}
-const instructionShape = prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.shape({
+  }, {
+    key: "getStepStatus",
+    value: function getStepStatus(statusCheckState) {
+      switch (statusCheckState) {
+        case undefined:
+        case _status_check_states__WEBPACK_IMPORTED_MODULE_7__["NOT_CHECKED"]:
+        case _status_check_states__WEBPACK_IMPORTED_MODULE_7__["FETCHING"]:
+          return 'incomplete';
+        case _status_check_states__WEBPACK_IMPORTED_MODULE_7__["HAS_DATA"]:
+          return 'complete';
+        case _status_check_states__WEBPACK_IMPORTED_MODULE_7__["NO_DATA"]:
+          return 'warning';
+        case _status_check_states__WEBPACK_IMPORTED_MODULE_7__["ERROR"]:
+          return 'danger';
+        default:
+          throw new Error(this.props.intl.formatMessage({
+            id: 'home.tutorial.unexpectedStatusCheckStateErrorDescription',
+            defaultMessage: 'Unexpected status check state {statusCheckState}'
+          }, {
+            statusCheckState: statusCheckState
+          }));
+      }
+    }
+  }, {
+    key: "renderStatusCheck",
+    value: function renderStatusCheck() {
+      var _this$props = this.props,
+        statusCheckState = _this$props.statusCheckState,
+        statusCheckConfig = _this$props.statusCheckConfig,
+        onStatusCheck = _this$props.onStatusCheck;
+      var checkStatusStep = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexGroup"], {
+        justifyContent: "spaceBetween",
+        alignItems: "center"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_content__WEBPACK_IMPORTED_MODULE_4__["Content"], {
+        text: statusCheckConfig.text
+      })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], {
+        grow: false
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiButton"], {
+        onClick: onStatusCheck,
+        isLoading: statusCheckState === _status_check_states__WEBPACK_IMPORTED_MODULE_7__["FETCHING"]
+      }, statusCheckConfig.btnLabel || /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["FormattedMessage"], {
+        id: "home.tutorial.instructionSet.checkStatusButtonLabel",
+        defaultMessage: "Check status"
+      })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiSpacer"], {
+        size: "s"
+      }), this.renderStatusCheckMessage());
+      return {
+        title: statusCheckConfig.title || this.props.intl.formatMessage({
+          id: 'home.tutorial.instructionSet.statusCheckTitle',
+          defaultMessage: 'Status Check'
+        }),
+        status: this.getStepStatus(statusCheckState),
+        children: checkStatusStep,
+        key: 'checkStatusStep'
+      };
+    }
+  }, {
+    key: "render",
+    value: function render() {
+      var paramsForm;
+      if (this.props.params && this.state.isParamFormVisible) {
+        paramsForm = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_parameter_form__WEBPACK_IMPORTED_MODULE_3__["ParameterForm"], {
+          params: this.props.params,
+          paramValues: this.props.paramValues,
+          setParameter: this.props.setParameter
+        });
+      }
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", null, this.renderHeader(), paramsForm, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiTabs"], null, this.renderTabs()), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiSpacer"], {
+        size: "m"
+      }), this.renderInstructions());
+    }
+  }]);
+  return InstructionSetUi;
+}(react__WEBPACK_IMPORTED_MODULE_0___default.a.Component);
+var instructionShape = prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.shape({
   title: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string,
   textPre: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string,
   commands: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.arrayOf(prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string),
   textPost: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string
 });
-const instructionVariantShape = prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.shape({
+var instructionVariantShape = prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.shape({
   id: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string.isRequired,
   instructions: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.arrayOf(instructionShape).isRequired
 });
-const statusCheckConfigShape = prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.shape({
+var statusCheckConfigShape = prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.shape({
   success: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string,
   error: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string,
   title: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string,
@@ -4654,7 +5651,7 @@ InstructionSetUi.propTypes = {
   setParameter: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.func,
   replaceTemplateStrings: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.func.isRequired
 };
-const InstructionSet = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["injectI18n"])(InstructionSetUi);
+var InstructionSet = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["injectI18n"])(InstructionSetUi);
 
 /***/ }),
 
@@ -4712,16 +5709,15 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function IntroductionUI({
-  description,
-  previewUrl,
-  title,
-  exportedFieldsUrl,
-  iconType,
-  isBeta,
-  intl
-}) {
-  let img;
+function IntroductionUI(_ref) {
+  var description = _ref.description,
+    previewUrl = _ref.previewUrl,
+    title = _ref.title,
+    exportedFieldsUrl = _ref.exportedFieldsUrl,
+    iconType = _ref.iconType,
+    isBeta = _ref.isBeta,
+    intl = _ref.intl;
+  var img;
   if (previewUrl) {
     img = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiImage"], {
       size: "l",
@@ -4735,7 +5731,7 @@ function IntroductionUI({
       url: previewUrl
     });
   }
-  let exportedFields;
+  var exportedFields;
   if (exportedFieldsUrl) {
     exportedFields = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiSpacer"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiButton"], {
       href: exportedFieldsUrl,
@@ -4746,7 +5742,7 @@ function IntroductionUI({
       defaultMessage: "View exported fields"
     })));
   }
-  let icon;
+  var icon;
   if (iconType) {
     icon = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
       grow: false
@@ -4756,7 +5752,7 @@ function IntroductionUI({
       type: iconType
     }));
   }
-  let betaBadge;
+  var betaBadge;
   if (isBeta) {
     betaBadge = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiBetaBadge"], {
       label: intl.formatMessage({
@@ -4789,7 +5785,7 @@ IntroductionUI.propTypes = {
 IntroductionUI.defaultProps = {
   isBeta: false
 };
-const Introduction = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["injectI18n"])(IntroductionUI);
+var Introduction = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_4__["injectI18n"])(IntroductionUI);
 
 /***/ }),
 
@@ -4839,13 +5835,12 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function NumberParameter({
-  id,
-  label,
-  value,
-  setParameter
-}) {
-  const handleChange = evt => {
+function NumberParameter(_ref) {
+  var id = _ref.id,
+    label = _ref.label,
+    value = _ref.value,
+    setParameter = _ref.setParameter;
+  var handleChange = function handleChange(evt) {
     setParameter(id, parseFloat(evt.target.value));
   };
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
@@ -4890,9 +5885,20 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _string_parameter__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./string_parameter */ "./public/application/components/tutorial/string_parameter.js");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -4928,39 +5934,51 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-class ParameterForm extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Component {
-  constructor(...args) {
-    super(...args);
-    _defineProperty(this, "renderInputs", () => {
-      return this.props.params.map(param => {
+var ParameterForm = /*#__PURE__*/function (_React$Component) {
+  _inherits(ParameterForm, _React$Component);
+  var _super = _createSuper(ParameterForm);
+  function ParameterForm() {
+    var _this;
+    _classCallCheck(this, ParameterForm);
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    _this = _super.call.apply(_super, [this].concat(args));
+    _defineProperty(_assertThisInitialized(_this), "renderInputs", function () {
+      return _this.props.params.map(function (param) {
         switch (param.type) {
           case 'number':
             return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_number_parameter__WEBPACK_IMPORTED_MODULE_2__["NumberParameter"], {
               key: param.id,
               id: param.id,
               label: param.label,
-              value: this.props.paramValues[param.id],
-              setParameter: this.props.setParameter
+              value: _this.props.paramValues[param.id],
+              setParameter: _this.props.setParameter
             });
           case 'string':
             return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_string_parameter__WEBPACK_IMPORTED_MODULE_3__["StringParameter"], {
               key: param.id,
               id: param.id,
               label: param.label,
-              value: this.props.paramValues[param.id],
-              setParameter: this.props.setParameter
+              value: _this.props.paramValues[param.id],
+              setParameter: _this.props.setParameter
             });
           default:
-            throw new Error(`Unhandled parameter type ${param.type}`);
+            throw new Error("Unhandled parameter type ".concat(param.type));
         }
       });
     });
+    return _this;
   }
-  render() {
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiPanel"], null, this.renderInputs());
-  }
-}
-const paramsShape = prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.shape({
+  _createClass(ParameterForm, [{
+    key: "render",
+    value: function render() {
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_4__["EuiPanel"], null, this.renderInputs());
+    }
+  }]);
+  return ParameterForm;
+}(react__WEBPACK_IMPORTED_MODULE_0___default.a.Component);
+var paramsShape = prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.shape({
   id: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string.isRequired,
   label: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string.isRequired,
   type: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string.isRequired
@@ -4986,6 +6004,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var mustache__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! mustache */ "../../../node_modules/mustache/mustache.js");
 /* harmony import */ var mustache__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(mustache__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../../opensearch_dashboards_services */ "./public/application/opensearch_dashboards_services.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -5018,30 +6042,29 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const TEMPLATE_TAGS = ['{', '}'];
+var TEMPLATE_TAGS = ['{', '}'];
 
 // Can not use 'Mustache' since its a global object
-const mustacheWriter = new mustache__WEBPACK_IMPORTED_MODULE_0__["Writer"]();
+var mustacheWriter = new mustache__WEBPACK_IMPORTED_MODULE_0__["Writer"]();
 // do not html escape output
 mustacheWriter.escapedValue = function escapedValue(token, context) {
-  const value = context.lookup(token[1]);
+  var value = context.lookup(token[1]);
   if (value != null) {
     return value;
   }
 };
-function replaceTemplateStrings(text, params = {}) {
-  const {
-    tutorialService,
-    opensearchDashboardsVersion,
-    docLinks
-  } = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_1__["getServices"])();
-  const variables = {
+function replaceTemplateStrings(text) {
+  var params = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
+  var _getServices = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_1__["getServices"])(),
+    tutorialService = _getServices.tutorialService,
+    opensearchDashboardsVersion = _getServices.opensearchDashboardsVersion,
+    docLinks = _getServices.docLinks;
+  var variables = {
     // '{' and '}' can not be used in template since they are used as template tags.
     // Must use '{curlyOpen}'' and '{curlyClose}'
     curlyOpen: '{',
     curlyClose: '}',
-    config: {
-      ...tutorialService.getVariables(),
+    config: _objectSpread(_objectSpread({}, tutorialService.getVariables()), {}, {
       docs: {
         base_url: docLinks.OPENSEARCH_WEBSITE_URL,
         beats: {
@@ -5058,7 +6081,7 @@ function replaceTemplateStrings(text, params = {}) {
       opensearchDashboards: {
         version: opensearchDashboardsVersion
       }
-    },
+    }),
     params: params
   };
   mustacheWriter.parse(text, TEMPLATE_TAGS);
@@ -5085,9 +6108,26 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__);
+var _excluded = ["version"];
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -5124,155 +6164,198 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-class SavedObjectsInstallerUi extends react__WEBPACK_IMPORTED_MODULE_1___default.a.Component {
-  constructor(...args) {
-    super(...args);
-    _defineProperty(this, "DEFAULT_BUTTON_LABEL", this.props.intl.formatMessage({
+var SavedObjectsInstallerUi = /*#__PURE__*/function (_React$Component) {
+  _inherits(SavedObjectsInstallerUi, _React$Component);
+  var _super = _createSuper(SavedObjectsInstallerUi);
+  function SavedObjectsInstallerUi() {
+    var _this;
+    _classCallCheck(this, SavedObjectsInstallerUi);
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    _this = _super.call.apply(_super, [this].concat(args));
+    _defineProperty(_assertThisInitialized(_this), "DEFAULT_BUTTON_LABEL", _this.props.intl.formatMessage({
       id: 'home.tutorial.savedObject.defaultButtonLabel',
       defaultMessage: 'Load OpenSearch Dashboards objects'
     }));
-    _defineProperty(this, "state", {
+    _defineProperty(_assertThisInitialized(_this), "state", {
       isInstalling: false,
       isInstalled: false,
       overwrite: false,
-      buttonLabel: this.DEFAULT_BUTTON_LABEL
+      buttonLabel: _this.DEFAULT_BUTTON_LABEL
     });
-    _defineProperty(this, "installSavedObjects", async () => {
-      this.setState({
-        isInstalling: true
-      });
-      let resp;
-      try {
-        // Filter out the saved object version field, if present, to avoid inadvertently triggering optimistic concurrency control.
-        const objectsToCreate = this.props.savedObjects.map(
-        // eslint-disable-next-line no-unused-vars
-        ({
-          version,
-          ...savedObject
-        }) => savedObject);
-        resp = await this.props.bulkCreate(objectsToCreate, {
-          overwrite: this.state.overwrite
-        });
-      } catch (error) {
-        if (!this._isMounted) {
-          return;
-        }
-        this.setState({
-          isInstalling: false,
-          installStatusMsg: this.props.intl.formatMessage({
-            id: 'home.tutorial.savedObject.requestFailedErrorMessage',
-            defaultMessage: 'Request failed, Error: {message}'
-          }, {
-            message: error.message
-          }),
-          isInstalled: false,
-          overwrite: false,
-          buttonLabel: this.DEFAULT_BUTTON_LABEL
-        });
-        return;
-      }
-      if (!this._isMounted) {
-        return;
-      }
-      const errors = resp.savedObjects.filter(savedObject => {
-        return Boolean(savedObject.error);
-      });
-      const overwriteErrors = errors.filter(savedObject => {
-        return savedObject.error.statusCode === 409;
-      });
-      if (overwriteErrors.length > 0) {
-        this.setState({
-          isInstalling: false,
-          installStatusMsg: this.props.intl.formatMessage({
-            id: 'home.tutorial.savedObject.installStatusLabel',
-            defaultMessage: "{overwriteErrorsLength} of {savedObjectsLength} objects already exist. \
+    _defineProperty(_assertThisInitialized(_this), "installSavedObjects", /*#__PURE__*/_asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee() {
+      var resp, objectsToCreate, errors, overwriteErrors, hasErrors, statusMsg;
+      return _regeneratorRuntime().wrap(function _callee$(_context) {
+        while (1) switch (_context.prev = _context.next) {
+          case 0:
+            _this.setState({
+              isInstalling: true
+            });
+            _context.prev = 1;
+            // Filter out the saved object version field, if present, to avoid inadvertently triggering optimistic concurrency control.
+            objectsToCreate = _this.props.savedObjects.map(
+            // eslint-disable-next-line no-unused-vars
+            function (_ref2) {
+              var version = _ref2.version,
+                savedObject = _objectWithoutProperties(_ref2, _excluded);
+              return savedObject;
+            });
+            _context.next = 5;
+            return _this.props.bulkCreate(objectsToCreate, {
+              overwrite: _this.state.overwrite
+            });
+          case 5:
+            resp = _context.sent;
+            _context.next = 14;
+            break;
+          case 8:
+            _context.prev = 8;
+            _context.t0 = _context["catch"](1);
+            if (_this._isMounted) {
+              _context.next = 12;
+              break;
+            }
+            return _context.abrupt("return");
+          case 12:
+            _this.setState({
+              isInstalling: false,
+              installStatusMsg: _this.props.intl.formatMessage({
+                id: 'home.tutorial.savedObject.requestFailedErrorMessage',
+                defaultMessage: 'Request failed, Error: {message}'
+              }, {
+                message: _context.t0.message
+              }),
+              isInstalled: false,
+              overwrite: false,
+              buttonLabel: _this.DEFAULT_BUTTON_LABEL
+            });
+            return _context.abrupt("return");
+          case 14:
+            if (_this._isMounted) {
+              _context.next = 16;
+              break;
+            }
+            return _context.abrupt("return");
+          case 16:
+            errors = resp.savedObjects.filter(function (savedObject) {
+              return Boolean(savedObject.error);
+            });
+            overwriteErrors = errors.filter(function (savedObject) {
+              return savedObject.error.statusCode === 409;
+            });
+            if (!(overwriteErrors.length > 0)) {
+              _context.next = 21;
+              break;
+            }
+            _this.setState({
+              isInstalling: false,
+              installStatusMsg: _this.props.intl.formatMessage({
+                id: 'home.tutorial.savedObject.installStatusLabel',
+                defaultMessage: "{overwriteErrorsLength} of {savedObjectsLength} objects already exist. \
 Click 'Confirm overwrite' to import and overwrite existing objects. Any changes to the objects will be lost."
-          }, {
-            overwriteErrorsLength: overwriteErrors.length,
-            savedObjectsLength: this.props.savedObjects.length
-          }),
-          isInstalled: false,
-          overwrite: true,
-          buttonLabel: this.props.intl.formatMessage({
-            id: 'home.tutorial.savedObject.confirmButtonLabel',
-            defaultMessage: 'Confirm overwrite'
-          })
-        });
-        return;
-      }
-      const hasErrors = errors.length > 0;
-      const statusMsg = hasErrors ? this.props.intl.formatMessage({
-        id: 'home.tutorial.savedObject.unableToAddErrorMessage',
-        defaultMessage: 'Unable to add {errorsLength} of {savedObjectsLength} OpenSearch Dashboards objects, Error: {errorMessage}'
-      }, {
-        errorsLength: errors.length,
-        savedObjectsLength: this.props.savedObjects.length,
-        errorMessage: errors[0].error.message
-      }) : this.props.intl.formatMessage({
-        id: 'home.tutorial.savedObject.addedLabel',
-        defaultMessage: '{savedObjectsLength} saved objects successfully added'
-      }, {
-        savedObjectsLength: this.props.savedObjects.length
-      });
-      this.setState({
-        isInstalling: false,
-        installStatusMsg: statusMsg,
-        isInstalled: !hasErrors,
-        overwrite: false,
-        buttonLabel: this.DEFAULT_BUTTON_LABEL
-      });
-    });
-    _defineProperty(this, "renderInstallStep", () => {
-      const installMsg = this.props.installMsg ? this.props.installMsg : this.props.intl.formatMessage({
+              }, {
+                overwriteErrorsLength: overwriteErrors.length,
+                savedObjectsLength: _this.props.savedObjects.length
+              }),
+              isInstalled: false,
+              overwrite: true,
+              buttonLabel: _this.props.intl.formatMessage({
+                id: 'home.tutorial.savedObject.confirmButtonLabel',
+                defaultMessage: 'Confirm overwrite'
+              })
+            });
+            return _context.abrupt("return");
+          case 21:
+            hasErrors = errors.length > 0;
+            statusMsg = hasErrors ? _this.props.intl.formatMessage({
+              id: 'home.tutorial.savedObject.unableToAddErrorMessage',
+              defaultMessage: 'Unable to add {errorsLength} of {savedObjectsLength} OpenSearch Dashboards objects, Error: {errorMessage}'
+            }, {
+              errorsLength: errors.length,
+              savedObjectsLength: _this.props.savedObjects.length,
+              errorMessage: errors[0].error.message
+            }) : _this.props.intl.formatMessage({
+              id: 'home.tutorial.savedObject.addedLabel',
+              defaultMessage: '{savedObjectsLength} saved objects successfully added'
+            }, {
+              savedObjectsLength: _this.props.savedObjects.length
+            });
+            _this.setState({
+              isInstalling: false,
+              installStatusMsg: statusMsg,
+              isInstalled: !hasErrors,
+              overwrite: false,
+              buttonLabel: _this.DEFAULT_BUTTON_LABEL
+            });
+          case 24:
+          case "end":
+            return _context.stop();
+        }
+      }, _callee, null, [[1, 8]]);
+    })));
+    _defineProperty(_assertThisInitialized(_this), "renderInstallStep", function () {
+      var installMsg = _this.props.installMsg ? _this.props.installMsg : _this.props.intl.formatMessage({
         id: 'home.tutorial.savedObject.installLabel',
         defaultMessage: 'Imports index pattern, visualizations and pre-defined dashboards.'
       });
-      const installStep = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1__["Fragment"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexGroup"], {
+      var installStep = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1__["Fragment"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexGroup"], {
         justifyContent: "spaceBetween",
         alignItems: "center"
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiText"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", null, installMsg))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiFlexItem"], {
         grow: false
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiButton"], {
-        onClick: this.installSavedObjects,
-        isLoading: this.state.isInstalling,
+        onClick: _this.installSavedObjects,
+        isLoading: _this.state.isInstalling,
         "data-test-subj": "loadSavedObjects"
-      }, this.state.buttonLabel))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiSpacer"], {
+      }, _this.state.buttonLabel))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiSpacer"], {
         size: "s"
-      }), this.renderInstallMessage());
+      }), _this.renderInstallMessage());
       return {
-        title: this.props.intl.formatMessage({
+        title: _this.props.intl.formatMessage({
           id: 'home.tutorial.savedObject.loadTitle',
           defaultMessage: 'Load OpenSearch Dashboards objects'
         }),
-        status: this.state.isInstalled ? 'complete' : 'incomplete',
+        status: _this.state.isInstalled ? 'complete' : 'incomplete',
         children: installStep,
         key: 'installStep'
       };
     });
+    return _this;
   }
-  componentDidMount() {
-    this._isMounted = true;
-  }
-  componentWillUnmount() {
-    this._isMounted = false;
-  }
-  renderInstallMessage() {
-    if (!this.state.installStatusMsg) {
-      return;
+  _createClass(SavedObjectsInstallerUi, [{
+    key: "componentDidMount",
+    value: function componentDidMount() {
+      this._isMounted = true;
     }
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiCallOut"], {
-      title: this.state.installStatusMsg,
-      color: this.state.isInstalled ? 'success' : 'warning',
-      "data-test-subj": this.state.isInstalled ? 'loadSavedObjects_success' : 'loadSavedObjects_failed'
-    });
-  }
-  render() {
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiSteps"], {
-      steps: [this.renderInstallStep()]
-    });
-  }
-}
-const savedObjectShape = prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.shape({
+  }, {
+    key: "componentWillUnmount",
+    value: function componentWillUnmount() {
+      this._isMounted = false;
+    }
+  }, {
+    key: "renderInstallMessage",
+    value: function renderInstallMessage() {
+      if (!this.state.installStatusMsg) {
+        return;
+      }
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiCallOut"], {
+        title: this.state.installStatusMsg,
+        color: this.state.isInstalled ? 'success' : 'warning',
+        "data-test-subj": this.state.isInstalled ? 'loadSavedObjects_success' : 'loadSavedObjects_failed'
+      });
+    }
+  }, {
+    key: "render",
+    value: function render() {
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_3__["EuiSteps"], {
+        steps: [this.renderInstallStep()]
+      });
+    }
+  }]);
+  return SavedObjectsInstallerUi;
+}(react__WEBPACK_IMPORTED_MODULE_1___default.a.Component);
+var savedObjectShape = prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.shape({
   id: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.string.isRequired,
   type: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.string.isRequired,
   attributes: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.object.isRequired
@@ -5282,7 +6365,7 @@ SavedObjectsInstallerUi.propTypes = {
   savedObjects: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.arrayOf(savedObjectShape).isRequired,
   installMsg: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.string
 };
-const SavedObjectsInstaller = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_0__["injectI18n"])(SavedObjectsInstallerUi);
+var SavedObjectsInstaller = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_0__["injectI18n"])(SavedObjectsInstallerUi);
 
 /***/ }),
 
@@ -5330,11 +6413,11 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const HAS_DATA = 'has_data';
-const FETCHING = 'FETCHING';
-const NO_DATA = 'NO_DATA';
-const NOT_CHECKED = 'NOT_CHECKED';
-const ERROR = 'ERROR';
+var HAS_DATA = 'has_data';
+var FETCHING = 'FETCHING';
+var NO_DATA = 'NO_DATA';
+var NOT_CHECKED = 'NOT_CHECKED';
+var ERROR = 'ERROR';
 
 /***/ }),
 
@@ -5384,13 +6467,12 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function StringParameter({
-  id,
-  label,
-  value,
-  setParameter
-}) {
-  const handleChange = evt => {
+function StringParameter(_ref) {
+  var id = _ref.id,
+    label = _ref.label,
+    value = _ref.value,
+    setParameter = _ref.setParameter;
+  var handleChange = function handleChange(evt) {
     setParameter(id, evt.target.value);
   };
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
@@ -5443,9 +6525,25 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_10__);
 /* harmony import */ var _opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ../../opensearch_dashboards_services */ "./public/application/opensearch_dashboards_services.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -5488,116 +6586,156 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-const INSTRUCTIONS_TYPE = {
+var INSTRUCTIONS_TYPE = {
   ELASTIC_CLOUD: 'OpenSearchCloud',
   ON_PREM: 'onPrem',
   ON_PREM_ELASTIC_CLOUD: 'onPremElasticCloud'
 };
-const homeTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_10__["i18n"].translate('home.breadcrumbs.homeTitle', {
+var homeTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_10__["i18n"].translate('home.breadcrumbs.homeTitle', {
   defaultMessage: 'Home'
 });
-const addDataTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_10__["i18n"].translate('home.breadcrumbs.addDataTitle', {
+var addDataTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_10__["i18n"].translate('home.breadcrumbs.addDataTitle', {
   defaultMessage: 'Add data'
 });
-class TutorialUi extends react__WEBPACK_IMPORTED_MODULE_1___default.a.Component {
-  constructor(props) {
-    super(props);
-    _defineProperty(this, "getInstructions", () => {
-      if (!this.state.tutorial) {
+var TutorialUi = /*#__PURE__*/function (_React$Component) {
+  _inherits(TutorialUi, _React$Component);
+  var _super = _createSuper(TutorialUi);
+  function TutorialUi(props) {
+    var _this;
+    _classCallCheck(this, TutorialUi);
+    _this = _super.call(this, props);
+    _defineProperty(_assertThisInitialized(_this), "getInstructions", function () {
+      if (!_this.state.tutorial) {
         return {
           instructionSets: []
         };
       }
-      switch (this.state.visibleInstructions) {
+      switch (_this.state.visibleInstructions) {
         case INSTRUCTIONS_TYPE.ELASTIC_CLOUD:
-          return this.state.tutorial.OpenSearchCloud;
+          return _this.state.tutorial.OpenSearchCloud;
         case INSTRUCTIONS_TYPE.ON_PREM:
-          return this.state.tutorial.onPrem;
+          return _this.state.tutorial.onPrem;
         case INSTRUCTIONS_TYPE.ON_PREM_ELASTIC_CLOUD:
-          return this.state.tutorial.onPremElasticCloud;
+          return _this.state.tutorial.onPremElasticCloud;
         default:
-          throw new Error(this.props.intl.formatMessage({
+          throw new Error(_this.props.intl.formatMessage({
             id: 'home.tutorial.unhandledInstructionTypeErrorDescription',
             defaultMessage: 'Unhandled instruction type {visibleInstructions}'
           }, {
-            visibleInstructions: this.state.visibleInstructions
+            visibleInstructions: _this.state.visibleInstructions
           }));
       }
     });
-    _defineProperty(this, "getInstructionSets", () => this.getInstructions().instructionSets);
-    _defineProperty(this, "initInstructionsState", () => {
-      const instructions = this.getInstructions();
-      const paramValues = {};
+    _defineProperty(_assertThisInitialized(_this), "getInstructionSets", function () {
+      return _this.getInstructions().instructionSets;
+    });
+    _defineProperty(_assertThisInitialized(_this), "initInstructionsState", function () {
+      var instructions = _this.getInstructions();
+      var paramValues = {};
       if (instructions.params) {
-        instructions.params.forEach(param => {
+        instructions.params.forEach(function (param) {
           paramValues[param.id] = param.defaultValue;
         });
       }
-      const statusCheckStates = new Array(instructions.instructionSets.length).fill(_status_check_states__WEBPACK_IMPORTED_MODULE_8__["NOT_CHECKED"]);
-      this.setState({
-        paramValues,
-        statusCheckStates
+      var statusCheckStates = new Array(instructions.instructionSets.length).fill(_status_check_states__WEBPACK_IMPORTED_MODULE_8__["NOT_CHECKED"]);
+      _this.setState({
+        paramValues: paramValues,
+        statusCheckStates: statusCheckStates
       });
     });
-    _defineProperty(this, "setVisibleInstructions", instructionsType => {
-      this.setState({
+    _defineProperty(_assertThisInitialized(_this), "setVisibleInstructions", function (instructionsType) {
+      _this.setState({
         visibleInstructions: instructionsType
-      }, this.initInstructionsState);
+      }, _this.initInstructionsState);
     });
-    _defineProperty(this, "setParameter", (paramId, newValue) => {
-      this.setState(previousState => {
-        const paramValues = lodash__WEBPACK_IMPORTED_MODULE_0___default.a.cloneDeep(previousState.paramValues);
+    _defineProperty(_assertThisInitialized(_this), "setParameter", function (paramId, newValue) {
+      _this.setState(function (previousState) {
+        var paramValues = lodash__WEBPACK_IMPORTED_MODULE_0___default.a.cloneDeep(previousState.paramValues);
         paramValues[paramId] = newValue;
         return {
           paramValues: paramValues
         };
       });
     });
-    _defineProperty(this, "checkInstructionSetStatus", async instructionSetIndex => {
-      const instructionSet = this.getInstructionSets()[instructionSetIndex];
-      const opensearchHitsCheckConfig = lodash__WEBPACK_IMPORTED_MODULE_0___default.a.get(instructionSet, `statusCheck.opensearchHitsCheck`);
-      if (opensearchHitsCheckConfig) {
-        const statusCheckState = await this.fetchOpenSearchHitsStatus(opensearchHitsCheckConfig);
-        this.setState(prevState => ({
-          statusCheckStates: {
-            ...prevState.statusCheckStates,
-            [instructionSetIndex]: statusCheckState
+    _defineProperty(_assertThisInitialized(_this), "checkInstructionSetStatus", /*#__PURE__*/function () {
+      var _ref = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(instructionSetIndex) {
+        var instructionSet, opensearchHitsCheckConfig, statusCheckState;
+        return _regeneratorRuntime().wrap(function _callee$(_context) {
+          while (1) switch (_context.prev = _context.next) {
+            case 0:
+              instructionSet = _this.getInstructionSets()[instructionSetIndex];
+              opensearchHitsCheckConfig = lodash__WEBPACK_IMPORTED_MODULE_0___default.a.get(instructionSet, "statusCheck.opensearchHitsCheck");
+              if (!opensearchHitsCheckConfig) {
+                _context.next = 7;
+                break;
+              }
+              _context.next = 5;
+              return _this.fetchOpenSearchHitsStatus(opensearchHitsCheckConfig);
+            case 5:
+              statusCheckState = _context.sent;
+              _this.setState(function (prevState) {
+                return {
+                  statusCheckStates: _objectSpread(_objectSpread({}, prevState.statusCheckStates), {}, _defineProperty({}, instructionSetIndex, statusCheckState))
+                };
+              });
+            case 7:
+            case "end":
+              return _context.stop();
           }
-        }));
-      }
-    });
+        }, _callee);
+      }));
+      return function (_x) {
+        return _ref.apply(this, arguments);
+      };
+    }());
     /**
      *
      * @param opensearchHitsCheckConfig
      * @return {Promise<string>}
      */
-    _defineProperty(this, "fetchOpenSearchHitsStatus", async opensearchHitsCheckConfig => {
-      const {
-        http
-      } = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_11__["getServices"])();
-      try {
-        const response = await http.post('/api/home/hits_status', {
-          body: JSON.stringify({
-            index: opensearchHitsCheckConfig.index,
-            query: opensearchHitsCheckConfig.query
-          })
-        });
-        return response.count > 0 ? _status_check_states__WEBPACK_IMPORTED_MODULE_8__["HAS_DATA"] : _status_check_states__WEBPACK_IMPORTED_MODULE_8__["NO_DATA"];
-      } catch (e) {
-        return _status_check_states__WEBPACK_IMPORTED_MODULE_8__["ERROR"];
-      }
-    });
-    _defineProperty(this, "renderInstructionSetsToggle", () => {
-      if (!this.props.isCloudEnabled && this.state.tutorial.onPremElasticCloud) {
-        const selfManagedLabel = this.props.intl.formatMessage({
+    _defineProperty(_assertThisInitialized(_this), "fetchOpenSearchHitsStatus", /*#__PURE__*/function () {
+      var _ref2 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2(opensearchHitsCheckConfig) {
+        var _getServices, http, response;
+        return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+          while (1) switch (_context2.prev = _context2.next) {
+            case 0:
+              _getServices = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_11__["getServices"])(), http = _getServices.http;
+              _context2.prev = 1;
+              _context2.next = 4;
+              return http.post('/api/home/hits_status', {
+                body: JSON.stringify({
+                  index: opensearchHitsCheckConfig.index,
+                  query: opensearchHitsCheckConfig.query
+                })
+              });
+            case 4:
+              response = _context2.sent;
+              return _context2.abrupt("return", response.count > 0 ? _status_check_states__WEBPACK_IMPORTED_MODULE_8__["HAS_DATA"] : _status_check_states__WEBPACK_IMPORTED_MODULE_8__["NO_DATA"]);
+            case 8:
+              _context2.prev = 8;
+              _context2.t0 = _context2["catch"](1);
+              return _context2.abrupt("return", _status_check_states__WEBPACK_IMPORTED_MODULE_8__["ERROR"]);
+            case 11:
+            case "end":
+              return _context2.stop();
+          }
+        }, _callee2, null, [[1, 8]]);
+      }));
+      return function (_x2) {
+        return _ref2.apply(this, arguments);
+      };
+    }());
+    _defineProperty(_assertThisInitialized(_this), "renderInstructionSetsToggle", function () {
+      if (!_this.props.isCloudEnabled && _this.state.tutorial.onPremElasticCloud) {
+        var selfManagedLabel = _this.props.intl.formatMessage({
           id: 'home.tutorial.selfManagedButtonLabel',
           defaultMessage: 'Self managed'
         });
-        const cloudLabel = this.props.intl.formatMessage({
+        var cloudLabel = _this.props.intl.formatMessage({
           id: 'home.tutorial.OpenSearchCloudButtonLabel',
           defaultMessage: 'Elastic Cloud'
         });
-        const radioButtons = [{
+        var radioButtons = [{
           id: INSTRUCTIONS_TYPE.ON_PREM,
           label: selfManagedLabel,
           'data-test-subj': 'selfManagedTutorial'
@@ -5615,65 +6753,64 @@ class TutorialUi extends react__WEBPACK_IMPORTED_MODULE_1___default.a.Component 
           legend: _osd_i18n__WEBPACK_IMPORTED_MODULE_10__["i18n"].translate('home.tutorial.instructionsTypeLegend', {
             defaultMessage: 'Instructions Type'
           }),
-          idSelected: this.state.visibleInstructions,
-          onChange: this.setVisibleInstructions,
+          idSelected: _this.state.visibleInstructions,
+          onChange: _this.setVisibleInstructions,
           color: "primary"
         })));
       }
     });
-    _defineProperty(this, "onStatusCheck", instructionSetIndex => {
-      this.setState(prevState => ({
-        statusCheckStates: {
-          ...prevState.statusCheckStates,
-          [instructionSetIndex]: _status_check_states__WEBPACK_IMPORTED_MODULE_8__["FETCHING"]
-        }
-      }), this.checkInstructionSetStatus.bind(null, instructionSetIndex));
+    _defineProperty(_assertThisInitialized(_this), "onStatusCheck", function (instructionSetIndex) {
+      _this.setState(function (prevState) {
+        return {
+          statusCheckStates: _objectSpread(_objectSpread({}, prevState.statusCheckStates), {}, _defineProperty({}, instructionSetIndex, _status_check_states__WEBPACK_IMPORTED_MODULE_8__["FETCHING"]))
+        };
+      }, _this.checkInstructionSetStatus.bind(null, instructionSetIndex));
     });
-    _defineProperty(this, "renderInstructionSets", instructions => {
-      let offset = 1;
-      return instructions.instructionSets.map((instructionSet, index) => {
-        const currentOffset = offset;
+    _defineProperty(_assertThisInitialized(_this), "renderInstructionSets", function (instructions) {
+      var offset = 1;
+      return instructions.instructionSets.map(function (instructionSet, index) {
+        var currentOffset = offset;
         offset += instructionSet.instructionVariants[0].instructions.length;
         return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_instruction_set__WEBPACK_IMPORTED_MODULE_5__["InstructionSet"], {
           title: instructionSet.title,
           instructionVariants: instructionSet.instructionVariants,
           statusCheckConfig: instructionSet.statusCheck,
-          statusCheckState: this.state.statusCheckStates[index],
-          onStatusCheck: () => {
-            this.onStatusCheck(index);
+          statusCheckState: _this.state.statusCheckStates[index],
+          onStatusCheck: function onStatusCheck() {
+            _this.onStatusCheck(index);
           },
           offset: currentOffset,
           params: instructions.params,
-          paramValues: this.state.paramValues,
-          setParameter: this.setParameter,
-          replaceTemplateStrings: this.props.replaceTemplateStrings,
+          paramValues: _this.state.paramValues,
+          setParameter: _this.setParameter,
+          replaceTemplateStrings: _this.props.replaceTemplateStrings,
           key: index
         });
       });
     });
-    _defineProperty(this, "renderSavedObjectsInstaller", () => {
-      if (!this.state.tutorial.savedObjects) {
+    _defineProperty(_assertThisInitialized(_this), "renderSavedObjectsInstaller", function () {
+      if (!_this.state.tutorial.savedObjects) {
         return;
       }
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_saved_objects_installer__WEBPACK_IMPORTED_MODULE_6__["SavedObjectsInstaller"], {
-        bulkCreate: this.props.bulkCreate,
-        savedObjects: this.state.tutorial.savedObjects,
-        installMsg: this.state.tutorial.savedObjectsInstallMsg
+        bulkCreate: _this.props.bulkCreate,
+        savedObjects: _this.state.tutorial.savedObjects,
+        installMsg: _this.state.tutorial.savedObjectsInstallMsg
       });
     });
-    _defineProperty(this, "renderFooter", () => {
-      let label;
-      let url;
-      if (lodash__WEBPACK_IMPORTED_MODULE_0___default.a.has(this.state, 'tutorial.artifacts.application')) {
-        label = this.state.tutorial.artifacts.application.label;
-        url = this.props.addBasePath(this.state.tutorial.artifacts.application.path);
-      } else if (lodash__WEBPACK_IMPORTED_MODULE_0___default.a.has(this.state, 'tutorial.artifacts.dashboards')) {
-        const overviewDashboard = this.state.tutorial.artifacts.dashboards.find(dashboard => {
+    _defineProperty(_assertThisInitialized(_this), "renderFooter", function () {
+      var label;
+      var url;
+      if (lodash__WEBPACK_IMPORTED_MODULE_0___default.a.has(_this.state, 'tutorial.artifacts.application')) {
+        label = _this.state.tutorial.artifacts.application.label;
+        url = _this.props.addBasePath(_this.state.tutorial.artifacts.application.path);
+      } else if (lodash__WEBPACK_IMPORTED_MODULE_0___default.a.has(_this.state, 'tutorial.artifacts.dashboards')) {
+        var overviewDashboard = _this.state.tutorial.artifacts.dashboards.find(function (dashboard) {
           return dashboard.isOverview;
         });
         if (overviewDashboard) {
           label = overviewDashboard.linkLabel;
-          url = this.props.addBasePath(`/app/dashboards#/view/${overviewDashboard.id}`);
+          url = _this.props.addBasePath("/app/dashboards#/view/".concat(overviewDashboard.id));
         }
       }
       if (url && label) {
@@ -5683,112 +6820,149 @@ class TutorialUi extends react__WEBPACK_IMPORTED_MODULE_1___default.a.Component 
         });
       }
     });
-    this.state = {
+    _this.state = {
       notFound: false,
       paramValues: {},
       statusCheckStates: [],
       tutorial: null
     };
     if (props.isCloudEnabled) {
-      this.state.visibleInstructions = INSTRUCTIONS_TYPE.ELASTIC_CLOUD;
+      _this.state.visibleInstructions = INSTRUCTIONS_TYPE.ELASTIC_CLOUD;
     } else {
-      this.state.visibleInstructions = INSTRUCTIONS_TYPE.ON_PREM;
+      _this.state.visibleInstructions = INSTRUCTIONS_TYPE.ON_PREM;
     }
+    return _this;
   }
-  UNSAFE_componentWillMount() {
-    this._isMounted = true;
-  }
-  componentWillUnmount() {
-    this._isMounted = false;
-  }
-  async componentDidMount() {
-    const tutorial = await this.props.getTutorial(this.props.tutorialId);
-    if (!this._isMounted) {
-      return;
+  _createClass(TutorialUi, [{
+    key: "UNSAFE_componentWillMount",
+    value: function UNSAFE_componentWillMount() {
+      this._isMounted = true;
     }
-    if (tutorial) {
-      // eslint-disable-next-line react/no-did-mount-set-state
-      this.setState({
-        tutorial: tutorial
-      }, this.initInstructionsState);
-    } else {
-      // eslint-disable-next-line react/no-did-mount-set-state
-      this.setState({
-        notFound: true
-      });
+  }, {
+    key: "componentWillUnmount",
+    value: function componentWillUnmount() {
+      this._isMounted = false;
     }
-    Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_11__["getServices"])().chrome.setBreadcrumbs([{
-      text: homeTitle,
-      href: '#/'
-    }, {
-      text: addDataTitle,
-      href: '#/tutorial_directory'
-    }, {
-      text: tutorial ? tutorial.name : this.props.tutorialId
-    }]);
-  }
-  renderModuleNotices() {
-    const notices = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_11__["getServices"])().tutorialService.getModuleNotices();
-    if (notices.length && this.state.tutorial.moduleName) {
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexGroup"], {
-        direction: "column",
-        gutterSize: "none"
-      }, notices.map((ModuleNotice, index) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexItem"], {
-        key: index
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(ModuleNotice, {
-        moduleName: this.state.tutorial.moduleName
-      }))));
-    } else {
-      return null;
+  }, {
+    key: "componentDidMount",
+    value: function () {
+      var _componentDidMount = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee3() {
+        var tutorial;
+        return _regeneratorRuntime().wrap(function _callee3$(_context3) {
+          while (1) switch (_context3.prev = _context3.next) {
+            case 0:
+              _context3.next = 2;
+              return this.props.getTutorial(this.props.tutorialId);
+            case 2:
+              tutorial = _context3.sent;
+              if (this._isMounted) {
+                _context3.next = 5;
+                break;
+              }
+              return _context3.abrupt("return");
+            case 5:
+              if (tutorial) {
+                // eslint-disable-next-line react/no-did-mount-set-state
+                this.setState({
+                  tutorial: tutorial
+                }, this.initInstructionsState);
+              } else {
+                // eslint-disable-next-line react/no-did-mount-set-state
+                this.setState({
+                  notFound: true
+                });
+              }
+              Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_11__["getServices"])().chrome.setBreadcrumbs([{
+                text: homeTitle,
+                href: '#/'
+              }, {
+                text: addDataTitle,
+                href: '#/tutorial_directory'
+              }, {
+                text: tutorial ? tutorial.name : this.props.tutorialId
+              }]);
+            case 7:
+            case "end":
+              return _context3.stop();
+          }
+        }, _callee3, this);
+      }));
+      function componentDidMount() {
+        return _componentDidMount.apply(this, arguments);
+      }
+      return componentDidMount;
+    }()
+  }, {
+    key: "renderModuleNotices",
+    value: function renderModuleNotices() {
+      var _this2 = this;
+      var notices = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_11__["getServices"])().tutorialService.getModuleNotices();
+      if (notices.length && this.state.tutorial.moduleName) {
+        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexGroup"], {
+          direction: "column",
+          gutterSize: "none"
+        }, notices.map(function (ModuleNotice, index) {
+          return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiFlexItem"], {
+            key: index
+          }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(ModuleNotice, {
+            moduleName: _this2.state.tutorial.moduleName
+          }));
+        }));
+      } else {
+        return null;
+      }
     }
-  }
-  render() {
-    let content;
-    if (this.state.notFound) {
-      content = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-        className: "homTutorial__notFoundPanel"
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiText"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["FormattedMessage"], {
-        id: "home.tutorial.noTutorialLabel",
-        defaultMessage: "Unable to find tutorial {tutorialId}",
-        values: {
-          tutorialId: this.props.tutorialId
+  }, {
+    key: "render",
+    value: function render() {
+      var content;
+      if (this.state.notFound) {
+        content = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+          className: "homTutorial__notFoundPanel"
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiText"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["FormattedMessage"], {
+          id: "home.tutorial.noTutorialLabel",
+          defaultMessage: "Unable to find tutorial {tutorialId}",
+          values: {
+            tutorialId: this.props.tutorialId
+          }
+        }))));
+      }
+      if (this.state.tutorial) {
+        var previewUrl;
+        if (this.state.tutorial.previewImagePath) {
+          previewUrl = this.props.addBasePath(this.state.tutorial.previewImagePath);
         }
-      }))));
+        var exportedFieldsUrl;
+        if (lodash__WEBPACK_IMPORTED_MODULE_0___default.a.has(this.state, 'tutorial.artifacts.exportedFields')) {
+          exportedFieldsUrl = this.props.replaceTemplateStrings(this.state.tutorial.artifacts.exportedFields.documentationUrl);
+        }
+        var icon = this.state.tutorial.euiIconType;
+        if (icon && icon.includes('/')) {
+          icon = this.props.addBasePath(icon);
+        }
+        var instructions = this.getInstructions();
+        content = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_introduction__WEBPACK_IMPORTED_MODULE_4__["Introduction"], {
+          title: this.state.tutorial.name,
+          description: this.props.replaceTemplateStrings(this.state.tutorial.longDescription),
+          previewUrl: previewUrl,
+          exportedFieldsUrl: exportedFieldsUrl,
+          iconType: icon,
+          isBeta: this.state.tutorial.isBeta
+        }), this.renderModuleNotices(), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiSpacer"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+          className: "eui-textCenter"
+        }, this.renderInstructionSetsToggle()), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiSpacer"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiPanel"], {
+          paddingSize: "l"
+        }, this.renderInstructionSets(instructions), this.renderSavedObjectsInstaller(), this.renderFooter()));
+      }
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiPage"], {
+        restrictWidth: 1200
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiPageBody"], {
+        component: "main"
+      }, content));
     }
-    if (this.state.tutorial) {
-      let previewUrl;
-      if (this.state.tutorial.previewImagePath) {
-        previewUrl = this.props.addBasePath(this.state.tutorial.previewImagePath);
-      }
-      let exportedFieldsUrl;
-      if (lodash__WEBPACK_IMPORTED_MODULE_0___default.a.has(this.state, 'tutorial.artifacts.exportedFields')) {
-        exportedFieldsUrl = this.props.replaceTemplateStrings(this.state.tutorial.artifacts.exportedFields.documentationUrl);
-      }
-      let icon = this.state.tutorial.euiIconType;
-      if (icon && icon.includes('/')) {
-        icon = this.props.addBasePath(icon);
-      }
-      const instructions = this.getInstructions();
-      content = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_introduction__WEBPACK_IMPORTED_MODULE_4__["Introduction"], {
-        title: this.state.tutorial.name,
-        description: this.props.replaceTemplateStrings(this.state.tutorial.longDescription),
-        previewUrl: previewUrl,
-        exportedFieldsUrl: exportedFieldsUrl,
-        iconType: icon,
-        isBeta: this.state.tutorial.isBeta
-      }), this.renderModuleNotices(), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiSpacer"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-        className: "eui-textCenter"
-      }, this.renderInstructionSetsToggle()), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiSpacer"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiPanel"], {
-        paddingSize: "l"
-      }, this.renderInstructionSets(instructions), this.renderSavedObjectsInstaller(), this.renderFooter()));
-    }
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiPage"], {
-      restrictWidth: 1200
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_7__["EuiPageBody"], {
-      component: "main"
-    }, content));
-  }
-}
+  }]);
+  return TutorialUi;
+}(react__WEBPACK_IMPORTED_MODULE_1___default.a.Component);
 TutorialUi.propTypes = {
   addBasePath: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.func.isRequired,
   isCloudEnabled: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.bool.isRequired,
@@ -5797,7 +6971,7 @@ TutorialUi.propTypes = {
   tutorialId: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.string.isRequired,
   bulkCreate: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.func.isRequired
 };
-const Tutorial = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["injectI18n"])(TutorialUi);
+var Tutorial = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_9__["injectI18n"])(TutorialUi);
 
 /***/ }),
 
@@ -5829,9 +7003,23 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_9__);
 /* harmony import */ var _data_source_management_public__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../../../../data_source_management/public */ "plugin/dataSourceManagement/public");
 /* harmony import */ var _data_source_management_public__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(_data_source_management_public__WEBPACK_IMPORTED_MODULE_10__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -5873,47 +7061,55 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-const ALL_TAB_ID = 'all';
-const SAMPLE_DATA_TAB_ID = 'sampleData';
-const homeTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_9__["i18n"].translate('home.breadcrumbs.homeTitle', {
+var ALL_TAB_ID = 'all';
+var SAMPLE_DATA_TAB_ID = 'sampleData';
+var homeTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_9__["i18n"].translate('home.breadcrumbs.homeTitle', {
   defaultMessage: 'Home'
 });
-const addDataTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_9__["i18n"].translate('home.breadcrumbs.addDataTitle', {
+var addDataTitle = _osd_i18n__WEBPACK_IMPORTED_MODULE_9__["i18n"].translate('home.breadcrumbs.addDataTitle', {
   defaultMessage: 'Add data'
 });
-class TutorialDirectoryUi extends react__WEBPACK_IMPORTED_MODULE_1___default.a.Component {
-  constructor(props) {
+var TutorialDirectoryUi = /*#__PURE__*/function (_React$Component) {
+  _inherits(TutorialDirectoryUi, _React$Component);
+  var _super = _createSuper(TutorialDirectoryUi);
+  function TutorialDirectoryUi(props) {
     var _getServices$dataSour, _getServices$dataSour2;
-    super(props);
+    var _this;
+    _classCallCheck(this, TutorialDirectoryUi);
+    _this = _super.call(this, props);
 
     // TODO: Enable the tabs once we have instructions
     // and sample code snippets to instruct users to add data
-    _defineProperty(this, "onSelectedTabChanged", id => {
-      this.setState({
+    _defineProperty(_assertThisInitialized(_this), "onSelectedTabChanged", function (id) {
+      _this.setState({
         selectedTabId: id
       });
     });
-    _defineProperty(this, "renderTabs", () => {
-      return this.tabs.map((tab, index) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiTab"], {
-        onClick: () => this.onSelectedTabChanged(tab.id),
-        isSelected: tab.id === this.state.selectedTabId,
-        key: index
-      }, tab.name));
+    _defineProperty(_assertThisInitialized(_this), "renderTabs", function () {
+      return _this.tabs.map(function (tab, index) {
+        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiTab"], {
+          onClick: function onClick() {
+            return _this.onSelectedTabChanged(tab.id);
+          },
+          isSelected: tab.id === _this.state.selectedTabId,
+          key: index
+        }, tab.name);
+      });
     });
-    _defineProperty(this, "renderTabContent", () => {
-      if (this.state.selectedTabId === SAMPLE_DATA_TAB_ID) {
+    _defineProperty(_assertThisInitialized(_this), "renderTabContent", function () {
+      if (_this.state.selectedTabId === SAMPLE_DATA_TAB_ID) {
         return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_sample_data_set_cards__WEBPACK_IMPORTED_MODULE_4__["SampleDataSetCards"], {
-          addBasePath: this.props.addBasePath,
-          dataSourceId: this.state.selectedDataSourceId,
-          isDataSourceEnabled: this.state.isDataSourceEnabled,
-          isLocalClusterHidden: this.state.isLocalClusterHidden
+          addBasePath: _this.props.addBasePath,
+          dataSourceId: _this.state.selectedDataSourceId,
+          isDataSourceEnabled: _this.state.isDataSourceEnabled,
+          isLocalClusterHidden: _this.state.isLocalClusterHidden
         });
       }
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexGrid"], {
         columns: 4
-      }, this.state.tutorialCards.filter(tutorial => {
-        return this.state.selectedTabId === ALL_TAB_ID || this.state.selectedTabId === tutorial.category;
-      }).map(tutorial => {
+      }, _this.state.tutorialCards.filter(function (tutorial) {
+        return _this.state.selectedTabId === ALL_TAB_ID || _this.state.selectedTabId === tutorial.category;
+      }).map(function (tutorial) {
         return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], {
           key: tutorial.name
         }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_synopsis__WEBPACK_IMPORTED_MODULE_3__["Synopsis"], {
@@ -5928,48 +7124,51 @@ class TutorialDirectoryUi extends react__WEBPACK_IMPORTED_MODULE_1___default.a.C
         }));
       }));
     });
-    _defineProperty(this, "onSelectedDataSourceChange", e => {
-      const dataSourceId = e[0] ? e[0].id : undefined;
-      this.setState({
+    _defineProperty(_assertThisInitialized(_this), "onSelectedDataSourceChange", function (e) {
+      var dataSourceId = e[0] ? e[0].id : undefined;
+      _this.setState({
         selectedDataSourceId: dataSourceId
       });
     });
-    _defineProperty(this, "renderDataSourceSelector", () => {
-      const {
-        isDataSourceEnabled,
-        isLocalClusterHidden
-      } = this.state;
+    _defineProperty(_assertThisInitialized(_this), "renderDataSourceSelector", function () {
+      var _this$state = _this.state,
+        isDataSourceEnabled = _this$state.isDataSourceEnabled,
+        isLocalClusterHidden = _this$state.isLocalClusterHidden;
       return isDataSourceEnabled ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
         className: "sampleDataSourceSelector"
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_data_source_management_public__WEBPACK_IMPORTED_MODULE_10__["DataSourceSelector"], {
         savedObjectsClient: Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_5__["getServices"])().savedObjectsClient,
         notifications: Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_5__["getServices"])().toastNotifications,
-        onSelectedDataSource: this.onSelectedDataSourceChange,
+        onSelectedDataSource: _this.onSelectedDataSourceChange,
         disabled: !isDataSourceEnabled,
         hideLocalCluster: isLocalClusterHidden
       })) : null;
     });
-    _defineProperty(this, "renderNotices", () => {
-      const notices = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_5__["getServices"])().tutorialService.getDirectoryNotices();
+    _defineProperty(_assertThisInitialized(_this), "renderNotices", function () {
+      var notices = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_5__["getServices"])().tutorialService.getDirectoryNotices();
       return notices.length ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexGroup"], {
         direction: "column",
         gutterSize: "none"
-      }, notices.map((DirectoryNotice, index) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], {
-        key: index
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(DirectoryNotice, null)))) : null;
+      }, notices.map(function (DirectoryNotice, index) {
+        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], {
+          key: index
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(DirectoryNotice, null));
+      })) : null;
     });
-    _defineProperty(this, "renderHeaderLinks", () => {
-      const headerLinks = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_5__["getServices"])().tutorialService.getDirectoryHeaderLinks();
+    _defineProperty(_assertThisInitialized(_this), "renderHeaderLinks", function () {
+      var headerLinks = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_5__["getServices"])().tutorialService.getDirectoryHeaderLinks();
       return headerLinks.length ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexGroup"], {
         gutterSize: "m",
         alignItems: "center"
-      }, headerLinks.map((HeaderLink, index) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], {
-        key: index
-      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(HeaderLink, null)))) : null;
+      }, headerLinks.map(function (HeaderLink, index) {
+        return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], {
+          key: index
+        }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(HeaderLink, null));
+      })) : null;
     });
-    _defineProperty(this, "renderHeader", () => {
-      const notices = this.renderNotices();
-      const headerLinks = this.renderHeaderLinks();
+    _defineProperty(_assertThisInitialized(_this), "renderHeader", function () {
+      var notices = _this.renderNotices();
+      var headerLinks = _this.renderHeaderLinks();
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_1___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexGroup"], {
         alignItems: "center"
       }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiTitle"], {
@@ -5981,111 +7180,139 @@ class TutorialDirectoryUi extends react__WEBPACK_IMPORTED_MODULE_1___default.a.C
         grow: false
       }, headerLinks) : null), notices);
     });
-    _defineProperty(this, "renderPageBody", () => {
+    _defineProperty(_assertThisInitialized(_this), "renderPageBody", function () {
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiPageBody"], {
         component: "main"
-      }, this.renderHeader(), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiSpacer"], {
+      }, _this.renderHeader(), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiSpacer"], {
         size: "m"
-      }), this.renderDataSourceSelector(), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiTabs"], null, this.renderTabs()), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiSpacer"], null), this.renderTabContent());
+      }), _this.renderDataSourceSelector(), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiTabs"], null, _this.renderTabs()), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiSpacer"], null), _this.renderTabContent());
     });
-    this.tabs = [];
-    let openTab = SAMPLE_DATA_TAB_ID;
-    if (props.openTab && this.tabs.some(tab => {
+    _this.tabs = [];
+    var openTab = SAMPLE_DATA_TAB_ID;
+    if (props.openTab && _this.tabs.some(function (tab) {
       return tab.id === props.openTab;
     })) {
       openTab = props.openTab;
     }
-    this.state = {
+    _this.state = {
       selectedTabId: openTab,
       tutorialCards: [],
       notices: Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_5__["getServices"])().tutorialService.getDirectoryNotices(),
       isDataSourceEnabled: !!Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_5__["getServices"])().dataSource,
       isLocalClusterHidden: (_getServices$dataSour = (_getServices$dataSour2 = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_5__["getServices"])().dataSource) === null || _getServices$dataSour2 === void 0 ? void 0 : _getServices$dataSour2.hideLocalCluster) !== null && _getServices$dataSour !== void 0 ? _getServices$dataSour : false
     };
+    return _this;
   }
-  componentWillUnmount() {
-    this._isMounted = false;
-  }
-  async componentDidMount() {
-    this._isMounted = true;
-    Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_5__["getServices"])().chrome.setBreadcrumbs([{
-      text: homeTitle,
-      href: '#/'
-    }, {
-      text: addDataTitle
-    }]);
-    const tutorialConfigs = await Object(_load_tutorials__WEBPACK_IMPORTED_MODULE_7__["getTutorials"])();
-    if (!this._isMounted) {
-      return;
+  _createClass(TutorialDirectoryUi, [{
+    key: "componentWillUnmount",
+    value: function componentWillUnmount() {
+      this._isMounted = false;
     }
-    let tutorialCards = tutorialConfigs.map(tutorialConfig => {
-      // add base path to SVG based icons
-      let icon = tutorialConfig.euiIconType;
-      if (icon && icon.includes('/')) {
-        icon = this.props.addBasePath(icon);
-      }
-      return {
-        id: tutorialConfig.id,
-        category: tutorialConfig.category,
-        icon: icon,
-        name: tutorialConfig.name,
-        description: tutorialConfig.shortDescription,
-        url: this.props.addBasePath(`#/tutorial/${tutorialConfig.id}`),
-        elasticCloud: tutorialConfig.elasticCloud
-        // Beta label is skipped on the tutorial overview page for now. Too many beta labels.
-        //isBeta: tutorialConfig.isBeta,
-      };
-    });
+  }, {
+    key: "componentDidMount",
+    value: function () {
+      var _componentDidMount = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee() {
+        var _this2 = this;
+        var tutorialConfigs, tutorialCards;
+        return _regeneratorRuntime().wrap(function _callee$(_context) {
+          while (1) switch (_context.prev = _context.next) {
+            case 0:
+              this._isMounted = true;
+              Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_5__["getServices"])().chrome.setBreadcrumbs([{
+                text: homeTitle,
+                href: '#/'
+              }, {
+                text: addDataTitle
+              }]);
+              _context.next = 4;
+              return Object(_load_tutorials__WEBPACK_IMPORTED_MODULE_7__["getTutorials"])();
+            case 4:
+              tutorialConfigs = _context.sent;
+              if (this._isMounted) {
+                _context.next = 7;
+                break;
+              }
+              return _context.abrupt("return");
+            case 7:
+              tutorialCards = tutorialConfigs.map(function (tutorialConfig) {
+                // add base path to SVG based icons
+                var icon = tutorialConfig.euiIconType;
+                if (icon && icon.includes('/')) {
+                  icon = _this2.props.addBasePath(icon);
+                }
+                return {
+                  id: tutorialConfig.id,
+                  category: tutorialConfig.category,
+                  icon: icon,
+                  name: tutorialConfig.name,
+                  description: tutorialConfig.shortDescription,
+                  url: _this2.props.addBasePath("#/tutorial/".concat(tutorialConfig.id)),
+                  elasticCloud: tutorialConfig.elasticCloud
+                  // Beta label is skipped on the tutorial overview page for now. Too many beta labels.
+                  //isBeta: tutorialConfig.isBeta,
+                };
+              }); // Add card for sample data that only gets show in "all" tab
 
-    // Add card for sample data that only gets show in "all" tab
-    tutorialCards.push({
-      id: 'sample_data',
-      name: this.props.intl.formatMessage({
-        id: 'home.tutorial.card.sampleDataTitle',
-        defaultMessage: 'Sample Data'
-      }),
-      description: this.props.intl.formatMessage({
-        id: 'home.tutorial.card.sampleDataDescription',
-        defaultMessage: 'Get started exploring OpenSearch Dashboards with these "one click" data sets.'
-      }),
-      url: this.props.addBasePath('#/tutorial_directory/sampleData'),
-      elasticCloud: true,
-      onClick: this.onSelectedTabChanged.bind(null, SAMPLE_DATA_TAB_ID)
-    });
-    if (this.props.isCloudEnabled) {
-      tutorialCards = tutorialCards.filter(tutorial => {
-        return lodash__WEBPACK_IMPORTED_MODULE_0___default.a.has(tutorial, 'elasticCloud');
-      });
-    }
-    tutorialCards.sort((a, b) => {
-      return a.name.toLowerCase().localeCompare(b.name.toLowerCase());
-    });
-    this.setState({
-      // eslint-disable-line react/no-did-mount-set-state
-      tutorialCards: tutorialCards
-    });
-  }
-  render() {
-    const {
-      isDataSourceEnabled
-    } = this.state;
-    return isDataSourceEnabled ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiPanel"], {
-      paddingSize: 'l',
-      style: {
-        width: '70%',
-        margin: '50px auto'
+              tutorialCards.push({
+                id: 'sample_data',
+                name: this.props.intl.formatMessage({
+                  id: 'home.tutorial.card.sampleDataTitle',
+                  defaultMessage: 'Sample Data'
+                }),
+                description: this.props.intl.formatMessage({
+                  id: 'home.tutorial.card.sampleDataDescription',
+                  defaultMessage: 'Get started exploring OpenSearch Dashboards with these "one click" data sets.'
+                }),
+                url: this.props.addBasePath('#/tutorial_directory/sampleData'),
+                elasticCloud: true,
+                onClick: this.onSelectedTabChanged.bind(null, SAMPLE_DATA_TAB_ID)
+              });
+              if (this.props.isCloudEnabled) {
+                tutorialCards = tutorialCards.filter(function (tutorial) {
+                  return lodash__WEBPACK_IMPORTED_MODULE_0___default.a.has(tutorial, 'elasticCloud');
+                });
+              }
+              tutorialCards.sort(function (a, b) {
+                return a.name.toLowerCase().localeCompare(b.name.toLowerCase());
+              });
+              this.setState({
+                // eslint-disable-line react/no-did-mount-set-state
+                tutorialCards: tutorialCards
+              });
+            case 12:
+            case "end":
+              return _context.stop();
+          }
+        }, _callee, this);
+      }));
+      function componentDidMount() {
+        return _componentDidMount.apply(this, arguments);
       }
-    }, this.renderPageBody()) : /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiPage"], {
-      restrictWidth: 1200
-    }, this.renderPageBody());
-  }
-}
+      return componentDidMount;
+    }()
+  }, {
+    key: "render",
+    value: function render() {
+      var isDataSourceEnabled = this.state.isDataSourceEnabled;
+      return isDataSourceEnabled ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiPanel"], {
+        paddingSize: 'l',
+        style: {
+          width: '70%',
+          margin: '50px auto'
+        }
+      }, this.renderPageBody()) : /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_6__["EuiPage"], {
+        restrictWidth: 1200
+      }, this.renderPageBody());
+    }
+  }]);
+  return TutorialDirectoryUi;
+}(react__WEBPACK_IMPORTED_MODULE_1___default.a.Component);
 TutorialDirectoryUi.propTypes = {
   addBasePath: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.func.isRequired,
   openTab: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.string,
   isCloudEnabled: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.bool.isRequired
 };
-const TutorialDirectory = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["injectI18n"])(TutorialDirectoryUi);
+var TutorialDirectory = Object(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_8__["injectI18n"])(TutorialDirectoryUi);
 
 /***/ }),
 
@@ -6108,9 +7335,20 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__);
 /* harmony import */ var _opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../opensearch_dashboards_services */ "./public/application/opensearch_dashboards_services.ts");
 /* harmony import */ var _sample_data__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./sample_data */ "./public/application/components/sample_data/index.tsx");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -6156,37 +7394,42 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 /**
  * Shows a full-screen welcome page that gives helpful quick links to beginners.
  */
-class Welcome extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Component {
-  constructor(...args) {
-    super(...args);
-    _defineProperty(this, "services", Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_4__["getServices"])());
-    _defineProperty(this, "hideOnEsc", e => {
+var Welcome = /*#__PURE__*/function (_React$Component) {
+  _inherits(Welcome, _React$Component);
+  var _super = _createSuper(Welcome);
+  function Welcome() {
+    var _this;
+    _classCallCheck(this, Welcome);
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
+    _this = _super.call.apply(_super, [this].concat(args));
+    _defineProperty(_assertThisInitialized(_this), "services", Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_4__["getServices"])());
+    _defineProperty(_assertThisInitialized(_this), "hideOnEsc", function (e) {
       if (e.key === 'Escape') {
-        this.props.onSkip();
+        _this.props.onSkip();
       }
     });
-    _defineProperty(this, "onSampleDataDecline", () => {
-      this.services.trackUiMetric(_osd_analytics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].CLICK, 'sampleDataDecline');
-      this.props.onSkip();
+    _defineProperty(_assertThisInitialized(_this), "onSampleDataDecline", function () {
+      _this.services.trackUiMetric(_osd_analytics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].CLICK, 'sampleDataDecline');
+      _this.props.onSkip();
     });
-    _defineProperty(this, "onSampleDataConfirm", () => {
-      this.services.trackUiMetric(_osd_analytics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].CLICK, 'sampleDataConfirm');
-      this.redirecToAddData();
+    _defineProperty(_assertThisInitialized(_this), "onSampleDataConfirm", function () {
+      _this.services.trackUiMetric(_osd_analytics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].CLICK, 'sampleDataConfirm');
+      _this.redirecToAddData();
     });
-    _defineProperty(this, "renderTelemetryEnabledOrDisabledText", () => {
-      const {
-        telemetry
-      } = this.props;
+    _defineProperty(_assertThisInitialized(_this), "renderTelemetryEnabledOrDisabledText", function () {
+      var telemetry = _this.props.telemetry;
       if (!telemetry || !telemetry.telemetryService.userCanChangeSettings) {
         return null;
       }
-      const isOptedIn = telemetry.telemetryService.getIsOptedIn();
+      var isOptedIn = telemetry.telemetryService.getIsOptedIn();
       if (isOptedIn) {
         return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
           id: "home.dataManagementDisableCollection",
           defaultMessage: " To stop collection, "
         }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiLink"], {
-          href: this.services.addBasePath('management/opensearch-dashboards/settings')
+          href: _this.services.addBasePath('management/opensearch-dashboards/settings')
         }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
           id: "home.dataManagementDisableCollectionLink",
           defaultMessage: "disable usage data here."
@@ -6196,23 +7439,22 @@ class Welcome extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Component {
           id: "home.dataManagementEnableCollection",
           defaultMessage: " To start collection, "
         }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiLink"], {
-          href: this.services.addBasePath('management/opensearch-dashboards/settings')
+          href: _this.services.addBasePath('management/opensearch-dashboards/settings')
         }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
           id: "home.dataManagementEnableCollectionLink",
           defaultMessage: "enable usage data here."
         })));
       }
     });
-    _defineProperty(this, "applicationTitle", this.props.branding.applicationTitle);
+    _defineProperty(_assertThisInitialized(_this), "applicationTitle", _this.props.branding.applicationTitle);
     /**
      * Returns Welcome logo, wrapped in a container, using the custom branded logos or,
      * the centered opensearch mark if no branding is provided.
      */
-    _defineProperty(this, "renderWelcomeLogo", () => {
-      const {
-        url: centerMarkURL,
-        type: centerMarkType
-      } = this.props.logos.CenterMark;
+    _defineProperty(_assertThisInitialized(_this), "renderWelcomeLogo", function () {
+      var _this$props$logos$Cen = _this.props.logos.CenterMark,
+        centerMarkURL = _this$props$logos$Cen.url,
+        centerMarkType = _this$props$logos$Cen.type;
       if (centerMarkType === 'custom') {
         return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
           className: "homWelcome__customLogoContainer"
@@ -6220,7 +7462,7 @@ class Welcome extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Component {
           className: "homWelcome__customLogo",
           "data-test-subj": "welcomeCustomLogo",
           "data-test-image-url": centerMarkURL,
-          alt: this.applicationTitle + ' logo',
+          alt: _this.applicationTitle + ' logo',
           src: centerMarkURL
         }));
       }
@@ -6231,75 +7473,83 @@ class Welcome extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Component {
         size: "original"
       }));
     });
+    return _this;
   }
-  redirecToAddData() {
-    const path = this.services.addBasePath('#/tutorial_directory');
-    window.location.href = path;
-  }
-  componentDidMount() {
-    const {
-      telemetry
-    } = this.props;
-    this.services.trackUiMetric(_osd_analytics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].LOADED, 'welcomeScreenMount');
-    if (telemetry !== null && telemetry !== void 0 && telemetry.telemetryService.userCanChangeSettings) {
-      telemetry.telemetryNotifications.setOptedInNoticeSeen();
+  _createClass(Welcome, [{
+    key: "redirecToAddData",
+    value: function redirecToAddData() {
+      var path = this.services.addBasePath('#/tutorial_directory');
+      window.location.href = path;
     }
-    document.addEventListener('keydown', this.hideOnEsc);
-  }
-  componentWillUnmount() {
-    document.removeEventListener('keydown', this.hideOnEsc);
-  }
-  render() {
-    const {
-      urlBasePath,
-      telemetry,
-      branding
-    } = this.props;
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiPortal"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
-      className: "homWelcome"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("header", {
-      className: "homWelcome__header"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
-      className: "homWelcome__content eui-textCenter"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
-      size: "xl"
-    }), this.renderWelcomeLogo(), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiTitle"], {
-      size: "l",
-      className: "homWelcome__title",
-      "data-test-subj": "welcomeCustomTitle",
-      "data-test-title-message": `Welcome to ${branding.applicationTitle}`
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h1", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
-      id: "home.welcomeTitle",
-      defaultMessage: `Welcome to ${branding.applicationTitle}`
-    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
-      size: "m"
-    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
-      className: "homWelcome__content homWelcome-body"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexGroup"], {
-      gutterSize: "l"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_sample_data__WEBPACK_IMPORTED_MODULE_5__["SampleDataCard"], {
-      urlBasePath: urlBasePath,
-      onConfirm: this.onSampleDataConfirm,
-      onDecline: this.onSampleDataDecline
-    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
-      size: "s"
-    }), !!telemetry && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiTextColor"], {
-      className: "euiText--small",
-      color: "subdued"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
-      id: "home.dataManagementDisclaimerPrivacy",
-      defaultMessage: "To learn about how usage data helps us manage and improve our products and services, see our "
-    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiLink"], {
-      href: telemetry.telemetryConstants.getPrivacyStatementUrl(),
-      target: "_blank"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
-      id: "home.dataManagementDisclaimerPrivacyLink",
-      defaultMessage: "Privacy Statement."
-    })), this.renderTelemetryEnabledOrDisabledText()), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
-      size: "xs"
-    })))))));
-  }
-}
+  }, {
+    key: "componentDidMount",
+    value: function componentDidMount() {
+      var telemetry = this.props.telemetry;
+      this.services.trackUiMetric(_osd_analytics__WEBPACK_IMPORTED_MODULE_2__["METRIC_TYPE"].LOADED, 'welcomeScreenMount');
+      if (telemetry !== null && telemetry !== void 0 && telemetry.telemetryService.userCanChangeSettings) {
+        telemetry.telemetryNotifications.setOptedInNoticeSeen();
+      }
+      document.addEventListener('keydown', this.hideOnEsc);
+    }
+  }, {
+    key: "componentWillUnmount",
+    value: function componentWillUnmount() {
+      document.removeEventListener('keydown', this.hideOnEsc);
+    }
+  }, {
+    key: "render",
+    value: function render() {
+      var _this$props = this.props,
+        urlBasePath = _this$props.urlBasePath,
+        telemetry = _this$props.telemetry,
+        branding = _this$props.branding;
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiPortal"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+        className: "homWelcome"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("header", {
+        className: "homWelcome__header"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+        className: "homWelcome__content eui-textCenter"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
+        size: "xl"
+      }), this.renderWelcomeLogo(), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiTitle"], {
+        size: "l",
+        className: "homWelcome__title",
+        "data-test-subj": "welcomeCustomTitle",
+        "data-test-title-message": "Welcome to ".concat(branding.applicationTitle)
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h1", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
+        id: "home.welcomeTitle",
+        defaultMessage: "Welcome to ".concat(branding.applicationTitle)
+      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
+        size: "m"
+      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+        className: "homWelcome__content homWelcome-body"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexGroup"], {
+        gutterSize: "l"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexItem"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_sample_data__WEBPACK_IMPORTED_MODULE_5__["SampleDataCard"], {
+        urlBasePath: urlBasePath,
+        onConfirm: this.onSampleDataConfirm,
+        onDecline: this.onSampleDataDecline
+      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
+        size: "s"
+      }), !!telemetry && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Fragment"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiTextColor"], {
+        className: "euiText--small",
+        color: "subdued"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
+        id: "home.dataManagementDisclaimerPrivacy",
+        defaultMessage: "To learn about how usage data helps us manage and improve our products and services, see our "
+      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiLink"], {
+        href: telemetry.telemetryConstants.getPrivacyStatementUrl(),
+        target: "_blank"
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
+        id: "home.dataManagementDisclaimerPrivacyLink",
+        defaultMessage: "Privacy Statement."
+      })), this.renderTelemetryEnabledOrDisabledText()), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiSpacer"], {
+        size: "xs"
+      })))))));
+    }
+  }]);
+  return Welcome;
+}(react__WEBPACK_IMPORTED_MODULE_0___default.a.Component);
 
 /***/ }),
 
@@ -6505,6 +7755,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./opensearch_dashboards_services */ "./public/application/opensearch_dashboards_services.ts");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_2__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -6538,55 +7792,121 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const baseUrl = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_1__["getServices"])().addBasePath('/api/opensearch-dashboards/home/tutorials');
-const headers = new Headers();
+var baseUrl = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_1__["getServices"])().addBasePath('/api/opensearch-dashboards/home/tutorials');
+var headers = new Headers();
 headers.append('Accept', 'application/json');
 headers.append('Content-Type', 'application/json');
 headers.append('osd-xsrf', 'opensearchDashboards');
-let tutorials = [];
-let tutorialsLoaded = false;
-async function loadTutorials() {
-  try {
-    const response = await fetch(baseUrl, {
-      method: 'get',
-      credentials: 'include',
-      headers: headers
-    });
-    if (response.status >= 300) {
-      throw new Error(_osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('home.loadTutorials.requestFailedErrorMessage', {
-        defaultMessage: 'Request failed with status code: {status}',
-        values: {
-          status: response.status
-        }
-      }));
-    }
-    tutorials = await response.json();
-    tutorialsLoaded = true;
-  } catch (err) {
-    Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_1__["getServices"])().toastNotifications.addDanger({
-      title: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('home.loadTutorials.unableToLoadErrorMessage', {
-        defaultMessage: 'Unable to load tutorials'
-      }),
-      text: err.message
-    });
-  }
+var tutorials = [];
+var tutorialsLoaded = false;
+function loadTutorials() {
+  return _loadTutorials.apply(this, arguments);
 }
-async function getTutorials() {
-  if (!tutorialsLoaded) {
-    await loadTutorials();
-  }
-  return lodash__WEBPACK_IMPORTED_MODULE_0___default.a.cloneDeep(tutorials);
+function _loadTutorials() {
+  _loadTutorials = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee() {
+    var response;
+    return _regeneratorRuntime().wrap(function _callee$(_context) {
+      while (1) switch (_context.prev = _context.next) {
+        case 0:
+          _context.prev = 0;
+          _context.next = 3;
+          return fetch(baseUrl, {
+            method: 'get',
+            credentials: 'include',
+            headers: headers
+          });
+        case 3:
+          response = _context.sent;
+          if (!(response.status >= 300)) {
+            _context.next = 6;
+            break;
+          }
+          throw new Error(_osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('home.loadTutorials.requestFailedErrorMessage', {
+            defaultMessage: 'Request failed with status code: {status}',
+            values: {
+              status: response.status
+            }
+          }));
+        case 6:
+          _context.next = 8;
+          return response.json();
+        case 8:
+          tutorials = _context.sent;
+          tutorialsLoaded = true;
+          _context.next = 15;
+          break;
+        case 12:
+          _context.prev = 12;
+          _context.t0 = _context["catch"](0);
+          Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_1__["getServices"])().toastNotifications.addDanger({
+            title: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('home.loadTutorials.unableToLoadErrorMessage', {
+              defaultMessage: 'Unable to load tutorials'
+            }),
+            text: _context.t0.message
+          });
+        case 15:
+        case "end":
+          return _context.stop();
+      }
+    }, _callee, null, [[0, 12]]);
+  }));
+  return _loadTutorials.apply(this, arguments);
 }
-async function getTutorial(id) {
-  if (!tutorialsLoaded) {
-    await loadTutorials();
-  }
-  const tutorial = tutorials.find(tutorial => {
-    return tutorial.id === id;
-  });
-  if (tutorial) {
-    return lodash__WEBPACK_IMPORTED_MODULE_0___default.a.cloneDeep(tutorial);
-  }
+function getTutorials() {
+  return _getTutorials.apply(this, arguments);
+}
+function _getTutorials() {
+  _getTutorials = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2() {
+    return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+      while (1) switch (_context2.prev = _context2.next) {
+        case 0:
+          if (tutorialsLoaded) {
+            _context2.next = 3;
+            break;
+          }
+          _context2.next = 3;
+          return loadTutorials();
+        case 3:
+          return _context2.abrupt("return", lodash__WEBPACK_IMPORTED_MODULE_0___default.a.cloneDeep(tutorials));
+        case 4:
+        case "end":
+          return _context2.stop();
+      }
+    }, _callee2);
+  }));
+  return _getTutorials.apply(this, arguments);
+}
+function getTutorial(_x) {
+  return _getTutorial.apply(this, arguments);
+}
+function _getTutorial() {
+  _getTutorial = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee3(id) {
+    var tutorial;
+    return _regeneratorRuntime().wrap(function _callee3$(_context3) {
+      while (1) switch (_context3.prev = _context3.next) {
+        case 0:
+          if (tutorialsLoaded) {
+            _context3.next = 3;
+            break;
+          }
+          _context3.next = 3;
+          return loadTutorials();
+        case 3:
+          tutorial = tutorials.find(function (tutorial) {
+            return tutorial.id === id;
+          });
+          if (!tutorial) {
+            _context3.next = 6;
+            break;
+          }
+          return _context3.abrupt("return", lodash__WEBPACK_IMPORTED_MODULE_0___default.a.cloneDeep(tutorial));
+        case 6:
+        case "end":
+          return _context3.stop();
+      }
+    }, _callee3);
+  }));
+  return _getTutorial.apply(this, arguments);
 }
 
 /***/ }),
@@ -6604,6 +7924,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "installSampleDataSet", function() { return installSampleDataSet; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "uninstallSampleDataSet", function() { return uninstallSampleDataSet; });
 /* harmony import */ var _opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./opensearch_dashboards_services */ "./public/application/opensearch_dashboards_services.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -6635,39 +7959,91 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const sampleDataUrl = '/api/sample_data';
+var sampleDataUrl = '/api/sample_data';
 function clearIndexPatternsCache() {
   Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_0__["getServices"])().indexPatternService.clearCache();
 }
-async function listSampleDataSets(dataSourceId) {
-  const query = buildQuery(dataSourceId);
-  return await Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_0__["getServices"])().http.get(sampleDataUrl, {
-    query
-  });
+function listSampleDataSets(_x) {
+  return _listSampleDataSets.apply(this, arguments);
 }
-async function installSampleDataSet(id, sampleDataDefaultIndex, dataSourceId) {
-  const query = buildQuery(dataSourceId);
-  await Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_0__["getServices"])().http.post(`${sampleDataUrl}/${id}`, {
-    query
-  });
-  if (Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_0__["getServices"])().uiSettings.isDefault('defaultIndex')) {
-    Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_0__["getServices"])().uiSettings.set('defaultIndex', sampleDataDefaultIndex);
-  }
-  clearIndexPatternsCache();
+function _listSampleDataSets() {
+  _listSampleDataSets = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(dataSourceId) {
+    var query;
+    return _regeneratorRuntime().wrap(function _callee$(_context) {
+      while (1) switch (_context.prev = _context.next) {
+        case 0:
+          query = buildQuery(dataSourceId);
+          _context.next = 3;
+          return Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_0__["getServices"])().http.get(sampleDataUrl, {
+            query: query
+          });
+        case 3:
+          return _context.abrupt("return", _context.sent);
+        case 4:
+        case "end":
+          return _context.stop();
+      }
+    }, _callee);
+  }));
+  return _listSampleDataSets.apply(this, arguments);
 }
-async function uninstallSampleDataSet(id, sampleDataDefaultIndex, dataSourceId) {
-  const query = buildQuery(dataSourceId);
-  await Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_0__["getServices"])().http.delete(`${sampleDataUrl}/${id}`, {
-    query
-  });
-  const uiSettings = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_0__["getServices"])().uiSettings;
-  if (!uiSettings.isDefault('defaultIndex') && uiSettings.get('defaultIndex') === sampleDataDefaultIndex) {
-    uiSettings.set('defaultIndex', null);
-  }
-  clearIndexPatternsCache();
+function installSampleDataSet(_x2, _x3, _x4) {
+  return _installSampleDataSet.apply(this, arguments);
+}
+function _installSampleDataSet() {
+  _installSampleDataSet = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2(id, sampleDataDefaultIndex, dataSourceId) {
+    var query;
+    return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+      while (1) switch (_context2.prev = _context2.next) {
+        case 0:
+          query = buildQuery(dataSourceId);
+          _context2.next = 3;
+          return Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_0__["getServices"])().http.post("".concat(sampleDataUrl, "/").concat(id), {
+            query: query
+          });
+        case 3:
+          if (Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_0__["getServices"])().uiSettings.isDefault('defaultIndex')) {
+            Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_0__["getServices"])().uiSettings.set('defaultIndex', sampleDataDefaultIndex);
+          }
+          clearIndexPatternsCache();
+        case 5:
+        case "end":
+          return _context2.stop();
+      }
+    }, _callee2);
+  }));
+  return _installSampleDataSet.apply(this, arguments);
+}
+function uninstallSampleDataSet(_x5, _x6, _x7) {
+  return _uninstallSampleDataSet.apply(this, arguments);
+}
+function _uninstallSampleDataSet() {
+  _uninstallSampleDataSet = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee3(id, sampleDataDefaultIndex, dataSourceId) {
+    var query, uiSettings;
+    return _regeneratorRuntime().wrap(function _callee3$(_context3) {
+      while (1) switch (_context3.prev = _context3.next) {
+        case 0:
+          query = buildQuery(dataSourceId);
+          _context3.next = 3;
+          return Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_0__["getServices"])().http["delete"]("".concat(sampleDataUrl, "/").concat(id), {
+            query: query
+          });
+        case 3:
+          uiSettings = Object(_opensearch_dashboards_services__WEBPACK_IMPORTED_MODULE_0__["getServices"])().uiSettings;
+          if (!uiSettings.isDefault('defaultIndex') && uiSettings.get('defaultIndex') === sampleDataDefaultIndex) {
+            uiSettings.set('defaultIndex', null);
+          }
+          clearIndexPatternsCache();
+        case 6:
+        case "end":
+          return _context3.stop();
+      }
+    }, _callee3);
+  }));
+  return _uninstallSampleDataSet.apply(this, arguments);
 }
 function buildQuery(dataSourceId) {
-  const query = {};
+  var query = {};
   if (dataSourceId) {
     query.data_source_id = dataSourceId;
   }

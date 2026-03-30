@@ -749,7 +749,7 @@ html {
 .euiAccordion__iconButton:focus {
   -webkit-animation: 350ms cubic-bezier(0.694, 0.0482, 0.335, 1) 1 normal forwards focusRingAnimate !important;
           animation: 350ms cubic-bezier(0.694, 0.0482, 0.335, 1) 1 normal forwards focusRingAnimate !important;
-  color: #159D8D;
+  color: #fff;
 }
 
 .euiAccordion__optionalAction {

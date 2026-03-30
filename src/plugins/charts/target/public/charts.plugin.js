@@ -87,9 +87,9 @@
 /******/ ({
 
 /***/ "../../../node_modules/color-convert/conversions.js":
-/*!******************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/color-convert/conversions.js ***!
-  \******************************************************************************************************/
+/*!************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/color-convert/conversions.js ***!
+  \************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -966,9 +966,9 @@ convert.rgb.gray = function (rgb) {
 /***/ }),
 
 /***/ "../../../node_modules/color-convert/index.js":
-/*!************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/color-convert/index.js ***!
-  \************************************************************************************************/
+/*!******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/color-convert/index.js ***!
+  \******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1055,9 +1055,9 @@ module.exports = convert;
 /***/ }),
 
 /***/ "../../../node_modules/color-convert/node_modules/color-name/index.js":
-/*!************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/color-convert/node_modules/color-name/index.js ***!
-  \************************************************************************************************************************/
+/*!******************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/color-convert/node_modules/color-name/index.js ***!
+  \******************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1219,9 +1219,9 @@ module.exports = {
 /***/ }),
 
 /***/ "../../../node_modules/color-convert/route.js":
-/*!************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/color-convert/route.js ***!
-  \************************************************************************************************/
+/*!******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/color-convert/route.js ***!
+  \******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1327,9 +1327,9 @@ module.exports = function (fromModel) {
 /***/ }),
 
 /***/ "../../../node_modules/color-name/index.js":
-/*!*********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/color-name/index.js ***!
-  \*********************************************************************************************/
+/*!***************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/color-name/index.js ***!
+  \***************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1491,9 +1491,9 @@ module.exports = {
 /***/ }),
 
 /***/ "../../../node_modules/color-string/index.js":
-/*!***********************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/color-string/index.js ***!
-  \***********************************************************************************************/
+/*!*****************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/color-string/index.js ***!
+  \*****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1744,9 +1744,9 @@ function hexDouble(num) {
 /***/ }),
 
 /***/ "../../../node_modules/color/index.js":
-/*!****************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/color/index.js ***!
-  \****************************************************************************************/
+/*!**********************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/color/index.js ***!
+  \**********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2235,9 +2235,9 @@ module.exports = Color;
 /***/ }),
 
 /***/ "../../../node_modules/simple-swizzle/index.js":
-/*!*************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/simple-swizzle/index.js ***!
-  \*************************************************************************************************/
+/*!*******************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/simple-swizzle/index.js ***!
+  \*******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2276,9 +2276,9 @@ swizzle.wrap = function (fn) {
 /***/ }),
 
 /***/ "../../../node_modules/simple-swizzle/node_modules/is-arrayish/index.js":
-/*!**************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/simple-swizzle/node_modules/is-arrayish/index.js ***!
-  \**************************************************************************************************************************/
+/*!********************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/simple-swizzle/node_modules/is-arrayish/index.js ***!
+  \********************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -2296,9 +2296,9 @@ module.exports = function isArrayish(obj) {
 /***/ }),
 
 /***/ "../../../node_modules/val-loader/dist/cjs.js?key=charts!../../../packages/osd-ui-shared-deps/public_path_module_creator.js":
-/*!**************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/val-loader/dist/cjs.js?key=charts!/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
-  \**************************************************************************************************************************************************************************************************************************/
+/*!**************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/val-loader/dist/cjs.js?key=charts!/home/openserach-123/Documents/wazuh-dashboard/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
+  \**************************************************************************************************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2307,9 +2307,9 @@ __webpack_require__.p = window.__osdPublicPath__['charts']
 /***/ }),
 
 /***/ "../../../packages/osd-optimizer/target/worker/entry_point_creator.js":
-/*!************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
-  \************************************************************************************************************************/
+/*!******************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
+  \******************************************************************************************************************/
 /*! no exports provided */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -2361,7 +2361,7 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const COLOR_MAPPING_SETTING = 'visualization:colorMapping';
+var COLOR_MAPPING_SETTING = 'visualization:colorMapping';
 
 /***/ }),
 
@@ -2458,7 +2458,9 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const plugin = () => new _plugin__WEBPACK_IMPORTED_MODULE_0__["ChartsPlugin"]();
+var plugin = function plugin() {
+  return new _plugin__WEBPACK_IMPORTED_MODULE_0__["ChartsPlugin"]();
+};
 
 
 /***/ }),
@@ -2474,9 +2476,13 @@ const plugin = () => new _plugin__WEBPACK_IMPORTED_MODULE_0__["ChartsPlugin"]();
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ChartsPlugin", function() { return ChartsPlugin; });
 /* harmony import */ var _services__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./services */ "./public/services/index.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -2514,28 +2520,34 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 /** @public */
 
 /** @public */
-class ChartsPlugin {
-  constructor() {
+var ChartsPlugin = /*#__PURE__*/function () {
+  function ChartsPlugin() {
+    _classCallCheck(this, ChartsPlugin);
     _defineProperty(this, "themeService", new _services__WEBPACK_IMPORTED_MODULE_0__["ThemeService"]());
     _defineProperty(this, "colorsService", new _services__WEBPACK_IMPORTED_MODULE_0__["ColorsService"]());
   }
-  setup({
-    uiSettings
-  }) {
-    this.themeService.init(uiSettings);
-    this.colorsService.init(uiSettings);
-    return {
-      colors: this.colorsService,
-      theme: this.themeService
-    };
-  }
-  start() {
-    return {
-      colors: this.colorsService,
-      theme: this.themeService
-    };
-  }
-}
+  _createClass(ChartsPlugin, [{
+    key: "setup",
+    value: function setup(_ref) {
+      var uiSettings = _ref.uiSettings;
+      this.themeService.init(uiSettings);
+      this.colorsService.init(uiSettings);
+      return {
+        colors: this.colorsService,
+        theme: this.themeService
+      };
+    }
+  }, {
+    key: "start",
+    value: function start() {
+      return {
+        colors: this.colorsService,
+        theme: this.themeService
+      };
+    }
+  }]);
+  return ChartsPlugin;
+}();
 
 /***/ }),
 
@@ -2554,9 +2566,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _mapped_colors__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./mapped_colors */ "./public/services/colors/mapped_colors.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -2597,35 +2613,46 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
  * Returns a function that accepts a value (i.e. a string or number)
  * and returns a hex color associated with that value.
  */
-class ColorsService {
-  constructor() {
+var ColorsService = /*#__PURE__*/function () {
+  function ColorsService() {
+    _classCallCheck(this, ColorsService);
     _defineProperty(this, "_mappedColors", void 0);
     _defineProperty(this, "seedColors", Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["euiPaletteColorBlind"])());
   }
-  get mappedColors() {
-    if (!this._mappedColors) {
-      throw new Error('ColorService not yet initialized');
-    }
-    return this._mappedColors;
-  }
-  init(uiSettings) {
-    this._mappedColors = new _mapped_colors__WEBPACK_IMPORTED_MODULE_2__["MappedColors"](uiSettings);
-  }
-  createColorLookupFunction(arrayOfStringsOrNumbers, colorMapping = {}) {
-    if (!Array.isArray(arrayOfStringsOrNumbers)) {
-      throw new Error(`createColorLookupFunction expects an array but received: ${typeof arrayOfStringsOrNumbers}`);
-    }
-    arrayOfStringsOrNumbers.forEach(function (val) {
-      if (!lodash__WEBPACK_IMPORTED_MODULE_0___default.a.isString(val) && !lodash__WEBPACK_IMPORTED_MODULE_0___default.a.isNumber(val) && !lodash__WEBPACK_IMPORTED_MODULE_0___default.a.isUndefined(val)) {
-        throw new TypeError('createColorLookupFunction expects an array of strings, numbers, or undefined values');
+  _createClass(ColorsService, [{
+    key: "mappedColors",
+    get: function get() {
+      if (!this._mappedColors) {
+        throw new Error('ColorService not yet initialized');
       }
-    });
-    this.mappedColors.mapKeys(arrayOfStringsOrNumbers);
-    return value => {
-      return colorMapping[value] || this.mappedColors.get(value);
-    };
-  }
-}
+      return this._mappedColors;
+    }
+  }, {
+    key: "init",
+    value: function init(uiSettings) {
+      this._mappedColors = new _mapped_colors__WEBPACK_IMPORTED_MODULE_2__["MappedColors"](uiSettings);
+    }
+  }, {
+    key: "createColorLookupFunction",
+    value: function createColorLookupFunction(arrayOfStringsOrNumbers) {
+      var _this = this;
+      var colorMapping = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
+      if (!Array.isArray(arrayOfStringsOrNumbers)) {
+        throw new Error("createColorLookupFunction expects an array but received: ".concat(_typeof(arrayOfStringsOrNumbers)));
+      }
+      arrayOfStringsOrNumbers.forEach(function (val) {
+        if (!lodash__WEBPACK_IMPORTED_MODULE_0___default.a.isString(val) && !lodash__WEBPACK_IMPORTED_MODULE_0___default.a.isNumber(val) && !lodash__WEBPACK_IMPORTED_MODULE_0___default.a.isUndefined(val)) {
+          throw new TypeError('createColorLookupFunction expects an array of strings, numbers, or undefined values');
+        }
+      });
+      this.mappedColors.mapKeys(arrayOfStringsOrNumbers);
+      return function (value) {
+        return colorMapping[value] || _this.mappedColors.get(value);
+      };
+    }
+  }]);
+  return ColorsService;
+}();
 
 /***/ }),
 
@@ -2692,9 +2719,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _common__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../../../common */ "./common/index.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -2729,75 +2760,97 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-const standardizeColor = color => new color__WEBPACK_IMPORTED_MODULE_1___default.a(color).hex().toLowerCase();
+var standardizeColor = function standardizeColor(color) {
+  return new color__WEBPACK_IMPORTED_MODULE_1___default.a(color).hex().toLowerCase();
+};
 
 /**
  * Maintains a lookup table that associates the value (key) with a hex color (value)
  * across the visualizations.
  * Provides functions to interact with the lookup table
  */
-class MappedColors {
-  constructor(uiSettings) {
+var MappedColors = /*#__PURE__*/function () {
+  function MappedColors(uiSettings) {
+    _classCallCheck(this, MappedColors);
     this.uiSettings = uiSettings;
     _defineProperty(this, "_oldMap", void 0);
     _defineProperty(this, "_mapping", void 0);
     this._oldMap = {};
     this._mapping = {};
   }
-  getConfigColorMapping() {
-    return lodash__WEBPACK_IMPORTED_MODULE_0___default.a.mapValues(this.uiSettings.get(_common__WEBPACK_IMPORTED_MODULE_3__["COLOR_MAPPING_SETTING"]), standardizeColor);
-  }
-  get oldMap() {
-    return this._oldMap;
-  }
-  get mapping() {
-    return this._mapping;
-  }
-  get(key) {
-    return this.getConfigColorMapping()[key] || this._mapping[key];
-  }
-  flush() {
-    this._oldMap = lodash__WEBPACK_IMPORTED_MODULE_0___default.a.clone(this._mapping);
-    this._mapping = {};
-  }
-  purge() {
-    this._oldMap = {};
-    this._mapping = {};
-  }
-  mapKeys(keys) {
-    const configMapping = this.getConfigColorMapping();
-    const configColors = lodash__WEBPACK_IMPORTED_MODULE_0___default.a.values(configMapping);
-    const oldColors = lodash__WEBPACK_IMPORTED_MODULE_0___default.a.values(this._oldMap);
-    const alreadyUsedColors = [];
-    const keysToMap = [];
-    lodash__WEBPACK_IMPORTED_MODULE_0___default.a.each(keys, key => {
-      // If this key is mapped in the config, it's unnecessary to have it mapped here
-      if (configMapping[key]) {
-        delete this._mapping[key];
-        alreadyUsedColors.push(configMapping[key]);
-      }
+  _createClass(MappedColors, [{
+    key: "getConfigColorMapping",
+    value: function getConfigColorMapping() {
+      return lodash__WEBPACK_IMPORTED_MODULE_0___default.a.mapValues(this.uiSettings.get(_common__WEBPACK_IMPORTED_MODULE_3__["COLOR_MAPPING_SETTING"]), standardizeColor);
+    }
+  }, {
+    key: "oldMap",
+    get: function get() {
+      return this._oldMap;
+    }
+  }, {
+    key: "mapping",
+    get: function get() {
+      return this._mapping;
+    }
+  }, {
+    key: "get",
+    value: function get(key) {
+      return this.getConfigColorMapping()[key] || this._mapping[key];
+    }
+  }, {
+    key: "flush",
+    value: function flush() {
+      this._oldMap = lodash__WEBPACK_IMPORTED_MODULE_0___default.a.clone(this._mapping);
+      this._mapping = {};
+    }
+  }, {
+    key: "purge",
+    value: function purge() {
+      this._oldMap = {};
+      this._mapping = {};
+    }
+  }, {
+    key: "mapKeys",
+    value: function mapKeys(keys) {
+      var _this = this;
+      var configMapping = this.getConfigColorMapping();
+      var configColors = lodash__WEBPACK_IMPORTED_MODULE_0___default.a.values(configMapping);
+      var oldColors = lodash__WEBPACK_IMPORTED_MODULE_0___default.a.values(this._oldMap);
+      var alreadyUsedColors = [];
+      var keysToMap = [];
+      lodash__WEBPACK_IMPORTED_MODULE_0___default.a.each(keys, function (key) {
+        // If this key is mapped in the config, it's unnecessary to have it mapped here
+        if (configMapping[key]) {
+          delete _this._mapping[key];
+          alreadyUsedColors.push(configMapping[key]);
+        }
 
-      // If this key is mapped to a color used by the config color mapping, we need to remap it
-      if (lodash__WEBPACK_IMPORTED_MODULE_0___default.a.includes(configColors, this._mapping[key])) keysToMap.push(key);
+        // If this key is mapped to a color used by the config color mapping, we need to remap it
+        if (lodash__WEBPACK_IMPORTED_MODULE_0___default.a.includes(configColors, _this._mapping[key])) keysToMap.push(key);
 
-      // if key exist in oldMap, move it to mapping
-      if (this._oldMap[key]) {
-        this._mapping[key] = this._oldMap[key];
-        alreadyUsedColors.push(this._mapping[key]);
-      }
+        // if key exist in oldMap, move it to mapping
+        if (_this._oldMap[key]) {
+          _this._mapping[key] = _this._oldMap[key];
+          alreadyUsedColors.push(_this._mapping[key]);
+        }
 
-      // If this key isn't mapped, we need to map it
-      if (this.get(key) == null) keysToMap.push(key);
-    });
+        // If this key isn't mapped, we need to map it
+        if (_this.get(key) == null) keysToMap.push(key);
+      });
 
-    // Choose colors from euiPaletteColorBlind and filter out any already assigned to keys
-    const colorPalette = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["euiPaletteColorBlind"])({
-      rotations: Math.ceil(keys.length / 10),
-      direction: 'both'
-    }).filter(color => !alreadyUsedColors.includes(color.toLowerCase())).slice(0, keysToMap.length);
-    lodash__WEBPACK_IMPORTED_MODULE_0___default.a.merge(this._mapping, lodash__WEBPACK_IMPORTED_MODULE_0___default.a.zipObject(keysToMap, colorPalette));
-  }
-}
+      // Choose colors from euiPaletteColorBlind and filter out any already assigned to keys
+      var colorPalette = Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["euiPaletteColorBlind"])({
+        rotations: Math.ceil(keys.length / 10),
+        direction: 'both'
+      }).filter(function (color) {
+        return !alreadyUsedColors.includes(color.toLowerCase());
+      }).slice(0, keysToMap.length);
+      lodash__WEBPACK_IMPORTED_MODULE_0___default.a.merge(this._mapping, lodash__WEBPACK_IMPORTED_MODULE_0___default.a.zipObject(keysToMap, colorPalette));
+    }
+  }]);
+  return MappedColors;
+}();
 
 /***/ }),
 
@@ -2915,9 +2968,19 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_charts__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_elastic_charts__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var _elastic_eui_dist_eui_charts_theme__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @elastic/eui/dist/eui_charts_theme */ "@elastic/eui/dist/eui_charts_theme");
 /* harmony import */ var _elastic_eui_dist_eui_charts_theme__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui_dist_eui_charts_theme__WEBPACK_IMPORTED_MODULE_3__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -2952,8 +3015,10 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 
 
 
-class ThemeService {
-  constructor() {
+var ThemeService = /*#__PURE__*/function () {
+  function ThemeService() {
+    var _this = this;
+    _classCallCheck(this, ThemeService);
     /** Returns default charts theme */
     _defineProperty(this, "chartsDefaultTheme", _elastic_eui_dist_eui_charts_theme__WEBPACK_IMPORTED_MODULE_3__["EUI_CHARTS_THEME_LIGHT"].theme);
     _defineProperty(this, "chartsDefaultBaseTheme", _elastic_charts__WEBPACK_IMPORTED_MODULE_2__["LIGHT_THEME"]);
@@ -2965,58 +3030,80 @@ class ThemeService {
     /** An observable of the current charts base theme */
     _defineProperty(this, "chartsBaseTheme$", this._chartsBaseTheme$.asObservable());
     /** A React hook for consuming the dark mode value */
-    _defineProperty(this, "useDarkMode", () => {
+    _defineProperty(this, "useDarkMode", function () {
       // eslint-disable-next-line react-hooks/rules-of-hooks
-      const [value, update] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false);
+      var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(false),
+        _useState2 = _slicedToArray(_useState, 2),
+        value = _useState2[0],
+        update = _useState2[1];
 
       // eslint-disable-next-line react-hooks/rules-of-hooks
-      Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
-        const s = this.darkModeEnabled$.subscribe(update);
-        return () => s.unsubscribe();
+      Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
+        var s = _this.darkModeEnabled$.subscribe(update);
+        return function () {
+          return s.unsubscribe();
+        };
       }, []);
       return value;
     });
     /** A React hook for consuming the charts theme */
-    _defineProperty(this, "useChartsTheme", () => {
+    _defineProperty(this, "useChartsTheme", function () {
       // eslint-disable-next-line react-hooks/rules-of-hooks
-      const [value, update] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(this.chartsDefaultTheme);
+      var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(_this.chartsDefaultTheme),
+        _useState4 = _slicedToArray(_useState3, 2),
+        value = _useState4[0],
+        update = _useState4[1];
 
       // eslint-disable-next-line react-hooks/rules-of-hooks
-      Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
-        const s = this.chartsTheme$.subscribe(update);
-        return () => s.unsubscribe();
+      Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
+        var s = _this.chartsTheme$.subscribe(update);
+        return function () {
+          return s.unsubscribe();
+        };
       }, []);
       return value;
     });
     /** A React hook for consuming the charts theme */
-    _defineProperty(this, "useChartsBaseTheme", () => {
+    _defineProperty(this, "useChartsBaseTheme", function () {
       // eslint-disable-next-line react-hooks/rules-of-hooks
-      const [value, update] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(this.chartsDefaultBaseTheme);
+      var _useState5 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(_this.chartsDefaultBaseTheme),
+        _useState6 = _slicedToArray(_useState5, 2),
+        value = _useState6[0],
+        update = _useState6[1];
 
       // eslint-disable-next-line react-hooks/rules-of-hooks
-      Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
-        const s = this.chartsBaseTheme$.subscribe(update);
-        return () => s.unsubscribe();
+      Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
+        var s = _this.chartsBaseTheme$.subscribe(update);
+        return function () {
+          return s.unsubscribe();
+        };
       }, []);
       return value;
     });
   }
-  /** An observable boolean for dark mode of OpenSearch Dashboards */
-  get darkModeEnabled$() {
-    if (!this._uiSettingsDarkMode$) {
-      throw new Error('ThemeService not initialized');
+  _createClass(ThemeService, [{
+    key: "darkModeEnabled$",
+    get: /** An observable boolean for dark mode of OpenSearch Dashboards */
+    function get() {
+      if (!this._uiSettingsDarkMode$) {
+        throw new Error('ThemeService not initialized');
+      }
+      return this._uiSettingsDarkMode$;
     }
-    return this._uiSettingsDarkMode$;
-  }
-  /** initialize service with uiSettings */
-  init(uiSettings) {
-    this._uiSettingsDarkMode$ = uiSettings.get$('theme:darkMode');
-    this._uiSettingsDarkMode$.subscribe(darkMode => {
-      this._chartsTheme$.next(darkMode ? _elastic_eui_dist_eui_charts_theme__WEBPACK_IMPORTED_MODULE_3__["EUI_CHARTS_THEME_DARK"].theme : _elastic_eui_dist_eui_charts_theme__WEBPACK_IMPORTED_MODULE_3__["EUI_CHARTS_THEME_LIGHT"].theme);
-      this._chartsBaseTheme$.next(darkMode ? _elastic_charts__WEBPACK_IMPORTED_MODULE_2__["DARK_THEME"] : _elastic_charts__WEBPACK_IMPORTED_MODULE_2__["LIGHT_THEME"]);
-    });
-  }
-}
+  }, {
+    key: "init",
+    value: /** initialize service with uiSettings */
+    function init(uiSettings) {
+      var _this2 = this;
+      this._uiSettingsDarkMode$ = uiSettings.get$('theme:darkMode');
+      this._uiSettingsDarkMode$.subscribe(function (darkMode) {
+        _this2._chartsTheme$.next(darkMode ? _elastic_eui_dist_eui_charts_theme__WEBPACK_IMPORTED_MODULE_3__["EUI_CHARTS_THEME_DARK"].theme : _elastic_eui_dist_eui_charts_theme__WEBPACK_IMPORTED_MODULE_3__["EUI_CHARTS_THEME_LIGHT"].theme);
+        _this2._chartsBaseTheme$.next(darkMode ? _elastic_charts__WEBPACK_IMPORTED_MODULE_2__["DARK_THEME"] : _elastic_charts__WEBPACK_IMPORTED_MODULE_2__["LIGHT_THEME"]);
+      });
+    }
+  }]);
+  return ThemeService;
+}();
 
 /***/ }),
 
@@ -3038,6 +3125,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_ui_shared_deps_theme__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_osd_ui_shared_deps_theme__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -3071,7 +3168,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-let ColorSchemas = /*#__PURE__*/function (ColorSchemas) {
+var ColorSchemas = /*#__PURE__*/function (ColorSchemas) {
   ColorSchemas["Blues"] = "Blues";
   ColorSchemas["Greens"] = "Greens";
   ColorSchemas["Greys"] = "Greys";
@@ -3080,72 +3177,71 @@ let ColorSchemas = /*#__PURE__*/function (ColorSchemas) {
   ColorSchemas["GreenToRed"] = "Green to Red";
   return ColorSchemas;
 }({});
-const COLOR_MAP_LENGTH = 512;
+var COLOR_MAP_LENGTH = 512;
 
 // TODO: replace with on demand palette generation: https://github.com/opensearch-project/OpenSearch-Dashboards/issues/4400
 function convertColorPaletteToColorMap(colorPalette) {
-  const colorMap = [];
-  for (let i = 0; i < colorPalette.length; i++) {
-    const color = colorPalette[i];
-    const regex = /#([0-9a-zA-Z]{2})([0-9a-zA-Z]{2})([0-9a-zA-Z]{2})/;
-    const [, rawRed, rawGreen, rawBlue] = regex.exec(color);
-    const [red, green, blue] = [parseInt(rawRed, 16) / 255, parseInt(rawGreen, 16) / 255, parseInt(rawBlue, 16) / 255];
+  var colorMap = [];
+  for (var i = 0; i < colorPalette.length; i++) {
+    var color = colorPalette[i];
+    var regex = /#([0-9a-zA-Z]{2})([0-9a-zA-Z]{2})([0-9a-zA-Z]{2})/;
+    var _ref = regex.exec(color),
+      _ref2 = _slicedToArray(_ref, 4),
+      rawRed = _ref2[1],
+      rawGreen = _ref2[2],
+      rawBlue = _ref2[3];
+    var red = parseInt(rawRed, 16) / 255,
+      green = parseInt(rawGreen, 16) / 255,
+      blue = parseInt(rawBlue, 16) / 255;
     colorMap[i] = [i / (colorPalette.length - 1), [red, green, blue]];
   }
   return colorMap;
 }
-const vislibColorMaps = {
-  // Sequential
-  [ColorSchemas.Blues]: {
-    id: ColorSchemas.Blues,
-    label: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('charts.colormaps.bluesText', {
-      defaultMessage: 'Blues'
-    }),
-    value: convertColorPaletteToColorMap(Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["ouiPaletteCool"])(COLOR_MAP_LENGTH))
-  },
-  [ColorSchemas.Greens]: {
-    id: ColorSchemas.Greens,
-    label: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('charts.colormaps.greensText', {
-      defaultMessage: 'Greens'
-    }),
-    value: convertColorPaletteToColorMap(Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["ouiPalettePositive"])(COLOR_MAP_LENGTH))
-  },
-  [ColorSchemas.Greys]: {
-    id: ColorSchemas.Greys,
-    label: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('charts.colormaps.greysText', {
-      defaultMessage: 'Greys'
-    }),
-    value: convertColorPaletteToColorMap(Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["ouiPaletteGray"])(COLOR_MAP_LENGTH))
-  },
-  [ColorSchemas.Reds]: {
-    id: ColorSchemas.Reds,
-    label: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('charts.colormaps.redsText', {
-      defaultMessage: 'Reds'
-    }),
-    value: convertColorPaletteToColorMap(Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["ouiPaletteNegative"])(COLOR_MAP_LENGTH))
-  },
-  [ColorSchemas.YellowToRed]: {
-    id: ColorSchemas.YellowToRed,
-    label: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('charts.colormaps.yellowToRedText', {
-      defaultMessage: 'Yellow to Red'
-    }),
-    value: convertColorPaletteToColorMap(Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["colorPalette"])([_osd_ui_shared_deps_theme__WEBPACK_IMPORTED_MODULE_1__["euiThemeVars"].euiColorWarning, _osd_ui_shared_deps_theme__WEBPACK_IMPORTED_MODULE_1__["euiThemeVars"].euiColorDanger], COLOR_MAP_LENGTH, false, true))
-  },
-  [ColorSchemas.GreenToRed]: {
-    id: ColorSchemas.GreenToRed,
-    label: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('charts.colormaps.greenToRedText', {
-      defaultMessage: 'Green to Red'
-    }),
-    value: convertColorPaletteToColorMap(Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["colorPalette"])([_osd_ui_shared_deps_theme__WEBPACK_IMPORTED_MODULE_1__["euiThemeVars"].euiColorSuccess, _osd_ui_shared_deps_theme__WEBPACK_IMPORTED_MODULE_1__["euiThemeVars"].euiColorWarning, _osd_ui_shared_deps_theme__WEBPACK_IMPORTED_MODULE_1__["euiThemeVars"].euiColorDanger], COLOR_MAP_LENGTH, false, true))
-  }
-};
-const colorSchemas = Object.values(vislibColorMaps).map(({
-  id,
-  label
-}) => ({
-  value: id,
-  text: label
-}));
+var vislibColorMaps = _defineProperty(_defineProperty(_defineProperty(_defineProperty(_defineProperty(_defineProperty({}, ColorSchemas.Blues, {
+  id: ColorSchemas.Blues,
+  label: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('charts.colormaps.bluesText', {
+    defaultMessage: 'Blues'
+  }),
+  value: convertColorPaletteToColorMap(Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["ouiPaletteCool"])(COLOR_MAP_LENGTH))
+}), ColorSchemas.Greens, {
+  id: ColorSchemas.Greens,
+  label: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('charts.colormaps.greensText', {
+    defaultMessage: 'Greens'
+  }),
+  value: convertColorPaletteToColorMap(Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["ouiPalettePositive"])(COLOR_MAP_LENGTH))
+}), ColorSchemas.Greys, {
+  id: ColorSchemas.Greys,
+  label: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('charts.colormaps.greysText', {
+    defaultMessage: 'Greys'
+  }),
+  value: convertColorPaletteToColorMap(Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["ouiPaletteGray"])(COLOR_MAP_LENGTH))
+}), ColorSchemas.Reds, {
+  id: ColorSchemas.Reds,
+  label: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('charts.colormaps.redsText', {
+    defaultMessage: 'Reds'
+  }),
+  value: convertColorPaletteToColorMap(Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["ouiPaletteNegative"])(COLOR_MAP_LENGTH))
+}), ColorSchemas.YellowToRed, {
+  id: ColorSchemas.YellowToRed,
+  label: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('charts.colormaps.yellowToRedText', {
+    defaultMessage: 'Yellow to Red'
+  }),
+  value: convertColorPaletteToColorMap(Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["colorPalette"])([_osd_ui_shared_deps_theme__WEBPACK_IMPORTED_MODULE_1__["euiThemeVars"].euiColorWarning, _osd_ui_shared_deps_theme__WEBPACK_IMPORTED_MODULE_1__["euiThemeVars"].euiColorDanger], COLOR_MAP_LENGTH, false, true))
+}), ColorSchemas.GreenToRed, {
+  id: ColorSchemas.GreenToRed,
+  label: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('charts.colormaps.greenToRedText', {
+    defaultMessage: 'Green to Red'
+  }),
+  value: convertColorPaletteToColorMap(Object(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["colorPalette"])([_osd_ui_shared_deps_theme__WEBPACK_IMPORTED_MODULE_1__["euiThemeVars"].euiColorSuccess, _osd_ui_shared_deps_theme__WEBPACK_IMPORTED_MODULE_1__["euiThemeVars"].euiColorWarning, _osd_ui_shared_deps_theme__WEBPACK_IMPORTED_MODULE_1__["euiThemeVars"].euiColorDanger], COLOR_MAP_LENGTH, false, true))
+});
+var colorSchemas = Object.values(vislibColorMaps).map(function (_ref3) {
+  var id = _ref3.id,
+    label = _ref3.label;
+  return {
+    value: id,
+    text: label
+  };
+});
 
 /***/ }),
 
@@ -3205,24 +3301,24 @@ function enforceBounds(x) {
 }
 function interpolateLinearly(x, values) {
   // Split values into four lists
-  const xValues = [];
-  const rValues = [];
-  const gValues = [];
-  const bValues = [];
-  values.forEach(value => {
+  var xValues = [];
+  var rValues = [];
+  var gValues = [];
+  var bValues = [];
+  values.forEach(function (value) {
     xValues.push(value[0]);
     rValues.push(value[1][0]);
     gValues.push(value[1][1]);
     bValues.push(value[1][2]);
   });
-  let i = 1;
+  var i = 1;
   while (xValues[i] < x) i++;
-  const width = Math.abs(xValues[i - 1] - xValues[i]);
-  const scalingFactor = (x - xValues[i - 1]) / width;
+  var width = Math.abs(xValues[i - 1] - xValues[i]);
+  var scalingFactor = (x - xValues[i - 1]) / width;
   // Get the new color values though interpolation
-  const r = rValues[i - 1] + scalingFactor * (rValues[i] - rValues[i - 1]);
-  const g = gValues[i - 1] + scalingFactor * (gValues[i] - gValues[i - 1]);
-  const b = bValues[i - 1] + scalingFactor * (bValues[i] - bValues[i - 1]);
+  var r = rValues[i - 1] + scalingFactor * (rValues[i] - rValues[i - 1]);
+  var g = gValues[i - 1] + scalingFactor * (gValues[i] - gValues[i - 1]);
+  var b = bValues[i - 1] + scalingFactor * (bValues[i] - bValues[i - 1]);
   return [enforceBounds(r), enforceBounds(g), enforceBounds(b)];
 }
 function getHeatmapColors(value, colorSchemaName) {
@@ -3231,25 +3327,27 @@ function getHeatmapColors(value, colorSchemaName) {
   }
 
   // @ts-ignore
-  const colorSchema = _color_maps__WEBPACK_IMPORTED_MODULE_1__["vislibColorMaps"][colorSchemaName].value;
+  var colorSchema = _color_maps__WEBPACK_IMPORTED_MODULE_1__["vislibColorMaps"][colorSchemaName].value;
   if (!colorSchema) {
     throw new Error('invalid colorSchemaName provided');
   }
-  const color = interpolateLinearly(value, colorSchema);
-  const r = Math.round(255 * color[0]);
-  const g = Math.round(255 * color[1]);
-  const b = Math.round(255 * color[2]);
-  return `rgb(${r},${g},${b})`;
+  var color = interpolateLinearly(value, colorSchema);
+  var r = Math.round(255 * color[0]);
+  var g = Math.round(255 * color[1]);
+  var b = Math.round(255 * color[2]);
+  return "rgb(".concat(r, ",").concat(g, ",").concat(b, ")");
 }
-function drawColormap(colorSchema, width = 100, height = 10) {
-  const canvas = document.createElement('canvas');
+function drawColormap(colorSchema) {
+  var width = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 100;
+  var height = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 10;
+  var canvas = document.createElement('canvas');
   canvas.width = width;
   canvas.height = height;
-  const ctx = canvas.getContext('2d');
+  var ctx = canvas.getContext('2d');
   if (ctx === null) {
     throw new Error('no HeatmapColors canvas context found');
   }
-  for (let i = 0; i <= width; i++) {
+  for (var i = 0; i <= width; i++) {
     ctx.fillStyle = getHeatmapColors(i / width, colorSchema);
     ctx.fillRect(i, 0, 1, height);
   }
@@ -3337,6 +3435,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "truncatedColorMaps", function() { return truncatedColorMaps; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "truncatedColorSchemas", function() { return truncatedColorSchemas; });
 /* harmony import */ var _color_maps__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./color_maps */ "./public/static/color_maps/color_maps.ts");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -3368,26 +3472,26 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const truncatedColorMaps = {};
-const colormaps = _color_maps__WEBPACK_IMPORTED_MODULE_0__["vislibColorMaps"];
-for (const key in colormaps) {
+var truncatedColorMaps = {};
+var colormaps = _color_maps__WEBPACK_IMPORTED_MODULE_0__["vislibColorMaps"];
+for (var key in colormaps) {
   if (colormaps.hasOwnProperty(key)) {
     // slice off lightest colors
     // @ts-ignore
-    const color = colormaps[key];
-    truncatedColorMaps[key] = {
-      ...color,
+    var color = colormaps[key];
+    truncatedColorMaps[key] = _objectSpread(_objectSpread({}, color), {}, {
       value: color.value.slice(Math.floor(color.value.length / 4))
-    };
+    });
   }
 }
-const truncatedColorSchemas = Object.values(truncatedColorMaps).map(({
-  id,
-  label
-}) => ({
-  value: id,
-  text: label
-}));
+var truncatedColorSchemas = Object.values(truncatedColorMaps).map(function (_ref) {
+  var id = _ref.id,
+    label = _ref.label;
+  return {
+    value: id,
+    text: label
+  };
+});
 
 /***/ }),
 
@@ -3441,11 +3545,10 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function BasicOptions({
-  stateParams,
-  setValue,
-  vis
-}) {
+function BasicOptions(_ref) {
+  var stateParams = _ref.stateParams,
+    setValue = _ref.setValue,
+    vis = _ref.vis;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_select__WEBPACK_IMPORTED_MODULE_3__["SelectOption"], {
     label: _osd_i18n__WEBPACK_IMPORTED_MODULE_1__["i18n"].translate('charts.controls.vislibBasicOptions.legendPositionLabel', {
       defaultMessage: 'Legend position'
@@ -3508,12 +3611,12 @@ __webpack_require__.r(__webpack_exports__);
  * under the License.
  */
 
-const ColorModes = Object.freeze({
+var ColorModes = Object.freeze({
   BACKGROUND: 'Background',
   LABELS: 'Labels',
   NONE: 'None'
 });
-const Rotates = Object.freeze({
+var Rotates = Object.freeze({
   HORIZONTAL: 0,
   VERTICAL: 90,
   ANGLED: 75
@@ -3573,35 +3676,35 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function ColorRanges({
-  'data-test-subj': dataTestSubj,
-  colorsRange,
-  setValue,
-  setValidity,
-  setTouched
-}) {
-  const addRangeValues = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(() => {
-    const previousRange = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["last"])(colorsRange) || {};
-    const from = previousRange.to ? previousRange.to : 0;
-    const to = previousRange.to ? from + (previousRange.to - (previousRange.from || 0)) : 100;
+function ColorRanges(_ref) {
+  var dataTestSubj = _ref['data-test-subj'],
+    colorsRange = _ref.colorsRange,
+    setValue = _ref.setValue,
+    setValidity = _ref.setValidity,
+    setTouched = _ref.setTouched;
+  var addRangeValues = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function () {
+    var previousRange = Object(lodash__WEBPACK_IMPORTED_MODULE_1__["last"])(colorsRange) || {};
+    var from = previousRange.to ? previousRange.to : 0;
+    var to = previousRange.to ? from + (previousRange.to - (previousRange.from || 0)) : 100;
     return {
-      from,
-      to
+      from: from,
+      to: to
     };
   }, [colorsRange]);
-  const validateRange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(({
-    from,
-    to
-  }, index) => {
+  var validateRange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (_ref2, index) {
+    var from = _ref2.from,
+      to = _ref2.to;
     if (!colorsRange[index]) {
       return [false, false];
     }
-    const leftBound = index === 0 ? -Infinity : colorsRange[index - 1].to || 0;
-    const isFromValid = from >= leftBound;
-    const isToValid = to >= from;
+    var leftBound = index === 0 ? -Infinity : colorsRange[index - 1].to || 0;
+    var isFromValid = from >= leftBound;
+    var isToValid = to >= from;
     return [isFromValid, isToValid];
   }, [colorsRange]);
-  const setColorRanges = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(value => setValue('colorsRange', value), [setValue]);
+  var setColorRanges = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (value) {
+    return setValue('colorsRange', value);
+  }, [setValue]);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_vis_default_editor_public__WEBPACK_IMPORTED_MODULE_3__["RangesParamEditor"], {
     "data-test-subj": dataTestSubj,
     error: _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('charts.controls.colorRanges.errorText', {
@@ -3640,6 +3743,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _osd_i18n_react__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n_react__WEBPACK_IMPORTED_MODULE_3__);
 /* harmony import */ var _select__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./select */ "./public/static/components/select.tsx");
 /* harmony import */ var _switch__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./switch */ "./public/static/components/switch.tsx");
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -3676,25 +3785,30 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function ColorSchemaOptions({
-  disabled,
-  colorSchema,
-  colorSchemas,
-  invertColors,
-  uiState,
-  setValue,
-  showHelpText = true
-}) {
-  const [isCustomColors, setIsCustomColors] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(() => !!uiState.get('vis.colors'));
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
-    uiState.on('colorChanged', () => {
+function ColorSchemaOptions(_ref) {
+  var disabled = _ref.disabled,
+    colorSchema = _ref.colorSchema,
+    colorSchemas = _ref.colorSchemas,
+    invertColors = _ref.invertColors,
+    uiState = _ref.uiState,
+    setValue = _ref.setValue,
+    _ref$showHelpText = _ref.showHelpText,
+    showHelpText = _ref$showHelpText === void 0 ? true : _ref$showHelpText;
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(function () {
+      return !!uiState.get('vis.colors');
+    }),
+    _useState2 = _slicedToArray(_useState, 2),
+    isCustomColors = _useState2[0],
+    setIsCustomColors = _useState2[1];
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
+    uiState.on('colorChanged', function () {
       setIsCustomColors(true);
     });
   }, [uiState]);
-  const resetColorsButton = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiText"], {
+  var resetColorsButton = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiText"], {
     size: "xs"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_2__["EuiLink"], {
-    onClick: () => {
+    onClick: function onClick() {
       uiState.set('vis.colors', null);
       setIsCustomColors(false);
     }
@@ -3877,19 +3991,19 @@ __webpack_require__.r(__webpack_exports__);
  * It is required for compatibility with TS 3.7.0
  * This should be removed in the future
  */
-function NumberInputOption({
-  disabled,
-  error,
-  isInvalid,
-  label,
-  max,
-  min,
-  paramName,
-  step,
-  value = '',
-  setValue,
-  'data-test-subj': dataTestSubj
-}) {
+function NumberInputOption(_ref) {
+  var disabled = _ref.disabled,
+    error = _ref.error,
+    isInvalid = _ref.isInvalid,
+    label = _ref.label,
+    max = _ref.max,
+    min = _ref.min,
+    paramName = _ref.paramName,
+    step = _ref.step,
+    _ref$value = _ref.value,
+    value = _ref$value === void 0 ? '' : _ref$value,
+    setValue = _ref.setValue,
+    dataTestSubj = _ref['data-test-subj'];
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
     label: label,
     error: error,
@@ -3906,7 +4020,9 @@ function NumberInputOption({
     max: max,
     min: min,
     value: value,
-    onChange: ev => setValue(paramName, isNaN(ev.target.valueAsNumber) ? '' : ev.target.valueAsNumber)
+    onChange: function onChange(ev) {
+      return setValue(paramName, isNaN(ev.target.valueAsNumber) ? '' : ev.target.valueAsNumber);
+    }
   }));
 }
 
@@ -3929,6 +4045,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @osd/i18n */ "@osd/i18n");
 /* harmony import */ var _osd_i18n__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_osd_i18n__WEBPACK_IMPORTED_MODULE_2__);
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -3962,31 +4084,36 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function RangeOption({
-  label,
-  max,
-  min,
-  showInput,
-  showLabels,
-  showValue = true,
-  step,
-  paramName,
-  value,
-  setValue
-}) {
-  const [stateValue, setStateValue] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(value);
-  const [isValidState, setIsValidState] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(true);
-  const error = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('charts.controls.rangeErrorMessage', {
+function RangeOption(_ref) {
+  var label = _ref.label,
+    max = _ref.max,
+    min = _ref.min,
+    showInput = _ref.showInput,
+    showLabels = _ref.showLabels,
+    _ref$showValue = _ref.showValue,
+    showValue = _ref$showValue === void 0 ? true : _ref$showValue,
+    step = _ref.step,
+    paramName = _ref.paramName,
+    value = _ref.value,
+    setValue = _ref.setValue;
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(value),
+    _useState2 = _slicedToArray(_useState, 2),
+    stateValue = _useState2[0],
+    setStateValue = _useState2[1];
+  var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(true),
+    _useState4 = _slicedToArray(_useState3, 2),
+    isValidState = _useState4[0],
+    setIsValidState = _useState4[1];
+  var error = _osd_i18n__WEBPACK_IMPORTED_MODULE_2__["i18n"].translate('charts.controls.rangeErrorMessage', {
     defaultMessage: 'Values must be on or between {min} and {max}',
     values: {
-      min,
-      max
+      min: min,
+      max: max
     }
   });
-  const onChangeHandler = (event, isValid) => {
-    const {
-      valueAsNumber
-    } = event.target; // since we don't show ticks on EuiRange, the target will definitely be HTMLInputElement type, so we can cast it directly.
+  var onChangeHandler = function onChangeHandler(event, isValid) {
+    var _ref2 = event.target,
+      valueAsNumber = _ref2.valueAsNumber; // since we don't show ticks on EuiRange, the target will definitely be HTMLInputElement type, so we can cast it directly.
 
     setStateValue(valueAsNumber);
     setIsValidState(isValid);
@@ -4069,26 +4196,29 @@ __webpack_require__.r(__webpack_exports__);
  *
  * @param {number} props.value Should be numeric only
  */
-function RequiredNumberInputOption({
-  disabled,
-  error,
-  isInvalid,
-  label,
-  max,
-  min,
-  paramName,
-  step,
-  value,
-  setValue,
-  setValidity,
-  'data-test-subj': dataTestSubj
-}) {
-  const isValid = value !== null;
-  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(() => {
+function RequiredNumberInputOption(_ref) {
+  var disabled = _ref.disabled,
+    error = _ref.error,
+    isInvalid = _ref.isInvalid,
+    label = _ref.label,
+    max = _ref.max,
+    min = _ref.min,
+    paramName = _ref.paramName,
+    step = _ref.step,
+    value = _ref.value,
+    setValue = _ref.setValue,
+    setValidity = _ref.setValidity,
+    dataTestSubj = _ref['data-test-subj'];
+  var isValid = value !== null;
+  Object(react__WEBPACK_IMPORTED_MODULE_0__["useEffect"])(function () {
     setValidity(paramName, isValid);
-    return () => setValidity(paramName, true);
+    return function () {
+      return setValidity(paramName, true);
+    };
   }, [isValid, paramName, setValidity]);
-  const onChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(ev => setValue(paramName, isNaN(ev.target.valueAsNumber) ? null : ev.target.valueAsNumber), [setValue, paramName]);
+  var onChange = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (ev) {
+    return setValue(paramName, isNaN(ev.target.valueAsNumber) ? null : ev.target.valueAsNumber);
+  }, [setValue, paramName]);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
     label: label,
     error: error,
@@ -4127,6 +4257,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @elastic/eui */ "@elastic/eui");
 /* harmony import */ var _elastic_eui__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__);
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = arr[i]; return arr2; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -4159,25 +4295,26 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const emptyValue = {
+var emptyValue = {
   text: '',
   value: 'EMPTY_VALUE',
   disabled: true,
   hidden: true
 };
-function SelectOption({
-  disabled,
-  helpText,
-  id,
-  label,
-  labelAppend,
-  options,
-  paramName,
-  value,
-  setValue,
-  'data-test-subj': dataTestSubj
-}) {
-  const availableOptions = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(() => [emptyValue, ...options], [options]);
+function SelectOption(_ref) {
+  var disabled = _ref.disabled,
+    helpText = _ref.helpText,
+    id = _ref.id,
+    label = _ref.label,
+    labelAppend = _ref.labelAppend,
+    options = _ref.options,
+    paramName = _ref.paramName,
+    value = _ref.value,
+    setValue = _ref.setValue,
+    dataTestSubj = _ref['data-test-subj'];
+  var availableOptions = Object(react__WEBPACK_IMPORTED_MODULE_0__["useMemo"])(function () {
+    return [emptyValue].concat(_toConsumableArray(options));
+  }, [options]);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
     display: 'rowCompressed',
     fullWidth: true,
@@ -4190,7 +4327,9 @@ function SelectOption({
     disabled: disabled,
     options: availableOptions,
     value: value === undefined ? emptyValue.value : value,
-    onChange: ev => setValue(paramName, ev.target.value),
+    onChange: function onChange(ev) {
+      return setValue(paramName, ev.target.value);
+    },
     fullWidth: true,
     "data-test-subj": dataTestSubj
   }));
@@ -4245,15 +4384,15 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function SwitchOption({
-  'data-test-subj': dataTestSubj,
-  tooltip,
-  label,
-  disabled,
-  paramName,
-  value = false,
-  setValue
-}) {
+function SwitchOption(_ref) {
+  var dataTestSubj = _ref['data-test-subj'],
+    tooltip = _ref.tooltip,
+    label = _ref.label,
+    disabled = _ref.disabled,
+    paramName = _ref.paramName,
+    _ref$value = _ref.value,
+    value = _ref$value === void 0 ? false : _ref$value,
+    setValue = _ref.setValue;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
     fullWidth: true,
     display: 'rowCompressed'
@@ -4267,7 +4406,9 @@ function SwitchOption({
     checked: value,
     disabled: disabled,
     "data-test-subj": dataTestSubj,
-    onChange: ev => setValue(paramName, ev.target.checked)
+    onChange: function onChange(ev) {
+      return setValue(paramName, ev.target.checked);
+    }
   })));
 }
 
@@ -4320,15 +4461,15 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function TextInputOption({
-  'data-test-subj': dataTestSubj,
-  disabled,
-  helpText,
-  label,
-  paramName,
-  value = '',
-  setValue
-}) {
+function TextInputOption(_ref) {
+  var dataTestSubj = _ref['data-test-subj'],
+    disabled = _ref.disabled,
+    helpText = _ref.helpText,
+    label = _ref.label,
+    paramName = _ref.paramName,
+    _ref$value = _ref.value,
+    value = _ref$value === void 0 ? '' : _ref$value,
+    setValue = _ref.setValue;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFormRow"], {
     helpText: helpText,
     label: label,
@@ -4340,7 +4481,9 @@ function TextInputOption({
     "data-test-subj": dataTestSubj,
     disabled: disabled,
     value: value,
-    onChange: ev => setValue(paramName, ev.target.value)
+    onChange: function onChange(ev) {
+      return setValue(paramName, ev.target.value);
+    }
   }));
 }
 

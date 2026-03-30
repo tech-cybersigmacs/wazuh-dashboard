@@ -32,7 +32,7 @@ export { UiStatsMetric, createUiStatsMetric, UiStatsMetricType } from './ui_stat
 export { Stats } from './stats';
 export { trackUsageAgent } from './user_agent';
 export { ApplicationUsage, ApplicationUsageCurrent } from './application_usage';
-export let METRIC_TYPE = /*#__PURE__*/function (METRIC_TYPE) {
+export var METRIC_TYPE = /*#__PURE__*/function (METRIC_TYPE) {
   METRIC_TYPE["COUNT"] = "count";
   METRIC_TYPE["LOADED"] = "loaded";
   METRIC_TYPE["CLICK"] = "click";

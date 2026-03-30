@@ -202,9 +202,9 @@
 /******/ ({
 
 /***/ "../../../node_modules/val-loader/dist/cjs.js?key=visTypeMarkdown!../../../packages/osd-ui-shared-deps/public_path_module_creator.js":
-/*!***********************************************************************************************************************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/node_modules/val-loader/dist/cjs.js?key=visTypeMarkdown!/home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
-  \***********************************************************************************************************************************************************************************************************************************/
+/*!***********************************************************************************************************************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/node_modules/val-loader/dist/cjs.js?key=visTypeMarkdown!/home/openserach-123/Documents/wazuh-dashboard/packages/osd-ui-shared-deps/public_path_module_creator.js ***!
+  \***********************************************************************************************************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -213,9 +213,9 @@ __webpack_require__.p = window.__osdPublicPath__['visTypeMarkdown']
 /***/ }),
 
 /***/ "../../../packages/osd-optimizer/target/worker/entry_point_creator.js":
-/*!************************************************************************************************************************!*\
-  !*** /home/openserach-123/Documents/OpenSearch-Dashboards/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
-  \************************************************************************************************************************/
+/*!******************************************************************************************************************!*\
+  !*** /home/openserach-123/Documents/wazuh-dashboard/packages/osd-optimizer/target/worker/entry_point_creator.js ***!
+  \******************************************************************************************************************/
 /*! no exports provided */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -318,52 +318,54 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const createMarkdownVisFn = () => ({
-  name: 'markdownVis',
-  type: 'render',
-  inputTypes: [],
-  help: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeMarkdown.function.help', {
-    defaultMessage: 'Markdown visualization'
-  }),
-  args: {
-    markdown: {
-      types: ['string'],
-      aliases: ['_'],
-      required: true,
-      help: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeMarkdown.function.markdown.help', {
-        defaultMessage: 'Markdown to render'
-      })
-    },
-    font: {
-      types: ['style'],
-      help: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeMarkdown.function.font.help', {
-        defaultMessage: 'Font settings.'
-      }),
-      default: `{font size=12}`
-    },
-    openLinksInNewTab: {
-      types: ['boolean'],
-      default: false,
-      help: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeMarkdown.function.openLinksInNewTab.help', {
-        defaultMessage: 'Opens links in new tab'
-      })
-    }
-  },
-  fn(input, args) {
-    return {
-      type: 'render',
-      as: 'markdown_vis',
-      value: {
-        visType: 'markdown',
-        visParams: {
-          markdown: args.markdown,
-          openLinksInNewTab: args.openLinksInNewTab,
-          fontSize: parseInt(args.font.spec.fontSize || '12', 10)
-        }
+var createMarkdownVisFn = function createMarkdownVisFn() {
+  return {
+    name: 'markdownVis',
+    type: 'render',
+    inputTypes: [],
+    help: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeMarkdown.function.help', {
+      defaultMessage: 'Markdown visualization'
+    }),
+    args: {
+      markdown: {
+        types: ['string'],
+        aliases: ['_'],
+        required: true,
+        help: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeMarkdown.function.markdown.help', {
+          defaultMessage: 'Markdown to render'
+        })
+      },
+      font: {
+        types: ['style'],
+        help: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeMarkdown.function.font.help', {
+          defaultMessage: 'Font settings.'
+        }),
+        "default": "{font size=12}"
+      },
+      openLinksInNewTab: {
+        types: ['boolean'],
+        "default": false,
+        help: _osd_i18n__WEBPACK_IMPORTED_MODULE_0__["i18n"].translate('visTypeMarkdown.function.openLinksInNewTab.help', {
+          defaultMessage: 'Opens links in new tab'
+        })
       }
-    };
-  }
-});
+    },
+    fn: function fn(input, args) {
+      return {
+        type: 'render',
+        as: 'markdown_vis',
+        value: {
+          visType: 'markdown',
+          visParams: {
+            markdown: args.markdown,
+            openLinksInNewTab: args.openLinksInNewTab,
+            fontSize: parseInt(args.font.spec.fontSize || '12', 10)
+          }
+        }
+      };
+    }
+  };
+};
 
 /***/ }),
 
@@ -416,11 +418,12 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function MarkdownOptions({
-  stateParams,
-  setValue
-}) {
-  const onMarkdownUpdate = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(value => setValue('markdown', value), [setValue]);
+function MarkdownOptions(_ref) {
+  var stateParams = _ref.stateParams,
+    setValue = _ref.setValue;
+  var onMarkdownUpdate = Object(react__WEBPACK_IMPORTED_MODULE_0__["useCallback"])(function (value) {
+    return setValue('markdown', value);
+  }, [setValue]);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiPanel"], {
     paddingSize: "s"
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiFlexGroup"], {
@@ -453,11 +456,10 @@ function MarkdownOptions({
     id: "markdownVisInput",
     className: "eui-fullHeight",
     value: stateParams.markdown,
-    onChange: ({
-      target: {
-        value
-      }
-    }) => onMarkdownUpdate(value),
+    onChange: function onChange(_ref2) {
+      var value = _ref2.target.value;
+      return onMarkdownUpdate(value);
+    },
     fullWidth: true,
     "data-test-subj": "markdownTextarea",
     resize: "none"
@@ -483,7 +485,11 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(react_dom__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _visualizations_public__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../visualizations/public */ "plugin/visualizations/public");
 /* harmony import */ var _visualizations_public__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_visualizations_public__WEBPACK_IMPORTED_MODULE_2__);
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return e; }; var t, e = {}, r = Object.prototype, n = r.hasOwnProperty, o = Object.defineProperty || function (t, e, r) { t[e] = r.value; }, i = "function" == typeof Symbol ? Symbol : {}, a = i.iterator || "@@iterator", c = i.asyncIterator || "@@asyncIterator", u = i.toStringTag || "@@toStringTag"; function define(t, e, r) { return Object.defineProperty(t, e, { value: r, enumerable: !0, configurable: !0, writable: !0 }), t[e]; } try { define({}, ""); } catch (t) { define = function define(t, e, r) { return t[e] = r; }; } function wrap(t, e, r, n) { var i = e && e.prototype instanceof Generator ? e : Generator, a = Object.create(i.prototype), c = new Context(n || []); return o(a, "_invoke", { value: makeInvokeMethod(t, r, c) }), a; } function tryCatch(t, e, r) { try { return { type: "normal", arg: t.call(e, r) }; } catch (t) { return { type: "throw", arg: t }; } } e.wrap = wrap; var h = "suspendedStart", l = "suspendedYield", f = "executing", s = "completed", y = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var p = {}; define(p, a, function () { return this; }); var d = Object.getPrototypeOf, v = d && d(d(values([]))); v && v !== r && n.call(v, a) && (p = v); var g = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(p); function defineIteratorMethods(t) { ["next", "throw", "return"].forEach(function (e) { define(t, e, function (t) { return this._invoke(e, t); }); }); } function AsyncIterator(t, e) { function invoke(r, o, i, a) { var c = tryCatch(t[r], t, o); if ("throw" !== c.type) { var u = c.arg, h = u.value; return h && "object" == _typeof(h) && n.call(h, "__await") ? e.resolve(h.__await).then(function (t) { invoke("next", t, i, a); }, function (t) { invoke("throw", t, i, a); }) : e.resolve(h).then(function (t) { u.value = t, i(u); }, function (t) { return invoke("throw", t, i, a); }); } a(c.arg); } var r; o(this, "_invoke", { value: function value(t, n) { function callInvokeWithMethodAndArg() { return new e(function (e, r) { invoke(t, n, e, r); }); } return r = r ? r.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(e, r, n) { var o = h; return function (i, a) { if (o === f) throw new Error("Generator is already running"); if (o === s) { if ("throw" === i) throw a; return { value: t, done: !0 }; } for (n.method = i, n.arg = a;;) { var c = n.delegate; if (c) { var u = maybeInvokeDelegate(c, n); if (u) { if (u === y) continue; return u; } } if ("next" === n.method) n.sent = n._sent = n.arg;else if ("throw" === n.method) { if (o === h) throw o = s, n.arg; n.dispatchException(n.arg); } else "return" === n.method && n.abrupt("return", n.arg); o = f; var p = tryCatch(e, r, n); if ("normal" === p.type) { if (o = n.done ? s : l, p.arg === y) continue; return { value: p.arg, done: n.done }; } "throw" === p.type && (o = s, n.method = "throw", n.arg = p.arg); } }; } function maybeInvokeDelegate(e, r) { var n = r.method, o = e.iterator[n]; if (o === t) return r.delegate = null, "throw" === n && e.iterator["return"] && (r.method = "return", r.arg = t, maybeInvokeDelegate(e, r), "throw" === r.method) || "return" !== n && (r.method = "throw", r.arg = new TypeError("The iterator does not provide a '" + n + "' method")), y; var i = tryCatch(o, e.iterator, r.arg); if ("throw" === i.type) return r.method = "throw", r.arg = i.arg, r.delegate = null, y; var a = i.arg; return a ? a.done ? (r[e.resultName] = a.value, r.next = e.nextLoc, "return" !== r.method && (r.method = "next", r.arg = t), r.delegate = null, y) : a : (r.method = "throw", r.arg = new TypeError("iterator result is not an object"), r.delegate = null, y); } function pushTryEntry(t) { var e = { tryLoc: t[0] }; 1 in t && (e.catchLoc = t[1]), 2 in t && (e.finallyLoc = t[2], e.afterLoc = t[3]), this.tryEntries.push(e); } function resetTryEntry(t) { var e = t.completion || {}; e.type = "normal", delete e.arg, t.completion = e; } function Context(t) { this.tryEntries = [{ tryLoc: "root" }], t.forEach(pushTryEntry, this), this.reset(!0); } function values(e) { if (e || "" === e) { var r = e[a]; if (r) return r.call(e); if ("function" == typeof e.next) return e; if (!isNaN(e.length)) { var o = -1, i = function next() { for (; ++o < e.length;) if (n.call(e, o)) return next.value = e[o], next.done = !1, next; return next.value = t, next.done = !0, next; }; return i.next = i; } } throw new TypeError(_typeof(e) + " is not iterable"); } return GeneratorFunction.prototype = GeneratorFunctionPrototype, o(g, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), o(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, u, "GeneratorFunction"), e.isGeneratorFunction = function (t) { var e = "function" == typeof t && t.constructor; return !!e && (e === GeneratorFunction || "GeneratorFunction" === (e.displayName || e.name)); }, e.mark = function (t) { return Object.setPrototypeOf ? Object.setPrototypeOf(t, GeneratorFunctionPrototype) : (t.__proto__ = GeneratorFunctionPrototype, define(t, u, "GeneratorFunction")), t.prototype = Object.create(g), t; }, e.awrap = function (t) { return { __await: t }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, c, function () { return this; }), e.AsyncIterator = AsyncIterator, e.async = function (t, r, n, o, i) { void 0 === i && (i = Promise); var a = new AsyncIterator(wrap(t, r, n, o), i); return e.isGeneratorFunction(r) ? a : a.next().then(function (t) { return t.done ? t.value : a.next(); }); }, defineIteratorMethods(g), define(g, u, "Generator"), define(g, a, function () { return this; }), define(g, "toString", function () { return "[object Generator]"; }), e.keys = function (t) { var e = Object(t), r = []; for (var n in e) r.push(n); return r.reverse(), function next() { for (; r.length;) { var t = r.pop(); if (t in e) return next.value = t, next.done = !1, next; } return next.done = !0, next; }; }, e.values = values, Context.prototype = { constructor: Context, reset: function reset(e) { if (this.prev = 0, this.next = 0, this.sent = this._sent = t, this.done = !1, this.delegate = null, this.method = "next", this.arg = t, this.tryEntries.forEach(resetTryEntry), !e) for (var r in this) "t" === r.charAt(0) && n.call(this, r) && !isNaN(+r.slice(1)) && (this[r] = t); }, stop: function stop() { this.done = !0; var t = this.tryEntries[0].completion; if ("throw" === t.type) throw t.arg; return this.rval; }, dispatchException: function dispatchException(e) { if (this.done) throw e; var r = this; function handle(n, o) { return a.type = "throw", a.arg = e, r.next = n, o && (r.method = "next", r.arg = t), !!o; } for (var o = this.tryEntries.length - 1; o >= 0; --o) { var i = this.tryEntries[o], a = i.completion; if ("root" === i.tryLoc) return handle("end"); if (i.tryLoc <= this.prev) { var c = n.call(i, "catchLoc"), u = n.call(i, "finallyLoc"); if (c && u) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } else if (c) { if (this.prev < i.catchLoc) return handle(i.catchLoc, !0); } else { if (!u) throw new Error("try statement without catch or finally"); if (this.prev < i.finallyLoc) return handle(i.finallyLoc); } } } }, abrupt: function abrupt(t, e) { for (var r = this.tryEntries.length - 1; r >= 0; --r) { var o = this.tryEntries[r]; if (o.tryLoc <= this.prev && n.call(o, "finallyLoc") && this.prev < o.finallyLoc) { var i = o; break; } } i && ("break" === t || "continue" === t) && i.tryLoc <= e && e <= i.finallyLoc && (i = null); var a = i ? i.completion : {}; return a.type = t, a.arg = e, i ? (this.method = "next", this.next = i.finallyLoc, y) : this.complete(a); }, complete: function complete(t, e) { if ("throw" === t.type) throw t.arg; return "break" === t.type || "continue" === t.type ? this.next = t.arg : "return" === t.type ? (this.rval = this.arg = t.arg, this.method = "return", this.next = "end") : "normal" === t.type && e && (this.next = e), y; }, finish: function finish(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.finallyLoc === t) return this.complete(r.completion, r.afterLoc), resetTryEntry(r), y; } }, "catch": function _catch(t) { for (var e = this.tryEntries.length - 1; e >= 0; --e) { var r = this.tryEntries[e]; if (r.tryLoc === t) { var n = r.completion; if ("throw" === n.type) { var o = n.arg; resetTryEntry(r); } return o; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(e, r, n) { return this.delegate = { iterator: values(e), resultName: r, nextLoc: n }, "next" === this.method && (this.arg = t), y; } }, e; }
 function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -518,23 +524,39 @@ function _extends() { _extends = Object.assign ? Object.assign.bind() : function
 
 
 // @ts-ignore
-const MarkdownVisComponent = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["lazy"])(() => Promise.all(/*! import() */[__webpack_require__.e(1), __webpack_require__.e(0)]).then(__webpack_require__.bind(null, /*! ./markdown_vis_controller */ "./public/markdown_vis_controller.tsx")));
-const markdownVisRenderer = {
+var MarkdownVisComponent = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["lazy"])(function () {
+  return Promise.all(/*! import() */[__webpack_require__.e(1), __webpack_require__.e(0)]).then(__webpack_require__.bind(null, /*! ./markdown_vis_controller */ "./public/markdown_vis_controller.tsx"));
+});
+var markdownVisRenderer = {
   name: 'markdown_vis',
   displayName: 'markdown visualization',
   reuseDomNode: true,
-  render: async (domNode, {
-    visParams
-  }, handlers) => {
-    handlers.onDestroy(() => {
-      Object(react_dom__WEBPACK_IMPORTED_MODULE_1__["unmountComponentAtNode"])(domNode);
-    });
-    Object(react_dom__WEBPACK_IMPORTED_MODULE_1__["render"])( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_visualizations_public__WEBPACK_IMPORTED_MODULE_2__["VisualizationContainer"], {
-      className: "markdownVis"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(MarkdownVisComponent, _extends({}, visParams, {
-      renderComplete: handlers.done
-    }))), domNode);
-  }
+  render: function () {
+    var _render2 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(domNode, _ref, handlers) {
+      var visParams;
+      return _regeneratorRuntime().wrap(function _callee$(_context) {
+        while (1) switch (_context.prev = _context.next) {
+          case 0:
+            visParams = _ref.visParams;
+            handlers.onDestroy(function () {
+              Object(react_dom__WEBPACK_IMPORTED_MODULE_1__["unmountComponentAtNode"])(domNode);
+            });
+            Object(react_dom__WEBPACK_IMPORTED_MODULE_1__["render"])( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_visualizations_public__WEBPACK_IMPORTED_MODULE_2__["VisualizationContainer"], {
+              className: "markdownVis"
+            }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(MarkdownVisComponent, _extends({}, visParams, {
+              renderComplete: handlers.done
+            }))), domNode);
+          case 3:
+          case "end":
+            return _context.stop();
+        }
+      }, _callee);
+    }));
+    function render(_x, _x2, _x3) {
+      return _render2.apply(this, arguments);
+    }
+    return render;
+  }()
 };
 
 /***/ }),
@@ -591,7 +613,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const markdownVisDefinition = {
+var markdownVisDefinition = {
   name: 'markdown',
   title: 'Markdown',
   isAccessible: true,
@@ -648,9 +670,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _markdown_vis__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./markdown_vis */ "./public/markdown_vis.ts");
 /* harmony import */ var _markdown_fn__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./markdown_fn */ "./public/markdown_fn.ts");
 /* harmony import */ var _markdown_renderer__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./markdown_renderer */ "./public/markdown_renderer.tsx");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return typeof key === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (typeof input !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (typeof res !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
 /*
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -688,23 +714,29 @@ function _toPrimitive(input, hint) { if (typeof input !== "object" || input === 
 /** @internal */
 
 /** @internal */
-class MarkdownPlugin {
-  constructor(initializerContext) {
+var MarkdownPlugin = /*#__PURE__*/function () {
+  function MarkdownPlugin(initializerContext) {
+    _classCallCheck(this, MarkdownPlugin);
     _defineProperty(this, "initializerContext", void 0);
     this.initializerContext = initializerContext;
   }
-  setup(core, {
-    expressions,
-    visualizations
-  }) {
-    visualizations.createBaseVisualization(_markdown_vis__WEBPACK_IMPORTED_MODULE_0__["markdownVisDefinition"]);
-    expressions.registerRenderer(_markdown_renderer__WEBPACK_IMPORTED_MODULE_2__["markdownVisRenderer"]);
-    expressions.registerFunction(_markdown_fn__WEBPACK_IMPORTED_MODULE_1__["createMarkdownVisFn"]);
-  }
-  start(core) {
-    // nothing to do here yet
-  }
-}
+  _createClass(MarkdownPlugin, [{
+    key: "setup",
+    value: function setup(core, _ref) {
+      var expressions = _ref.expressions,
+        visualizations = _ref.visualizations;
+      visualizations.createBaseVisualization(_markdown_vis__WEBPACK_IMPORTED_MODULE_0__["markdownVisDefinition"]);
+      expressions.registerRenderer(_markdown_renderer__WEBPACK_IMPORTED_MODULE_2__["markdownVisRenderer"]);
+      expressions.registerFunction(_markdown_fn__WEBPACK_IMPORTED_MODULE_1__["createMarkdownVisFn"]);
+    }
+  }, {
+    key: "start",
+    value: function start(core) {
+      // nothing to do here yet
+    }
+  }]);
+  return MarkdownPlugin;
+}();
 
 /***/ }),
 
@@ -756,10 +788,14 @@ __webpack_require__.r(__webpack_exports__);
 
 
 // @ts-ignore
-const SettingsOptionsComponent = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["lazy"])(() => __webpack_require__.e(/*! import() */ 2).then(__webpack_require__.bind(null, /*! ./settings_options */ "./public/settings_options.tsx")));
-const SettingsOptions = props => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Suspense"], {
-  fallback: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiLoadingSpinner"], null)
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(SettingsOptionsComponent, props));
+var SettingsOptionsComponent = /*#__PURE__*/Object(react__WEBPACK_IMPORTED_MODULE_0__["lazy"])(function () {
+  return __webpack_require__.e(/*! import() */ 2).then(__webpack_require__.bind(null, /*! ./settings_options */ "./public/settings_options.tsx"));
+});
+var SettingsOptions = function SettingsOptions(props) {
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0__["Suspense"], {
+    fallback: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_elastic_eui__WEBPACK_IMPORTED_MODULE_1__["EuiLoadingSpinner"], null)
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(SettingsOptionsComponent, props));
+};
 
 /***/ }),
 
@@ -806,18 +842,17 @@ __webpack_require__.r(__webpack_exports__);
  */
 
 
-const toExpressionAst = vis => {
-  const {
-    markdown,
-    fontSize,
-    openLinksInNewTab
-  } = vis.params;
-  const markdownVis = Object(_expressions_public__WEBPACK_IMPORTED_MODULE_0__["buildExpressionFunction"])('markdownVis', {
-    markdown,
-    font: Object(_expressions_public__WEBPACK_IMPORTED_MODULE_0__["buildExpression"])(`font size=${fontSize}`),
-    openLinksInNewTab
+var toExpressionAst = function toExpressionAst(vis) {
+  var _vis$params = vis.params,
+    markdown = _vis$params.markdown,
+    fontSize = _vis$params.fontSize,
+    openLinksInNewTab = _vis$params.openLinksInNewTab;
+  var markdownVis = Object(_expressions_public__WEBPACK_IMPORTED_MODULE_0__["buildExpressionFunction"])('markdownVis', {
+    markdown: markdown,
+    font: Object(_expressions_public__WEBPACK_IMPORTED_MODULE_0__["buildExpression"])("font size=".concat(fontSize)),
+    openLinksInNewTab: openLinksInNewTab
   });
-  const ast = Object(_expressions_public__WEBPACK_IMPORTED_MODULE_0__["buildExpression"])([markdownVis]);
+  var ast = Object(_expressions_public__WEBPACK_IMPORTED_MODULE_0__["buildExpression"])([markdownVis]);
   return ast.toAst();
 };
 
